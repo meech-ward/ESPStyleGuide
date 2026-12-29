@@ -1,0 +1,12 @@
+PAIR ready chip=esp32c6 hz=907800000 dbm=-9 elf=b4626b48a72f4cd46ef0acd4f986e1ab28f90267785d999c795c57c353c60916
+PAIR begin LISTEN 1f8782c3
+PAIR deliver seq=1 reply=1 rssi=-59 snr=13
+PAIR deliver seq=2 reply=1 rssi=-59 snr=12
+PAIR deliver seq=3 reply=1 rssi=-59 snr=13
+PAIR deliver seq=4 reply=1 rssi=-59 snr=13
+PAIR deliver seq=5 reply=1 rssi=-59 snr=13
+PAIR deliver seq=6 reply=1 rssi=-59 snr=13
+PAIR deliver seq=7 reply=1 rssi=-59 snr=13
+PAIR deliver seq=8 reply=1 rssi=-59 snr=13
+PAIR received total=8 repeats=0 replies=8 ignored=0
+PAIR end stack=3664

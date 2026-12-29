@@ -1,0 +1,3 @@
+TCP END role=station run=3142340845 bytes=1385736 expected=4194304 elapsed_us=29993104 error=110
+TCP END role=ap run=3142340845 bytes=990432 expected=4194304 elapsed_us=29976434 error=110
+Bridge trial failed: tcp sender failed

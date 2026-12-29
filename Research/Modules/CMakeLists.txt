@@ -1,0 +1,20 @@
+cmake_minimum_required(VERSION 3.30)
+set(CMAKE_SYSTEM_NAME Generic)
+set(CMAKE_TRY_COMPILE_TARGET_TYPE STATIC_LIBRARY)
+project(esp_module_check LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 26)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS ON)
+add_compile_options(-fno-exceptions -fno-rtti)
+foreach(test IN ITEMS control probe)
+    add_library(${test}_interface OBJECT)
+    target_sources(${test}_interface PUBLIC FILE_SET CXX_MODULES FILES ${test}.cppm)
+    add_library(${test} OBJECT ${test}.cpp)
+    target_link_libraries(${test} PRIVATE ${test}_interface)
+endforeach()
+
+# Compile the same consumer a second time with its own standard header.
+add_library(probe_with_header OBJECT probe.cpp)
+target_compile_definitions(probe_with_header PRIVATE INCLUDE_VECTOR_HEADER)
+target_link_libraries(probe_with_header PRIVATE probe_interface)

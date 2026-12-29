@@ -1,0 +1,37 @@
+14777 ap RESET
+196641 station RESET
+414207 ap LINK boot role=ap elf=a80db79389bd35b2139e966e627bfe7c11dbbd62547603e782a2d69a1fb58d52
+427162 ap LINK country=US channels=48
+545166 station LINK boot role=station elf=7d624aed79227f86906ab312ad6c36e011f1210d9432a60a4d9bebba764d0f5e
+573492 station LINK country=US channels=48
+1098785 ap LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+1171716 ap LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+1174798 ap WIFI READY role=ap elf=a80db79389bd35b2139e966e627bfe7c11dbbd62547603e782a2d69a1fb58d52
+1242395 station LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+1313751 station LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+1316808 station WIFI READY role=station elf=7d624aed79227f86906ab312ad6c36e011f1210d9432a60a4d9bebba764d0f5e
+1316858 ap TEST join
+2279348 ap LINK up=1 ms=1869
+2279846 ap WIFI ip=192.0.2.1
+2279879 station TEST join
+2281727 ap UDP READY
+5007767 station LINK up=1 ms=4467
+5008188 station WIFI ip=192.0.2.2
+5009532 station UDP START run=1584073406 count=20 timeout_ms=750 gap_ms=100
+5124126 ap Guru Meditation Error: Core  0 panic'ed (LoadProhibited). Exception was unhandled.
+5124378 ap PC      : 0x42092747  PS      : 0x00060330  A0      : 0x82011f48  A1      : 0x3fca3640
+5125447 ap EXCVADDR: 0x00000018  LBEG    : 0x400570e8  LEND    : 0x400570f3  LCOUNT  : 0x00000000
+5125720 ap Backtrace: 0x42092744:0x3fca3640 0x42011f45:0x3fca3660 0x42011f66:0x3fca3680 0x42012f8f:0x3fca36a0 0x42013184:0x3fca3720 0x4201319d:0x3fca3740 0x420151e6:0x3fca3770 0x4201544c:0x3fca37c0 0x420154b1:0x3fca37e0 0x4200f6f1:0x3fca3810
+5125755 station RESET
+5307777 ap RESET
+5489923 station LINK boot role=station elf=7d624aed79227f86906ab312ad6c36e011f1210d9432a60a4d9bebba764d0f5e
+5502584 station LINK country=US channels=48
+5707172 ap LINK boot role=ap elf=a80db79389bd35b2139e966e627bfe7c11dbbd62547603e782a2d69a1fb58d52
+5720096 ap LINK country=US channels=48
+6176533 station LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+6248844 station LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+6251931 station WIFI READY role=station elf=7d624aed79227f86906ab312ad6c36e011f1210d9432a60a4d9bebba764d0f5e
+6381793 ap LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+6454706 ap LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+6457805 ap WIFI READY role=ap elf=a80db79389bd35b2139e966e627bfe7c11dbbd62547603e782a2d69a1fb58d52
+6457860 test idle

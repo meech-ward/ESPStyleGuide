@@ -1,0 +1,11 @@
+BATCH boot=cf17ad498fff260a first=1 requested=12 stored=10 offered=12 dropped=2 error=0
+ROW seq=1 ppm=1027 temp_mc=22041 rh_milli=35482 time_ms=15995
+ROW seq=2 ppm=1055 temp_mc=22057 rh_milli=36052 time_ms=20855
+ROW seq=3 ppm=1055 temp_mc=22028 rh_milli=36503 time_ms=25655
+ROW seq=4 ppm=1052 temp_mc=21948 rh_milli=36886 time_ms=30227
+ROW seq=5 ppm=1050 temp_mc=21900 rh_milli=37162 time_ms=35095
+ROW seq=6 ppm=1048 temp_mc=21830 rh_milli=37499 time_ms=39646
+ROW seq=9 ppm=1048 temp_mc=21699 rh_milli=38323 time_ms=53975
+ROW seq=10 ppm=1048 temp_mc=21649 rh_milli=38529 time_ms=58635
+ROW seq=11 ppm=1049 temp_mc=21646 rh_milli=38752 time_ms=63485
+ROW seq=12 ppm=1048 temp_mc=21601 rh_milli=38927 time_ms=68135

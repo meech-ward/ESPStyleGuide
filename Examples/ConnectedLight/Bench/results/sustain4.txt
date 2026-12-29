@@ -1,0 +1,59 @@
+# C6 FLASH verified elf=1a231f3300fafb53d83084f38f0170e04f3129424a52f071308959a369f52684
+# S3 FLASH verified elf=d027c2fedb1f9e9c59e08622828b4ad805c0f70b6b7ed62f4e43eba2b71d8b98
+1409 RELAY READY
+3881 PI USB C6 SOURCE
+3917 C6 WIFI source=ok
+3917 RELAY OK
+4023 C6 WS connected session=1
+4160 PI WS SESSION 1
+4180 PI START {"peer":"401f1af6","owner":"idle","session":0,"current":0,"percent":0,"on":0,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":242976,"http_stack":4936}
+4289 PI COMMAND SET 1 1 80 APPLIED
+4368 PI COMMAND SET 1 2 80 APPLIED
+4484 PI COMMAND SET 1 3 80 APPLIED
+4586 PI COMMAND SET 1 4 80 APPLIED
+4684 PI COMMAND SET 1 5 80 APPLIED
+4790 PI COMMAND SET 1 6 80 APPLIED
+5062 PI COMMAND SET 1 7 80 APPLIED
+6341 PI COMMAND SET 1 8 80 APPLIED
+6425 PI COMMAND SET 1 9 80 APPLIED
+7856 PI COMMAND SET 1 10 80 APPLIED
+8059 PI COMMAND SET 1 11 80 APPLIED
+10857 PI COMMAND SET 1 12 80 APPLIED
+12355 PI COMMAND SET 1 13 80 APPLIED
+12459 PI COMMAND SET 1 14 80 APPLIED
+12557 PI COMMAND SET 1 15 80 APPLIED
+12663 PI COMMAND SET 1 16 80 APPLIED
+12770 PI COMMAND SET 1 17 80 APPLIED
+12877 PI COMMAND SET 1 18 80 APPLIED
+12983 PI COMMAND SET 1 19 80 APPLIED
+14297 PI COMMAND SET 1 20 80 APPLIED
+14415 PI COMMAND SET 1 21 80 APPLIED
+14517 PI COMMAND SET 1 22 80 APPLIED
+14628 PI COMMAND SET 1 23 80 APPLIED
+14707 PI COMMAND SET 1 24 80 APPLIED
+16049 PI COMMAND SET 1 25 80 APPLIED
+16143 PI COMMAND SET 1 26 80 APPLIED
+16250 PI COMMAND SET 1 27 80 APPLIED
+16350 PI COMMAND SET 1 28 80 APPLIED
+16462 PI COMMAND SET 1 29 80 APPLIED
+16564 PI COMMAND SET 1 30 80 APPLIED
+16566 PI RENEWAL_MS 12370
+16573 PI RENEWED {"peer":"401f1af6","owner":"web","session":1,"current":1,"percent":80,"on":1,"expiries":6,"last_ms":503,"drops":0,"cutoffs":0,"minimum":240568,"http_stack":4424}
+16582 C6 E (49128) transport_ws: Error read data(-1)
+16582 C6 WS end attempt=1 session=1 reason=read replies=31 delay_ms=250 heap=249360 minimum=240568 largest=229376 stack=4704
+16620 PIERR Traceback (most recent call last):
+16639 PIERR   File "<bench>/ConnectedLight/Bench/experiment.py", line 309, in <module>
+16639 PIERR     {"cut": cut, "hold": hold, "sign": sign, "sustain": sustain}[args.trial](listener, str(args.host))
+16639 PIERR     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+16639 PIERR   File "<bench>/ConnectedLight/Bench/experiment.py", line 203, in sustain
+16639 PIERR     require(state(host, "RENEWED", "web", 80)["expiries"] == 0, "interrupted renewal")
+16639 PIERR     ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+16639 PIERR   File "<bench>/SocketClient/peer.py", line 18, in require
+16639 PIERR     raise ValueError(detail)
+16639 PIERR ValueError: interrupted renewal
+16870 C6 E (49408) esp-tls: [sock=57] delayed connect error: Connection reset by peer
+16872 C6 E (49408) transport_base: Failed to open a new connection: 32772
+16872 C6 E (49408) transport_ws: Error connecting to host <IPv4>:8123
+16872 C6 WS end attempt=2 session=1 reason=connect replies=0 delay_ms=500 heap=249936 minimum=240568 largest=233472 stack=4704
+16872 C6 WIFI source=ok
+16872 RELAY CLOSED

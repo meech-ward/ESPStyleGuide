@@ -1,0 +1,4 @@
+PAIR ready chip=esp32c6 hz=907800000 dbm=-9 elf=b4626b48a72f4cd46ef0acd4f986e1ab28f90267785d999c795c57c353c60916
+PAIR begin LISTEN 7149c91d
+PAIR received total=0 repeats=0 replies=0 ignored=3
+PAIR end stack=3664

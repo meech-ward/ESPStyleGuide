@@ -1,0 +1,39 @@
+--- main/decoder.hpp
++++ main/decoder.hpp
+@@ -25,0 +26,3 @@
++
++    std::size_t buffered() const { return used_; }
++    std::size_t expected_bytes() const { return error_ ? 0 : frame_size_; }
+--- main/exchange.cpp
++++ main/exchange.cpp
+@@ -44 +44,10 @@
+-    std::expected<Event, esp_err_t> next(Time deadline) {
++    // Only fixed reason names and counts. No new output or waits on success.
++    std::unexpected<esp_err_t> reject(const char* reason, Time deadline, unsigned stage = 0) const {
++        const auto over = esp_timer_get_time() - deadline;
++        std::printf("WIRE %s stage=%u buffered=%zu expected=%zu pending=%d over_us=%" PRId64 "\n",
++                    reason, stage, decoder_.buffered(), decoder_.expected_bytes(),
++                    size_ - cursor_, over > 0 ? over : 0);
++        return std::unexpected(ESP_ERR_INVALID_RESPONSE);
++    }
++
++    std::expected<Event, esp_err_t> next(Time deadline, unsigned stage = 0) {
+@@ -65 +74 @@
+-                return std::unexpected(ESP_ERR_INVALID_RESPONSE);
++                return reject(decoded.error() == Error::bad_header ? "badheader" : "longline", deadline, stage);
+@@ -69 +78,2 @@
+-                    return std::unexpected(ESP_ERR_INVALID_RESPONSE);
++                    return reject((*decoded)->kind == Event::Kind::frame ? "lateframe" : "lateline",
++                                  deadline, stage);
+@@ -74 +84,4 @@
+-        return std::unexpected(decoder_.partial() ? ESP_ERR_INVALID_RESPONSE : ESP_ERR_TIMEOUT);
++        if (decoder_.partial()) {
++            return reject(decoder_.expected_bytes() ? "partialframe" : "partialline", deadline, stage);
++        }
++        return std::unexpected(ESP_ERR_TIMEOUT);
+@@ -93 +106 @@
+-        const auto response = reader.next(deadline);
++        const auto response = reader.next(deadline, stage);
+@@ -132 +145 @@
+-                return std::unexpected(ESP_ERR_INVALID_RESPONSE);
++                return reader.reject(event->data == "OK" ? "strayok" : "strayerror", deadline);

@@ -1,0 +1,12 @@
+  7.217 pair connected freq=9080
+  7.217 traffic begin lead_seconds=4
+ 11.216 withdrawing AP
+ 12.311 pair disconnected
+ 12.311 offline begin seconds=32
+ 12.311 starting isolated check
+ 23.501 isolation status=0
+ 45.985 pair disconnected
+ 45.985 offline end us=33666364
+ 47.851 pair connected freq=9080
+ 50.873 pair idle
+ 50.895 control finished status=0

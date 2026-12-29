@@ -1,0 +1,14 @@
+NAP begin chip=esp32s3 carrier=b2b elf=e6825998de061b6166ff9300db94038bce29594c0a46b458c31b1fa8e1ba82ef
+NAP step=1 mode=warm before=1 busy=11 ready_us=872 status=22 after=1
+NAP step=2 mode=cold before=1 busy=11 ready_us=1619 status=22 after=0
+NAP step=3 mode=warm before=0 busy=11 ready_us=837 status=22 after=0
+NAP step=4 mode=cold before=0 busy=11 ready_us=1619 status=22 after=0
+NAP step=5 mode=warm before=1 busy=11 ready_us=871 status=22 after=1
+NAP step=6 mode=cold before=1 busy=11 ready_us=1619 status=22 after=0
+NAP step=7 mode=warm before=0 busy=11 ready_us=837 status=22 after=0
+NAP step=8 mode=cold before=0 busy=11 ready_us=1619 status=22 after=0
+NAP step=9 mode=warm before=1 busy=11 ready_us=871 status=22 after=1
+NAP step=10 mode=cold before=1 busy=11 ready_us=1619 status=22 after=0
+NAP step=11 mode=warm before=0 busy=11 ready_us=837 status=22 after=0
+NAP step=12 mode=cold before=0 busy=11 ready_us=1619 status=22 after=0
+NAP end standby=rc type=1 stack=3344

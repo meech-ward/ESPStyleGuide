@@ -1,0 +1,5 @@
+Display 58 mV
+Display 61 mV
+Two slots   60 60 overflow
+Three slots 60 60 61 finished
+Meter received 4 readings

@@ -1,0 +1,9 @@
+WIO begin chip=esp32c6 carrier=header reset=2 busy=21 cs=22 elf=18bfde7d5a45b049da5337dd36c98e07d90b149978f7f470b30540269ac5a0e2
+WIO step=reset-status rx=aa2a00 result=command
+WIO step=standby-rc rx=aaaa00 result=ok
+WIO step=standby-status rx=a22200 result=ok
+WIO step=set-gfsk rx=a2a200 result=ok
+WIO step=check-gfsk rx=a2a200 result=ok
+WIO step=set-lora rx=a2a200 result=ok
+WIO step=check-lora rx=a2a201 result=ok
+WIO ready mode=standby-rc type=lora

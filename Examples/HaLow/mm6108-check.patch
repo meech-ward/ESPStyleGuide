@@ -1,0 +1,25 @@
+--- a/halow/examples/porting_assistant/main/test_wlan_io.c
++++ b/halow/examples/porting_assistant/main/test_wlan_io.c
+@@ -5,6 +5,8 @@
+  */
+ 
++#include <string.h>
++
+ #include "porting_assistant.h"
+ #include "sdio_spi.h"
+ #include "mmhal.h"
+ #include "mmlog.h"
+@@ -191,6 +193,13 @@
+         {
+             if (validate_chip_id(data, &chip_cfgs[chip_cfg_idx]))
+             {
++                const char *name = chip_cfgs[chip_cfg_idx].name;
++                TEST_LOG_APPEND("Detected %s chip ID 0x%08lx\n", name, (unsigned long)data);
++                if (strcmp(name, "mm6108") != 0)
++                {
++                    TEST_LOG_APPEND("This bench profile requires mm6108.\n");
++                    return TEST_FAILED;
++                }
+                 probed_chip_cfg = &chip_cfgs[chip_cfg_idx];
+                 return TEST_PASSED;
+             }

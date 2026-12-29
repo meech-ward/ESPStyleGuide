@@ -1,0 +1,275 @@
+0 >P HELLO
+2 P BLE role=peripheral id=idle sdk=v6.1.1 elf=952ee85c65792c316a6ae38082576aba6171e80f41fe10c4e394393f2279b8c4 free=385760 min=385760 largest=368640 app_stack_left=4976 host_stack_left=4108
+4 P AIR stats boot=d485b390 name=idle active=0 connected=0 subscribed=0 busy=0 seq=0 reads=0 queued=0 skipped=0 failed=0 disconnects=0 sample_stack=5852
+4 >C HELLO
+9 C BLE role=central id=sense sdk=v6.1.1 elf=35a75330489b854770d0efd4b2056203e0541814636477e5edebb27806b9c334 free=279808 min=279808 largest=237568 app_stack_left=4408 host_stack_left=3356
+12 C CENTRAL phase=idle attempts=0 links=0 subscriptions=0 reads=0 notifications=0 drops=0 ignored=0 stack=3760
+12 >C WATCH 28d78225
+12 C WATCH name=28d78225
+13 C SCAN attempt=1
+3016 C RETRY attempt=1 stage=scan code=13 delay_ms=250
+3016 >P START 28d78225
+3018 C AIR attempt=1 transport=link state=OFFLINE boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+3021 P AIR start name=28d78225 status=0
+3316 C SCAN attempt=2
+3451 C CONNECTED attempt=2
+3465 P AIR connected session=1
+3645 P AIR subscribe session=1 enabled=1
+3660 C SUBSCRIBED attempt=2
+3675 P AIR read seq=0 age_ms=0 error=0
+3692 C AIR attempt=2 transport=read state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+3692 >C WATCH 28d78225
+3692 C WATCH rejected=busy
+3693 >P SAMPLE 8
+3693 P AIR begin count=8 first=1
+3694 >P SAMPLE 2
+3696 P AIR refused
+8851 P AIR offer boot=d485b390 seq=1 ppm=939 temp_mc=23457 rh_milli=33588 time_ms=11654
+8853 P AIR notify seq=1 session=1 status=0
+8867 C AIR attempt=2 transport=notify state=LIVE boot=d485b390 seq=1 ppm=939 temp_mc=23457 rh_milli=33588 age_ms=1 error=0
+8867 >P DROP
+8869 P AIR drop status=0
+8881 C DISCONNECTED attempt=2 reason=531
+8882 C RETRY attempt=2 stage=stream code=531 delay_ms=250
+8883 C AIR attempt=2 transport=link state=OFFLINE boot=d485b390 seq=1 ppm=939 temp_mc=23457 rh_milli=33588 age_ms=18 error=0
+8895 P AIR subscribe session=1 enabled=0
+8896 P AIR disconnected session=1 reason=534
+8899 P AIR advertise status=0
+9176 C SCAN attempt=3
+9391 C CONNECTED attempt=3
+9407 P AIR connected session=2
+9555 P AIR subscribe session=2 enabled=1
+9570 C SUBSCRIBED attempt=3
+9585 P AIR read seq=1 age_ms=735 error=0
+9602 C AIR attempt=3 transport=read state=LIVE boot=d485b390 seq=1 ppm=939 temp_mc=23457 rh_milli=33588 age_ms=736 error=0
+13751 P AIR offer boot=d485b390 seq=2 ppm=923 temp_mc=23382 rh_milli=34177 time_ms=16554
+13752 P AIR notify seq=2 session=2 status=0
+13757 C AIR attempt=3 transport=notify state=LIVE boot=d485b390 seq=2 ppm=923 temp_mc=23382 rh_milli=34177 age_ms=1 error=0
+13757 >P PAUSE
+13759 P AIR pause status=0
+13771 C DISCONNECTED attempt=3 reason=531
+13772 C RETRY attempt=3 stage=stream code=531 delay_ms=250
+13773 C AIR attempt=3 transport=link state=OFFLINE boot=d485b390 seq=2 ppm=923 temp_mc=23382 rh_milli=34177 age_ms=18 error=0
+13785 P AIR subscribe session=2 enabled=0
+13786 P AIR disconnected session=2 reason=534
+14066 C SCAN attempt=4
+17069 C RETRY attempt=4 stage=scan code=13 delay_ms=500
+17666 C SCAN attempt=5
+18380 P AIR offer boot=d485b390 seq=3 ppm=919 temp_mc=23283 rh_milli=34633 time_ms=21184
+18381 P AIR skip seq=3
+20669 C RETRY attempt=5 stage=scan code=13 delay_ms=1000
+21766 C SCAN attempt=6
+23280 P AIR offer boot=d485b390 seq=4 ppm=914 temp_mc=23141 rh_milli=35010 time_ms=26084
+23280 P AIR skip seq=4
+23280 >P START 28d78225
+23285 P AIR start name=28d78225 status=0
+23506 C CONNECTED attempt=6
+23521 P AIR connected session=3
+23685 P AIR subscribe session=3 enabled=1
+23700 C SUBSCRIBED attempt=6
+23715 P AIR read seq=4 age_ms=435 error=0
+23731 C AIR attempt=6 transport=read state=LIVE boot=d485b390 seq=4 ppm=914 temp_mc=23141 rh_milli=35010 age_ms=435 error=0
+27910 P AIR offer boot=d485b390 seq=5 ppm=919 temp_mc=23019 rh_milli=35384 time_ms=30714
+27912 P AIR notify seq=5 session=3 status=0
+27916 C AIR attempt=6 transport=notify state=LIVE boot=d485b390 seq=5 ppm=919 temp_mc=23019 rh_milli=35384 age_ms=1 error=0
+32540 P AIR offer boot=d485b390 seq=6 ppm=924 temp_mc=22928 rh_milli=35779 time_ms=35344
+32542 P AIR notify seq=6 session=3 status=0
+32551 C AIR attempt=6 transport=notify state=LIVE boot=d485b390 seq=6 ppm=924 temp_mc=22928 rh_milli=35779 age_ms=1 error=0
+37440 P AIR offer boot=d485b390 seq=7 ppm=920 temp_mc=22805 rh_milli=36091 time_ms=40244
+37442 P AIR notify seq=7 session=3 status=0
+37456 C AIR attempt=6 transport=notify state=LIVE boot=d485b390 seq=7 ppm=920 temp_mc=22805 rh_milli=36091 age_ms=1 error=0
+42070 P AIR offer boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 time_ms=44874
+42071 P AIR notify seq=8 session=3 status=0
+42076 C AIR attempt=6 transport=notify state=LIVE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=1 error=0
+42579 P AIR done count=8 offered=8 error=0
+54077 C AIR attempt=6 transport=timer state=STALE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=12001 error=0
+54077 >P HELLO
+54080 P BLE role=peripheral id=28d78225 sdk=v6.1.1 elf=952ee85c65792c316a6ae38082576aba6171e80f41fe10c4e394393f2279b8c4 free=382200 min=379756 largest=360448 app_stack_left=4976 host_stack_left=3692
+54082 P AIR stats boot=d485b390 name=28d78225 active=1 connected=1 subscribed=1 busy=0 seq=8 reads=3 queued=6 skipped=2 failed=0 disconnects=2 sample_stack=5116
+54082 >C HELLO
+54088 C BLE role=central id=sense sdk=v6.1.1 elf=35a75330489b854770d0efd4b2056203e0541814636477e5edebb27806b9c334 free=279504 min=279472 largest=237568 app_stack_left=4408 host_stack_left=3340
+54090 C AIR attempt=6 transport=status state=STALE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=12014 error=0
+54092 C CENTRAL phase=stream attempts=6 links=3 subscriptions=3 reads=3 notifications=6 drops=0 ignored=0 stack=3584
+54093 >C STOP
+54105 C DISCONNECTED attempt=6 reason=534
+54106 C STOPPED phase=idle attempts=6 links=3 subscriptions=3 reads=3 notifications=6 drops=0 ignored=0 stack=3584
+54106 >C WATCH 28d78225
+54107 C WATCH name=28d78225
+54107 C SCAN attempt=7
+54119 P AIR subscribe session=3 enabled=0
+54120 P AIR disconnected session=3 reason=531
+54123 P AIR advertise status=0
+54211 C CONNECTED attempt=7
+54240 P AIR connected session=4
+54389 P AIR subscribe session=4 enabled=1
+54404 C SUBSCRIBED attempt=7
+54419 P AIR read seq=8 age_ms=12350 error=0
+54436 C AIR attempt=7 transport=read state=STALE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=12350 error=0
+54436 >P DROP
+54438 P AIR drop status=0
+54450 C DISCONNECTED attempt=7 reason=531
+54451 C RETRY attempt=7 stage=stream code=531 delay_ms=250
+54452 C AIR attempt=7 transport=link state=OFFLINE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=12367 error=0
+54464 P AIR subscribe session=4 enabled=0
+54465 P AIR disconnected session=4 reason=534
+54468 P AIR advertise status=0
+54745 C SCAN attempt=8
+54900 C CONNECTED attempt=8
+54916 P AIR connected session=5
+55064 P AIR subscribe session=5 enabled=1
+55079 C SUBSCRIBED attempt=8
+55094 P AIR read seq=8 age_ms=13025 error=0
+55111 C AIR attempt=8 transport=read state=STALE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=13025 error=0
+55111 >P DROP
+55113 P AIR drop status=0
+55125 C DISCONNECTED attempt=8 reason=531
+55126 C RETRY attempt=8 stage=stream code=531 delay_ms=250
+55128 C AIR attempt=8 transport=link state=OFFLINE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=13042 error=0
+55139 P AIR subscribe session=5 enabled=0
+55140 P AIR disconnected session=5 reason=534
+55143 P AIR advertise status=0
+55425 C SCAN attempt=9
+55560 C CONNECTED attempt=9
+55576 P AIR connected session=6
+55724 P AIR subscribe session=6 enabled=1
+55739 C SUBSCRIBED attempt=9
+55754 P AIR read seq=8 age_ms=13685 error=0
+55771 C AIR attempt=9 transport=read state=STALE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=13685 error=0
+55771 >P DROP
+55773 P AIR drop status=0
+55785 C DISCONNECTED attempt=9 reason=531
+55786 C RETRY attempt=9 stage=stream code=531 delay_ms=250
+55787 C AIR attempt=9 transport=link state=OFFLINE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=13702 error=0
+55799 P AIR subscribe session=6 enabled=0
+55800 P AIR disconnected session=6 reason=534
+55803 P AIR advertise status=0
+56085 C SCAN attempt=10
+56220 C CONNECTED attempt=10
+56236 P AIR connected session=7
+56399 P AIR subscribe session=7 enabled=1
+56414 C SUBSCRIBED attempt=10
+56429 P AIR read seq=8 age_ms=14360 error=0
+56446 C AIR attempt=10 transport=read state=STALE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=14360 error=0
+56446 >P DROP
+56447 P AIR drop status=0
+56460 C DISCONNECTED attempt=10 reason=531
+56461 C RETRY attempt=10 stage=stream code=531 delay_ms=250
+56462 C AIR attempt=10 transport=link state=OFFLINE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=14377 error=0
+56474 P AIR subscribe session=7 enabled=0
+56475 P AIR disconnected session=7 reason=534
+56478 P AIR advertise status=0
+56755 C SCAN attempt=11
+56895 C CONNECTED attempt=11
+56910 P AIR connected session=8
+57059 P AIR subscribe session=8 enabled=1
+57074 C SUBSCRIBED attempt=11
+57089 P AIR read seq=8 age_ms=15020 error=0
+57106 C AIR attempt=11 transport=read state=STALE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=15020 error=0
+57106 >P DROP
+57107 P AIR drop status=0
+57120 C DISCONNECTED attempt=11 reason=531
+57121 C RETRY attempt=11 stage=stream code=531 delay_ms=250
+57122 C AIR attempt=11 transport=link state=OFFLINE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=15037 error=0
+57134 P AIR subscribe session=8 enabled=0
+57135 P AIR disconnected session=8 reason=534
+57138 P AIR advertise status=0
+57415 C SCAN attempt=12
+57555 C CONNECTED attempt=12
+57571 P AIR connected session=9
+57719 P AIR subscribe session=9 enabled=1
+57734 C SUBSCRIBED attempt=12
+57749 P AIR read seq=8 age_ms=15680 error=0
+57766 C AIR attempt=12 transport=read state=STALE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=15680 error=0
+57766 >P DROP
+57767 P AIR drop status=0
+57780 C DISCONNECTED attempt=12 reason=531
+57781 C RETRY attempt=12 stage=stream code=531 delay_ms=250
+57782 C AIR attempt=12 transport=link state=OFFLINE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=15697 error=0
+57794 P AIR subscribe session=9 enabled=0
+57795 P AIR disconnected session=9 reason=534
+57797 P AIR advertise status=0
+58075 C SCAN attempt=13
+58215 C CONNECTED attempt=13
+58230 P AIR connected session=10
+58379 P AIR subscribe session=10 enabled=1
+58394 C SUBSCRIBED attempt=13
+58409 P AIR read seq=8 age_ms=16340 error=0
+58426 C AIR attempt=13 transport=read state=STALE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=16340 error=0
+58426 >P DROP
+58427 P AIR drop status=0
+58440 C DISCONNECTED attempt=13 reason=531
+58441 C RETRY attempt=13 stage=stream code=531 delay_ms=250
+58442 C AIR attempt=13 transport=link state=OFFLINE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=16357 error=0
+58454 P AIR subscribe session=10 enabled=0
+58455 P AIR disconnected session=10 reason=534
+58457 P AIR advertise status=0
+58735 C SCAN attempt=14
+58875 C CONNECTED attempt=14
+58890 P AIR connected session=11
+59039 P AIR subscribe session=11 enabled=1
+59054 C SUBSCRIBED attempt=14
+59069 P AIR read seq=8 age_ms=17000 error=0
+59086 C AIR attempt=14 transport=read state=STALE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=17000 error=0
+59086 >P DROP
+59087 P AIR drop status=0
+59100 C DISCONNECTED attempt=14 reason=531
+59101 C RETRY attempt=14 stage=stream code=531 delay_ms=250
+59102 C AIR attempt=14 transport=link state=OFFLINE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=17017 error=0
+59114 P AIR subscribe session=11 enabled=0
+59115 P AIR disconnected session=11 reason=534
+59117 P AIR advertise status=0
+59395 C SCAN attempt=15
+59564 P AIR connected session=12
+59682 C CONNECTED attempt=15
+59849 P AIR subscribe session=12 enabled=1
+59864 C SUBSCRIBED attempt=15
+59879 P AIR read seq=8 age_ms=17810 error=0
+59896 C AIR attempt=15 transport=read state=STALE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=17810 error=0
+59896 >P PAUSE
+59898 P AIR pause status=0
+59910 C DISCONNECTED attempt=15 reason=531
+59911 C RETRY attempt=15 stage=stream code=531 delay_ms=250
+59912 C AIR attempt=15 transport=link state=OFFLINE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=17827 error=0
+59924 P AIR subscribe session=12 enabled=0
+59925 P AIR disconnected session=12 reason=534
+60205 C SCAN attempt=16
+63208 C RETRY attempt=16 stage=scan code=13 delay_ms=500
+63208 >C STOP
+63211 C STOPPED phase=idle attempts=16 links=12 subscriptions=12 reads=12 notifications=6 drops=0 ignored=0 stack=3584
+63211 >P START 28d78225
+63216 P AIR start name=28d78225 status=0
+63216 >C WATCH 28d78225
+63216 C WATCH name=28d78225
+63217 C SCAN attempt=17
+63375 C CONNECTED attempt=17
+63390 P AIR connected session=13
+63540 P AIR subscribe session=13 enabled=1
+63554 C SUBSCRIBED attempt=17
+63569 P AIR read seq=8 age_ms=21500 error=0
+63586 C AIR attempt=17 transport=read state=STALE boot=d485b390 seq=8 ppm=921 temp_mc=22714 rh_milli=36388 age_ms=21500 error=0
+63586 >P SAMPLE 2
+63587 P AIR begin count=2 first=9
+68750 P AIR offer boot=d485b390 seq=9 ppm=938 temp_mc=23828 rh_milli=33382 time_ms=71554
+68752 P AIR notify seq=9 session=13 status=0
+68761 C AIR attempt=17 transport=notify state=LIVE boot=d485b390 seq=9 ppm=938 temp_mc=23828 rh_milli=33382 age_ms=1 error=0
+73649 P AIR offer boot=d485b390 seq=10 ppm=941 temp_mc=23684 rh_milli=33967 time_ms=76454
+73651 P AIR notify seq=10 session=13 status=0
+73665 C AIR attempt=17 transport=notify state=LIVE boot=d485b390 seq=10 ppm=941 temp_mc=23684 rh_milli=33967 age_ms=1 error=0
+74158 P AIR done count=2 offered=2 error=0
+74158 >C STOP
+74174 C DISCONNECTED attempt=17 reason=534
+74176 C STOPPED phase=idle attempts=17 links=13 subscriptions=13 reads=13 notifications=8 drops=0 ignored=0 stack=3584
+74176 >P PAUSE
+74177 P AIR pause status=0
+74177 >P HELLO
+74180 P BLE role=peripheral id=28d78225 sdk=v6.1.1 elf=952ee85c65792c316a6ae38082576aba6171e80f41fe10c4e394393f2279b8c4 free=382044 min=379756 largest=360448 app_stack_left=4976 host_stack_left=3692
+74182 P AIR stats boot=d485b390 name=28d78225 active=0 connected=1 subscribed=0 busy=0 seq=10 reads=13 queued=8 skipped=2 failed=0 disconnects=12 sample_stack=5116
+74232 >P HELLO
+74233 P AIR subscribe session=13 enabled=0
+74233 P AIR disconnected session=13 reason=531
+74235 P BLE role=peripheral id=28d78225 sdk=v6.1.1 elf=952ee85c65792c316a6ae38082576aba6171e80f41fe10c4e394393f2279b8c4 free=385604 min=379756 largest=368640 app_stack_left=4976 host_stack_left=3692
+74237 P AIR stats boot=d485b390 name=28d78225 active=0 connected=0 subscribed=0 busy=0 seq=10 reads=13 queued=8 skipped=2 failed=0 disconnects=13 sample_stack=5116
+74237 >C HELLO
+74243 C BLE role=central id=sense sdk=v6.1.1 elf=35a75330489b854770d0efd4b2056203e0541814636477e5edebb27806b9c334 free=279504 min=279204 largest=237568 app_stack_left=4408 host_stack_left=3180
+74245 C CENTRAL phase=idle attempts=17 links=13 subscriptions=13 reads=13 notifications=8 drops=0 ignored=0 stack=3584
+74245 END PASS

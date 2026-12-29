@@ -1,0 +1,47 @@
+No reply between endpoints.
+UDP START run=3150629444 count=20 timeout_ms=750 gap_ms=100
+UDP REPLY run=3150629444 seq=1 state=ok elapsed_us=61 ignored=0 error=0
+UDP REPLY run=3150629444 seq=2 state=ok elapsed_us=135 ignored=0 error=0
+UDP REPLY run=3150629444 seq=3 state=ok elapsed_us=65 ignored=0 error=0
+UDP REPLY run=3150629444 seq=4 state=ok elapsed_us=578 ignored=0 error=0
+UDP REPLY run=3150629444 seq=5 state=ok elapsed_us=54 ignored=0 error=0
+UDP REPLY run=3150629444 seq=6 state=ok elapsed_us=82 ignored=0 error=0
+UDP REPLY run=3150629444 seq=7 state=ok elapsed_us=168 ignored=0 error=0
+UDP REPLY run=3150629444 seq=8 state=ok elapsed_us=56 ignored=0 error=0
+UDP REPLY run=3150629444 seq=9 state=ok elapsed_us=65 ignored=0 error=0
+UDP REPLY run=3150629444 seq=10 state=ok elapsed_us=52 ignored=0 error=0
+UDP REPLY run=3150629444 seq=11 state=ok elapsed_us=74 ignored=0 error=0
+UDP REPLY run=3150629444 seq=12 state=ok elapsed_us=92 ignored=0 error=0
+UDP REPLY run=3150629444 seq=13 state=ok elapsed_us=159 ignored=0 error=0
+UDP REPLY run=3150629444 seq=14 state=ok elapsed_us=57 ignored=0 error=0
+UDP REPLY run=3150629444 seq=15 state=ok elapsed_us=85 ignored=0 error=0
+UDP REPLY run=3150629444 seq=16 state=ok elapsed_us=134 ignored=0 error=0
+UDP REPLY run=3150629444 seq=17 state=ok elapsed_us=62 ignored=0 error=0
+UDP REPLY run=3150629444 seq=18 state=ok elapsed_us=89 ignored=0 error=0
+UDP REPLY run=3150629444 seq=19 state=ok elapsed_us=117 ignored=0 error=0
+UDP REPLY run=3150629444 seq=20 state=ok elapsed_us=96 ignored=0 error=0
+UDP END run=3150629444 sent=20 matched=20 lost=0 ignored=0 errors=0 error=0
+UDP READY
+UDP ECHO run=3150629444 seq=1
+UDP ECHO run=3150629444 seq=2
+UDP ECHO run=3150629444 seq=3
+UDP ECHO run=3150629444 seq=4
+UDP ECHO run=3150629444 seq=5
+UDP ECHO run=3150629444 seq=6
+UDP ECHO run=3150629444 seq=7
+UDP ECHO run=3150629444 seq=8
+UDP ECHO run=3150629444 seq=9
+UDP ECHO run=3150629444 seq=10
+UDP ECHO run=3150629444 seq=11
+UDP ECHO run=3150629444 seq=12
+UDP ECHO run=3150629444 seq=13
+UDP ECHO run=3150629444 seq=14
+UDP ECHO run=3150629444 seq=15
+UDP ECHO run=3150629444 seq=16
+UDP ECHO run=3150629444 seq=17
+UDP ECHO run=3150629444 seq=18
+UDP ECHO run=3150629444 seq=19
+UDP ECHO run=3150629444 seq=20
+TCP END role=station run=3738897277 bytes=262144 expected=262144 elapsed_us=545 error=0
+TCP END role=ap run=3738897277 bytes=262144 expected=262144 elapsed_us=325 error=0
+No reply between endpoints.

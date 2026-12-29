@@ -1,0 +1,33 @@
+config CONTROL_USE_SCD4X
+    bool "Collect readings from an SCD4x on D4/D5"
+    depends on IDF_TARGET_ESP32C6
+    default n
+
+config CONTROL_HISTORY_CAPACITY
+    int "Pending readings retained until acknowledged"
+    range 6 16
+    default 6
+
+config CONTROL_BLE_TAG
+    hex "BLE peer selector (zero follows the boot nonce)"
+    depends on CONTROL_USE_SCD4X && BT_NIMBLE_ENABLED
+    range 0x0 0xffffffff
+    default 0x0
+    help
+        Advertise eight lowercase hex digits for a dedicated test station.
+        Keep the random boot nonce in readings even with a fixed selector.
+        The selector is public and provides no authentication.
+
+config CONTROL_TEST_FAULTS
+    bool "Bench only. Inject sensor and notification failures"
+    depends on CONTROL_USE_SCD4X && BT_NIMBLE_ENABLED
+    default n
+
+config CONTROL_TEST_NACK
+    bool "Bench only. Exercise I2C NACK and cleanup retry"
+    depends on CONTROL_USE_SCD4X && BT_NIMBLE_ENABLED && !CONTROL_TEST_FAULTS
+    default n
+    help
+        Single SCD40 bench only. After two good readings, use a probed
+        vacant address for one read and cleanup. Restore the local handle
+        before the next START. Leave this disabled in normal builds.

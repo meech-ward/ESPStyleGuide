@@ -1,0 +1,29 @@
+START boot=c10996aaf482682f requested=4
+COMMIT seq=1 disconnect_before_ack
+FAILED Progress(first=1, requested=4, offered=2, pending=2, dropped=0, running=0, error=263)
+BLOCKED until drained
+BEGIN {'boot': 'c10996aaf482682f', 'source': 'scd4x', 'generation': '3', 'heap': '240300', 'min_heap': '232024', 'largest': '221184', 'http_stack': '4152', 'sample_stack': '4928', 'monitor_stack': '2744', 'fifo_bytes': '272', 'capacity': '6'}
+SAMPLE boot=c10996aaf482682f seq=2 ppm=1064 temp_mc=21742 rh_milli=36300 age_ms=3533 error=263 {'first': '1', 'requested': '4', 'offered': '2', 'pending': '2', 'dropped': '0', 'running': '0', 'error': '263'}
+HISTORY first=1 count=2 stored=2 gaps=0 first_gaps=[]
+Sensor error 263 after 2 of 4 readings. Stored 2, dropped 0, unproduced 2.
+RETAINED 2 263 3833
+BEGIN {'boot': 'c10996aaf482682f', 'source': 'scd4x', 'generation': '4', 'heap': '243788', 'min_heap': '231292', 'largest': '221184', 'http_stack': '4152', 'sample_stack': '4928', 'monitor_stack': '2744', 'fifo_bytes': '272', 'capacity': '6'}
+SAMPLE boot=c10996aaf482682f seq=2 ppm=1064 temp_mc=21742 rh_milli=36300 age_ms=4370 error=263 {'first': '1', 'requested': '4', 'offered': '2', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '263'}
+HISTORY first=3 count=0 stored=0 gaps=0 first_gaps=[]
+Sensor error 263 after 0 of 2 readings. Stored 0, dropped 0, unproduced 2.
+RETAINED 2 263 7856
+BEGIN {'boot': 'c10996aaf482682f', 'source': 'scd4x', 'generation': '5', 'heap': '241512', 'min_heap': '231292', 'largest': '221184', 'http_stack': '4152', 'sample_stack': '4928', 'monitor_stack': '2744', 'fifo_bytes': '272', 'capacity': '6'}
+SAMPLE boot=c10996aaf482682f seq=2 ppm=1064 temp_mc=21742 rh_milli=36300 age_ms=8472 error=263 {'first': '3', 'requested': '2', 'offered': '0', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '263'}
+HISTORY first=3 count=3 stored=3 gaps=0 first_gaps=[]
+TIMING pause_ms=0 max_read_ms=233.03 max_save_ms=4.18 max_ack_ms=3.86 max_ack_interval_ms=5229.75
+SAMPLE boot=c10996aaf482682f seq=5 ppm=1048 temp_mc=22081 rh_milli=36454 age_ms=558 error=0
+PASS
+ATTEMPT 1 4 2 2 0 263
+ATTEMPT 3 2 0 0 0 263
+ATTEMPT 3 3 3 3 0 0
+SAVED 1 1058 21702 35775 13475
+SAVED 2 1064 21742 36300 18375
+SAVED 3 1047 22183 35512 32085
+SAVED 4 1062 22151 36034 36985
+SAVED 5 1048 22081 36454 41635
+PASS same boot, two failures, five readings, four unproduced

@@ -1,0 +1,14 @@
+READY port=8443
+PUT seq=1 ppm=1027 effect=new status=200 bytes=6 delay_s=0
+PUT seq=2 ppm=1055 effect=new status=200 bytes=6 delay_s=0
+PUT seq=3 ppm=1055 effect=new status=200 bytes=6 delay_s=0
+PUT seq=4 ppm=1052 effect=new status=200 bytes=6 delay_s=0
+PUT seq=5 ppm=1050 effect=new status=200 bytes=6 delay_s=0
+PUT seq=6 ppm=1048 effect=new status=200 bytes=6 delay_s=0
+PUT seq=7 ppm=1047 effect=new status=200 bytes=6 delay_s=0
+PUT seq=8 ppm=1047 effect=new status=200 bytes=6 delay_s=0
+PUT seq=9 ppm=1048 effect=new status=200 bytes=6 delay_s=0
+PUT seq=10 ppm=1048 effect=new status=200 bytes=7 delay_s=0
+PUT seq=11 ppm=1049 effect=new status=200 bytes=7 delay_s=0
+PUT seq=12 ppm=1048 effect=new status=200 bytes=7 delay_s=0
+PASS requests=12 stored=12 duplicate=0 refused=0

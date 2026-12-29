@@ -1,0 +1,116 @@
+UDP START run=3478116930 count=60 timeout_ms=750 gap_ms=100
+UDP REPLY run=3478116930 seq=1 state=ok elapsed_us=9448 ignored=0 error=0
+UDP REPLY run=3478116930 seq=2 state=ok elapsed_us=4444 ignored=0 error=0
+UDP REPLY run=3478116930 seq=3 state=ok elapsed_us=4080 ignored=0 error=0
+UDP REPLY run=3478116930 seq=4 state=ok elapsed_us=4713 ignored=0 error=0
+UDP REPLY run=3478116930 seq=5 state=ok elapsed_us=3961 ignored=0 error=0
+UDP REPLY run=3478116930 seq=6 state=ok elapsed_us=3807 ignored=0 error=0
+UDP REPLY run=3478116930 seq=7 state=ok elapsed_us=4495 ignored=0 error=0
+UDP REPLY run=3478116930 seq=8 state=ok elapsed_us=4375 ignored=0 error=0
+UDP REPLY run=3478116930 seq=9 state=ok elapsed_us=3995 ignored=0 error=0
+UDP REPLY run=3478116930 seq=10 state=ok elapsed_us=3837 ignored=0 error=0
+UDP REPLY run=3478116930 seq=11 state=ok elapsed_us=4063 ignored=0 error=0
+UDP REPLY run=3478116930 seq=12 state=ok elapsed_us=5394 ignored=0 error=0
+UDP REPLY run=3478116930 seq=13 state=ok elapsed_us=4198 ignored=0 error=0
+UDP REPLY run=3478116930 seq=14 state=ok elapsed_us=3934 ignored=0 error=0
+UDP REPLY run=3478116930 seq=15 state=ok elapsed_us=4355 ignored=0 error=0
+UDP REPLY run=3478116930 seq=16 state=ok elapsed_us=4582 ignored=0 error=0
+UDP REPLY run=3478116930 seq=17 state=ok elapsed_us=3960 ignored=0 error=0
+UDP REPLY run=3478116930 seq=18 state=ok elapsed_us=4072 ignored=0 error=0
+UDP REPLY run=3478116930 seq=19 state=ok elapsed_us=4388 ignored=0 error=0
+UDP REPLY run=3478116930 seq=20 state=ok elapsed_us=4239 ignored=0 error=0
+UDP REPLY run=3478116930 seq=21 state=ok elapsed_us=5159 ignored=0 error=0
+UDP REPLY run=3478116930 seq=22 state=ok elapsed_us=4029 ignored=0 error=0
+UDP REPLY run=3478116930 seq=23 state=ok elapsed_us=4397 ignored=0 error=0
+UDP REPLY run=3478116930 seq=24 state=ok elapsed_us=3826 ignored=0 error=0
+UDP REPLY run=3478116930 seq=25 state=ok elapsed_us=4116 ignored=0 error=0
+UDP REPLY run=3478116930 seq=26 state=ok elapsed_us=4132 ignored=0 error=0
+UDP REPLY run=3478116930 seq=27 state=ok elapsed_us=4032 ignored=0 error=0
+UDP REPLY run=3478116930 seq=28 state=timeout elapsed_us=750396 ignored=0 error=0
+UDP REPLY run=3478116930 seq=29 state=timeout elapsed_us=751154 ignored=0 error=0
+UDP REPLY run=3478116930 seq=30 state=timeout elapsed_us=751108 ignored=0 error=0
+UDP REPLY run=3478116930 seq=31 state=timeout elapsed_us=751125 ignored=0 error=0
+UDP REPLY run=3478116930 seq=32 state=timeout elapsed_us=751136 ignored=0 error=0
+UDP REPLY run=3478116930 seq=33 state=timeout elapsed_us=750810 ignored=0 error=0
+UDP REPLY run=3478116930 seq=34 state=timeout elapsed_us=750799 ignored=0 error=0
+UDP REPLY run=3478116930 seq=35 state=timeout elapsed_us=750827 ignored=0 error=0
+UDP REPLY run=3478116930 seq=36 state=ok elapsed_us=10303 ignored=0 error=0
+UDP REPLY run=3478116930 seq=37 state=ok elapsed_us=3789 ignored=0 error=0
+UDP REPLY run=3478116930 seq=38 state=ok elapsed_us=4176 ignored=0 error=0
+UDP REPLY run=3478116930 seq=39 state=ok elapsed_us=4215 ignored=0 error=0
+UDP REPLY run=3478116930 seq=40 state=ok elapsed_us=4263 ignored=0 error=0
+UDP REPLY run=3478116930 seq=41 state=ok elapsed_us=4513 ignored=0 error=0
+UDP REPLY run=3478116930 seq=42 state=ok elapsed_us=4160 ignored=0 error=0
+UDP REPLY run=3478116930 seq=43 state=ok elapsed_us=4094 ignored=0 error=0
+UDP REPLY run=3478116930 seq=44 state=ok elapsed_us=3714 ignored=0 error=0
+UDP REPLY run=3478116930 seq=45 state=ok elapsed_us=4666 ignored=0 error=0
+UDP REPLY run=3478116930 seq=46 state=ok elapsed_us=4746 ignored=0 error=0
+UDP REPLY run=3478116930 seq=47 state=ok elapsed_us=3677 ignored=0 error=0
+UDP REPLY run=3478116930 seq=48 state=ok elapsed_us=3678 ignored=0 error=0
+UDP REPLY run=3478116930 seq=49 state=ok elapsed_us=4222 ignored=0 error=0
+UDP REPLY run=3478116930 seq=50 state=ok elapsed_us=3728 ignored=0 error=0
+UDP REPLY run=3478116930 seq=51 state=ok elapsed_us=10294 ignored=0 error=0
+UDP REPLY run=3478116930 seq=52 state=ok elapsed_us=4356 ignored=0 error=0
+UDP REPLY run=3478116930 seq=53 state=ok elapsed_us=3930 ignored=0 error=0
+UDP REPLY run=3478116930 seq=54 state=ok elapsed_us=3804 ignored=0 error=0
+UDP REPLY run=3478116930 seq=55 state=ok elapsed_us=4340 ignored=0 error=0
+UDP REPLY run=3478116930 seq=56 state=ok elapsed_us=4232 ignored=0 error=0
+UDP REPLY run=3478116930 seq=57 state=ok elapsed_us=3723 ignored=0 error=0
+UDP REPLY run=3478116930 seq=58 state=ok elapsed_us=3944 ignored=0 error=0
+UDP REPLY run=3478116930 seq=59 state=ok elapsed_us=3591 ignored=0 error=0
+UDP REPLY run=3478116930 seq=60 state=ok elapsed_us=4106 ignored=0 error=0
+UDP END run=3478116930 sent=60 matched=52 lost=8 ignored=0 errors=0 error=0
+UDP READY
+UDP ECHO run=3478116930 seq=1
+UDP ECHO run=3478116930 seq=2
+UDP ECHO run=3478116930 seq=3
+UDP ECHO run=3478116930 seq=4
+UDP ECHO run=3478116930 seq=5
+UDP ECHO run=3478116930 seq=6
+UDP ECHO run=3478116930 seq=7
+UDP ECHO run=3478116930 seq=8
+UDP ECHO run=3478116930 seq=9
+UDP ECHO run=3478116930 seq=10
+UDP ECHO run=3478116930 seq=11
+UDP ECHO run=3478116930 seq=12
+UDP ECHO run=3478116930 seq=13
+UDP ECHO run=3478116930 seq=14
+UDP ECHO run=3478116930 seq=15
+UDP ECHO run=3478116930 seq=16
+UDP ECHO run=3478116930 seq=17
+UDP ECHO run=3478116930 seq=18
+UDP ECHO run=3478116930 seq=19
+UDP ECHO run=3478116930 seq=20
+UDP ECHO run=3478116930 seq=21
+UDP ECHO run=3478116930 seq=22
+UDP ECHO run=3478116930 seq=23
+UDP ECHO run=3478116930 seq=24
+UDP ECHO run=3478116930 seq=25
+UDP ECHO run=3478116930 seq=26
+UDP ECHO run=3478116930 seq=27
+UDP ECHO run=3478116930 seq=36
+UDP ECHO run=3478116930 seq=37
+UDP ECHO run=3478116930 seq=38
+UDP ECHO run=3478116930 seq=39
+UDP ECHO run=3478116930 seq=40
+UDP ECHO run=3478116930 seq=41
+UDP ECHO run=3478116930 seq=42
+UDP ECHO run=3478116930 seq=43
+UDP ECHO run=3478116930 seq=44
+UDP ECHO run=3478116930 seq=45
+UDP ECHO run=3478116930 seq=46
+UDP ECHO run=3478116930 seq=47
+UDP ECHO run=3478116930 seq=48
+UDP ECHO run=3478116930 seq=49
+UDP ECHO run=3478116930 seq=50
+UDP ECHO run=3478116930 seq=51
+UDP ECHO run=3478116930 seq=52
+UDP ECHO run=3478116930 seq=53
+UDP ECHO run=3478116930 seq=54
+UDP ECHO run=3478116930 seq=55
+UDP ECHO run=3478116930 seq=56
+UDP ECHO run=3478116930 seq=57
+UDP ECHO run=3478116930 seq=58
+UDP ECHO run=3478116930 seq=59
+UDP ECHO run=3478116930 seq=60
+Bridge trial failed: udp sender failed

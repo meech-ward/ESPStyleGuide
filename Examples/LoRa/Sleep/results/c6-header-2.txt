@@ -1,0 +1,14 @@
+NAP begin chip=esp32c6 carrier=header elf=a51b941dd1cb4573f0ac5f1333cedd65bc4ed0148825389aadbed52437b3b984
+NAP step=1 mode=warm before=1 busy=11 ready_us=899 status=22 after=1
+NAP step=2 mode=cold before=1 busy=11 ready_us=1655 status=22 after=0
+NAP step=3 mode=warm before=0 busy=11 ready_us=848 status=22 after=0
+NAP step=4 mode=cold before=0 busy=11 ready_us=1655 status=22 after=0
+NAP step=5 mode=warm before=1 busy=11 ready_us=883 status=22 after=1
+NAP step=6 mode=cold before=1 busy=11 ready_us=1655 status=22 after=0
+NAP step=7 mode=warm before=0 busy=11 ready_us=848 status=22 after=0
+NAP step=8 mode=cold before=0 busy=11 ready_us=1655 status=22 after=0
+NAP step=9 mode=warm before=1 busy=11 ready_us=883 status=22 after=1
+NAP step=10 mode=cold before=1 busy=11 ready_us=1655 status=22 after=0
+NAP step=11 mode=warm before=0 busy=11 ready_us=849 status=22 after=0
+NAP step=12 mode=cold before=0 busy=11 ready_us=1655 status=22 after=0
+NAP end standby=rc type=1 stack=3804

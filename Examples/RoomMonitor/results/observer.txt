@@ -1,0 +1,16 @@
+poll=1 boot=face000000000001 panel=1 ws=1 rev=1 warning=normal sent=1 dropped=0 failed=0 min_heap=0
+poll=2 boot=face000000000001 panel=1 ws=1 rev=1 warning=normal sent=1 dropped=0 failed=0 min_heap=0
+poll=3 boot=face000000000001 panel=1 ws=1 rev=1 warning=normal sent=1 dropped=0 failed=0 min_heap=0
+poll=4 boot=face000000000001 panel=1 ws=1 rev=1 warning=normal sent=1 dropped=0 failed=0 min_heap=0
+poll=5 boot=face000000000001 panel=1 ws=1 rev=1 warning=normal sent=1 dropped=0 failed=0 min_heap=0
+poll=6 boot=face000000000001 panel=2 ws=2 rev=1 warning=normal sent=2 dropped=0 failed=0 min_heap=0
+poll=7 boot=face000000000001 panel=2 ws=2 rev=1 warning=normal sent=2 dropped=0 failed=0 min_heap=0
+poll=8 boot=face000000000001 panel=2 ws=2 rev=1 warning=normal sent=2 dropped=0 failed=0 min_heap=0
+poll=9 boot=face000000000001 panel=2 ws=2 rev=1 warning=normal sent=2 dropped=0 failed=0 min_heap=0
+poll=10 boot=face000000000001 panel=2 ws=2 rev=1 warning=normal sent=2 dropped=0 failed=0 min_heap=0
+poll=11 boot=face000000000001 panel=3 ws=3 rev=1 warning=normal sent=3 dropped=0 failed=0 min_heap=0
+poll=12 boot=face000000000001 panel=3 ws=3 rev=1 warning=normal sent=3 dropped=0 failed=0 min_heap=0
+poll=13 boot=face000000000001 panel=3 ws=3 rev=1 warning=normal sent=3 dropped=0 failed=0 min_heap=0
+poll=14 boot=face000000000001 panel=3 ws=3 rev=1 warning=normal sent=3 dropped=0 failed=0 min_heap=0
+poll=15 boot=face000000000001 panel=4 ws=4 rev=1 warning=normal sent=4 dropped=0 failed=0 min_heap=0
+PASS  15 matching HTTP, panel and WebSocket checks over 4 panel identities

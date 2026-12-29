@@ -1,0 +1,2 @@
+3208 usb launch ping=sta
+11021524 usb exit status=1

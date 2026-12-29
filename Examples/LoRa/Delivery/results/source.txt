@@ -1,0 +1,28 @@
+GNSS ready rx=44 baud=9600 elf=659e2b13123e99a31857a0d7533a05734fcecdf6878a927bbcd8358a9fb682f3
+GNSS ms=47 state=waiting bytes=0 errors=0 reports=0 fixes=0 repeats=0 rejected=0 other=0 stack=2952
+GNSS ms=517 state=fix bytes=166 errors=0 reports=1 fixes=1 repeats=0 rejected=0 other=1 stack=2888
+GNSS ms=1517 state=fix bytes=846 errors=0 reports=2 fixes=2 repeats=0 rejected=0 other=12 stack=2888
+GNSS ms=2557 state=fix bytes=1526 errors=0 reports=3 fixes=3 repeats=0 rejected=0 other=23 stack=2888
+GNSS ms=3567 state=fix bytes=2206 errors=0 reports=4 fixes=4 repeats=0 rejected=0 other=34 stack=2888
+GNSS gap begin
+GNSS ms=4557 state=fix bytes=2886 errors=0 reports=5 fixes=5 repeats=0 rejected=0 other=45 stack=2888
+GNSS ms=5567 state=fix bytes=3566 errors=0 reports=5 fixes=5 repeats=0 rejected=0 other=45 stack=2888
+GNSS ms=6627 state=fix bytes=4366 errors=0 reports=5 fixes=5 repeats=0 rejected=0 other=45 stack=2888
+GNSS ms=7547 state=timeout bytes=4924 errors=0 reports=5 fixes=5 repeats=0 rejected=0 other=45 stack=2888
+GNSS ms=8547 state=timeout bytes=5602 errors=0 reports=5 fixes=5 repeats=0 rejected=0 other=45 stack=2888
+GNSS gap end
+GNSS ms=9097 state=waiting bytes=6160 errors=0 reports=0 fixes=0 repeats=0 rejected=0 other=0 stack=2888
+GNSS ms=9507 state=fix bytes=6280 errors=0 reports=1 fixes=1 repeats=0 rejected=0 other=0 stack=2888
+GNSS ms=10517 state=fix bytes=6958 errors=0 reports=2 fixes=2 repeats=0 rejected=0 other=11 stack=2888
+GNSS ms=11527 state=fix bytes=7636 errors=0 reports=3 fixes=3 repeats=0 rejected=0 other=22 stack=2888
+GNSS ms=12527 state=fix bytes=8314 errors=0 reports=4 fixes=4 repeats=0 rejected=0 other=33 stack=2888
+GNSS ms=13567 state=fix bytes=8992 errors=0 reports=5 fixes=5 repeats=0 rejected=0 other=44 stack=2888
+GNSS ms=14577 state=fix bytes=9670 errors=0 reports=6 fixes=6 repeats=0 rejected=0 other=55 stack=2888
+GNSS ms=15577 state=fix bytes=10348 errors=0 reports=7 fixes=7 repeats=0 rejected=0 other=66 stack=2888
+GNSS ms=16587 state=fix bytes=11026 errors=0 reports=8 fixes=8 repeats=0 rejected=0 other=77 stack=2888
+GNSS ms=17587 state=fix bytes=11704 errors=0 reports=9 fixes=9 repeats=0 rejected=0 other=88 stack=2888
+GNSS ms=18587 state=fix bytes=12382 errors=0 reports=10 fixes=10 repeats=0 rejected=0 other=99 stack=2888
+GNSS ms=19657 state=fix bytes=13180 errors=0 reports=11 fixes=11 repeats=0 rejected=0 other=113 stack=2888
+GNSS ms=20667 state=fix bytes=13858 errors=0 reports=12 fixes=12 repeats=0 rejected=0 other=124 stack=2888
+GNSS ms=21677 state=fix bytes=14536 errors=0 reports=13 fixes=13 repeats=0 rejected=0 other=135 stack=2888
+GNSS ms=22717 state=fix bytes=15214 errors=0 reports=14 fixes=14 repeats=0 rejected=0 other=146 stack=2888

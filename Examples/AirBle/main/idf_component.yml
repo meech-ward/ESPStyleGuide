@@ -1,0 +1,6 @@
+dependencies:
+  idf: ">=6.1.1"
+  jef-sure/scd4x:
+    version: "0.3.0"
+    rules:
+      - if: "target == esp32c6"

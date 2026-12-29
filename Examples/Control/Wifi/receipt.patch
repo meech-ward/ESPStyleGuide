@@ -1,0 +1,28 @@
+--- a/main/main.cpp
++++ b/main/main.cpp
+@@ -159,11 +159,13 @@
+ 
+     std::expected<control::Command, control::Rejection> result;
+     int pin{};
++    unsigned expiries{};
+     const bool current = commands.commit(session.network, [&] {
+         result = dial.request(session.connection, *command, received, now());
+         if (result) {
+             apply(*result);
+             pin = gpio_get_level(led);
++            expiries = output.expirations;
+         }
+     });
+     if (!current) {
+@@ -177,8 +179,9 @@
+             default: return reply(request, "STALE");
+         }
+     }
+-    return reply(request, "APPLIED seq=%" PRIu32 " percent=%d pin=%d",
+-                 command->sequence, command->percent, pin);
++    return reply(request, "APPLIED seq=%" PRIu32 " percent=%d pin=%d rx_ms=%lld expired=%u",
++                 command->sequence, command->percent, pin,
++                 static_cast<long long>(received.count()), expiries);
+ }
+ 
+ esp_err_t get_state(httpd_req_t* request) {

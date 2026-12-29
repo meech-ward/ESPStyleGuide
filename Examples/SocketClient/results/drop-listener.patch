@@ -1,0 +1,67 @@
+--- a/peer.py
++++ b/peer.py
+@@ -4,6 +4,7 @@
+ from contextlib import contextmanager
+ import hashlib
+ import re
++import select
+ import socket
+ import struct
+ from time import monotonic, sleep
+@@ -197,6 +198,26 @@
+             sock.sendall(b"HTTP/1.1 503 Unavailable\r\nConnection: close\r\nContent-Length: 0\r\n\r\n")
+ 
+ 
++def wait_for_drop(server, client, timeout=40):
++    # Losing Wi-Fi can leave the old socket readable only on the C6 side.
++    # Observe the listener too, so a reconnect can finish its HTTP upgrade.
++    end = monotonic() + timeout
++    while True:
++        remaining = end - monotonic()
++        if remaining <= 0:
++            raise TimeoutError("no interruption or reconnect")
++        ready, _, _ = select.select([server, client.sock], [], [], remaining)
++        if server in ready:
++            return "replacement"
++        if client.sock in ready:
++            try:
++                code, data = client.receive(timeout=min(2, remaining))
++                require(code == 9, "unexpected application data during DROP")
++                client.frame(10, data)
++            except (EOFError, ConnectionResetError, BrokenPipeError):
++                return "closed"
++
++
+ def run(server, rounds, drop):
+     print(f"READY port={PORT} rounds={rounds} drop={int(drop)}", flush=True)
+     with accept(server, timeout=90, greeting=packet(1, b"INFO")) as client:
+@@ -244,12 +265,14 @@
+         with accept(server) as client:
+             session = status(client, session)
+             print("DROP NOW", flush=True)
+-            try:
+-                client.text(timeout=40)
+-            except (EOFError, ConnectionResetError):
+-                print("DROP closed", flush=True)
+-            else:
+-                raise ValueError("expected link termination")
++            observed = wait_for_drop(server, client)
++            # Keep this socket alive until the new client proves its identity.
++            with accept(server, greeting=packet(1, b"INFO")) as fresh:
++                session = status(fresh, session, sent=True)
++                fresh.send(f"SAY {session} 1 restored")
++                fresh.expect("OK 1 restored")
++                fresh.close()
++            print(f"DROP previous={observed} recovery=ok", flush=True)
+     for i in range(1, rounds + 1):
+         with accept(server) as client:
+             session = status(client, session)
+@@ -258,7 +281,7 @@
+                 client.expect(f"OK {seq} steady")
+             client.close()
+         print(f"STEADY round={i} replies=20 close=ok", flush=True)
+-    print(f"PASS sessions={11 + int(drop) + rounds} steady={20 * rounds}", flush=True)
++    print(f"PASS sessions={11 + 2 * int(drop) + rounds} steady={20 * rounds}", flush=True)
+ 
+ 
+ if __name__ == "__main__":

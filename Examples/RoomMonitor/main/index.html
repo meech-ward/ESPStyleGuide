@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f5ef">
+<title>Room Monitor</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#162f29;--soft:#60706a;--line:#dedfd6;--mint:#cafa82;--pine:#113e34;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+body{margin:0;background:#f5f5ef;color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1140px,92%);margin:0 auto 48px}
+h1,h2,p,dl,dd{margin:0}
+h1{font-size:24px;letter-spacing:-.75px;line-height:1.2;font-weight:680}
+h2{font-size:18px;letter-spacing:-.5px;font-weight:620}
+button, input{font:inherit;color:inherit}
+button, summary{cursor:pointer}
+button{border:0;background:none;padding:0;font-weight:580}
+button:disabled{opacity:.48;cursor:default}
+:focus-visible{outline:3px solid #238e9d;outline-offset:3px}
+svg{display:block}
+.icon{width:22px;height:22px;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;fill:none;flex:none}
+.row,header,summary,.pair,.controls{display:flex;align-items:center;gap:10px}
+.spread,header,summary{justify-content:space-between}
+header{padding:32px 0 26px}
+.brand{gap:12px}
+#mode{display:none}
+[data-simulated] #mode{display:block;background:#ffe7ba;border-radius:7px;color:#805119;padding:4px 9px;font-size:12px;font-weight:600}
+@media(max-width:610px){
+ [data-simulated] #mode{position:absolute;top:64px}
+ [data-simulated] header{margin-bottom:26px}
+}
+.brand svg{width:39px;height:39px}
+.small{font-size:13px;color:var(--soft)}
+#online{gap:8px;font-weight:560;font-size:14px}
+#online:before{content:"";width:8px;height:8px;border-radius:50%;background:#b37126;box-shadow:0 0 0 4px #ebe4d4}
+#online[data-ok=true]:before{background:#208660;box-shadow:0 0 0 4px #dceadf}
+#clock{padding-left:18px;margin-left:10px;border-left:1px solid #d4d9d0}
+#up{font:13px var(--mono);color:var(--ink)}
+.grid{display:grid;grid-template-columns:1.65fr 1fr;gap:18px;align-items:stretch}
+.side{display:flex;flex-direction:column;gap:18px}
+.card,details{background:white;border:1px solid var(--line);border-radius:22px}
+.hero{border:0;background:var(--pine);color:#fff;display:flex;flex-direction:column;padding:30px 32px;min-width:0}
+.hero h2{font-size:19px;font-weight:540}
+#warning{border-radius:30px;color:#e6eae4;background:#ffffff16;font-weight:560;font-size:13px;padding:6px 12px;line-height:1.4}
+#warning[data-kind=normal]{color:var(--mint);background:#cafa821a}
+#warning[data-kind=pending]{color:#ffdc8d;background:#ffcb641b}
+#warning[data-kind=active]{color:#3d211a;background:#ffad8f}
+.value{font-size:clamp(80px,9.8vw,123px);line-height:1;letter-spacing:-.027em;font-weight:500;margin:17px 0 12px;display:flex;align-items:baseline;gap:.18em}
+.value small{color:#bfdbcb;letter-spacing:-.04em;font-size:.25em;font-weight:460}
+#age{color:#c0d7ca;font-size:14px;min-height:21px}
+.trend{margin-top:auto;padding-top:34px}
+.trend h2{font-size:14px;letter-spacing:0}
+.ranges{display:flex;padding:3px;gap:3px;border:1px solid #ffffff1c;border-radius:12px}
+.ranges button{font-size:12px;padding:6px 12px;border-radius:8px;color:#d1e3d8}
+.ranges button[aria-pressed=true]{background:#f2faed;color:var(--pine)}
+.ranges button:focus-visible{outline-color:var(--mint)}
+#plot{width:100%;height:182px;margin-top:12px;font:11px var(--mono);overflow:visible}
+.pair{align-items:stretch;gap:16px}
+.metric{flex:1;min-width:0;padding:22px 0 22px 22px}
+.metric .icon,.bell{width:38px;height:38px;border-radius:13px;padding:8px;margin-bottom:16px}
+.warm{background:#ffefd9;color:#bd5d19}
+.cool{background:#e0f3fb;color:#237699}
+.metric h2{color:var(--soft);font-size:14px;font-weight:510;letter-spacing:0}
+.metric p{font-size:clamp(32px,3.6vw,44px);font-weight:540;letter-spacing:-.033em;line-height:1.2;margin-top:5px}
+.metric small{font-size:.55em;letter-spacing:-.04em;margin-left:4px}
+.metric .wide{font-size:.76em}
+#controls{flex:1;padding:24px 26px}
+.bell{background:#edf4eb;color:#336c51;margin:0}
+#controls h2{font-size:19px}
+#controls p{font-size:14px;color:var(--soft);margin:14px 0}
+#controls label{font-size:13px;font-weight:620}
+#disable,#reset{font-size:13px;color:#21604d;text-decoration:underline;text-underline-offset:3px}
+.controls{margin:8px 0 17px}
+.entry{min-width:0;flex:1;position:relative}
+#limit,#save{width:100%;height:48px;border-radius:12px}
+#limit{padding:0 48px 0 14px;font-size:18px;font-weight:570;background:#fafbf8;border:1px solid #c8d0c6}
+.entry span{position:absolute;right:14px;top:14px;pointer-events:none}
+#save{color:white;background:var(--pine);width:42%}
+#save:not(:disabled):hover{background:#225c4b}
+#controls .rule{border-top:1px solid #e6e9e3;padding-top:13px;margin:0;font-size:13px}
+#applied{font-weight:620;color:var(--ink)}
+#notice,#result{font-size:13px;color:#226049;margin-top:8px}
+#notice:empty,#result:empty{margin:0}
+#notice,#result[data-bad=true]{color:#9e3a19;font-weight:540}
+details{margin-top:18px;border-radius:16px}
+summary{padding:18px 22px;list-style:none;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary .icon{color:var(--soft);width:19px;height:19px}
+#recorder{display:block;font-size:13px;font-weight:540;color:#9e3a19}
+details[open] .arrow{transform:rotate(180deg)}
+dl{border-top:1px solid var(--line);padding:18px 24px 24px;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+dt{font-size:13px;color:var(--soft)}
+dd{margin-top:5px;font:14px var(--mono);overflow-wrap:anywhere}
+@media(max-width:1000px){
+.grid{grid-template-columns:1.44fr 1fr}
+.hero{padding:24px}.metric{padding-left:17px}#controls{padding:20px}.side,.grid,.pair{gap:12px}
+}
+@media(max-width:790px){
+main{max-width:610px}.grid{grid-template-columns:1fr}.value{font-size:100px}.trend{padding-top:27px}
+#plot{height:154px}.metric{padding:17px 22px}.metric .icon{margin-bottom:10px}dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:550px){
+header{padding:23px 0 20px}.brand{gap:8px}.brand svg{height:33px;width:33px}h1{font-size:20px}
+#clock{display:none}#online{font-size:12px}.hero{padding:21px 18px 17px}
+.hero h2{font-size:16px}#warning{font-size:12px;padding:5px 10px}
+.value{font-size:clamp(60px,19vw,100px);margin:12px 0 10px}.trend h2{font-size:14px}
+#age{font-size:13px}#plot{height:135px}.trend{padding-top:19px}.metric{padding:16px}
+details{margin-top:12px}summary{padding:16px;font-size:14px}.hardware{display:none}dl{padding:16px}
+}
+@media(max-width:390px){
+.hero>.row{flex-wrap:wrap}.hero h2{font-size:14px}#warning{font-size:11px;padding:4px 7px}
+h1{font-size:18px}.ranges button{padding:6px 9px}.metric{padding:15px 12px}.metric h2{font-size:13px}
+.metric p{font-size:29px}#controls{padding:17px}
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="row brand">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" rx="13" fill="#113e34"/>
+        <path d="M8 20h10a6 6 0 1 0-6-6M11 25h17a4 4 0 1 0-4-4M16 30h4" fill="none" stroke="#cafa82" stroke-width="2.7" stroke-linecap="round"/>
+      </svg>
+      <h1>Room Monitor</h1>
+      <span id="mode">Simulated data</span>
+    </div>
+    <div class="row">
+      <div class="row" id="online"><span id="connection" role="status">Connecting</span></div>
+      <div id="clock" class="small">Uptime &nbsp;<span id="up">—</span></div>
+    </div>
+  </header>
+  <div class="grid">
+    <section class="card hero">
+      <div class="row spread">
+        <h2>Carbon dioxide</h2>
+        <span id="warning" role="status">Waiting</span>
+      </div>
+      <p class="value"><span id="ppm">—</span><small>ppm</small></p>
+      <p id="age">Waiting for the monitor</p>
+      <div class="trend">
+        <div class="row spread">
+          <h2>CO₂ trend</h2>
+          <div class="ranges" role="group" aria-label="Trend duration">
+            <button type="button" data-window="60" aria-pressed="false">1 min</button>
+            <button type="button" data-window="300" aria-pressed="true">5 min</button>
+          </div>
+        </div>
+        <svg id="plot" role="img" aria-label="No readings yet"></svg>
+      </div>
+    </section>
+    <div class="side">
+      <div class="pair">
+        <section class="card metric">
+          <svg class="icon warm" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 13.8V5a3 3 0 0 1 6 0v8.8a5 5 0 1 1-6 0M12 9v8"/><circle cx="12" cy="17.5" r="1.3"/></svg>
+          <h2 id="tempLabel">Temperature</h2>
+          <p><span id="temp">—</span><small>°C</small></p>
+        </section>
+        <section class="card metric">
+          <svg class="icon cool" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c-2 4-7 8-7 12a7 7 0 0 0 14 0c0-4-5-8-7-12ZM8.5 14a3.5 3.5 0 0 0 3.5 3.5"/></svg>
+          <h2 id="rhLabel">Humidity</h2>
+          <p><span id="rh">—</span><small>%</small></p>
+        </section>
+      </div>
+      <form class="card" id="controls" novalidate>
+        <div class="row">
+          <svg class="icon bell" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4V2M5 16l1-2v-4a6 6 0 0 1 12 0v4l1 2 1 1H4ZM10 20q2 3 4 0"/></svg>
+          <h2>CO₂ warning</h2>
+        </div>
+        <p>Two consecutive readings at or above the limit trigger a warning.</p>
+        <div class="row spread">
+          <label for="limit">Warning limit</label>
+          <button type="button" id="disable" disabled>Set to off</button>
+        </div>
+        <div class="controls">
+          <div class="entry">
+            <input id="limit" inputmode="numeric" autocomplete="off" aria-describedby="hint" disabled>
+            <span class="small">ppm</span>
+          </div>
+          <button id="save" disabled>Save limit</button>
+        </div>
+        <p class="rule"><span id="applied">Waiting for settings</span>
+          <button type="button" id="reset" hidden>Use current</button><br>
+          <span id="hint">Choose 400–5,000 ppm or 0 for off.</span>
+        </p>
+        <div id="notice" role="alert"></div>
+        <div id="result" role="status"></div>
+      </form>
+    </div>
+  </div>
+  <details>
+    <summary>
+      <span class="row">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3M9 9h6v6H9z"/></svg>
+        <span>Device details<span id="recorder" role="status"></span></span>
+      </span>
+      <span class="row small"><span class="hardware">ESP32-C6 &nbsp;·&nbsp; SCD40</span>
+        <svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </span>
+    </summary>
+    <dl id="details"></dl>
+  </details>
+</main>
+<script>
+
+"use strict";
+const $ = id => document.getElementById(id);
+const edit = $("limit");
+const text = (id, value) => {
+  const node = $(id);
+  if (node.textContent !== String(value)) node.textContent = value;
+};
+const warnings = new Map([
+  ["normal","Below limit"], ["disabled","Disabled"], ["pending","One high reading"],
+  ["active","Warning active"], ["unavailable","Unavailable"],
+  ["awaiting","Awaiting sample"], ["stale","Stale"]
+]);
+const replies = new Map([
+  ["saved","Saved"], ["rejected","Limit rejected."], ["conflict","Limit changed elsewhere."],
+  ["failed","Save failed."], ["busy","Monitor busy. Try again."],
+  ["uncertain","The monitor could not confirm the save."]
+]);
+const archiveStates = new Map([
+  ["volatile","RAM queue"], ["ready","Ready"], ["no_source","No recorder selected"],
+  ["offline","Waiting for Wi-Fi"], ["transport","Retrying connection"], ["busy","Recorder busy"],
+  ["retired","Route changed"], ["setup","Upload setup failed"], ["certificate","Certificate rejected"],
+  ["refused","Upload refused"], ["bad_reply","Invalid receipt"], ["destination","Recorder mismatch"],
+  ["storage","Flash error"], ["unavailable","Queue unavailable"]
+]);
+const held = new Set(["no_source","setup","certificate","refused","bad_reply","destination","storage","unavailable"]);
+
+function integer(n, low = 0, high = Number.MAX_SAFE_INTEGER) {
+  return Number.isSafeInteger(n) && n >= low && n <= high;
+}
+function validLimit(n) {
+  return n === 0 || integer(n, 400, 5000);
+}
+function validArchive(s) {
+  const counts = [s.inbox_full, s.flash_full, s.unavailable];
+  if (s.outbox === undefined) return counts.every(n => n === undefined); // Earlier firmware.
+  if (!archiveStates.has(s.outbox) || !counts.every(n => integer(n, 0, 4294967295))) return false;
+  if (s.outbox === "volatile") return counts.every(n => n === 0);
+  // The monitor adds these three captured counters as unsigned 32-bit values.
+  return s.dropped === (s.inbox_full + s.flash_full + s.unavailable) >>> 0;
+}
+function valid(s, writing) {
+  if (!s || typeof s.boot !== "string" || !/^[0-9a-f]{16}$/i.test(s.boot) ||
+      !integer(s.revision, 1, 4294967295) || !integer(s.sensor_error, -2147483648, 2147483647) ||
+      !integer(s.storage_error, -2147483648, 2147483647) ||
+      (s.limit !== null && !validLimit(s.limit)) || typeof s.from_default !== "boolean" ||
+      typeof s.uncertain !== "boolean" || !(s.latest === "none" || replies.has(s.latest)) ||
+      !(writing ? replies.has(s.result) : s.result === "none") ||
+      !warnings.has(s.warning) || !integer(s.streak, 0, 2) || !validArchive(s)) return false;
+  for (const key of ["sequence","uptime_ms","queued","sent","dropped","failed","retries","heap","min_heap","stack"]) {
+    if (!integer(s[key])) return false;
+  }
+  if (s.sequence === 0) {
+    return s.ppm === null && s.age_ms === null && s.temp_mc === null && s.rh_milli === null &&
+           s.warning === "unavailable";
+  }
+  return integer(s.ppm, 0, 65535) && integer(s.age_ms, 0, s.uptime_ms) &&
+         integer(s.temp_mc, -45000, 130000) && integer(s.rh_milli, 0, 100000) &&
+         (!s.sensor_error || s.warning === "unavailable") &&
+         (s.limit !== null || s.warning === "unavailable" || s.warning === "stale");
+}
+
+// A repeated conversion can have new status and age, never new data or time.
+// Keep the original wire values separate from the browser's advancing clock.
+const sampleTime = s => s.uptime_ms - s.age_ms;
+function consistent(s, write) {
+  if (s.result === "saved" && (s.boot !== write.boot || s.revision <= write.revision ||
+      (s.revision === write.revision + 1 && (s.limit !== write.value || s.uncertain)))) return false;
+  if (!current || current.boot !== s.boot) return true;
+  const c = current;
+  if (s.uptime_ms < c.uptime_ms || s.sequence < c.sequence || s.revision < c.revision) return false;
+  if (s.revision === c.revision && (s.limit !== c.limit || s.uncertain !== c.uncertain ||
+      s.from_default !== c.from_default)) return false;
+  if (s.sequence !== c.sequence) return !c.sequence || sampleTime(s) >= sampleTime(c);
+  if (c.sensor_error && !s.sensor_error) return false;
+  return !s.sequence || (sampleTime(s) === sampleTime(c) && s.ppm === c.ppm &&
+         s.temp_mc === c.temp_mc && s.rh_milli === c.rh_milli);
+}
+
+let current = null, receivedAt = 0, base = 0, connected = false;
+let draft = null, queued = null, pending = null, lost = false;
+let socket = null, timer = null, delay = 1000;
+const samples = [];
+let seconds = 300;
+
+function clock(ms) {
+  const secs = Math.floor(ms / 1000);
+  return [Math.floor(secs / 3600), Math.floor(secs / 60) % 60, secs % 60]
+    .map(n => String(n).padStart(2,"0")).join(":");
+}
+function limitLabel(limit) {
+  return limit === null ? "unknown" : limit === 0 ? "off" : limit + " ppm";
+}
+function feedback(message, bad = true) {
+  text("result", message);
+  $("result").dataset.bad = bad;
+}
+function matches(token) {
+  return token.boot === current.boot && token.revision === current.revision;
+}
+
+function controls() {
+  const saving = !!(pending?.write || queued);
+  const blocked = !connected || saving;
+  const stale = lost || (draft && !matches(draft));
+  edit.disabled = $("disable").disabled = $("save").disabled = blocked || !!stale;
+  text("save", saving ? "Saving…" : "Save limit");
+  $("reset").hidden = !draft;
+  $("reset").disabled = blocked;
+  if (current) {
+    if (!draft && edit.value !== String(current.limit ?? "")) edit.value = current.limit ?? "";
+    const note = current.from_default ? " (default)" : "";
+    text("applied", (connected ? "In use · " : "Last limit · ") + limitLabel(current.limit) + note);
+    text("notice", current.uncertain ? "Saved value uncertain. A restart may restore a different limit." :
+         current.storage_error ? "Settings error. Check device details." : "");
+  }
+}
+function startDraft() {
+  if (!connected) return;
+  draft ??= {boot: current.boot, revision: current.revision};
+  feedback(matches(draft) ? "" : "Settings changed. Use current before editing.");
+  controls();
+}
+edit.oninput = startDraft;
+$("disable").onclick = () => { edit.value = "0"; startDraft(); edit.focus(); };
+$("reset").onclick = () => { draft = null; lost = false; feedback(""); controls(); };
+$("controls").onsubmit = event => {
+  event.preventDefault();
+  if ($("save").disabled || !connected) return;
+  if (!/^\d{1,4}$/.test(edit.value) || !validLimit(Number(edit.value))) {
+    feedback("Use a whole number from 400 to 5,000 or 0.");
+    return;
+  }
+  startDraft();
+  if (!matches(draft)) return;
+  queued = {...draft, value: Number(edit.value)};
+  if (!pending) request();
+  controls();
+};
+
+function projectedTime() {
+  return base + Math.max(0, performance.now() - receivedAt);
+}
+function showAge() {
+  if (!current) return;
+  const s = current;
+  const age = projectedTime() - sampleTime(s);
+  const old = s.sequence && age >= 12000;
+  let kind = s.warning, status = warnings.get(kind);
+  if (!connected || s.sensor_error || !s.sequence || old) {
+    kind = "unavailable";
+    status = !connected ? "Offline" : s.sensor_error ? "Sensor fault" : old ? "Stale" : "Waiting";
+  }
+  $("warning").dataset.kind = kind;
+  text("warning", status);
+  const historical = s.sequence && (!connected || s.sensor_error || old);
+  text("tempLabel", historical ? "Last temperature" : "Temperature");
+  text("rhLabel", historical ? "Last humidity" : "Humidity");
+  const prefix = historical ? "Last reading" : "Sample";
+  const since = age < 1000 ? "just now" : age < 60000 ? Math.floor(age/1000) + " s ago" :
+                Math.floor(age/60000) + " min ago";
+  text("age", s.sequence ? `${prefix} #${s.sequence}  ·  ${since}` : "No reading yet");
+}
+setInterval(() => {
+  showAge();
+  if (current && performance.now() - receivedAt >= 1000) graph();
+}, 1000);
+
+function render(s, write) {
+  const reboot = current && s.boot !== current.boot;
+  if (reboot) samples.length = 0;
+  const changed = reboot || current?.revision !== s.revision;
+  base = current && !reboot ? Math.max(s.uptime_ms, projectedTime()) : s.uptime_ms;
+  if (s.sequence && (reboot || s.sequence !== current?.sequence)) {
+    samples.push({seq: s.sequence, time: sampleTime(s), ppm: s.ppm});
+    if (samples.length > 72) samples.shift();
+  }
+  current = s;
+  receivedAt = performance.now();
+  if (s.result !== "none") {
+    if (s.result === "saved") {
+      draft = null;
+      // A BLE edit can complete between this command and the snapshot.
+      feedback(s.revision === write.revision + 1 && s.limit === write.value ?
+               "Saved" : "Saved " + limitLabel(write.value) + ". Settings changed again.", false);
+    } else {
+      feedback(replies.get(s.result) + (!matches(draft) ? " Use current to review." : ""));
+    }
+  } else if (draft && !matches(draft)) {
+    queued = null;
+    if (!lost) feedback("Settings changed. Use current before editing.");
+  } else if (changed && !draft) {
+    feedback(reboot ? "Monitor restarted." : "", false);
+  }
+  text("ppm", s.ppm ?? "—");
+  for (const [id, milli] of [["temp",s.temp_mc],["rh",s.rh_milli]]) {
+    const label = milli === null ? "—" : (milli/1000).toFixed(1);
+    text(id, label);
+    $(id).classList.toggle("wide", label.length > 4);
+  }
+  text("up", clock(s.uptime_ms));
+  const bytes = n => document.documentElement.hasAttribute("data-simulated") ? "Unavailable" : n + " B";
+  const durable = s.outbox && s.outbox !== "volatile";
+  const details = [
+    ["Monitor uptime",clock(s.uptime_ms)],["Boot ID",s.boot],["Limit revision",s.revision],
+    ["Latest edit",s.latest],["Sensor error",s.sensor_error || "None"],["Settings error",s.storage_error || "None"],
+    ["High readings",s.streak],
+    ["Archive",archiveStates.get(s.outbox) ?? "Unknown"],
+    ["Queued",s.queued],[durable ? "Released" : "Uploaded",s.sent],["Dropped",s.dropped],["Failed",s.failed],
+    ["Upload retries",s.retries],["Free heap",bytes(s.heap)],["Minimum heap",bytes(s.min_heap)],
+    ["HTTP stack margin",bytes(s.stack)]
+  ];
+  if (durable) {
+    details.push(["Dropped · RAM full",s.inbox_full],["Dropped · flash full",s.flash_full],
+                 ["Dropped · queue unavailable",s.unavailable]);
+  }
+  // Reuse the list until a different firmware profile changes its fields.
+  if ($("details").children.length !== details.length) {
+    $("details").replaceChildren();
+    for (const [name] of details) {
+      const group = document.createElement("div");
+      group.append(document.createElement("dt"),document.createElement("dd"));
+      group.firstChild.textContent = name;
+      $("details").append(group);
+    }
+  }
+  details.forEach(([,value], i) => $("details").children[i].lastChild.textContent = value);
+  link("Connected", true);
+  graph();
+}
+
+function graph() {
+  const svg = $("plot"), width = svg.clientWidth, height = svg.clientHeight;
+  if (!width || !height) return;
+  const end = projectedTime(), from = end - seconds * 1000;
+  const points = samples.filter(p => p.time >= from);
+  const values = points.map(p => p.ppm);
+  const limit = current?.limit;
+  const min = Math.min(...values), max = Math.max(...values);
+  const step = Math.max(25, Math.ceil((max - min) / 60) * 25);
+  const low = Math.max(0, Math.floor((min + max - 3 * step) / (2 * step)) * step);
+  const high = low + 4 * step;
+  const right = width - 7, bottom = height - 24, left = 44;
+  const x = p => left + (right - left) * (p.time - from) / (end - from);
+  const y = ppm => bottom - (bottom - 14) * (ppm - low) / (high - low);
+  let html = '<defs><linearGradient id="wash" x2="0" y2="1">' +
+    '<stop stop-color="#b9ff72" stop-opacity=".31"/><stop offset="1" stop-color="#cafa82" stop-opacity=".02"/></linearGradient></defs>';
+  if (!points.length) {
+    svg.innerHTML = `<text x="50%" y="52%" fill="#bbd7cb" text-anchor="middle">No samples in this window</text>`;
+    svg.setAttribute("aria-label","No samples in this window");
+    return;
+  }
+  for (let i = 0; i <= 4; i++) {
+    const n = low + i * step, line = y(n);
+    html += `<path d="M${left} ${line}H${right}" stroke="#fff" stroke-opacity=".12"/>
+      <text x="0" y="${line+4}" fill="#b9d1c5">${n}</text>`;
+  }
+  for (let i = 0; i <= 2; i++) {
+    const label = i === 2 ? "Now" : "−" + seconds * (2-i) / 2 + "s";
+    html += `<text x="${left+(right-left)*i/2}" y="${height-3}" text-anchor="${["start","middle","end"][i]}" fill="#b9d1c5">${label}</text>`;
+  }
+  if (limit && limit >= low && limit <= high) {
+    const at = y(limit);
+    html += `<path d="M${left} ${at}H${right}" stroke="#ffc488" stroke-dasharray="5 5"/>
+      <text x="${left+2}" y="${at-5}" fill="#ffcf9d">Limit</text>`;
+  }
+  // Split at missing sequences or long pauses instead of drawing through gaps.
+  let path = "", first;
+  for (let i = 0; i < points.length; i++) {
+    const p = points[i], next = points[i+1];
+    if (!path) first = x(p);
+    path += (path ? "L" : "M") + x(p) + " " + y(p.ppm);
+    if (!next || next.seq !== p.seq+1 || next.time - p.time >= 12000) {
+      html += `<path d="${path}V${bottom}H${first}Z" fill="url(#wash)"/>
+        <path d="${path}" fill="none" stroke="#cafa82" stroke-width="2.7" stroke-linejoin="round"/>`;
+      if (!next || first === x(p)) html += `<circle cx="${x(p)}" cy="${y(p.ppm)}" r="4.5" fill="#cafa82" stroke="#113e34" stroke-width="1.5"/>`;
+      path = "";
+    }
+  }
+  svg.innerHTML = html;
+  svg.setAttribute("aria-label", `${points.length} reading${points.length === 1 ? "" : "s"}, ${min} to ${max} ppm in the last ${seconds} seconds`);
+}
+for (const button of document.querySelectorAll("[data-window]")) {
+  button.onclick = () => {
+    seconds = Number(button.dataset.window);
+    for (const b of button.parentNode.children) b.setAttribute("aria-pressed", b === button);
+    graph();
+  };
+}
+new ResizeObserver(graph).observe($("plot"));
+
+
+// At most one outstanding request. A disconnected write has no automatic retry.
+function link(status, ready = false) {
+  connected = ready;
+  text("connection", status);
+  text("recorder", held.has(current?.outbox) ?
+       (ready ? "Archive · " : "Last archive issue · ") + archiveStates.get(current.outbox) : "");
+  $("online").dataset.ok = ready;
+  controls();
+  showAge();
+}
+function cancel() {
+  if (timer) clearTimeout(timer.id);
+  timer = null;
+}
+function after(ms, action) {
+  cancel();
+  const ticket = {};
+  timer = ticket;
+  ticket.id = setTimeout(() => {
+    if (timer !== ticket) return;
+    timer = null;
+    action();
+  }, ms);
+}
+function retire() {
+  cancel();
+  if (pending?.write) {
+    lost = true;
+    feedback("Save reply lost. Select Use current to review before retrying.");
+  } else if (queued) {
+    feedback("Save cancelled before sending.");
+  } else if (!draft) {
+    feedback("");
+  }
+  pending = queued = null;
+  const old = socket;
+  socket = null;
+  old?.close();
+}
+function retry() {
+  retire();
+  link("Reconnecting");
+  after(delay, connect);
+  delay = Math.min(8000, delay * 2);
+}
+function request() {
+  if (!socket || pending) return;
+  pending = {write: queued};
+  const line = queued ? `SET ${queued.boot} ${queued.revision} ${queued.value}` : "GET";
+  queued = null;
+  after(6000, retry);
+  try { socket.send(line); } catch { retry(); }
+}
+function connect() {
+  retire();
+  if (document.hidden) return link("Paused");
+  link(current ? "Refreshing" : "Connecting");
+  try { socket = new WebSocket("/ws"); } catch { return retry(); }
+  const selected = socket;
+  const owned = fn => event => {
+    if (socket === selected) fn(event);
+  };
+  selected.onopen = owned(request);
+  selected.onclose = selected.onerror = owned(retry);
+  selected.onmessage = owned(event => {
+    let s;
+    try { s = JSON.parse(event.data); } catch { return retry(); }
+    if (!pending || !valid(s, pending.write) || !consistent(s, pending.write)) return retry();
+    const write = pending.write;
+    pending = null;
+    delay = 1000;
+    render(s, write);
+    if (queued) request();
+    else after(1000, request);
+  });
+  after(6000, retry);
+}
+document.addEventListener("visibilitychange", connect);
+window.addEventListener("pagehide", () => { retire(); link("Paused"); });
+window.addEventListener("pageshow", event => { if (event.persisted) connect(); });
+connect();
+</script>
+</body>
+</html>

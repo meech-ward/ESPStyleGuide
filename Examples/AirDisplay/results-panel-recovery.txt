@@ -1,0 +1,147 @@
+# XIAO ESP32-C6 + round screen, ESP-IDF 6.1.1, panel-fixture, 2026-12-14
+# Pi events followed by USB DISPLAY lines. Wi-Fi addresses and SDK diagnostics omitted.
+FLASH verified elf=f4379cfeae5d70b92a4646fd0e094c3971ca100767328f0405fc0943b603df84
+FIXTURE request=1 state=empty
+FIXTURE request=2 state=new
+FIXTURE request=3 state=old
+FIXTURE request=4 state=still-old
+FIXTURE request=5 state=malformed
+FIXTURE request=6 state=conflict
+FIXTURE request=7 state=unavailable
+FIXTURE request=8 state=sensor-error
+FIXTURE request=9 state=recovered
+FIXTURE request=10 state=sample-error
+FIXTURE request=11 state=retry-same-reading
+FIXTURE request=12 state=truncated
+FIXTURE request=13 state=after-truncation
+FIXTURE request=14 state=oversized
+FIXTURE request=15 state=after-oversize
+FIXTURE request=16 state=new-boot
+FIXTURE request=17 state=empty
+FIXTURE request=18 state=new
+FIXTURE request=19 state=old
+FIXTURE request=20 state=still-old
+FIXTURE request=21 state=malformed
+FIXTURE request=22 state=conflict
+FIXTURE request=23 state=unavailable
+FIXTURE request=24 state=sensor-error
+FIXTURE request=25 state=recovered
+FIXTURE request=26 state=sample-error
+FIXTURE request=27 state=retry-same-reading
+FIXTURE request=28 state=truncated
+FIXTURE request=29 state=after-truncation
+FIXTURE request=30 state=oversized
+FIXTURE request=31 state=after-oversize
+FIXTURE request=32 state=new-boot
+FIXTURE request=33 state=empty
+FIXTURE request=34 state=new
+FIXTURE request=35 state=old
+FIXTURE request=36 state=still-old
+FIXTURE request=37 state=malformed
+FIXTURE request=38 state=conflict
+FIXTURE request=39 state=unavailable
+FIXTURE request=40 state=sensor-error
+FIXTURE request=41 state=recovered
+FIXTURE request=42 state=sample-error
+FIXTURE request=43 state=retry-same-reading
+FIXTURE request=44 state=truncated
+FIXTURE request=45 state=after-truncation
+FIXTURE request=46 state=oversized
+FIXTURE request=47 state=after-oversize
+FIXTURE request=48 state=new-boot
+FIXTURE request=49 state=empty
+FIXTURE request=50 state=new
+FIXTURE request=51 state=old
+FIXTURE request=52 state=still-old
+FIXTURE request=53 state=malformed
+FIXTURE request=54 state=conflict
+FIXTURE request=55 state=unavailable
+FIXTURE request=56 state=sensor-error
+FIXTURE request=57 state=recovered
+FIXTURE request=58 state=sample-error
+FIXTURE request=59 state=retry-same-reading
+FIXTURE request=60 state=truncated
+FIXTURE request=61 state=after-truncation
+FIXTURE request=62 state=oversized
+FIXTURE request=63 state=after-oversize
+FIXTURE request=64 state=new-boot
+DISPLAY ready mode=spi port=8110 strip=4800
+DISPLAY startup touch=ESP_ERR_NOT_FOUND rtc=ESP_OK draw_us=54312
+DISPLAY state=WAITING seq=0 age_s=0 page=0 draw_us=72817 hash=00000000 stack=4648 worker=4692 heap=293816 dma=278528 poll=1
+DISPLAY state=LIVE seq=1 age_s=0 page=0 draw_us=57543 hash=00000000 stack=4648 worker=4692 heap=293816 dma=278528 poll=2
+DISPLAY state=STALE seq=1 age_s=13 page=0 draw_us=57691 hash=00000000 stack=4648 worker=4692 heap=293816 dma=278528 poll=3
+DISPLAY state=STALE seq=1 age_s=14 page=0 draw_us=57898 hash=00000000 stack=4648 worker=4692 heap=293816 dma=278528 poll=4
+DISPLAY state=BAD DATA seq=1 age_s=15 page=0 draw_us=57763 hash=00000000 stack=4648 worker=4692 heap=293816 dma=278528 poll=5
+DISPLAY state=BAD DATA seq=1 age_s=16 page=0 draw_us=57337 hash=00000000 stack=4648 worker=4692 heap=293816 dma=278528 poll=6
+DISPLAY state=OFFLINE seq=1 age_s=17 page=0 draw_us=57885 hash=00000000 stack=4648 worker=4692 heap=293816 dma=278528 poll=7
+DISPLAY state=SENSOR seq=0 age_s=0 page=0 draw_us=55081 hash=00000000 stack=4648 worker=4692 heap=293816 dma=278528 poll=8
+DISPLAY state=LIVE seq=2 age_s=0 page=0 draw_us=58269 hash=00000000 stack=4648 worker=4692 heap=293816 dma=278528 poll=9
+DISPLAY state=SENSOR seq=2 age_s=2 page=0 draw_us=58402 hash=00000000 stack=4648 worker=4692 heap=293816 dma=278528 poll=10
+DISPLAY state=SENSOR seq=2 age_s=3 page=0 draw_us=59318 hash=00000000 stack=4648 worker=4692 heap=293816 dma=278528 poll=11
+DISPLAY state=BAD DATA seq=2 age_s=4 page=0 draw_us=59019 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=12
+DISPLAY state=LIVE seq=3 age_s=0 page=0 draw_us=57979 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=13
+DISPLAY state=BAD DATA seq=3 age_s=1 page=0 draw_us=58083 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=14
+DISPLAY state=LIVE seq=4 age_s=0 page=0 draw_us=57689 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=15
+DISPLAY state=LIVE seq=1 age_s=0 page=0 draw_us=57816 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=16
+DISPLAY state=WAITING seq=0 age_s=0 page=0 draw_us=54478 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=17
+DISPLAY state=LIVE seq=1 age_s=0 page=0 draw_us=58599 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=18
+DISPLAY state=STALE seq=1 age_s=13 page=0 draw_us=57660 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=19
+DISPLAY state=STALE seq=1 age_s=14 page=0 draw_us=70603 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=20
+DISPLAY state=BAD DATA seq=1 age_s=15 page=0 draw_us=57296 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=21
+DISPLAY state=BAD DATA seq=1 age_s=16 page=0 draw_us=70519 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=22
+DISPLAY state=OFFLINE seq=1 age_s=17 page=0 draw_us=57069 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=23
+DISPLAY state=SENSOR seq=0 age_s=0 page=0 draw_us=54079 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=24
+DISPLAY state=LIVE seq=2 age_s=0 page=0 draw_us=58701 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=25
+DISPLAY state=SENSOR seq=2 age_s=2 page=0 draw_us=58479 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=26
+DISPLAY state=SENSOR seq=2 age_s=3 page=0 draw_us=57789 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=27
+DISPLAY state=BAD DATA seq=2 age_s=4 page=0 draw_us=58421 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=28
+DISPLAY state=LIVE seq=3 age_s=0 page=0 draw_us=58124 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=29
+DISPLAY state=BAD DATA seq=3 age_s=1 page=0 draw_us=58136 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=30
+DISPLAY state=LIVE seq=4 age_s=0 page=0 draw_us=57698 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=31
+DISPLAY state=LIVE seq=1 age_s=0 page=0 draw_us=59031 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=32
+DISPLAY state=WAITING seq=0 age_s=0 page=0 draw_us=55925 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=33
+DISPLAY state=LIVE seq=1 age_s=0 page=0 draw_us=59212 hash=00000000 stack=4648 worker=4628 heap=292992 dma=270336 poll=34
+DISPLAY state=STALE seq=1 age_s=13 page=0 draw_us=57761 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=35
+DISPLAY state=STALE seq=1 age_s=14 page=0 draw_us=70522 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=36
+DISPLAY state=BAD DATA seq=1 age_s=15 page=0 draw_us=56882 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=37
+DISPLAY state=BAD DATA seq=1 age_s=16 page=0 draw_us=70730 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=38
+DISPLAY state=OFFLINE seq=1 age_s=17 page=0 draw_us=56949 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=39
+DISPLAY state=SENSOR seq=0 age_s=0 page=0 draw_us=53765 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=40
+DISPLAY state=LIVE seq=2 age_s=0 page=0 draw_us=58124 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=41
+DISPLAY state=SENSOR seq=2 age_s=2 page=0 draw_us=58170 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=42
+DISPLAY state=SENSOR seq=2 age_s=3 page=0 draw_us=57803 hash=00000000 stack=4648 worker=4628 heap=293236 dma=270336 poll=43
+DISPLAY state=BAD DATA seq=2 age_s=4 page=0 draw_us=59352 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=44
+DISPLAY state=LIVE seq=3 age_s=0 page=0 draw_us=58071 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=45
+DISPLAY state=BAD DATA seq=3 age_s=1 page=0 draw_us=58159 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=46
+DISPLAY state=LIVE seq=4 age_s=0 page=0 draw_us=57794 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=47
+DISPLAY state=LIVE seq=1 age_s=0 page=0 draw_us=57763 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=48
+DISPLAY state=WAITING seq=0 age_s=0 page=0 draw_us=54450 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=49
+DISPLAY state=LIVE seq=1 age_s=0 page=0 draw_us=57594 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=50
+DISPLAY state=STALE seq=1 age_s=13 page=0 draw_us=58186 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=51
+DISPLAY state=STALE seq=1 age_s=14 page=0 draw_us=63720 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=52
+DISPLAY state=BAD DATA seq=1 age_s=15 page=0 draw_us=57152 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=53
+DISPLAY state=BAD DATA seq=1 age_s=16 page=0 draw_us=71232 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=54
+DISPLAY state=OFFLINE seq=1 age_s=17 page=0 draw_us=56878 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=55
+DISPLAY state=SENSOR seq=0 age_s=0 page=0 draw_us=53801 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=56
+DISPLAY state=LIVE seq=2 age_s=0 page=0 draw_us=58693 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=57
+DISPLAY state=SENSOR seq=2 age_s=2 page=0 draw_us=58329 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=58
+DISPLAY state=SENSOR seq=2 age_s=3 page=0 draw_us=57750 hash=00000000 stack=4648 worker=4628 heap=292988 dma=270336 poll=59
+DISPLAY state=BAD DATA seq=2 age_s=4 page=0 draw_us=58118 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=60
+DISPLAY state=LIVE seq=3 age_s=0 page=0 draw_us=57988 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=61
+DISPLAY state=BAD DATA seq=3 age_s=1 page=0 draw_us=58085 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=62
+DISPLAY state=LIVE seq=4 age_s=0 page=0 draw_us=57677 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=63
+DISPLAY state=LIVE seq=1 age_s=0 page=0 draw_us=57701 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=64
+DISPLAY state=OFFLINE seq=1 age_s=1 page=0 draw_us=57574 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=65
+DISPLAY state=OFFLINE seq=1 age_s=2 page=0 draw_us=57358 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=66
+DISPLAY state=OFFLINE seq=1 age_s=3 page=0 draw_us=57670 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=67
+DISPLAY state=OFFLINE seq=1 age_s=4 page=0 draw_us=57992 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=68
+DISPLAY state=OFFLINE seq=1 age_s=5 page=0 draw_us=57848 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=69
+DISPLAY state=OFFLINE seq=1 age_s=6 page=0 draw_us=57987 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=70
+DISPLAY state=OFFLINE seq=1 age_s=7 page=0 draw_us=57707 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=71
+DISPLAY state=OFFLINE seq=1 age_s=8 page=0 draw_us=57983 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=72
+DISPLAY state=OFFLINE seq=1 age_s=9 page=0 draw_us=57546 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=73
+DISPLAY state=OFFLINE seq=1 age_s=10 page=0 draw_us=57977 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=74
+DISPLAY state=OFFLINE seq=1 age_s=11 page=0 draw_us=57780 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=75
+DISPLAY state=OFFLINE seq=1 age_s=12 page=0 draw_us=57967 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=76
+DISPLAY state=OFFLINE seq=1 age_s=13 page=0 draw_us=57994 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=77
+DISPLAY state=OFFLINE seq=1 age_s=14 page=0 draw_us=57985 hash=00000000 stack=4648 worker=4628 heap=293816 dma=278528 poll=78

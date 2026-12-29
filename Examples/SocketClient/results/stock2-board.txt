@@ -1,0 +1,227 @@
+FLASH verified elf=0af1c8820e49bdaf3b298f4f65d95d295deaee91467126d7c118230d473aedb8
+WIFI source=ok
+W (10234) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:<radio>, TALO:<radio>, (ssn:1, win:64, cur_ssn:1), CONF:0xc0000005
+WS connected session=1
+WS end attempt=1 session=1 reason=close replies=6 delay_ms=250 heap=320680 minimum=313500 largest=303104 stack=4928
+WS connected session=2
+WS end attempt=2 session=2 reason=close replies=6 delay_ms=250 heap=320468 minimum=313288 largest=303104 stack=4928
+WS connected session=3
+WS end attempt=3 session=3 reason=close replies=6 delay_ms=250 heap=320256 minimum=313076 largest=303104 stack=4928
+WS connected session=4
+WS end attempt=4 session=4 reason=close replies=6 delay_ms=250 heap=320044 minimum=312704 largest=303104 stack=4928
+WS connected session=5
+E (12844) transport_ws: Error read data(-1)
+WS end attempt=5 session=5 reason=read replies=6 delay_ms=250 heap=320044 minimum=312704 largest=303104 stack=4848
+WS connected session=6
+WS end attempt=6 session=6 reason=close replies=7 delay_ms=250 heap=316464 minimum=312704 largest=294912 stack=4848
+WS connected session=7
+WS end attempt=7 session=7 reason=close replies=6 delay_ms=250 heap=316500 minimum=312496 largest=294912 stack=4848
+WS connected session=8
+WS end attempt=8 session=8 reason=close replies=6 delay_ms=250 heap=316288 minimum=312496 largest=294912 stack=4848
+WS connected session=9
+WS end attempt=9 session=9 reason=close replies=6 delay_ms=250 heap=319196 minimum=311848 largest=294912 stack=4848
+WS connected session=10
+E (15824) transport_ws: Error read data(-1)
+WS end attempt=10 session=10 reason=read replies=6 delay_ms=250 heap=319196 minimum=311848 largest=294912 stack=4848
+WS connected session=11
+WS end attempt=11 session=11 reason=close replies=7 delay_ms=250 heap=315864 minimum=311848 largest=294912 stack=4848
+WS connected session=12
+WS end attempt=12 session=12 reason=close replies=6 delay_ms=250 heap=315652 minimum=311824 largest=294912 stack=4848
+WS connected session=13
+WS end attempt=13 session=13 reason=close replies=6 delay_ms=250 heap=315440 minimum=311784 largest=294912 stack=4848
+WS connected session=14
+WS end attempt=14 session=14 reason=close replies=6 delay_ms=250 heap=315228 minimum=311572 largest=294912 stack=4848
+WS connected session=15
+E (18724) transport_ws: Error read data(-1)
+WS end attempt=15 session=15 reason=read replies=6 delay_ms=250 heap=318348 minimum=311360 largest=294912 stack=4848
+WS connected session=16
+WS end attempt=16 session=16 reason=close replies=7 delay_ms=250 heap=314768 minimum=311360 largest=294912 stack=4848
+WS connected session=17
+WS end attempt=17 session=17 reason=close replies=6 delay_ms=250 heap=317676 minimum=310976 largest=294912 stack=4848
+WS connected session=18
+WS end attempt=18 session=18 reason=close replies=6 delay_ms=250 heap=314592 minimum=310936 largest=294912 stack=4848
+WS connected session=19
+WS end attempt=19 session=19 reason=close replies=6 delay_ms=250 heap=314132 minimum=308872 largest=294912 stack=4848
+WS connected session=20
+E (21654) transport_ws: Error read data(-1)
+WS end attempt=20 session=20 reason=read replies=6 delay_ms=250 heap=317136 minimum=308872 largest=294912 stack=4848
+WS connected session=21
+WS end attempt=21 session=21 reason=close replies=7 delay_ms=250 heap=314380 minimum=308872 largest=294912 stack=4848
+WS connected session=22
+WS end attempt=22 session=22 reason=close replies=6 delay_ms=250 heap=314380 minimum=308872 largest=294912 stack=4848
+WS connected session=23
+WS end attempt=23 session=23 reason=close replies=6 delay_ms=250 heap=314380 minimum=308872 largest=294912 stack=4848
+WS connected session=24
+WS end attempt=24 session=24 reason=close replies=6 delay_ms=250 heap=314380 minimum=308872 largest=294912 stack=4848
+WS connected session=25
+E (24674) transport_ws: Error read data(-1)
+WS end attempt=25 session=25 reason=read replies=6 delay_ms=250 heap=317712 minimum=308872 largest=294912 stack=4848
+WS connected session=26
+WS end attempt=26 session=26 reason=close replies=7 delay_ms=250 heap=317492 minimum=308872 largest=294912 stack=4848
+WS connected session=27
+WS end attempt=27 session=27 reason=close replies=6 delay_ms=250 heap=317500 minimum=308872 largest=294912 stack=4848
+WS connected session=28
+WS end attempt=28 session=28 reason=close replies=6 delay_ms=250 heap=317252 minimum=308872 largest=294912 stack=4848
+WS connected session=29
+WS end attempt=29 session=29 reason=close replies=6 delay_ms=250 heap=317252 minimum=308872 largest=294912 stack=4848
+WS connected session=30
+E (27674) transport_ws: Error read data(-1)
+WS end attempt=30 session=30 reason=read replies=6 delay_ms=250 heap=317136 minimum=308872 largest=294912 stack=4848
+WS connected session=31
+WS end attempt=31 session=31 reason=close replies=7 delay_ms=250 heap=313880 minimum=308548 largest=294912 stack=4848
+WS connected session=32
+WS end attempt=32 session=32 reason=close replies=6 delay_ms=250 heap=317500 minimum=308548 largest=294912 stack=4848
+WS connected session=33
+WS end attempt=33 session=33 reason=close replies=6 delay_ms=250 heap=317500 minimum=308548 largest=294912 stack=4848
+WS connected session=34
+WS end attempt=34 session=34 reason=close replies=6 delay_ms=250 heap=314132 minimum=308548 largest=294912 stack=4848
+WS connected session=35
+E (30674) transport_ws: Error read data(-1)
+WS end attempt=35 session=35 reason=read replies=6 delay_ms=250 heap=317384 minimum=308548 largest=294912 stack=4848
+WS connected session=36
+WS end attempt=36 session=36 reason=close replies=7 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=37
+WS end attempt=37 session=37 reason=close replies=6 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=38
+WS end attempt=38 session=38 reason=close replies=6 delay_ms=250 heap=314132 minimum=308548 largest=294912 stack=4848
+WS connected session=39
+WS end attempt=39 session=39 reason=close replies=6 delay_ms=250 heap=313880 minimum=308548 largest=294912 stack=4848
+WS connected session=40
+E (34044) transport_ws: Error read data(-1)
+WS end attempt=40 session=40 reason=read replies=6 delay_ms=250 heap=317712 minimum=308548 largest=294912 stack=4848
+WS connected session=41
+WS end attempt=41 session=41 reason=close replies=7 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=42
+WS end attempt=42 session=42 reason=close replies=6 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=43
+WS end attempt=43 session=43 reason=close replies=6 delay_ms=250 heap=317252 minimum=308548 largest=294912 stack=4848
+WS connected session=44
+WS end attempt=44 session=44 reason=close replies=6 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=45
+E (36964) transport_ws: Error read data(-1)
+WS end attempt=45 session=45 reason=read replies=6 delay_ms=250 heap=317712 minimum=308548 largest=294912 stack=4848
+WS connected session=46
+WS end attempt=46 session=46 reason=close replies=7 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=47
+WS end attempt=47 session=47 reason=close replies=6 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=48
+WS end attempt=48 session=48 reason=close replies=6 delay_ms=250 heap=317500 minimum=308548 largest=294912 stack=4848
+WS connected session=49
+WS end attempt=49 session=49 reason=close replies=6 delay_ms=250 heap=314132 minimum=308548 largest=294912 stack=4848
+WS connected session=50
+E (39884) transport_ws: Error read data(-1)
+WS end attempt=50 session=50 reason=read replies=6 delay_ms=250 heap=317712 minimum=308548 largest=294912 stack=4848
+WS connected session=51
+WS end attempt=51 session=51 reason=close replies=7 delay_ms=250 heap=317500 minimum=308548 largest=294912 stack=4848
+WS connected session=52
+WS end attempt=52 session=52 reason=close replies=6 delay_ms=250 heap=317500 minimum=308548 largest=294912 stack=4848
+WS connected session=53
+WS end attempt=53 session=53 reason=close replies=6 delay_ms=250 heap=317500 minimum=308548 largest=294912 stack=4848
+WS connected session=54
+WS end attempt=54 session=54 reason=close replies=6 delay_ms=250 heap=317500 minimum=308548 largest=294912 stack=4848
+WS connected session=55
+E (42784) transport_ws: Error read data(-1)
+WS end attempt=55 session=55 reason=read replies=6 delay_ms=250 heap=317384 minimum=308548 largest=294912 stack=4848
+WS connected session=56
+WS end attempt=56 session=56 reason=close replies=7 delay_ms=250 heap=314132 minimum=308548 largest=294912 stack=4848
+WS connected session=57
+WS end attempt=57 session=57 reason=close replies=6 delay_ms=250 heap=317500 minimum=308548 largest=294912 stack=4848
+WS connected session=58
+WS end attempt=58 session=58 reason=close replies=6 delay_ms=250 heap=313880 minimum=308548 largest=294912 stack=4848
+WS connected session=59
+WS end attempt=59 session=59 reason=close replies=6 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=60
+E (45714) transport_ws: Error read data(-1)
+WS end attempt=60 session=60 reason=read replies=6 delay_ms=250 heap=316888 minimum=308548 largest=294912 stack=4848
+WS connected session=61
+WS end attempt=61 session=61 reason=close replies=7 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=62
+WS end attempt=62 session=62 reason=close replies=6 delay_ms=250 heap=317500 minimum=308548 largest=294912 stack=4848
+WS connected session=63
+WS end attempt=63 session=63 reason=close replies=6 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=64
+WS end attempt=64 session=64 reason=close replies=6 delay_ms=250 heap=317252 minimum=308548 largest=294912 stack=4848
+WS connected session=65
+E (48694) transport_ws: Error read data(-1)
+WS end attempt=65 session=65 reason=read replies=6 delay_ms=250 heap=317712 minimum=308548 largest=294912 stack=4848
+WS connected session=66
+WS end attempt=66 session=66 reason=close replies=7 delay_ms=250 heap=317500 minimum=308548 largest=294912 stack=4848
+WS connected session=67
+WS end attempt=67 session=67 reason=close replies=6 delay_ms=250 heap=317500 minimum=308548 largest=294912 stack=4848
+WS connected session=68
+WS end attempt=68 session=68 reason=close replies=6 delay_ms=250 heap=317500 minimum=308548 largest=294912 stack=4848
+WS connected session=69
+WS end attempt=69 session=69 reason=close replies=6 delay_ms=250 heap=317500 minimum=308548 largest=294912 stack=4848
+WS connected session=70
+E (51614) transport_ws: Error read data(-1)
+WS end attempt=70 session=70 reason=read replies=6 delay_ms=250 heap=317384 minimum=308548 largest=294912 stack=4848
+WS connected session=71
+WS end attempt=71 session=71 reason=close replies=7 delay_ms=250 heap=317252 minimum=308548 largest=294912 stack=4848
+WS connected session=72
+WS end attempt=72 session=72 reason=close replies=6 delay_ms=250 heap=317252 minimum=308548 largest=294912 stack=4848
+WS connected session=73
+WS end attempt=73 session=73 reason=close replies=6 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=74
+WS end attempt=74 session=74 reason=close replies=6 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=75
+E (54584) transport_ws: Error read data(-1)
+WS end attempt=75 session=75 reason=read replies=6 delay_ms=250 heap=316888 minimum=308548 largest=294912 stack=4848
+WS connected session=76
+WS end attempt=76 session=76 reason=close replies=7 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=77
+WS end attempt=77 session=77 reason=close replies=6 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=78
+WS end attempt=78 session=78 reason=close replies=6 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=79
+WS end attempt=79 session=79 reason=close replies=6 delay_ms=250 heap=313880 minimum=308548 largest=294912 stack=4848
+WS connected session=80
+E (57504) transport_ws: Error read data(-1)
+WS end attempt=80 session=80 reason=read replies=6 delay_ms=250 heap=317384 minimum=308548 largest=294912 stack=4848
+WS connected session=81
+WS end attempt=81 session=81 reason=close replies=7 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=82
+WS end attempt=82 session=82 reason=close replies=6 delay_ms=250 heap=317252 minimum=308548 largest=294912 stack=4848
+WS connected session=83
+WS end attempt=83 session=83 reason=close replies=6 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=84
+WS end attempt=84 session=84 reason=close replies=6 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=85
+E (60414) transport_ws: Error read data(-1)
+WS end attempt=85 session=85 reason=read replies=6 delay_ms=250 heap=317384 minimum=308548 largest=294912 stack=4848
+WS connected session=86
+WS end attempt=86 session=86 reason=close replies=7 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=87
+WS end attempt=87 session=87 reason=close replies=6 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=88
+WS end attempt=88 session=88 reason=close replies=6 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=89
+WS end attempt=89 session=89 reason=close replies=6 delay_ms=250 heap=314132 minimum=308548 largest=294912 stack=4848
+WS connected session=90
+E (63934) transport_ws: Error read data(-1)
+WS end attempt=90 session=90 reason=read replies=6 delay_ms=250 heap=317136 minimum=308548 largest=294912 stack=4848
+WS connected session=91
+WS end attempt=91 session=91 reason=close replies=7 delay_ms=250 heap=314132 minimum=308548 largest=294912 stack=4848
+WS connected session=92
+WS end attempt=92 session=92 reason=close replies=6 delay_ms=250 heap=317252 minimum=308548 largest=294912 stack=4848
+WS connected session=93
+WS end attempt=93 session=93 reason=close replies=6 delay_ms=250 heap=317252 minimum=308548 largest=294912 stack=4848
+WS connected session=94
+WS end attempt=94 session=94 reason=close replies=6 delay_ms=250 heap=317500 minimum=308548 largest=294912 stack=4848
+WS connected session=95
+E (66864) transport_ws: Error read data(-1)
+WS end attempt=95 session=95 reason=read replies=6 delay_ms=250 heap=317384 minimum=308548 largest=294912 stack=4848
+WS connected session=96
+WS end attempt=96 session=96 reason=close replies=7 delay_ms=250 heap=317500 minimum=308548 largest=294912 stack=4848
+WS connected session=97
+WS end attempt=97 session=97 reason=close replies=6 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=98
+WS end attempt=98 session=98 reason=close replies=6 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=99
+WS end attempt=99 session=99 reason=close replies=6 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+WS connected session=100
+E (69784) transport_ws: Error read data(-1)
+WS end attempt=100 session=100 reason=read replies=6 delay_ms=250 heap=317384 minimum=308548 largest=294912 stack=4848
+WS connected session=101
+WS end attempt=101 session=101 reason=close replies=7 delay_ms=250 heap=314380 minimum=308548 largest=294912 stack=4848
+# USB stop
+WIFI source=ok

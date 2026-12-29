@@ -1,0 +1,20 @@
+api=12 panel=12 left=12 right=12 rev=1 ppm=586 warning=normal streak=0 min_heap=193452 http_stack=4648
+boot=1239c5c97bd752c1 initial_limit=1000 revision=1
+send SET 1239c5c97bd752c1 1 0
+result=saved rev=2 limit=0 seq=12 warning=disabled round_trip_us=174333
+send SET 1239c5c97bd752c1 1 5000
+result=conflict rev=2 limit=0 seq=12 warning=disabled round_trip_us=116918
+api=12 panel=12 left=12 right=12 rev=2 ppm=586 warning=disabled streak=0 min_heap=193452 http_stack=4648
+send SET 1239c5c97bd752c1 2 400
+result=saved rev=3 limit=400 seq=12 warning=awaiting round_trip_us=171545
+api=12 panel=12 left=12 right=12 rev=3 ppm=586 warning=awaiting streak=0 min_heap=193452 http_stack=4648
+api=13 panel=13 left=13 right=13 rev=3 ppm=586 warning=pending streak=1 min_heap=193452 http_stack=4648
+api=13 panel=13 left=13 right=13 rev=3 ppm=586 warning=pending streak=1 min_heap=193452 http_stack=4648
+api=13 panel=13 left=13 right=13 rev=3 ppm=586 warning=pending streak=1 min_heap=193452 http_stack=4648
+api=13 panel=13 left=13 right=13 rev=3 ppm=586 warning=pending streak=1 min_heap=189720 http_stack=4648
+api=14 panel=14 left=14 right=14 rev=3 ppm=586 warning=active streak=2 min_heap=189720 http_stack=4648
+api=14 panel=14 left=14 right=14 rev=3 ppm=586 warning=active streak=2 min_heap=189720 http_stack=4648
+send SET 1239c5c97bd752c1 3 1000
+result=saved rev=4 limit=1000 seq=14 warning=awaiting round_trip_us=20196
+api=14 panel=14 left=14 right=14 rev=4 ppm=586 warning=awaiting streak=0 min_heap=189720 http_stack=4648
+PASS  Two writers, conflict, panel, warning progression and restored limit=1000 rev=4

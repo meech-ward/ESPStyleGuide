@@ -1,0 +1,37 @@
+{
+  "capture_sha256": "c9d2e19a6979b855b81c34ea410540bff1d82ce0a029dc399849cb5c462b621b",
+  "boot": "f4c70c3d73731e4e",
+  "polls": 24,
+  "first_seq": 51593,
+  "last_seq": 51599,
+  "other_errors": [
+    17,
+    20
+  ],
+  "fresh": {
+    "drop_after": 2,
+    "retained_seq": 51593,
+    "first_failure": 3,
+    "offline_polls": 1,
+    "cold_live": 4,
+    "cold_seq": 51594,
+    "newer_live": 4,
+    "newer_seq": 51594,
+    "resumed_reuse": null,
+    "host_ms_to_lease": 2325,
+    "host_ms_to_live": 2675
+  },
+  "reuse": {
+    "drop_after": 14,
+    "retained_seq": 51596,
+    "first_failure": 15,
+    "offline_polls": 1,
+    "cold_live": 16,
+    "cold_seq": 51597,
+    "newer_live": 16,
+    "newer_seq": 51597,
+    "resumed_reuse": 19,
+    "host_ms_to_lease": 2225,
+    "host_ms_to_live": 2774
+  }
+}

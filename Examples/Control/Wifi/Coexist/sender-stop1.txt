@@ -1,0 +1,9 @@
+FLASH verified elf=d78341171043fe64d640b95a7c00352bb3f40180b4d398d41220d0ee29600d63
+WIFI status=ESP_OK rssi=-65 heap=238920 stack=3140
+BLE subscribe session=1 enabled=0
+BLE disconnected session=1 reason=531 updates=30 reads=1 queued=30 skipped=0 superseded=0 failed=0 stack=3616
+I (187287) NimBLE: GAP procedure initiated: advertise; 
+I (187287) NimBLE: disc_mode=2
+I (187287) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=80 adv_itvl_max=96
+I (187287) NimBLE: 
+BLE advertise name=2ac46736 status=0

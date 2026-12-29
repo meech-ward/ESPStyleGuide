@@ -1,0 +1,79 @@
+--- store.cpp
++++ store.cpp
+@@ -31,9 +31,36 @@
+     return esp_rom_crc32_le(0, reinterpret_cast<const std::uint8_t*>(&record), offsetof(Record, crc));
+ }
+ 
++esp_err_t commit_floor(std::uint32_t value) {
++    if (const auto status = nvs_set_u32(handle, "floor", value); status != ESP_OK) {
++        return status;
++    }
++    return nvs_commit(handle);
++}
++
++// A save commits one record, then its floor. Only a first seed can
++// legitimately leave a valid record with no floor at all.
++esp_err_t reconcile(std::uint32_t newest) {
++    std::uint32_t floor{};
++    const auto status = nvs_get_u32(handle, "floor", &floor);
++    if (status == ESP_ERR_NVS_NOT_FOUND) {
++        if (!newest) {
++            return ESP_OK;
++        }
++        return newest == 1 ? commit_floor(1) : ESP_ERR_INVALID_STATE;
++    }
++    if (status != ESP_OK) {
++        return status;
++    }
++    if (!floor || newest < floor || newest - floor > 1) {
++        return ESP_ERR_INVALID_STATE;
++    }
++    return newest == floor ? ESP_OK : commit_floor(newest);
++}
++
+ // Only an absent key is an empty slot. Never skip a malformed record, even
+ // if the other slot is readable. Zero means neither slot has been written.
+-std::expected<Record, esp_err_t> latest() {
++std::expected<Record, esp_err_t> recover() {
+     Record newest{};
+     for (std::size_t slot = 0; slot < keys.size(); ++slot) {
+         nvs_type_t type{};
+@@ -72,6 +99,10 @@
+             newest = record;
+         }
+     }
++    // Fail closed if repair didn't complete. No caller may use the image yet.
++    if (const auto status = reconcile(newest.revision); status != ESP_OK) {
++        return std::unexpected(status);
++    }
+     return newest;
+ }
+ 
+@@ -86,7 +117,7 @@
+ }
+ 
+ std::expected<Image, esp_err_t> load() {
+-    const auto saved = latest();
++    const auto saved = recover();
+     if (!saved) {
+         return std::unexpected(saved.error());
+     }
+@@ -100,7 +131,7 @@
+ esp_err_t save(const Image& image) {
+     // A fresh bench seed may replace a previous run. Advance its revision too.
+     if (!revision) {
+-        const auto saved = latest();
++        const auto saved = recover();
+         if (!saved) {
+             return saved.error();
+         }
+@@ -121,6 +152,9 @@
+     if (const auto status = nvs_commit(handle); status != ESP_OK) {
+         return status;
+     }
++    if (const auto status = commit_floor(record.revision); status != ESP_OK) {
++        return status;
++    }
+     revision = record.revision;
+     return ESP_OK;
+ }

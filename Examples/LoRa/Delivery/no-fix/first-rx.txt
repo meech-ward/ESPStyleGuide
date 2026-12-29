@@ -1,0 +1,8 @@
+RCP ready chip=esp32c6 elf=9722b8c8f3899dcc5ffdd6de19cfea028f91f5fb7850306b10a187e2afc1f431
+RCP begin RX CUT e6f8813a
+RCP state last=0 sum=0
+RCP apply id=1 value=0 sum=0
+RCP apply id=2 value=0 sum=0
+RCP apply id=3 value=0 sum=0
+RCP apply id=4 value=0 sum=0
+RCP cut after=commit id=4

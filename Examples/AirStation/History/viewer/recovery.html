@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AirStation · Sample history</title>
+<style>
+:root {
+    --ink:#183539; --muted:#566d70; --rule:#dce5e1; --jade:#087368;
+    --amber:#9c4a18; --pale:#eef4f1; --accent:#097e71;
+    color-scheme:light; font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    font-variant-numeric:tabular-nums; color:var(--ink); background:#f3f6f4;
+}
+*{box-sizing:border-box}
+body,h1,h2,p,dl,dt,dd{margin:0}
+h1,h2{font-weight:650;line-height:1.16;letter-spacing:-.035em}
+h1{font-size:clamp(28px,4vw,40px)}
+h2{font-size:20px}
+button{border:1px solid #cfdbd5;border-radius:8px;background:white;padding:8px 13px;cursor:pointer;
+       color:inherit;font-size:13px;line-height:1.25;font-family:inherit;font-weight:600;white-space:nowrap}
+button:not(:disabled):hover{background:#eff6f2}
+button:disabled{opacity:.38;cursor:default}
+:focus-visible{outline:3px solid #3b978a;outline-offset:3px}
+svg{display:block}
+.wrap{max-width:1140px;margin:auto;padding-inline:30px}
+.row{display:flex;align-items:center;gap:12px}
+.split{justify-content:space-between}
+header{border-bottom:1px solid var(--rule);background:#fff}
+header .wrap{min-height:68px}
+.brand{font-size:19px;font-weight:680;letter-spacing:-.04em;gap:9px}
+.brand svg{background:var(--jade);border-radius:9px}
+#boot, .number{font:13px/1.45 ui-monospace,monospace}
+#boot{color:var(--muted);overflow-wrap:anywhere}
+#csv{gap:7px}
+main{padding-block:33px}
+.intro{margin-bottom:24px}
+.intro>.row{flex-wrap:wrap;gap:8px 16px}
+#source{padding:4px 9px;border:1px solid #c4d6ce;background:#e8f0ec;border-radius:6px;
+        color:#365850;font-size:12px;font-weight:600}
+#summary{margin-top:9px;color:var(--muted);max-width:85ch}
+.panel{border-radius:15px;background:white;border:1px solid var(--rule);box-shadow:0 2px 4px #28473904}
+.chart{padding:24px 28px 0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--rule);padding-bottom:21px}
+.stats div+div{border-left:1px solid var(--rule);padding-left:clamp(20px,3vw,42px)}
+dt{font-size:13px;color:var(--muted);font-weight:500}
+dd{font-weight:650;font-size:clamp(22px,3.2vw,30px);line-height:1.3;letter-spacing:-.04em;margin-top:3px}
+dd small{font-size:.6em;color:var(--muted);font-weight:500;letter-spacing:-.02em}
+#missing{color:var(--amber)}
+.toolbar{margin:21px 0 5px;gap:10px}
+.tabs{display:flex;gap:2px;padding:3px;border-radius:9px;background:var(--pale)}
+.tabs button{background:none;border:none;border-radius:6px;color:var(--muted);padding:8px 13px}
+.tabs button[aria-pressed="true"]{color:var(--ink);background:white;box-shadow:0 1px 4px #12342922}
+#unit,.sub{font-size:13px;color:var(--muted);letter-spacing:0;font-weight:450}
+#plot{position:relative;cursor:crosshair;touch-action:pan-y;margin-top:10px}
+#plot svg{width:100%;height:270px;overflow:visible}
+#plot text{font-family:inherit;font-size:12px;fill:var(--muted)}
+#plot .gap-label{fill:var(--amber);font-weight:600}
+#plot .marker-label{fill:var(--jade);font-weight:600}
+.legend{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 24px;color:var(--muted);font-size:12px;margin:4px 0 19px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend span[hidden]{display:none}
+.key{width:18px;height:3px;background:var(--accent);border-radius:2px}
+.hatch{background:repeating-linear-gradient(115deg,#f9e0c9 0 2px,#fff6ed 2px 5px);height:11px;border:1px solid #e0b483}
+.marker{height:12px;border-left:2px dashed var(--jade)}
+.inspector{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;padding:15px 0;border-top:1px solid var(--rule)}
+.arrow{font-size:20px;font-weight:400;line-height:1;width:32px;height:32px;padding:0}
+#picked{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+#picked dt{font-size:12px}
+#picked dd{margin-top:2px;font-size:15px;letter-spacing:-.01em;font-weight:600}
+#picked .missing{color:var(--amber)}
+.records{margin-top:20px;overflow:hidden}
+.records>.row{padding:18px 28px;flex-wrap:wrap}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;text-align:right;white-space:nowrap}
+th,td{padding:10px 16px;border-top:1px solid #e5ebe8}
+th{background:#f8faf9;font-weight:550;color:var(--muted);font-size:12px}
+td:first-child,th:first-child{text-align:left;padding-left:28px}
+td:last-child,th:last-child{padding-right:28px}
+td button{color:var(--jade);padding:0;border:none;text-decoration:underline;text-underline-offset:3px;background:none}
+[data-gap]{background:#fff9f2;color:var(--amber)}
+[data-gap] button{color:inherit}
+tr[aria-current="true"]{box-shadow:inset 3px 0 var(--jade)}
+#pager{border-top:1px solid var(--rule);font-size:13px;color:var(--muted);padding-block:13px}
+footer{padding:18px 0 12px;color:var(--muted);font-size:13px;max-width:90ch}
+@media(max-width:720px){
+    .wrap{padding-inline:15px}
+    header .wrap{min-height:58px}
+    .brand{font-size:17px}
+    #csv{padding:7px 10px}
+    #boot{font-size:11px}
+    main{padding-top:22px}
+    .intro{margin-bottom:17px}
+    .chart{padding:18px 16px 0}
+    .stats{grid-template-columns:1fr 1fr;row-gap:15px;padding-bottom:15px}
+    .stats div:nth-child(3){padding:0;border:none}
+    .toolbar{align-items:start;flex-direction:column;margin-top:17px}
+    .tabs{width:100%}
+    .tabs button{flex:auto;padding-inline:6px;font-size:12px}
+    #plot svg{height:240px}
+    #plot text{font-size:11px}
+    .legend{gap:6px 12px}
+    .inspector{gap:8px;margin:0 -4px}
+    #picked{grid-template-columns:repeat(6,1fr);gap:10px 7px}
+    #picked div{grid-column:span 2}
+    #picked div:nth-child(-n+2){grid-column:span 3}
+    #picked dd{font-size:13px}
+    #picked dt{font-size:11px}
+    .records>.row{padding:14px 16px}
+    table{font-size:13px}
+    td:first-child,th:first-child{padding-left:16px}
+    th,td{padding:10px}
+}
+@media(max-width:520px){
+    #boot{display:none}
+    #smallBoot{display:block;font-size:12px;color:var(--muted);margin-top:7px}
+}
+@media(min-width:521px){#smallBoot{display:none}}
+@media print{
+    body,.panel{background:white}
+    .wrap{padding:0}
+    button:not(td button),.tabs,#pager{display:none}
+    #picked{grid-column:1/-1}
+    .panel{box-shadow:none;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header>
+    <div class="wrap row split">
+        <div class="row brand">
+            <svg width="33" height="33" viewBox="0 0 33 33" aria-hidden="true">
+                <path d="M6 17h5l3-8 5 15 3-8h5" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
+            AirStation
+        </div>
+        <div class="row">
+            <span id="boot"></span>
+            <button id="csv" class="row" title="Download the expected range with missing samples marked">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M8 2v8m-3-3 3 3 3-3M2 10v3h12v-3"/>
+                </svg>
+                Export CSV
+            </button>
+        </div>
+    </div>
+</header>
+<main class="wrap">
+    <noscript>Enable JavaScript to view the embedded data. No network access is required.</noscript>
+    <div class="intro">
+        <div class="row"><h1 id="title">Sample history</h1><span id="source"></span></div>
+        <p id="summary"></p>
+        <p id="smallBoot" class="number"></p>
+    </div>
+    <section class="chart panel" aria-labelledby="metric">
+        <dl class="stats">
+            <div><dt>Stored samples</dt><dd><span id="stored"></span> <small id="total"></small></dd></div>
+            <div><dt>Coverage</dt><dd id="coverage"></dd></div>
+            <div><dt>Missing samples</dt><dd id="missing"></dd></div>
+            <div><dt id="meanLabel"></dt><dd><span id="mean"></span> <small id="meanUnit"></small></dd></div>
+        </dl>
+        <div class="toolbar row split">
+            <h2><span id="metric"></span> <span id="unit"></span></h2>
+            <div class="tabs" id="channels" role="group" aria-label="Measurement"></div>
+        </div>
+        <div id="plot" role="slider" tabindex="0" aria-label="Inspect a sample" aria-describedby="hint">
+            <svg aria-hidden="true"></svg>
+        </div>
+        <div class="legend">
+            <span><i class="key"></i>Stored value</span>
+            <span id="gapKey"><i class="key hatch"></i><span id="gapText"></span></span>
+            <span id="recoveryKey"><i class="marker"></i><span id="recoveryText"></span></span>
+        </div>
+        <div class="inspector">
+            <button class="arrow" id="back" aria-label="Previous sample">‹</button>
+            <dl id="picked">
+                <div><dt>Sample</dt><dd id="seq"></dd></div>
+                <div><dt>Board uptime</dt><dd id="uptime"></dd></div>
+                <div><dt>CO₂</dt><dd id="ppm"></dd></div>
+                <div><dt>Temp.</dt><dd id="temp"></dd></div>
+                <div><dt>Humidity</dt><dd id="rh"></dd></div>
+            </dl>
+            <button class="arrow" id="forward" aria-label="Next sample">›</button>
+        </div>
+    </section>
+    <section class="records panel" aria-labelledby="sampleTitle">
+        <div class="row split">
+            <h2 id="sampleTitle">Samples <span id="range" class="sub"></span></h2>
+            <div class="tabs" id="filters" role="group" aria-label="Filter the sample table"></div>
+        </div>
+        <div class="scroll" tabindex="0" aria-label="Sample table">
+        <table>
+            <thead><tr><th>Sequence</th><th>Uptime (ms)</th><th>CO₂ (ppm)</th><th>Temp. (°C)</th><th>Humidity (% RH)</th><th>Status</th></tr></thead>
+            <tbody id="rows"></tbody>
+        </table>
+        </div>
+        <div id="pager" class="row split">
+            <span id="page" aria-live="polite"></span>
+            <div class="row">
+                <button id="prev">Previous</button>
+                <button id="next">Next</button>
+            </div>
+        </div>
+    </section>
+    <footer id="hint">Hover, tap or use the arrow keys on the graph to inspect each sequence. Spacing follows sequence number.
+        Uptime comes from the board. Missing samples have no recorded time or value.</footer>
+</main>
+<script type="application/json" id="history">{"boot":"f5bafa247005b4cd","first":265,"recovery":325,"rows":[[500,25000,42000,77253],[500,25000,42000,77353],[501,25000,42000,77453],[501,25000,42000,77553],[502,25000,42000,77653],[502,25000,42000,77753],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[505,25000,42000,82356],[506,25000,42000,82453],[506,25000,42000,82553],[507,25000,42000,82654],[507,25000,42000,82753],[508,25000,42000,82853],[508,25000,42000,82953],[509,25000,42000,83054],[509,25000,42000,83153],[500,25000,42000,84403],[500,25000,42000,84506],[501,25000,42000,84603],[501,25000,42000,84703],[502,25000,42000,84803],[502,25000,42000,84903],[503,25000,42000,85003],[503,25000,42000,85103],[504,25000,42000,85203],[504,25000,42000,85310],[505,25000,42000,85403],[505,25000,42000,85503],[506,25000,42000,85603],[506,25000,42000,85703],[507,25000,42000,85803],[507,25000,42000,85903],[508,25000,42000,86003],[508,25000,42000,86103],[509,25000,42000,86203],[509,25000,42000,86303],[500,25000,42000,86403],[500,25000,42000,86504],[501,25000,42000,86603],[501,25000,42000,86703],[502,25000,42000,86803],[502,25000,42000,86903],[503,25000,42000,87003],[503,25000,42000,87103],[504,25000,42000,87203],[504,25000,42000,87303],[505,25000,42000,87403],[505,25000,42000,87503],[506,25000,42000,87603],[506,25000,42000,87704],[507,25000,42000,87803],[507,25000,42000,87903],[508,25000,42000,88003],[508,25000,42000,88103],[509,25000,42000,88203],[509,25000,42000,88303],[500,25000,42000,88403],[500,25000,42000,88503],[501,25000,42000,88603],[501,25000,42000,88704],[502,25000,42000,88806],[502,25000,42000,88903],[503,25000,42000,89003],[503,25000,42000,89103],[504,25000,42000,89203],[504,25000,42000,89303],[505,25000,42000,89403],[505,25000,42000,89503],[506,25000,42000,89603],[506,25000,42000,89703],[507,25000,42000,89803],[507,25000,42000,89903],[508,25000,42000,90003],[508,25000,42000,90103],[509,25000,42000,90203],[509,25000,42000,90303],[500,25000,42000,90403],[500,25000,42000,90507],[501,25000,42000,90603],[501,25000,42000,90703],[502,25000,42000,90803],[502,25000,42000,90903],[503,25000,42000,91006],[503,25000,42000,91103],[504,25000,42000,91203],[504,25000,42000,91304],[505,25000,42000,91403],[505,25000,42000,91503],[506,25000,42000,91603],[506,25000,42000,91703],[507,25000,42000,91803],[507,25000,42000,91903],[508,25000,42000,92003],[508,25000,42000,92103],[509,25000,42000,92203],[509,25000,42000,92304],[500,25000,42000,92403],[500,25000,42000,92503],[501,25000,42000,92603],[501,25000,42000,92703],[502,25000,42000,92803],[502,25000,42000,92903],[503,25000,42000,93003],[503,25000,42000,93108],[504,25000,42000,93203],[504,25000,42000,93303],[505,25000,42000,93403],[505,25000,42000,93503],[506,25000,42000,93603],[506,25000,42000,93704],[507,25000,42000,93803],[507,25000,42000,93903],[508,25000,42000,94003],[508,25000,42000,94103],[509,25000,42000,94203],[509,25000,42000,94303],[500,25000,42000,94403],[500,25000,42000,94503],[501,25000,42000,94603],[501,25000,42000,94703],[502,25000,42000,94805],[502,25000,42000,94903],[503,25000,42000,95003],[503,25000,42000,95103],[504,25000,42000,95203],[504,25000,42000,95303],[505,25000,42000,95403],[505,25000,42000,95503],[506,25000,42000,95603],[506,25000,42000,95708],[507,25000,42000,95803],[507,25000,42000,95903],[508,25000,42000,96003],[508,25000,42000,96103],[509,25000,42000,96203],[509,25000,42000,96303],[500,25000,42000,96403],[500,25000,42000,96503],[501,25000,42000,96603],[501,25000,42000,96703],[502,25000,42000,96803],[502,25000,42000,96903],[503,25000,42000,97003],[503,25000,42000,97103],[504,25000,42000,97203],[504,25000,42000,97312],[505,25000,42000,97403],[505,25000,42000,97503],[506,25000,42000,97603],[506,25000,42000,97703],[507,25000,42000,97811],[507,25000,42000,97903],[508,25000,42000,98003],[508,25000,42000,98103],[509,25000,42000,98203],[509,25000,42000,98303],[500,25000,42000,98403],[500,25000,42000,98503],[501,25000,42000,98603],[501,25000,42000,98703],[502,25000,42000,98803],[502,25000,42000,98903],[503,25000,42000,99003],[503,25000,42000,99103],[504,25000,42000,99203],[504,25000,42000,99303]],"source":"generated"}</script>
+<script>
+"use strict";
+const byId = id => document.getElementById(id);
+const put = (id, value) => byId(id).textContent = value;
+const {rows, boot, first, recovery, source} = JSON.parse(byId("history").textContent);
+const count = rows.length;
+const last = first + count - 1;
+const sequence = i => first + i;
+const number = value => value.toLocaleString("en-US", {maximumFractionDigits:3});
+const fmt = n => n == null ? "—" : number(n);
+const kept = list => list.filter(Boolean).length;
+const stored = kept(rows);
+const split = recovery == null ? null : recovery - first;
+const channels = [
+    {name:"Carbon dioxide", short:"CO₂", unit:"ppm", divisor:1, color:"#077d6c"},
+    {name:"Temperature", short:"Temperature", unit:"°C", divisor:1000, color:"#a04a34"},
+    {name:"Relative humidity", short:"Humidity", unit:"% RH", divisor:1000, color:"#3369aa"}
+];
+const value = (i, m) => rows[i]?.[m] == null ? null : rows[i][m] / channels[m].divisor;
+const span = (a, b) => a === b ? String(a) : a + "–" + b;
+const gaps = [];
+for (let i = 0; i < count; i++) {
+    if (rows[i]) continue;
+    const start = i;
+    while (i + 1 < count && !rows[i + 1]) i++;
+    gaps.push([start, i]);
+}
+
+put("boot", "Boot " + boot);
+put("smallBoot", "Boot " + boot);
+put("source", {generated:"Generated samples", scd4x:"SCD4x readings", unknown:"Unspecified source"}[source]);
+if (split !== null) {
+    put("title", "Receiver recovery");
+    put("summary", "The receiver stored " + kept(rows.slice(0, split)) + " of " + split +
+        " samples before recovery and " + kept(rows.slice(split)) + " of " + (count-split) + " during recovery.");
+    put("recoveryText", "Recovery starts at #" + recovery);
+} else {
+    put("summary", "Sequence " + span(first, last) + " from one boot. " +
+        (gaps.length ? "Unrecorded samples appear as gaps." : "Every expected sample is present."));
+    byId("recoveryKey").hidden = true;
+}
+put("stored", number(stored));
+put("total", "/ " + number(count));
+const pct = stored * 100 / count;
+put("coverage", pct >= 99.95 && pct < 100 ? ">99.9%" : pct > 0 && pct < .05 ? "<0.1%" : pct.toFixed(1) + "%");
+put("missing", number(count - stored));
+put("range", " #" + span(first, last));
+byId("gapKey").hidden = gaps.length === 0;
+if (gaps.length === 1) put("gapText", "Missing #" + span(...gaps[0].map(sequence)));
+else put("gapText", number(gaps.length) + " gaps");
+
+function button(parent, label, action) {
+    const item = document.createElement("button");
+    item.textContent = label;
+    item.onclick = action;
+    parent.appendChild(item);
+    return item;
+}
+function toggle(group, selected) {
+    [...byId(group).children].forEach((b, i) => b.setAttribute("aria-pressed", i === selected));
+}
+
+let channel = 0, current = count - 1;
+const plot = byId("plot");
+const svg = plot.querySelector("svg");
+plot.setAttribute("aria-valuemin", first);
+plot.setAttribute("aria-valuemax", last);
+function shape(tag, attributes, label, parent=svg) {
+    const item = document.createElementNS(svg.namespaceURI, tag);
+    for (const [key, v] of Object.entries(attributes)) item.setAttribute(key, v);
+    if (label != null) item.textContent = label;
+    return parent.appendChild(item);
+}
+
+function choose(m) {
+    channel = m;
+    toggle("channels", m);
+    const c = channels[m];
+    put("metric", c.name);
+    put("unit", "· " + c.unit);
+    put("meanLabel", "Mean " + (m === 0 ? c.short : c.short.toLowerCase()));
+    const values = rows.map((_, i) => value(i, m)).filter(v => v !== null);
+    put("mean", values.length ? (values.reduce((a,b) => a+b, 0) / values.length).toLocaleString("en-US", {maximumFractionDigits:2}) : "—");
+    put("meanUnit", values.length ? c.unit : "");
+    document.documentElement.style.setProperty("--accent", c.color);
+    draw();
+}
+
+// All coordinates use sequence positions. A null reading ends the current path.
+let left, stride, x, y, marker, dot;
+function draw() {
+    const w = svg.clientWidth, h = svg.clientHeight;
+    if (!w || !h) return;
+    svg.replaceChildren();
+    const top = 28, bottom = h - 32;
+    const series = rows.map((_, i) => value(i, channel));
+    const present = series.filter(v => v !== null);
+    const low = present.length ? Math.min(...present) : 0;
+    const high = present.length ? Math.max(...present) : 0;
+    const target = (high - low) / 5 || (channel === 0 ? 1 : .1);
+    const base = 10 ** Math.floor(Math.log10(target));
+    const tick = ([1, 2, 2.5, 5].find(k => k * base >= target) || 10) * base;
+    let min = Math.floor(low / tick) * tick;
+    let max = Math.ceil(high / tick) * tick;
+    if (low - min < tick * .2) min -= tick;
+    if (max - high < tick * .2) max += tick;
+    left = Math.max(45, (Math.max(number(min).length, number(max).length) + 1) * 8);
+    const right = w - String(last).length * 3.7;
+    stride = (right - left) / count;
+    x = i => left + (i + .5) * stride;
+    y = v => top + (max - v) / (max - min) * (bottom - top);
+    const color = channels[channel].color;
+    const defs = shape("defs", {});
+    const gradient = shape("linearGradient", {id:"fade", x1:0, x2:0, y1:0, y2:1}, null, defs);
+    for (const [offset, alpha] of [[0,.13],[1,.008]]) {
+        shape("stop", {offset,"stop-color":color,"stop-opacity":alpha}, null, gradient);
+    }
+    const pattern = shape("pattern", {id:"gap",width:8,height:8,patternUnits:"userSpaceOnUse"}, null, defs);
+    shape("rect",{width:8,height:8,fill:"#fff7ee"},null,pattern);
+    shape("path",{d:"M-2 2L2 -2M0 8L8 0M6 10L10 6",stroke:"#f5d9c0"},null,pattern);
+
+    if (present.length) {
+        const divisions = Math.round((max-min)/tick);
+        for (let k = 0; k <= divisions; k++) {
+            const v = min + k*tick, py = y(v);
+            shape("line",{x1:left,x2:right,y1:py,y2:py,stroke:"#dbe5e0","stroke-dasharray":k ? "3 4":"none"});
+            shape("text",{x:left-11,y:py+4,"text-anchor":"end"},number(v));
+        }
+    }
+    const labels = Math.min(count, Math.max(2, Math.floor((right - left) / (String(last).length * 8 + 38))));
+    for (let k = 0; k < labels; k++) {
+        const index = labels === 1 ? 0 : Math.round(k * (count-1)/(labels-1));
+        shape("text",{x:x(index),y:bottom+22,"text-anchor":"middle"},sequence(index));
+    }
+
+    for (const [a,b] of gaps) {
+        const width = stride * (b-a+1);
+        shape("rect",{x:x(a-.5),y:top,width:Math.max(1,width),height:bottom-top,fill:"url(#gap)"});
+        const text = (b-a+1) + " missing";
+        if (present.length && width > text.length * 7.5 + 8) {
+            const cx = x((a+b)/2), cy = (top+bottom)/2;
+            shape("rect",{x:cx-44,y:cy-13,width:88,height:26,rx:6,fill:"#fff7ee"});
+            shape("text",{x:cx,y:cy+4,"text-anchor":"middle",class:"gap-label"},text);
+        }
+    }
+    if (split !== null) {
+        const px = x(split-.5);
+        shape("line",{x1:px,x2:px,y1:top-5,y2:bottom,stroke:"#22786b","stroke-dasharray":"5 4"});
+        shape("text",{x:px,y:top-12,"text-anchor":right-px > 68 ? "start":"end",class:"marker-label"},"Recovery");
+    }
+    for (let i=0; i<count; i++) {
+        if (series[i] === null) continue;
+        const start = i;
+        let path = "M" + x(i) + " " + y(series[i]);
+        while (i+1<count && series[i+1] !== null) {
+            i++;
+            path += "L" + x(i) + " " + y(series[i]);
+        }
+        if (start === i) {
+            shape("circle",{cx:x(i),cy:y(series[i]),r:3,fill:color});
+        } else {
+            shape("path",{d:path+"V"+bottom+"H"+x(start)+"Z",fill:"url(#fade)"});
+            shape("path",{d:path,fill:"none",stroke:color,"stroke-width":2.1,"stroke-linejoin":"round"});
+            if (stride >= 9) {
+                for (let j=start; j<=i; j++) shape("circle",{cx:x(j),cy:y(series[j]),r:2.7,fill:color});
+            }
+        }
+    }
+    if (!present.length) {
+        shape("text",{x:(right+left)/2,y:(bottom+top)/2,"text-anchor":"middle"},"No stored values in this range");
+    }
+    marker = shape("line",{y1:top,y2:bottom,stroke:"#557472","stroke-dasharray":"3 3"});
+    dot = shape("circle",{r:5,fill:color,stroke:"white","stroke-width":2});
+    inspect(current);
+}
+
+function inspect(i) {
+    current = Math.min(count-1,Math.max(0,i));
+    const row = rows[current], v = value(current,channel);
+    const px = x(current);
+    marker.setAttribute("x1",px);
+    marker.setAttribute("x2",px);
+    dot.setAttribute("visibility", v == null ? "hidden":"visible");
+    if (v != null) {
+        dot.setAttribute("cx", px);
+        dot.setAttribute("cy", y(v));
+    }
+    const seq = "#" + sequence(current) + (row ? "" : " · Missing");
+    put("seq",seq);
+    byId("seq").classList.toggle("missing",!row);
+    const uptime = row?.[3];
+    put("uptime", uptime == null ? "—" : number(uptime)+" ms");
+    ["ppm","temp","rh"].forEach((id,m) => {
+        const n = value(current,m);
+        put(id, n == null ? "—" : number(n)+" "+channels[m].unit);
+    });
+    plot.setAttribute("aria-valuenow",sequence(current));
+    plot.setAttribute("aria-valuetext",seq+(row ? ", "+channels[channel].name+" "+(v==null ? "unavailable" : fmt(v)+" "+channels[channel].unit):""));
+    byId("back").disabled = current === 0;
+    byId("forward").disabled = current === count-1;
+    for (const tr of byId("rows").children) tr.setAttribute("aria-current", +tr.dataset.index === current);
+}
+
+function pointer(e) {
+    if (e.type==="pointermove" && e.pointerType==="touch" && !e.buttons) return;
+    inspect(Math.floor((e.clientX-plot.getBoundingClientRect().left-left)/stride));
+}
+plot.onpointerdown = plot.onpointermove = pointer;
+plot.onkeydown = e => {
+    const keys = {ArrowLeft:current-1,ArrowDown:current-1,ArrowRight:current+1,ArrowUp:current+1,
+        Home:0,End:count-1,PageUp:current+10,PageDown:current-10};
+    if (Object.hasOwn(keys,e.key)) {
+        e.preventDefault();
+        inspect(keys[e.key]);
+    }
+};
+byId("back").onclick = () => inspect(current-1);
+byId("forward").onclick = () => inspect(current+1);
+
+const pageSize = 10;
+let page = 0, filtered = [];
+function showPage() {
+    const start = page*pageSize;
+    byId("rows").replaceChildren();
+    for (const i of filtered.slice(start,start+pageSize)) {
+        const row = rows[i], tr = byId("rows").insertRow();
+        tr.dataset.index = i;
+        tr.setAttribute("aria-current", i === current);
+        if (!row) tr.dataset.gap = "";
+        button(tr.insertCell(), "#"+sequence(i), () => { inspect(i); plot.focus(); });
+        tr.insertCell().textContent = fmt(row?.[3]);
+        channels.forEach((_,m) => tr.insertCell().textContent = fmt(value(i,m)));
+        tr.insertCell().textContent = row ? "Stored" : "Missing";
+    }
+    put("page", (start+1)+"–"+Math.min(filtered.length,start+pageSize)+" of "+number(filtered.length));
+    byId("prev").disabled = !start;
+    byId("next").disabled = (start+pageSize >= filtered.length);
+}
+function filter(f) {
+    toggle("filters",f);
+    page = 0;
+    filtered = rows.map((_,i) => i).filter(i => f===0 || (f===1 ? !!rows[i] : !rows[i]));
+    showPage();
+}
+byId("prev").onclick = () => { page--; showPage(); };
+byId("next").onclick = () => { page++; showPage(); };
+["All","Stored","Missing"].forEach((label,f) => {
+    button(byId("filters"),label,()=>filter(f)).disabled = f===1 && !stored || f===2 && stored===count;
+});
+channels.forEach((c,m) => {
+    button(byId("channels"),c.short,()=>choose(m)).disabled = !rows.some(r => r?.[m] != null);
+});
+filter(0);
+choose(Math.max(0,channels.findIndex((_,m)=>rows.some(r=>r?.[m]!=null))));
+new ResizeObserver(draw).observe(plot);
+
+byId("csv").onclick = () => {
+    const csv = ["seq,status,ppm,temp_mc,rh_milli,time_ms"];
+    rows.forEach((r,i) => csv.push([sequence(i),r?"stored":"missing",...(r || [null,null,null,null])].join(",")));
+    const url = URL.createObjectURL(new Blob([csv.join("\r\n")+"\r\n"],{type:"text/csv;charset=utf-8"}));
+    const link = document.createElement("a");
+    link.download = "air-"+first+"-"+last+".csv";
+    link.href = url;
+    link.click();
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+</script>
+</body>
+</html>

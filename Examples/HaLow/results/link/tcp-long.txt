@@ -1,0 +1,113 @@
+14112 ap RESET
+195977 station RESET
+414670 ap LINK boot role=ap elf=a7a2449c34b12830f04ce077f796460551a74e2789c5c36c29a1a5a75c45ad51
+427610 ap LINK country=US channels=48
+545131 station LINK boot role=station elf=ca8b602b152ca03b0e5b90761881638065a2313d34bc00f2a76c73150e454b24
+573455 station LINK country=US channels=48
+1104840 ap LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+1177170 ap LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+1180301 ap WIFI READY role=ap elf=a7a2449c34b12830f04ce077f796460551a74e2789c5c36c29a1a5a75c45ad51
+1252083 station LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+1323602 station LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+1326839 station WIFI READY role=station elf=ca8b602b152ca03b0e5b90761881638065a2313d34bc00f2a76c73150e454b24
+1326885 ap TEST join
+2280730 ap LINK up=1 ms=1870
+2281238 ap WIFI ip=192.0.2.1
+2281277 station TEST join
+5035687 station LINK up=1 ms=4494
+5037121 station WIFI ip=192.0.2.2
+8021340 ap TCP END role=ap run=3212217149 bytes=262144 expected=262144 elapsed_us=2801937 error=0
+8022846 ap LINK tcp=0 stack=5672 free=300468
+8034159 station TCP END role=station run=3212217149 bytes=262144 expected=262144 elapsed_us=2829419 error=0
+8035361 station LINK tcp=0 stack=5720 free=317044
+12969028 ap TCP END role=ap run=4232201372 bytes=262144 expected=262144 elapsed_us=2884659 error=0
+12972896 ap LINK tcp=0 stack=5672 free=299868
+12983490 station TCP END role=station run=4232201372 bytes=262144 expected=262144 elapsed_us=2918495 error=0
+12984978 station LINK tcp=0 stack=5720 free=309852
+17824511 ap TCP END role=ap run=4094184276 bytes=262144 expected=262144 elapsed_us=2789859 error=0
+17828915 ap LINK tcp=0 stack=5672 free=298772
+17844109 station TCP END role=station run=4094184276 bytes=262144 expected=262144 elapsed_us=2825076 error=0
+17845261 station LINK tcp=0 stack=5720 free=310692
+22751820 ap TCP END role=ap run=1020566704 bytes=262144 expected=262144 elapsed_us=2858821 error=0
+22754750 ap LINK tcp=0 stack=5672 free=300676
+22766622 station TCP END role=station run=1020566704 bytes=262144 expected=262144 elapsed_us=2893964 error=0
+22767833 station LINK tcp=0 stack=5720 free=315684
+27653780 ap TCP END role=ap run=484125068 bytes=262144 expected=262144 elapsed_us=2826863 error=0
+27655552 ap LINK tcp=0 stack=5672 free=298772
+27666260 station TCP END role=station run=484125068 bytes=262144 expected=262144 elapsed_us=2859000 error=0
+27670936 station LINK tcp=0 stack=5720 free=310464
+32623128 ap TCP END role=ap run=324682145 bytes=262144 expected=262144 elapsed_us=2902191 error=0
+32625750 ap LINK tcp=0 stack=5672 free=300076
+32637685 station TCP END role=station run=324682145 bytes=262144 expected=262144 elapsed_us=2934114 error=0
+32638967 station LINK tcp=0 stack=5720 free=312348
+38854683 ap TCP END role=ap run=1463639060 bytes=262144 expected=262144 elapsed_us=4166399 error=0
+38856277 ap LINK tcp=0 stack=5672 free=300276
+38868106 station TCP END role=station run=1463639060 bytes=262144 expected=262144 elapsed_us=4200607 error=0
+38869273 station LINK tcp=0 stack=5720 free=314856
+43652948 ap TCP END role=ap run=4160598271 bytes=262144 expected=262144 elapsed_us=2734940 error=0
+43656610 ap LINK tcp=0 stack=5672 free=300272
+43671159 station TCP END role=station run=4160598271 bytes=262144 expected=262144 elapsed_us=2769765 error=0
+43672301 station LINK tcp=0 stack=5720 free=315560
+48732287 ap TCP END role=ap run=916118856 bytes=262144 expected=262144 elapsed_us=3005005 error=0
+48733655 ap LINK tcp=0 stack=5672 free=299476
+48743314 station TCP END role=station run=916118856 bytes=262144 expected=262144 elapsed_us=3037018 error=0
+48744660 station LINK tcp=0 stack=5720 free=315348
+53814737 ap TCP END role=ap run=3150094674 bytes=262144 expected=262144 elapsed_us=3021528 error=0
+53816198 ap LINK tcp=0 stack=5672 free=299868
+53825841 station TCP END role=station run=3150094674 bytes=262144 expected=262144 elapsed_us=3052881 error=0
+53827022 station LINK tcp=0 stack=5720 free=315132
+58673224 ap TCP END role=ap run=2237063903 bytes=262144 expected=262144 elapsed_us=2798278 error=0
+58674496 ap LINK tcp=0 stack=5672 free=299468
+58683640 station TCP END role=station run=2237063903 bytes=262144 expected=262144 elapsed_us=2828877 error=0
+58684865 station LINK tcp=0 stack=5720 free=306904
+63451617 ap TCP END role=ap run=535321934 bytes=262144 expected=262144 elapsed_us=2716030 error=0
+63452947 ap LINK tcp=0 stack=5672 free=299876
+63460659 station TCP END role=station run=535321934 bytes=262144 expected=262144 elapsed_us=2748392 error=0
+63461819 station LINK tcp=0 stack=5720 free=308152
+68395642 ap TCP END role=ap run=630701573 bytes=262144 expected=262144 elapsed_us=2882829 error=0
+68397108 ap LINK tcp=0 stack=5672 free=299676
+68408673 station TCP END role=station run=630701573 bytes=262144 expected=262144 elapsed_us=2918534 error=0
+68409765 station LINK tcp=0 stack=5720 free=310672
+73351755 ap TCP END role=ap run=4127083235 bytes=262144 expected=262144 elapsed_us=2890910 error=0
+73353132 ap LINK tcp=0 stack=5672 free=300276
+73361280 station TCP END role=station run=4127083235 bytes=262144 expected=262144 elapsed_us=2923975 error=0
+73362588 station LINK tcp=0 stack=5720 free=307308
+78292308 ap TCP END role=ap run=4114706722 bytes=262144 expected=262144 elapsed_us=2874743 error=0
+78293611 ap LINK tcp=0 stack=5672 free=300072
+78301751 station TCP END role=station run=4114706722 bytes=262144 expected=262144 elapsed_us=2907322 error=0
+78302939 station LINK tcp=0 stack=5720 free=313544
+83135495 ap TCP END role=ap run=4247604163 bytes=262144 expected=262144 elapsed_us=2788289 error=0
+83138092 ap LINK tcp=0 stack=5672 free=299276
+83149623 station TCP END role=station run=4247604163 bytes=262144 expected=262144 elapsed_us=2815986 error=0
+83150987 station LINK tcp=0 stack=5656 free=311692
+88054948 ap TCP END role=ap run=2397008704 bytes=262144 expected=262144 elapsed_us=2853930 error=0
+88057711 ap LINK tcp=0 stack=5672 free=299676
+88068553 station TCP END role=station run=2397008704 bytes=262144 expected=262144 elapsed_us=2887340 error=0
+88070041 station LINK tcp=0 stack=5656 free=306268
+93037539 ap TCP END role=ap run=314414640 bytes=262144 expected=262144 elapsed_us=2920528 error=0
+93040380 ap LINK tcp=0 stack=5672 free=300072
+93053421 station TCP END role=station run=314414640 bytes=262144 expected=262144 elapsed_us=2955629 error=0
+93054520 station LINK tcp=0 stack=5656 free=311040
+98193378 ap TCP END role=ap run=1324183106 bytes=262144 expected=262144 elapsed_us=3092645 error=0
+98194638 ap LINK tcp=0 stack=5672 free=299476
+98203476 station TCP END role=station run=1324183106 bytes=262144 expected=262144 elapsed_us=3115072 error=0
+98204656 station LINK tcp=0 stack=5656 free=313860
+103212393 ap TCP END role=ap run=1237912424 bytes=262144 expected=262144 elapsed_us=2963252 error=0
+103213630 ap LINK tcp=0 stack=5672 free=299876
+103224526 station TCP END role=station run=1237912424 bytes=262144 expected=262144 elapsed_us=2992234 error=0
+103225680 station LINK tcp=0 stack=5656 free=313860
+103225713 test complete
+103225735 station RESET
+103407408 ap RESET
+103589511 station LINK boot role=station elf=ca8b602b152ca03b0e5b90761881638065a2313d34bc00f2a76c73150e454b24
+103603145 station LINK country=US channels=48
+103807950 ap LINK boot role=ap elf=a7a2449c34b12830f04ce077f796460551a74e2789c5c36c29a1a5a75c45ad51
+103820890 ap LINK country=US channels=48
+104266867 station LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+104338342 station LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+104341491 station WIFI READY role=station elf=ca8b602b152ca03b0e5b90761881638065a2313d34bc00f2a76c73150e454b24
+104483099 ap LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+104555464 ap LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+104558537 ap WIFI READY role=ap elf=a7a2449c34b12830f04ce077f796460551a74e2789c5c36c29a1a5a75c45ad51
+104558569 test idle
+104561481 test done

@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What keeps working offline? · ESP handbook</title>
+<style>
+:root { --ink:#132f39; --muted:#435f68; --line:#d6e0de; --blue:#325aa9; --green:#007966 }
+* { box-sizing:border-box }
+body { margin:0; background:#f6f7f3; color:var(--ink); font:16px/1.5 system-ui,sans-serif; font-variant-numeric:tabular-nums }
+main { max-width:1080px; margin:auto; padding:32px clamp(16px,4vw,48px) 48px }
+header,h3,.ticks,.legend { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px }
+header { border-bottom:1px solid var(--line); padding-bottom:16px; font:600 12px/1.5 ui-monospace,monospace; letter-spacing:.09em; text-transform:uppercase; color:var(--green) }
+h1,h2,h3,b { font-weight:650 }
+h1,h2 { margin:0; line-height:1.1; letter-spacing:-.04em }
+h1 { font-size:clamp(34px,5vw,56px); margin-top:30px }
+h2 { font-size:clamp(24px,3vw,32px) }
+h3 { font-size:18px; margin:0 0 14px }
+h3 span { font-size:14px; color:var(--muted) }
+p { color:var(--muted); margin:12px 0; max-width:82ch }
+p:last-child { margin-bottom:0 }
+p b { color:var(--ink) }
+.stats,.columns { display:grid; grid-template-columns:1fr 1fr; gap:clamp(14px,3vw,32px) }
+.stats { grid-template-columns:repeat(4,1fr); margin:22px 0; font-size:14px; color:var(--muted) }
+.stats b { display:block; color:var(--ink); font-size:clamp(21px,3vw,30px); letter-spacing:-.03em }
+section { background:white; border:1px solid var(--line); border-radius:16px; padding:clamp(16px,3vw,30px); margin:24px 0 }
+.legend { justify-content:flex-start; gap:18px; font-size:14px; font-weight:600; margin:16px 0 22px }
+.legend span:before { content:""; display:inline-block; width:11px; height:11px; margin-right:7px; border-radius:2px; background:var(--blue) }
+.legend span+span:before { background:var(--green) }
+.plot { position:relative; margin:18px 0 0 36px; font-size:12px; color:var(--muted) }
+svg { display:block; width:100%; height:145px; background:linear-gradient(#eef2f3 1px,transparent 1px) 0 0/100% 25%; border-bottom:1px solid var(--line); border-left:1px solid var(--line) }
+.axis { position:absolute; left:-36px; width:30px; text-align:right; height:161px; top:-8px; display:flex; flex-direction:column; justify-content:space-between }
+.ticks { padding-top:4px }
+article p,.note,footer,details p { font-size:14px }
+.note,footer { max-width:none; color:var(--muted) }
+section>.note { margin-top:18px }
+dl { display:grid; grid-template-columns:auto auto; gap:3px 8px; padding-top:10px; border-top:1px solid var(--line); font-size:14px }
+dt { color:var(--muted) }
+dd { margin:0; text-align:right; font-weight:600 }
+.pairs { margin:20px 0; border-top:1px solid var(--line) }
+details { border-bottom:1px solid var(--line) }
+summary { display:grid; grid-template-columns:1fr 1fr 2fr 1fr; align-items:center; gap:14px; padding:12px; list-style:none; cursor:pointer }
+summary::-webkit-details-marker { display:none }
+summary:hover,details[open] summary { background:#f0f5f6 }
+summary:focus-visible { outline:3px solid #bb681a; outline-offset:-2px }
+summary>b:first-child:before { content:"+"; display:inline-block; width:1.25em; color:var(--green) }
+details[open] summary>b:first-child:before { content:"−" }
+summary>b:last-child { text-align:right }
+.track { display:block; height:16px; position:relative; background:#e7eeef }
+.track:before,.track i { position:absolute; height:100% }
+.track:before { content:""; width:1px; left:50%; background:var(--ink) }
+.decrease { right:50%; background:var(--blue) }
+.increase { left:50%; background:var(--green) }
+@media (max-width:760px) {
+    main { padding-top:18px }
+    .stats { grid-template-columns:1fr 1fr }
+    .columns { grid-template-columns:1fr }
+    .columns>*+* { border-top:1px solid var(--line); padding-top:16px }
+    summary { grid-template-columns:1fr 1fr; gap:4px 12px; padding:10px 4px; font-size:14px }
+    summary>span:first-of-type { text-align:right }
+    .track { height:12px }
+}
+@media print {
+    main { padding:0 }
+    section { border:0; padding:0 }
+    details,article { break-inside:avoid }
+}
+</style>
+<main>
+<header><span>ESP handbook · Offline storage</span><span>12 hours · 3 boards</span></header>
+<h1>What keeps working offline?</h1>
+<p>The test asked the sensor C6 to disconnect from Wi-Fi once an hour. See how the flash queue,
+round display and BLE reader responded. Compare the two ten-minute holds, then inspect all twelve recoveries.</p>
+<div class="stats">
+<div><b>9,112</b>Unique Pi records</div>
+<div><b>9,112</b>Flash releases</div>
+<div><b>127 / 3,969</b>Peak queue / capacity</div>
+<div><b>4.941 s</b>Longest sensor gap</div>
+</div>
+<section>
+<h2>Pending readings through recovery</h2>
+<div class="legend"><span>Before lease</span><span>After lease</span></div>
+<div class="columns"><article>
+<h3>Hour 1 <span>Peak of 127 pending</span></h3>
+<div class="plot" aria-hidden="true">
+<div class="axis"><span>127</span><span>0</span></div>
+<svg viewBox="0 0 300 127" preserveAspectRatio="none">
+<polygon fill="#325aa9" points="0,127 0,127 1,126 2,125 3,124 4,123 5,122 6,121 7,120 8,119 9,118 10,117 11,116 12,115 13,114 14,113 15,112 16,111 17,110 18,109 19,108 20,107 21,106 22,105 23,104 24,103 25,102 26,101 27,100 28,99 29,98 30,97 31,96 32,95 33,94 34,93 35,92 36,91 37,90 38,89 39,88 40,87 41,86 42,85 43,84 44,83 45,82 46,81 47,80 48,79 49,78 50,77 51,76 52,75 53,74 54,73 55,72 56,71 57,70 58,69 59,68 60,67 61,66 62,65 63,64 64,63 65,62 66,61 67,60 68,59 69,58 70,57 71,56 72,55 73,54 74,53 75,52 76,51 77,50 78,49 79,48 80,47 81,46 82,45 83,44 84,43 85,42 86,41 87,40 88,39 89,38 90,37 91,36 92,35 93,34 94,33 95,32 96,31 97,30 98,29 99,28 100,27 101,26 102,25 103,24 104,23 105,22 106,21 107,20 108,19 109,18 110,17 111,16 112,15 113,14 114,13 115,12 116,11 117,10 118,9 119,8 120,7 121,6 122,5 123,4 124,3 125,2 126,1 127,0 127,127"/>
+<polygon fill="#007966" points="127,127 127,0 128,1 129,2 130,3 131,4 132,5 133,4 134,5 135,6 136,7 137,8 138,9 139,10 140,11 141,10 142,11 143,12 144,13 145,14 146,15 147,16 148,17 149,16 150,17 151,18 152,19 153,20 154,21 155,22 156,23 157,22 158,23 159,24 160,25 161,26 162,27 163,28 164,27 165,28 166,29 167,30 168,31 169,32 170,33 171,32 172,33 173,34 174,35 175,36 176,37 177,38 178,39 179,38 180,39 181,40 182,41 183,42 184,43 185,44 186,45 187,44 188,45 189,46 190,47 191,48 192,49 193,50 194,51 195,50 196,51 197,52 198,53 199,54 200,55 201,56 202,57 203,56 204,57 205,58 206,59 207,60 208,61 209,60 210,61 211,62 212,63 213,64 214,65 215,66 216,65 217,66 218,67 219,68 220,69 221,70 222,71 223,72 224,71 225,72 226,73 227,74 228,75 229,76 230,77 231,78 232,77 233,78 234,79 235,80 236,81 237,82 238,83 239,82 240,83 241,84 242,85 243,86 244,87 245,88 246,87 247,88 248,89 249,90 250,91 251,92 252,91 253,92 254,93 255,94 256,95 257,96 258,97 259,96 260,97 261,98 262,99 263,100 264,101 265,102 266,103 267,102 268,103 269,104 270,105 271,106 272,107 273,108 274,107 275,108 276,109 277,110 278,111 279,112 280,113 281,114 282,113 283,114 284,115 285,116 286,117 287,118 288,119 289,120 290,119 291,120 292,121 293,122 294,123 295,124 296,125 297,124 298,125 299,126 300,127 300,127"/>
+<path d="M127,0V127" stroke="currentColor" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/>
+</svg>
+<div class="ticks"><span>0</span>Flash operations<span>300</span></div></div>
+<dl>
+<dt>Loss to lease</dt><dd>597–607 s</dd>
+<dt>Offline conversions</dt><dd>127</dd>
+<dt>Pending at lease</dt><dd>127</dd>
+<dt>Lease to empty</dt><dd>104–114 s</dd>
+<dt>Operations to empty¹</dt><dd>300</dd>
+<dt>BLE reads in outage</dt><dd>20</dd>
+<dt>Median BLE round trip</dt><dd>25.3 ms</dd>
+</dl>
+<p>The panel showed <b>#13</b> at an age of 607 s
+and resumed at <b>#141</b>. Reading <b>#164</b>
+was the first release to leave the queue empty after the lease.</p>
+</article><article>
+<h3>Hour 7 <span>Peak of 127 pending</span></h3>
+<div class="plot" aria-hidden="true">
+<div class="axis"><span>127</span><span>0</span></div>
+<svg viewBox="0 0 300 127" preserveAspectRatio="none">
+<polygon fill="#325aa9" points="0,127 0,127 1,126 2,125 3,124 4,123 5,122 6,121 7,120 8,119 9,118 10,117 11,116 12,115 13,114 14,113 15,112 16,111 17,110 18,109 19,108 20,107 21,106 22,105 23,104 24,103 25,102 26,101 27,100 28,99 29,98 30,97 31,96 32,95 33,94 34,93 35,92 36,91 37,90 38,89 39,88 40,87 41,86 42,85 43,84 44,83 45,82 46,81 47,80 48,79 49,78 50,77 51,76 52,75 53,74 54,73 55,72 56,71 57,70 58,69 59,68 60,67 61,66 62,65 63,64 64,63 65,62 66,61 67,60 68,59 69,58 70,57 71,56 72,55 73,54 74,53 75,52 76,51 77,50 78,49 79,48 80,47 81,46 82,45 83,44 84,43 85,42 86,41 87,40 88,39 89,38 90,37 91,36 92,35 93,34 94,33 95,32 96,31 97,30 98,29 99,28 100,27 101,26 102,25 103,24 104,23 105,22 106,21 107,20 108,19 109,18 110,17 111,16 112,15 113,14 114,13 115,12 116,11 117,10 118,9 119,8 120,7 121,6 122,5 123,4 124,3 125,2 126,1 127,0 127,127"/>
+<polygon fill="#007966" points="127,127 127,0 128,1 129,2 130,3 131,4 132,5 133,6 134,5 135,6 136,7 137,8 138,9 139,10 140,11 141,12 142,11 143,12 144,13 145,14 146,15 147,16 148,17 149,16 150,17 151,18 152,19 153,20 154,21 155,22 156,23 157,22 158,23 159,24 160,25 161,26 162,27 163,28 164,29 165,28 166,29 167,30 168,31 169,32 170,33 171,34 172,35 173,34 174,35 175,36 176,37 177,38 178,39 179,40 180,39 181,40 182,41 183,42 184,43 185,44 186,45 187,46 188,45 189,46 190,47 191,48 192,49 193,50 194,51 195,50 196,51 197,52 198,53 199,54 200,55 201,56 202,57 203,56 204,57 205,58 206,59 207,60 208,61 209,62 210,63 211,62 212,63 213,64 214,65 215,66 216,67 217,68 218,69 219,68 220,69 221,70 222,71 223,72 224,73 225,74 226,73 227,74 228,75 229,76 230,77 231,78 232,79 233,80 234,79 235,80 236,81 237,82 238,83 239,84 240,85 241,86 242,85 243,86 244,87 245,88 246,89 247,90 248,91 249,90 250,91 251,92 252,93 253,94 254,95 255,96 256,97 257,96 258,97 259,98 260,99 261,100 262,101 263,102 264,103 265,102 266,103 267,104 268,105 269,106 270,107 271,108 272,107 273,108 274,109 275,110 276,111 277,112 278,113 279,114 280,113 281,114 282,115 283,116 284,117 285,118 286,119 287,118 288,119 289,120 290,121 291,122 292,123 293,124 294,125 295,124 296,125 297,126 298,127 298,127"/>
+<path d="M127,0V127" stroke="currentColor" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/>
+</svg>
+<div class="ticks"><span>0</span>Flash operations<span>300</span></div></div>
+<dl>
+<dt>Loss to lease</dt><dd>597–608 s</dd>
+<dt>Offline conversions</dt><dd>127</dd>
+<dt>Pending at lease</dt><dd>127</dd>
+<dt>Lease to empty</dt><dd>99–110 s</dd>
+<dt>Operations to empty¹</dt><dd>298</dd>
+<dt>BLE reads in outage</dt><dd>20</dd>
+<dt>Median BLE round trip</dt><dd>26.9 ms</dd>
+</dl>
+<p>The panel showed <b>#4,568</b> at an age of 607 s
+and resumed at <b>#4,696</b>. Reading <b>#4,718</b>
+was the first release to leave the queue empty after the lease.</p>
+</article></div>
+<p class="note">¹ From the last empty release before disconnect, count each save or release as one
+operation. Both charts use the same axes. The dashed line marks lease renewal in USB order.
+Time ranges use adjacent sensor timestamps rounded out to whole seconds.
+BLE counts and round trips here include successful reads entirely inside each outage.</p>
+<p>Use the latest reading for the panel and release queued readings in order after confirmation.
+Compare sequence numbers across devices. The logs cannot place a redraw and a release on a common clock.
+A BLE reply can match several identical readings within its USB window.</p>
+</section>
+<section>
+<h2>Which readings did the display skip?</h2>
+<p><b>8,855 of 9,112</b> stored readings appeared live.
+Sequences without a live view include <b>14–140, 3810, 4569–4695, 5329, 6847</b>.</p>
+<p>Between scheduled interruptions, 183 of 33,096
+polls in the measured windows first showed offline. The longest run was
+2 polls. A failed poll alone cannot establish a Wi-Fi disconnect.</p>
+</section>
+<section>
+<h2>Did free heap change six hours later?</h2>
+<p>Match the same minute of each hour after recovery. For every match, subtract earlier free bytes from
+later free bytes. The bars show the median change with zero in the middle. Open a pair to see excluded polls.</p>
+<div class="pairs"><details><summary>
+<b>Hours 1 &amp; 7</b>
+<span>43 matched</span>
+<span class="track" aria-hidden="true"><i class="increase" style="width:0.000%"></i></span>
+<b>0 B</b></summary>
+<p>Later free heap was lower in 21 of 43 matched minutes. Individual changes ranged from -3,908 to +3,520 bytes.</p><div class="columns"><div><h3>Hour 1</h3>
+<dl>
+<dt>Loss to lease</dt><dd>597–607 s</dd>
+<dt>Lease to empty</dt><dd>104–114 s</dd>
+<dt>Offline conversions</dt><dd>127</dd>
+<dt>Distinct live readings</dt><dd>633</dd>
+<dt>BLE reads</dt><dd>119</dd>
+</dl>
+<dl>
+<dt>Expected heap polls</dt><dd>47</dd>
+<dt>Missing replies</dt><dd>0</dd>
+<dt>Crossed an event</dt><dd>0</dd>
+<dt>Through recovery</dt><dd>2</dd>
+<dt>Eligible / unmatched</dt><dd>45 / 2</dd>
+<dt>Median eligible free</dt><dd>228,780 B</dd>
+<dt>Internal low at hour end</dt><dd>184,392 B</dd>
+</dl></div><div><h3>Hour 7</h3>
+<dl>
+<dt>Loss to lease</dt><dd>597–608 s</dd>
+<dt>Lease to empty</dt><dd>99–110 s</dd>
+<dt>Offline conversions</dt><dd>127</dd>
+<dt>Distinct live readings</dt><dd>632</dd>
+<dt>BLE reads</dt><dd>120</dd>
+</dl>
+<dl>
+<dt>Expected heap polls</dt><dd>47</dd>
+<dt>Missing replies</dt><dd>0</dd>
+<dt>Crossed an event</dt><dd>0</dd>
+<dt>Through recovery</dt><dd>2</dd>
+<dt>Eligible / unmatched</dt><dd>45 / 2</dd>
+<dt>Median eligible free</dt><dd>228,784 B</dd>
+<dt>Internal low at hour end</dt><dd>184,392 B</dd>
+</dl></div></div></details><details><summary>
+<b>Hours 2 &amp; 8</b>
+<span>56 matched</span>
+<span class="track" aria-hidden="true"><i class="increase" style="width:0.000%"></i></span>
+<b>0 B</b></summary>
+<p>Later free heap was lower in 25 of 56 matched minutes. Individual changes ranged from -4,116 to +3,536 bytes.</p><div class="columns"><div><h3>Hour 2</h3>
+<dl>
+<dt>Loss to lease</dt><dd>0–5 s</dd>
+<dt>Lease to empty</dt><dd>0–10 s</dd>
+<dt>Offline conversions</dt><dd>0</dd>
+<dt>Distinct live readings</dt><dd>759</dd>
+<dt>BLE reads</dt><dd>120</dd>
+</dl>
+<dl>
+<dt>Expected heap polls</dt><dd>59</dd>
+<dt>Missing replies</dt><dd>0</dd>
+<dt>Crossed an event</dt><dd>0</dd>
+<dt>Through recovery</dt><dd>1</dd>
+<dt>Eligible / unmatched</dt><dd>58 / 2</dd>
+<dt>Median eligible free</dt><dd>228,778 B</dd>
+<dt>Internal low at hour end</dt><dd>184,392 B</dd>
+</dl></div><div><h3>Hour 8</h3>
+<dl>
+<dt>Loss to lease</dt><dd>0–5 s</dd>
+<dt>Lease to empty</dt><dd>0–10 s</dd>
+<dt>Offline conversions</dt><dd>0</dd>
+<dt>Distinct live readings</dt><dd>758</dd>
+<dt>BLE reads</dt><dd>120</dd>
+</dl>
+<dl>
+<dt>Expected heap polls</dt><dd>59</dd>
+<dt>Missing replies</dt><dd>0</dd>
+<dt>Crossed an event</dt><dd>0</dd>
+<dt>Through recovery</dt><dd>2</dd>
+<dt>Eligible / unmatched</dt><dd>57 / 1</dd>
+<dt>Median eligible free</dt><dd>228,776 B</dd>
+<dt>Internal low at hour end</dt><dd>184,392 B</dd>
+</dl></div></div></details><details><summary>
+<b>Hours 3 &amp; 9</b>
+<span>56 matched</span>
+<span class="track" aria-hidden="true"><i class="decrease" style="width:50.000%"></i></span>
+<b>-14 B</b></summary>
+<p>Later free heap was lower in 39 of 56 matched minutes. Individual changes ranged from -3,528 to +4,388 bytes.</p><div class="columns"><div><h3>Hour 3</h3>
+<dl>
+<dt>Loss to lease</dt><dd>0–5 s</dd>
+<dt>Lease to empty</dt><dd>0–10 s</dd>
+<dt>Offline conversions</dt><dd>0</dd>
+<dt>Distinct live readings</dt><dd>759</dd>
+<dt>BLE reads</dt><dd>120</dd>
+</dl>
+<dl>
+<dt>Expected heap polls</dt><dd>58</dd>
+<dt>Missing replies</dt><dd>0</dd>
+<dt>Crossed an event</dt><dd>0</dd>
+<dt>Through recovery</dt><dd>1</dd>
+<dt>Eligible / unmatched</dt><dd>57 / 1</dd>
+<dt>Median eligible free</dt><dd>228,784 B</dd>
+<dt>Internal low at hour end</dt><dd>184,392 B</dd>
+</dl></div><div><h3>Hour 9</h3>
+<dl>
+<dt>Loss to lease</dt><dd>0–5 s</dd>
+<dt>Lease to empty</dt><dd>0–10 s</dd>
+<dt>Offline conversions</dt><dd>0</dd>
+<dt>Distinct live readings</dt><dd>759</dd>
+<dt>BLE reads</dt><dd>120</dd>
+</dl>
+<dl>
+<dt>Expected heap polls</dt><dd>58</dd>
+<dt>Missing replies</dt><dd>0</dd>
+<dt>Crossed an event</dt><dd>0</dd>
+<dt>Through recovery</dt><dd>1</dd>
+<dt>Eligible / unmatched</dt><dd>57 / 1</dd>
+<dt>Median eligible free</dt><dd>228,772 B</dd>
+<dt>Internal low at hour end</dt><dd>184,392 B</dd>
+</dl></div></div></details><details><summary>
+<b>Hours 4 &amp; 10</b>
+<span>57 matched</span>
+<span class="track" aria-hidden="true"><i class="increase" style="width:14.286%"></i></span>
+<b>+4 B</b></summary>
+<p>Later free heap was lower in 22 of 57 matched minutes. Individual changes ranged from -4,324 to +3,668 bytes.</p><div class="columns"><div><h3>Hour 4</h3>
+<dl>
+<dt>Loss to lease</dt><dd>0–5 s</dd>
+<dt>Lease to empty</dt><dd>0–10 s</dd>
+<dt>Offline conversions</dt><dd>0</dd>
+<dt>Distinct live readings</dt><dd>759</dd>
+<dt>BLE reads</dt><dd>120</dd>
+</dl>
+<dl>
+<dt>Expected heap polls</dt><dd>59</dd>
+<dt>Missing replies</dt><dd>0</dd>
+<dt>Crossed an event</dt><dd>0</dd>
+<dt>Through recovery</dt><dd>1</dd>
+<dt>Eligible / unmatched</dt><dd>58 / 1</dd>
+<dt>Median eligible free</dt><dd>228,774 B</dd>
+<dt>Internal low at hour end</dt><dd>184,392 B</dd>
+</dl></div><div><h3>Hour 10</h3>
+<dl>
+<dt>Loss to lease</dt><dd>0–5 s</dd>
+<dt>Lease to empty</dt><dd>0–10 s</dd>
+<dt>Offline conversions</dt><dd>0</dd>
+<dt>Distinct live readings</dt><dd>759</dd>
+<dt>BLE reads</dt><dd>120</dd>
+</dl>
+<dl>
+<dt>Expected heap polls</dt><dd>59</dd>
+<dt>Missing replies</dt><dd>0</dd>
+<dt>Crossed an event</dt><dd>0</dd>
+<dt>Through recovery</dt><dd>1</dd>
+<dt>Eligible / unmatched</dt><dd>58 / 1</dd>
+<dt>Median eligible free</dt><dd>228,776 B</dd>
+<dt>Internal low at hour end</dt><dd>184,392 B</dd>
+</dl></div></div></details><details><summary>
+<b>Hours 5 &amp; 11</b>
+<span>56 matched</span>
+<span class="track" aria-hidden="true"><i class="increase" style="width:0.000%"></i></span>
+<b>0 B</b></summary>
+<p>Later free heap was lower in 25 of 56 matched minutes. Individual changes ranged from -4,284 to +4,356 bytes.</p><div class="columns"><div><h3>Hour 5</h3>
+<dl>
+<dt>Loss to lease</dt><dd>0–5 s</dd>
+<dt>Lease to empty</dt><dd>0–10 s</dd>
+<dt>Offline conversions</dt><dd>0</dd>
+<dt>Distinct live readings</dt><dd>760</dd>
+<dt>BLE reads</dt><dd>120</dd>
+</dl>
+<dl>
+<dt>Expected heap polls</dt><dd>58</dd>
+<dt>Missing replies</dt><dd>0</dd>
+<dt>Crossed an event</dt><dd>0</dd>
+<dt>Through recovery</dt><dd>1</dd>
+<dt>Eligible / unmatched</dt><dd>57 / 1</dd>
+<dt>Median eligible free</dt><dd>228,776 B</dd>
+<dt>Internal low at hour end</dt><dd>184,392 B</dd>
+</dl></div><div><h3>Hour 11</h3>
+<dl>
+<dt>Loss to lease</dt><dd>0–5 s</dd>
+<dt>Lease to empty</dt><dd>0–10 s</dd>
+<dt>Offline conversions</dt><dd>0</dd>
+<dt>Distinct live readings</dt><dd>759</dd>
+<dt>BLE reads</dt><dd>120</dd>
+</dl>
+<dl>
+<dt>Expected heap polls</dt><dd>58</dd>
+<dt>Missing replies</dt><dd>0</dd>
+<dt>Crossed an event</dt><dd>0</dd>
+<dt>Through recovery</dt><dd>1</dd>
+<dt>Eligible / unmatched</dt><dd>57 / 1</dd>
+<dt>Median eligible free</dt><dd>228,776 B</dd>
+<dt>Internal low at hour end</dt><dd>184,296 B</dd>
+</dl></div></div></details><details><summary>
+<b>Hours 6 &amp; 12</b>
+<span>56 matched</span>
+<span class="track" aria-hidden="true"><i class="increase" style="width:14.286%"></i></span>
+<b>+4 B</b></summary>
+<p>Later free heap was lower in 15 of 56 matched minutes. Individual changes ranged from -4,064 to +4,268 bytes.</p><div class="columns"><div><h3>Hour 6</h3>
+<dl>
+<dt>Loss to lease</dt><dd>0–5 s</dd>
+<dt>Lease to empty</dt><dd>0–10 s</dd>
+<dt>Offline conversions</dt><dd>0</dd>
+<dt>Distinct live readings</dt><dd>758</dd>
+<dt>BLE reads</dt><dd>120</dd>
+</dl>
+<dl>
+<dt>Expected heap polls</dt><dd>58</dd>
+<dt>Missing replies</dt><dd>0</dd>
+<dt>Crossed an event</dt><dd>0</dd>
+<dt>Through recovery</dt><dd>1</dd>
+<dt>Eligible / unmatched</dt><dd>57 / 1</dd>
+<dt>Median eligible free</dt><dd>228,780 B</dd>
+<dt>Internal low at hour end</dt><dd>184,392 B</dd>
+</dl></div><div><h3>Hour 12</h3>
+<dl>
+<dt>Loss to lease</dt><dd>0–5 s</dd>
+<dt>Lease to empty</dt><dd>0–10 s</dd>
+<dt>Offline conversions</dt><dd>0</dd>
+<dt>Distinct live readings</dt><dd>759</dd>
+<dt>BLE reads</dt><dd>119</dd>
+</dl>
+<dl>
+<dt>Expected heap polls</dt><dd>58</dd>
+<dt>Missing replies</dt><dd>0</dd>
+<dt>Crossed an event</dt><dd>0</dd>
+<dt>Through recovery</dt><dd>1</dd>
+<dt>Eligible / unmatched</dt><dd>57 / 1</dd>
+<dt>Median eligible free</dt><dd>228,788 B</dd>
+<dt>Internal low at hour end</dt><dd>184,296 B</dd>
+</dl></div></div></details></div>
+<p class="note">A poll counts as crossed if a conversion, storage change, disconnect or lease intervened.
+Through recovery counts other replies up to the first empty release after the planned outage.
+Eligible polls include unmatched minutes. The internal low tracks the boot minimum for internal byte-addressable memory.
+The station reports current free heap. Avoid subtracting the two.
+A decline alone cannot establish a leak.</p>
+<p class="note">Each hour counts distinct live panel sequences. BLE counts successful reads by
+the conversion before each request. Only scheduled outages contribute timing ranges here.
+Additional disconnects in this run · 0.</p>
+</section>
+<footer>One boot · Upload attempts 9,113 · Recognized repeats 1 ·
+Failed BLE reads 0. The first reply was deliberately withheld after commit.
+A successful replay checks the recorded observations. Power failures and flash lifetime remain open.</footer>
+</main></html>

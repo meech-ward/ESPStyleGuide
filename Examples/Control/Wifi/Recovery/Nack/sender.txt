@@ -1,0 +1,40 @@
+FLASH verified elf=57effae650609be9a91eed7cfd904ed6629ef58f7b8cb063dd1f5a733d8167e5
+BLE connected session=1
+BLE subscribe session=1 enabled=1
+I (15528) NimBLE: GATT procedure initiated: notify;
+I (15528) NimBLE: att_handle=16
+NACK step=probe address=0x63 result=261 elapsed_us=232
+NACK step=redirect address=0x63 result=0 elapsed_us=44
+NACK step=tx address=0x63 command=0xe4b8 result=264 elapsed_us=527
+W (20418) scd4x: Write transfer failed: ESP_ERR_INVALID_RESPONSE. Trying to recover.
+I (20438) NimBLE: GATT procedure initiated: notify;
+I (20438) NimBLE: att_handle=16
+NACK step=tx address=0x63 command=0x36f6 result=264 elapsed_us=597
+W (21428) scd4x: Wake up skipped during recovery: ESP_ERR_INVALID_RESPONSE
+NACK step=tx address=0x63 command=0x3f86 result=264 elapsed_us=574
+E (21468) scd4x: Failed to stop periodic measurement: ESP_ERR_INVALID_RESPONSE
+NACK step=read address=0x63 result=264 elapsed_us=1058313
+SAMPLER step=read error=264
+NACK step=tx address=0x63 command=0x3f86 result=264 elapsed_us=200
+W (21468) scd4x: Write transfer failed: ESP_ERR_INVALID_RESPONSE. Trying to recover.
+NACK step=tx address=0x63 command=0x36f6 result=264 elapsed_us=586
+W (22478) scd4x: Wake up skipped during recovery: ESP_ERR_INVALID_RESPONSE
+NACK step=tx address=0x63 command=0x3f86 result=264 elapsed_us=433
+E (22518) scd4x: Failed to stop periodic measurement: ESP_ERR_INVALID_RESPONSE
+NACK step=stop address=0x63 result=264 elapsed_us=1048979
+NACK step=restore address=0x62 result=0 elapsed_us=51
+SAMPLER step=stop error=264
+BLE sensor error=264
+I (22538) NimBLE: GATT procedure initiated: notify;
+I (22538) NimBLE: att_handle=16
+NACK step=tx address=0x62 command=0x3f86 result=0 elapsed_us=899
+NACK step=retry address=0x62 result=0 elapsed_us=509128
+I (29038) NimBLE: GATT procedure initiated: notify;
+I (29038) NimBLE: att_handle=16
+I (33948) NimBLE: GATT procedure initiated: notify;
+I (33948) NimBLE: att_handle=16
+I (38618) NimBLE: GATT procedure initiated: notify;
+I (38618) NimBLE: att_handle=16
+BLE subscribe session=1 enabled=0
+BLE disconnected session=1 reason=531 updates=6 reads=2 queued=6 skipped=0 superseded=0 failed=0 stack=3612
+BLE advertise name=a17c0001 status=0

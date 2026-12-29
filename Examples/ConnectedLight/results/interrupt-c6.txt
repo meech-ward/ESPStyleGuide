@@ -1,0 +1,29 @@
+# same image as first FLASH verified elf=e86615d1fe8d1640b999ea8108b88bbeb437ea8ac2ca346183ba2f270a1b66eb
+WIFI source=ok
+WS connected session=5
+LIGHT BLE connected session=3
+WIFI drop=ESP_OK
+WIFI disconnected reason=8 rssi=-63
+WS end attempt=20 session=5 reason=read replies=3 delay_ms=250 heap=248028 minimum=235988 largest=225280 stack=4704
+WS end attempt=21 session=5 reason=connect replies=0 delay_ms=500 heap=248024 minimum=235988 largest=225280 stack=4704
+WS end attempt=22 session=5 reason=connect replies=0 delay_ms=1000 heap=248020 minimum=235988 largest=225280 stack=4704
+WS end attempt=23 session=5 reason=connect replies=0 delay_ms=2000 heap=246560 minimum=235988 largest=225280 stack=4704
+WIFI ip=<lease>
+WS connected session=6
+WS end attempt=24 session=6 reason=close replies=1 delay_ms=250 heap=243732 minimum=235988 largest=225280 stack=4704
+WS connected session=7
+LIGHT BLE left session=3
+WS end attempt=25 session=7 reason=close replies=48 delay_ms=250 heap=245708 minimum=235988 largest=229376 stack=4704
+WS connected session=8
+LIGHT BLE connected session=4
+LIGHT BLE left session=4
+WS end attempt=26 session=8 reason=close replies=2 delay_ms=250 heap=245544 minimum=235880 largest=225280 stack=4704
+WS connected session=9
+WS end attempt=27 session=9 reason=close replies=1 delay_ms=250 heap=245336 minimum=235880 largest=225280 stack=4704
+WS end attempt=28 session=9 reason=connect replies=0 delay_ms=500 heap=248448 minimum=235880 largest=225280 stack=4704
+WS end attempt=29 session=9 reason=connect replies=0 delay_ms=1000 heap=248448 minimum=235880 largest=225280 stack=4704
+WS end attempt=30 session=9 reason=connect replies=0 delay_ms=2000 heap=248448 minimum=235880 largest=225280 stack=4704
+WS end attempt=31 session=9 reason=connect replies=0 delay_ms=4000 heap=248448 minimum=235880 largest=225280 stack=4704
+WS end attempt=32 session=9 reason=connect replies=0 delay_ms=4000 heap=248448 minimum=235880 largest=225280 stack=4704
+WS end attempt=33 session=9 reason=connect replies=0 delay_ms=4000 heap=248448 minimum=235880 largest=225280 stack=4704
+WIFI source=ok

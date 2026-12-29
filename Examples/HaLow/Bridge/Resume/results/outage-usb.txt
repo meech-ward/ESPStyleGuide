@@ -1,0 +1,19 @@
+ap UART READY rx=4 tx=5 baud=115200 elf=9fadd33f7c512ffbb56cd217082350338e792e40a8355f0fd74e2cf1e472ec05
+sta UART READY rx=4 tx=5 baud=115200 elf=9fadd33f7c512ffbb56cd217082350338e792e40a8355f0fd74e2cf1e472ec05
+ap profile version=1.6.4.3-28977 bw=2MHz channels=9080,9160,9240 key=WPA-PSK power=6 mcs=255
+sta profile version=1.6.4.3-28977 bw=2MHz channels=9080,9160,9240 key=WPA-PSK power=6 mcs=255
+pair connected freq=9080
+traffic begin lead_seconds=4
+withdrawing AP
+pair disconnected
+offline begin seconds=8
+ap UART READY rx=4 tx=5 baud=115200 elf=9fadd33f7c512ffbb56cd217082350338e792e40a8355f0fd74e2cf1e472ec05
+sta UART READY rx=4 tx=5 baud=115200 elf=9fadd33f7c512ffbb56cd217082350338e792e40a8355f0fd74e2cf1e472ec05
+pair disconnected
+offline end us=9666088
+pair connected freq=9080
+ap profile version=1.6.4.3-28977 bw=2MHz channels=9080,9160,9240 key=WPA-PSK power=6 mcs=255
+sta profile version=1.6.4.3-28977 bw=2MHz channels=9080,9160,9240 key=WPA-PSK power=6 mcs=255
+ap UART READY rx=4 tx=5 baud=115200 elf=9fadd33f7c512ffbb56cd217082350338e792e40a8355f0fd74e2cf1e472ec05
+sta UART READY rx=4 tx=5 baud=115200 elf=9fadd33f7c512ffbb56cd217082350338e792e40a8355f0fd74e2cf1e472ec05
+pair idle

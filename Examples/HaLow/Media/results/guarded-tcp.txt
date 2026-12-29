@@ -1,0 +1,53 @@
+16198 ap RESET
+198123 station RESET
+845909 ap LINK boot role=ap elf=4b0e4cd6676d4b42a5e1b9f91420383e0178a230f79b746f39de923d7e86c107
+859065 ap LINK country=US channels=48
+1004831 station LINK boot role=station elf=2cdb79e1c8e4f8f350001cc9f130bb63280cbb6c6bdf3aea49e1f1ea3d549b93
+1033957 station LINK country=US channels=48
+1530050 ap LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+1605106 ap LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+1608299 ap WIFI READY role=ap elf=4b0e4cd6676d4b42a5e1b9f91420383e0178a230f79b746f39de923d7e86c107
+1713915 station LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+1758129 station LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+1761496 station WIFI READY role=station elf=2cdb79e1c8e4f8f350001cc9f130bb63280cbb6c6bdf3aea49e1f1ea3d549b93
+1761516 ap TEST join
+2752147 ap LINK up=1 ms=1907
+2752616 ap WIFI ip=192.0.2.1
+2752635 station TEST join
+5469081 station LINK up=1 ms=4469
+5469597 station WIFI ip=192.0.2.2
+5469621 test listen mode=L
+5470549 ap MEDIA listen=L
+5470563 test send fps=5
+5471225 station MEDIA writes=F
+16665657 ap MEDIA END role=ap run=1782680631 fps=5 audio=500 video=50 bytes=589798 crc=1805095263 elapsed_us=10994801 audio_gap_us=1186137 video_gap_us=1289283 buffer_us=1280217 error=0
+16666683 ap MEDIA late50=84 late100=72 late200=61 late400=59
+16671125 station MEDIA END role=station run=1782680631 fps=5 audio=500 video=50 bytes=589798 crc=1805095263 elapsed_us=11029117 audio_gap_us=1187996 video_gap_us=1353616 buffer_us=1273462 error=0
+16673056 ap MEDIA status=0 stack=5724 free=266743 low=227984 psram=8385724
+16676549 station MEDIA capture=280 camera=0 pending_in=1 replaced=230 stale=0 taken=50 released=50 pending=1 mic=0 samples=179200 nonzero=179200 varying=560 dma=0 period_us=11199990 camera_stack=2840 mic_stack=2696
+16678549 station MEDIA status=0 stack=4172 free=257031 low=208312 psram=8270048
+16678576 test listen mode=L
+16679320 ap MEDIA listen=L
+16679334 test send fps=5
+16679966 station MEDIA writes=F
+26895524 ap MEDIA END role=ap run=2751914431 fps=5 audio=500 video=50 bytes=589801 crc=1711744037 elapsed_us=10155302 audio_gap_us=1350534 video_gap_us=1499410 buffer_us=1395601 error=0
+26896779 ap MEDIA late50=199 late100=192 late200=184 late400=156
+26903557 ap MEDIA status=0 stack=5724 free=264419 low=227984 psram=8385724
+26913821 station MEDIA END role=station run=2751914431 fps=5 audio=500 video=50 bytes=589801 crc=1711744037 elapsed_us=10195572 audio_gap_us=1388945 video_gap_us=1535370 buffer_us=1376791 error=0
+26918618 station MEDIA capture=256 camera=0 pending_in=1 replaced=206 stale=0 taken=50 released=50 pending=1 mic=0 samples=163840 nonzero=163840 varying=512 dma=0 period_us=10233890 camera_stack=2840 mic_stack=2696
+26920445 station MEDIA status=0 stack=4172 free=258687 low=208100 psram=8270048
+26920468 test complete
+26920476 station RESET
+27102469 ap RESET
+27727221 station LINK boot role=station elf=2cdb79e1c8e4f8f350001cc9f130bb63280cbb6c6bdf3aea49e1f1ea3d549b93
+27756301 station LINK country=US channels=48
+27932134 ap LINK boot role=ap elf=4b0e4cd6676d4b42a5e1b9f91420383e0178a230f79b746f39de923d7e86c107
+27945336 ap LINK country=US channels=48
+28441392 station LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+28485454 station LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+28488781 station WIFI READY role=station elf=2cdb79e1c8e4f8f350001cc9f130bb63280cbb6c6bdf3aea49e1f1ea3d549b93
+28636341 ap LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+28711416 ap LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+28714609 ap WIFI READY role=ap elf=4b0e4cd6676d4b42a5e1b9f91420383e0178a230f79b746f39de923d7e86c107
+28714629 test idle
+28717697 test done

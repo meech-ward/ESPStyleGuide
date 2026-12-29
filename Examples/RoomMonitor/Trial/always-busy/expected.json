@@ -1,0 +1,130 @@
+{
+  "capture_sha256": "9dea117b75668d61eaa2e1f961f3ceaedb7e0dc670d3819a9eee9913614365b3",
+  "through_snapshot": {
+    "boot": "f1ab37f7ec874ea7",
+    "conversions": 20,
+    "stored": 19,
+    "confirmed": 19,
+    "observed": {
+      "longest_interval_ms": 4900,
+      "ending_at": 2,
+      "longest_delivery_us": 6392602,
+      "minimum_sampler_stack": 4028,
+      "minimum_uploader_stack": 4180,
+      "minimum_internal_heap": 193208
+    },
+    "stored_without_ack": [],
+    "unconfirmed_absent": [],
+    "dropped": {
+      "no_source": 1
+    },
+    "fault_reports_before_last": 0,
+    "retries": 11,
+    "worker": {
+      "busy": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "repeated": [],
+      "first_results": {
+        "busy": 11,
+        "ack": 8
+      },
+      "retried": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "skipped": [],
+      "wait_us": {
+        "n": 19,
+        "min": 2213,
+        "median": 5528298,
+        "p95": 14693593,
+        "max": 14693593
+      },
+      "first_us": {
+        "n": 19,
+        "min": 609369,
+        "median": 2850821,
+        "p95": 3223297,
+        "max": 3223297
+      },
+      "second_us": {
+        "n": 11,
+        "min": 2835508,
+        "median": 2927960,
+        "p95": 2939373,
+        "max": 2939373
+      }
+    }
+  },
+  "full_usb": {
+    "boot": "f1ab37f7ec874ea7",
+    "first_seq": 1,
+    "last_seq": 23,
+    "ble_service_us_by_att": {},
+    "web_service_us_by_result": {},
+    "panel": {
+      "all_rows_by_state": {
+        "LIVE": 77,
+        "OFFLINE": 8
+      },
+      "same_poll_redraws": 9,
+      "poll_counter_restarts": 0,
+      "skipped_poll_numbers": 0,
+      "other_boot_rows": 0,
+      "panel_ids_before": [],
+      "panel_ids_after": [],
+      "monitor_count_before": 0,
+      "monitor_count_after": 1,
+      "first_matched": 1,
+      "last_matched": 22,
+      "matched_rows_by_state": {
+        "LIVE": 77,
+        "OFFLINE": 8
+      },
+      "distinct_matched": 22,
+      "distinct_live": 22,
+      "matched_never_live": [],
+      "unseen_inside": [],
+      "offline_to_live": 7
+    },
+    "longest_interval_ms": 4900,
+    "wifi_after_sample": [
+      [
+        1,
+        "WIFI lease"
+      ],
+      [
+        1,
+        "WIFI source=ok"
+      ]
+    ],
+    "dropped_ids": {
+      "no_source": [
+        1
+      ]
+    },
+    "failed_ids": {},
+    "next_ack_after_failure": [],
+    "queued_without_result": []
+  }
+}

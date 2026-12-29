@@ -1,0 +1,14 @@
+START first=1 count=8 boot=3463c0b6bd6fa204
+ITEM seq=1 ppm=500 temp_mc=25003 rh_milli=37002 time_ms=5715
+COMMIT seq=1 result=inserted
+SAMPLER step=read error=264
+SAMPLER step=stop error=264
+EXIT sensor_trial.py code=1
+SAMPLE boot=3463c0b6bd6fa204 seq=3 ppm=502 temp_mc=25003 rh_milli=37002 age_ms=4759 error=264 {'first': '1', 'requested': '8', 'offered': '3', 'pending': '3', 'dropped': '0', 'running': '0', 'error': '264'}
+HISTORY first=1 count=3 stored=3 gaps=0 first_gaps=[]
+Sensor error 264 after 3 of 8 readings. Stored 3, dropped 0, unproduced 5.
+EXIT exercise.py code=1
+SAMPLE boot=3463c0b6bd6fa204 seq=3 ppm=502 temp_mc=25003 rh_milli=37002 age_ms=4850 error=264 {'first': '1', 'requested': '8', 'offered': '3', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '264'}
+HISTORY first=4 count=2 stored=2 gaps=0 first_gaps=[]
+PASS
+EXIT exercise.py code=0

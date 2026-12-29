@@ -1,0 +1,10 @@
+RCP ready chip=esp32c6 elf=9722b8c8f3899dcc5ffdd6de19cfea028f91f5fb7850306b10a187e2afc1f431
+RCP begin RX RESUME ac09660d
+RCP state last=4 sum=2
+RCP repeat id=4 value=1 sum=2
+RCP apply id=5 value=1 sum=3
+RCP apply id=6 value=1 sum=4
+RCP apply id=7 value=1 sum=5
+RCP apply id=8 value=1 sum=6
+RCP state last=8 sum=6
+RCP end stack=2852

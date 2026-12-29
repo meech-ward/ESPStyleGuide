@@ -1,0 +1,3 @@
+# after rejoin, capture file interval_s=132
+WIFI status=ESP_OK rssi=-66 heap=317524 stack=3156
+WIFI status=ESP_OK rssi=-67 heap=320748 stack=3156

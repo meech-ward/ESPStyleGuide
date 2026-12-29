@@ -1,0 +1,10 @@
+RCP ready chip=esp32s3 elf=ee4648be9da7450117169556682b98a92eb72b7266e60460199ed1ece3941558
+RCP begin RX INSPECT 00000001
+RCP failed stage=ledger sdk=0
+RCP ready chip=esp32s3 elf=ee4648be9da7450117169556682b98a92eb72b7266e60460199ed1ece3941558
+RCP begin TX INSPECT 660931f3
+RCP failed stage=outbox sdk=0
+RCP ready chip=esp32s3 elf=ee4648be9da7450117169556682b98a92eb72b7266e60460199ed1ece3941558
+RCP begin RX INSPECT 660931f3
+RCP state last=8 sum=6
+RCP end stack=2564

@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22)
+set(COMPONENTS main)
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+set(PROJECT_VER "1")
+project(delivery_nvs)

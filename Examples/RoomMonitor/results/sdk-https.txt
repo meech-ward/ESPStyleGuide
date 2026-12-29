@@ -1,0 +1,9 @@
+other_ca RESULT sent=0 dropped=0 failed=1 retries=0 connections=1 rows=0
+busy RESULT sent=0 dropped=0 failed=1 retries=1 connections=2 rows=0
+ARCHIVE boot=fedcba9876543210 seq=1 effect=stored
+ARCHIVE no_reply_after_commit
+ARCHIVE boot=fedcba9876543210 seq=1 effect=repeat
+ARCHIVE boot=fedcba9876543210 seq=1 effect=repeat
+ARCHIVE boot=fedcba9876543210 seq=1 effect=conflict
+ARCHIVE boot=fedcba9876543210 seq=4294967295 effect=stored
+recovery RESULT sent=3 dropped=0 failed=1 retries=1 connections=5 rows=2

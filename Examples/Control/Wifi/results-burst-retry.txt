@@ -1,0 +1,13 @@
+BEGIN {'boot': '72859b266fd62bcd', 'source': 'generated', 'generation': '5', 'heap': '268484', 'min_heap': '254260', 'largest': '221184', 'http_stack': '3684', 'sample_stack': '4248', 'monitor_stack': '2288', 'fifo_bytes': '592', 'capacity': '16'}
+SAMPLE boot=72859b266fd62bcd seq=1872 ppm=509 temp_mc=25000 rh_milli=42000 age_ms=9902 error=0 {'first': '73', 'requested': '1800', 'offered': '1800', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+COMMANDS accepted=16 median_ms=9.74 max_ms=25.89 expiry_ms=250
+HISTORY first=1873 count=18 stored=16 gaps=2 first_gaps=[1889, 1890]
+HISTORY first=1891 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=1 {'boot': '72859b266fd62bcd', 'source': 'generated', 'generation': '11', 'heap': '264984', 'min_heap': '254260', 'largest': '221184', 'http_stack': '3684', 'sample_stack': '4248', 'monitor_stack': '2288', 'fifo_bytes': '592', 'capacity': '16'}
+COMMANDS accepted=16 median_ms=7.90 max_ms=13.58 expiry_ms=255
+HISTORY first=1897 count=18 stored=16 gaps=2 first_gaps=[1913, 1914]
+HISTORY first=1915 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=2 {'boot': '72859b266fd62bcd', 'source': 'generated', 'generation': '17', 'heap': '264980', 'min_heap': '254260', 'largest': '221184', 'http_stack': '3684', 'sample_stack': '4248', 'monitor_stack': '2288', 'fifo_bytes': '592', 'capacity': '16'}
+PASS

@@ -1,0 +1,184 @@
+STORE reject=missing code=4354
+STORE overwrite bytes=192 erases=0
+STORE reject=deleted_newest code=259
+STORE reject=deleted_floor code=259
+STORE reject=floor_zero code=259
+STORE reject=floor_gap code=259
+STORE reject=short code=260
+STORE reject=long code=4364
+STORE reject=version code=266
+STORE reject=payload code=265
+STORE reject=checksum code=265
+STORE reject=zero code=259
+STORE reject=parity code=259
+STORE reject=gap code=259
+STORE reject=type code=4355
+STORE seed cut=0 code=24577 boot=missing
+STORE seed cut=1 code=24577 boot=missing
+STORE seed cut=2 code=24577 boot=missing
+STORE seed cut=3 code=24577 boot=missing
+STORE seed cut=4 code=24577 boot=missing
+STORE seed cut=5 code=24577 boot=missing
+STORE seed cut=6 code=24577 boot=missing
+STORE seed cut=7 code=24577 boot=missing
+STORE seed cut=8 code=24577 boot=missing
+STORE seed cut=9 code=24577 boot=missing
+STORE seed cut=10 code=24577 boot=missing
+STORE seed cut=11 code=24577 boot=missing
+STORE seed cut=12 code=24577 boot=missing
+STORE seed cut=13 code=24577 boot=missing
+STORE seed cut=14 code=24577 boot=missing
+STORE seed cut=15 code=24577 boot=missing
+STORE seed cut=16 code=24577 boot=missing
+STORE seed cut=17 code=24577 boot=missing
+STORE seed cut=18 code=24577 boot=missing
+STORE seed cut=19 code=24577 boot=missing
+STORE seed cut=20 code=24577 boot=missing
+STORE seed cut=21 code=24577 boot=missing
+STORE seed cut=22 code=24577 boot=missing
+STORE seed cut=23 code=24577 boot=missing
+STORE seed cut=24 code=24577 boot=missing
+STORE seed cut=25 code=24577 boot=missing
+STORE seed cut=26 code=24577 boot=missing
+STORE seed cut=27 code=24577 boot=missing
+STORE seed cut=28 code=24577 boot=missing
+STORE seed cut=29 code=24577 boot=missing
+STORE seed cut=30 code=24577 boot=missing
+STORE seed cut=31 code=24577 boot=missing
+STORE seed cut=32 code=24577 boot=missing
+STORE seed cut=33 code=24577 boot=missing
+STORE seed cut=34 code=24577 boot=missing
+STORE seed cut=35 code=24577 boot=missing
+STORE seed cut=36 code=24577 boot=next
+STORE seed cut=37 code=24577 boot=next
+STORE seed cut=38 code=24577 boot=next
+STORE seed cut=39 code=24577 boot=next
+STORE seed cut=40 code=24577 boot=next
+STORE seed cut=41 code=24577 boot=next
+STORE seed cut=42 code=24577 boot=next
+STORE seed cut=43 code=24577 boot=next
+STORE seed cut=44 code=24577 boot=next
+STORE seed cut=45 code=24577 boot=next
+STORE seed cut=46 code=0 boot=next
+STORE second cut=0 code=24577 boot=previous
+STORE second cut=1 code=24577 boot=previous
+STORE second cut=2 code=24577 boot=previous
+STORE second cut=3 code=24577 boot=previous
+STORE second cut=4 code=24577 boot=previous
+STORE second cut=5 code=24577 boot=previous
+STORE second cut=6 code=24577 boot=previous
+STORE second cut=7 code=24577 boot=previous
+STORE second cut=8 code=24577 boot=previous
+STORE second cut=9 code=24577 boot=previous
+STORE second cut=10 code=24577 boot=previous
+STORE second cut=11 code=24577 boot=previous
+STORE second cut=12 code=24577 boot=previous
+STORE second cut=13 code=24577 boot=previous
+STORE second cut=14 code=24577 boot=previous
+STORE second cut=15 code=24577 boot=previous
+STORE second cut=16 code=24577 boot=previous
+STORE second cut=17 code=24577 boot=previous
+STORE second cut=18 code=24577 boot=previous
+STORE second cut=19 code=24577 boot=previous
+STORE second cut=20 code=24577 boot=previous
+STORE second cut=21 code=24577 boot=previous
+STORE second cut=22 code=24577 boot=previous
+STORE second cut=23 code=24577 boot=previous
+STORE second cut=24 code=24577 boot=previous
+STORE second cut=25 code=24577 boot=previous
+STORE second cut=26 code=24577 boot=previous
+STORE second cut=27 code=24577 boot=previous
+STORE second cut=28 code=24577 boot=previous
+STORE second cut=29 code=24577 boot=previous
+STORE second cut=30 code=24577 boot=previous
+STORE second cut=31 code=24577 boot=previous
+STORE second cut=32 code=24577 boot=previous
+STORE second cut=33 code=24577 boot=previous
+STORE second cut=34 code=24577 boot=previous
+STORE second cut=35 code=24577 boot=previous
+STORE second cut=36 code=24577 boot=next
+STORE second cut=37 code=24577 boot=next
+STORE second cut=38 code=24577 boot=next
+STORE second cut=39 code=24577 boot=next
+STORE second cut=40 code=24577 boot=next
+STORE second cut=41 code=24577 boot=next
+STORE second cut=42 code=24577 boot=next
+STORE second cut=43 code=24577 boot=next
+STORE second cut=44 code=24577 boot=next
+STORE second cut=45 code=24577 boot=next
+STORE second cut=46 code=4360 boot=next
+STORE second cut=47 code=0 boot=next
+STORE overwrite cut=0 code=24577 boot=previous
+STORE overwrite cut=1 code=24577 boot=previous
+STORE overwrite cut=2 code=24577 boot=previous
+STORE overwrite cut=3 code=24577 boot=previous
+STORE overwrite cut=4 code=24577 boot=previous
+STORE overwrite cut=5 code=24577 boot=previous
+STORE overwrite cut=6 code=24577 boot=previous
+STORE overwrite cut=7 code=24577 boot=previous
+STORE overwrite cut=8 code=24577 boot=previous
+STORE overwrite cut=9 code=24577 boot=previous
+STORE overwrite cut=10 code=24577 boot=previous
+STORE overwrite cut=11 code=24577 boot=previous
+STORE overwrite cut=12 code=24577 boot=previous
+STORE overwrite cut=13 code=24577 boot=previous
+STORE overwrite cut=14 code=24577 boot=previous
+STORE overwrite cut=15 code=24577 boot=previous
+STORE overwrite cut=16 code=24577 boot=previous
+STORE overwrite cut=17 code=24577 boot=previous
+STORE overwrite cut=18 code=24577 boot=previous
+STORE overwrite cut=19 code=24577 boot=previous
+STORE overwrite cut=20 code=24577 boot=previous
+STORE overwrite cut=21 code=24577 boot=previous
+STORE overwrite cut=22 code=24577 boot=previous
+STORE overwrite cut=23 code=24577 boot=previous
+STORE overwrite cut=24 code=24577 boot=previous
+STORE overwrite cut=25 code=24577 boot=previous
+STORE overwrite cut=26 code=24577 boot=previous
+STORE overwrite cut=27 code=24577 boot=previous
+STORE overwrite cut=28 code=24577 boot=previous
+STORE overwrite cut=29 code=24577 boot=previous
+STORE overwrite cut=30 code=24577 boot=previous
+STORE overwrite cut=31 code=24577 boot=previous
+STORE overwrite cut=32 code=24577 boot=previous
+STORE overwrite cut=33 code=24577 boot=previous
+STORE overwrite cut=34 code=24577 boot=previous
+STORE overwrite cut=35 code=24577 boot=previous
+STORE overwrite cut=36 code=24577 boot=next
+STORE overwrite cut=37 code=4360 boot=next
+STORE overwrite cut=38 code=4360 boot=next
+STORE overwrite cut=39 code=24577 boot=next
+STORE overwrite cut=40 code=24577 boot=next
+STORE overwrite cut=41 code=24577 boot=next
+STORE overwrite cut=42 code=24577 boot=next
+STORE overwrite cut=43 code=24577 boot=next
+STORE overwrite cut=44 code=24577 boot=next
+STORE overwrite cut=45 code=24577 boot=next
+STORE overwrite cut=46 code=24577 boot=next
+STORE overwrite cut=47 code=24577 boot=next
+STORE overwrite cut=48 code=4360 boot=next
+STORE overwrite cut=49 code=0 boot=next
+STORE repair_first cut=0 code=24577 exposed=0 boot=next
+STORE repair_first cut=1 code=24577 exposed=0 boot=next
+STORE repair_first cut=2 code=24577 exposed=0 boot=next
+STORE repair_first cut=3 code=24577 exposed=0 boot=next
+STORE repair_first cut=4 code=24577 exposed=0 boot=next
+STORE repair_first cut=5 code=24577 exposed=0 boot=next
+STORE repair_first cut=6 code=24577 exposed=0 boot=next
+STORE repair_first cut=7 code=24577 exposed=0 boot=next
+STORE repair_first cut=8 code=24577 exposed=0 boot=next
+STORE repair_first cut=9 code=24577 exposed=0 boot=next
+STORE repair_first cut=10 code=0 exposed=1 boot=next
+STORE repair_update cut=0 code=24577 exposed=0 boot=next
+STORE repair_update cut=1 code=24577 exposed=0 boot=next
+STORE repair_update cut=2 code=24577 exposed=0 boot=next
+STORE repair_update cut=3 code=24577 exposed=0 boot=next
+STORE repair_update cut=4 code=24577 exposed=0 boot=next
+STORE repair_update cut=5 code=24577 exposed=0 boot=next
+STORE repair_update cut=6 code=24577 exposed=0 boot=next
+STORE repair_update cut=7 code=24577 exposed=0 boot=next
+STORE repair_update cut=8 code=24577 exposed=0 boot=next
+STORE repair_update cut=9 code=24577 exposed=0 boot=next
+STORE repair_update cut=10 code=4360 exposed=0 boot=next
+STORE repair_update cut=11 code=0 exposed=1 boot=next
+STORE rotate revisions=512 reopens=16 bytes=99392 erases=16

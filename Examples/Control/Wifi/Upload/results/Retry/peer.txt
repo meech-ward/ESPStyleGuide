@@ -1,0 +1,9 @@
+READY port=8443
+PUT seq=1 ppm=1065 effect=new status=200 bytes=6 delay_s=0
+PUT seq=2 ppm=1070 effect=busy status=503 bytes=5 delay_s=0
+PUT seq=2 ppm=1070 effect=new status=200 bytes=6 delay_s=0
+PUT seq=3 ppm=1079 effect=new status=200 bytes=6 delay_s=6
+PUT seq=3 ppm=1079 effect=repeat status=200 bytes=6 delay_s=0
+PUT seq=4 ppm=1068 effect=new status=200 bytes=128 delay_s=0
+PUT seq=5 ppm=1073 effect=new status=200 bytes=6 delay_s=0
+PASS requests=7 stored=5 duplicate=1 refused=0

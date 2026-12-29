@@ -1,0 +1,36 @@
+FLASH verified elf=1386fafdb68b73ef3bc985f2c5a1904afa400326f52485286c041b07b171680a
+FLOW count=6
+INFO boot=45dfc61203306bfb source=scd4x generation=13 heap=307124 min_heap=291500 largest=286720 http_stack=4156 sample_stack=4960 monitor_stack=2688 fifo_bytes=272 capacity=6
+PROGRESS first=89 requested=6 offered=6 pending=0 dropped=0 running=0 error=0
+SAMPLE boot=45dfc61203306bfb seq=94 ppm=903 temp_mc=23873 rh_milli=34723 age_ms=222650 error=0
+START first=95 count=6 boot=45dfc61203306bfb
+ITEM seq=95 ppm=1081 temp_mc=22263 rh_milli=35460 time_ms=755334
+COMMIT seq=95 result=inserted
+DROP NOW
+PROBE result=timeout elapsed_ms=3002
+CONNECT attempt=1 delay_ms=250 ready
+INFO boot=45dfc61203306bfb source=scd4x generation=14 heap=305888 min_heap=291500 largest=286720 http_stack=4156 sample_stack=4960 monitor_stack=2688 fifo_bytes=272 capacity=6
+PROGRESS first=95 requested=6 offered=1 pending=1 dropped=0 running=1 error=0
+SAMPLE boot=45dfc61203306bfb seq=95 ppm=1081 temp_mc=22263 rh_milli=35460 age_ms=4355 error=0
+ITEM seq=95 ppm=1081 temp_mc=22263 rh_milli=35460 time_ms=755334
+COMMIT seq=95 result=duplicate
+ACK seq=95 REMOVED
+ITEM seq=96 ppm=1085 temp_mc=22354 rh_milli=36060 time_ms=760240
+COMMIT seq=96 result=inserted
+ACK seq=96 REMOVED
+ITEM seq=97 ppm=1069 temp_mc=22263 rh_milli=36414 time_ms=764874
+COMMIT seq=97 result=inserted
+ACK seq=97 REMOVED
+ITEM seq=98 ppm=1067 temp_mc=22210 rh_milli=36703 time_ms=769504
+COMMIT seq=98 result=inserted
+ACK seq=98 REMOVED
+ITEM seq=99 ppm=1053 temp_mc=22143 rh_milli=37029 time_ms=774404
+COMMIT seq=99 result=inserted
+ACK seq=99 REMOVED
+ITEM seq=100 ppm=1046 temp_mc=22105 rh_milli=37311 time_ms=779034
+COMMIT seq=100 result=inserted
+ACK seq=100 REMOVED
+PROGRESS first=95 requested=6 offered=6 pending=0 dropped=0 running=0 error=0
+SAMPLE boot=45dfc61203306bfb seq=100 ppm=1046 temp_mc=22105 rh_milli=37311 age_ms=631 error=0
+SQLITE boot=45dfc61203306bfb first=95 stored=6 missing=[] sha256=5f6704c820c236a1e4e386abf8204d0114ea9793daec10f99c48e687f02119a0
+PASS

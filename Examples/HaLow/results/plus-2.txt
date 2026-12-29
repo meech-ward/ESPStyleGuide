@@ -1,0 +1,30 @@
+MM-IoT-SDK Porting Assistant
+----------------------------
+
+Memory allocation                                            [ PASS ]
+Memory reallocation                                          [ PASS ]
+Passage of time                                              [ PASS ]
+Task creation and preemption                                 [ PASS ]
+WLAN HAL initialisation                                      
+Hard reset device                                            
+SDIO/SPI Startup                                             [ PASS ]
+Read chip id from the MM chip                                [ PASS ]
+
+Detected mm6108 chip ID 0x00000306
+Verify BUSY pin                                              [ SKIP ]
+
+CONFIG_HALOW_PS_MODE disabled. Skipping BUSY pin.
+Bulk write/read into the MM chip                             [ PASS ]
+Raw throughput test                                          [ PASS ]
+
+Note: This will not be the final WLAN TPUT. See test step for more info.
+	Time spent (ms):   2502
+	Transaction count: 566
+	Bytes xferred:     1693472
+	Raw TPUT (kbit/s): 5414
+
+Validate MM firmware                                         [ PASS ]
+Validate BCF                                                 [ PASS ]
+
+
+13 total test steps. 10 passed, 0 failed, 2 no result, 1 skipped

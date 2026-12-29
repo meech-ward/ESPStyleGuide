@@ -1,0 +1,25 @@
+# C6 USB, only rendering, assertion and first boot marker after restart
+DISPLAY state=SET SOURCE seq=0 age_s=0 page=0 draw_us=7826 hash=a2d405f0 stack=4728 worker=5388 heap=298548 dma=278528
+DISPLAY state=WAITING seq=0 age_s=0 page=0 draw_us=7751 hash=71868e5c stack=4728 worker=4716 heap=295008 dma=278528
+DISPLAY state=WAITING seq=0 age_s=0 page=0 draw_us=7751 hash=71868e5c stack=4728 worker=4716 heap=296080 dma=278528
+DISPLAY state=LIVE seq=1 age_s=0 page=0 draw_us=10883 hash=8ab69cc9 stack=4728 worker=4716 heap=296080 dma=278528
+DISPLAY state=STALE seq=1 age_s=13 page=0 draw_us=10921 hash=ebf6623f stack=4728 worker=4716 heap=296080 dma=278528
+DISPLAY state=STALE seq=1 age_s=14 page=0 draw_us=25432 hash=153aba73 stack=4728 worker=4716 heap=296080 dma=278528
+DISPLAY state=BAD DATA seq=1 age_s=15 page=0 draw_us=12359 hash=2bf60e57 stack=4728 worker=4716 heap=296080 dma=278528
+DISPLAY state=BAD DATA seq=1 age_s=16 page=0 draw_us=10771 hash=688a96e3 stack=4728 worker=4716 heap=296080 dma=278528
+DISPLAY state=OFFLINE seq=1 age_s=17 page=0 draw_us=10972 hash=4b6fa41b stack=4728 worker=4716 heap=296060 dma=278528
+DISPLAY state=BAD DATA seq=1 age_s=18 page=0 draw_us=10991 hash=8e8dde0b stack=4728 worker=4716 heap=296052 dma=278528
+assert failed: http_on_body esp_http_client.c:367 (res_buffer->orig_raw_data == res_buffer->raw_data)
+WIFI READY target=esp32c6 app=air_display elf=ff1dedc55a66f8835bd86031073f8f7f9cfc964f36e1aa4c5dde7e5904dd00c7
+
+# Pi responses
+FIXTURE ready port=8110
+FIXTURE request=1 state=empty
+FIXTURE request=2 state=new
+FIXTURE request=3 state=old
+FIXTURE request=4 state=still-old
+FIXTURE request=5 state=malformed
+FIXTURE request=6 state=conflict
+FIXTURE request=7 state=unavailable
+FIXTURE request=8 state=sensor-error
+FIXTURE request=9 state=recovered

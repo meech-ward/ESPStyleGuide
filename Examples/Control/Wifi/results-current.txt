@@ -1,0 +1,96 @@
+# latest-sensor
+FLASH verified elf=d8f9e4b7af221a4ecbb809d28ac5e64be342cbd85da496311217a28dc71ef922
+BEGIN {'boot': '96c16e95c23fa338', 'source': 'scd4x', 'generation': '1', 'heap': '306896', 'min_heap': '302852', 'largest': '286720', 'http_stack': '4356', 'sample_stack': '4912', 'monitor_stack': '2776', 'fifo_bytes': '272', 'capacity': '6'}
+EMPTY error=0 {'first': '0', 'requested': '0', 'offered': '0', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+MISSING {'first': '1', 'requested': '1', 'offered': '0', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '263'} EMPTY error=263
+PASS
+BEGIN {'boot': '96c16e95c23fa338', 'source': 'scd4x', 'generation': '2', 'heap': '306784', 'min_heap': '299828', 'largest': '286720', 'http_stack': '4228', 'sample_stack': '4912', 'monitor_stack': '2776', 'fifo_bytes': '272', 'capacity': '6'}
+EMPTY error=263 {'first': '1', 'requested': '1', 'offered': '0', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '263'}
+MISSING {'first': '1', 'requested': '1', 'offered': '0', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '263'} EMPTY error=263
+PASS
+BEGIN {'boot': '96c16e95c23fa338', 'source': 'scd4x', 'generation': '3', 'heap': '306784', 'min_heap': '299704', 'largest': '286720', 'http_stack': '4228', 'sample_stack': '4912', 'monitor_stack': '2776', 'fifo_bytes': '272', 'capacity': '6'}
+EMPTY error=263 {'first': '1', 'requested': '1', 'offered': '0', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '263'}
+MISSING {'first': '1', 'requested': '1', 'offered': '0', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '263'} EMPTY error=263
+PASS
+# latest-generated
+FLASH verified elf=7f0897893a90dd08021ae563a67d2d842dde934fd372c3d1e707438fc589e507
+BEGIN {'boot': 'b55b4bde19db3960', 'source': 'generated', 'generation': '1', 'heap': '308156', 'min_heap': '303828', 'largest': '286720', 'http_stack': '4352', 'sample_stack': '4912', 'monitor_stack': '2836', 'fifo_bytes': '272', 'capacity': '6'}
+EMPTY error=0 {'first': '0', 'requested': '0', 'offered': '0', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+COMMANDS accepted=16 median_ms=3.85 max_ms=6.05 expiry_ms=254
+HISTORY first=1 count=18 stored=11 gaps=7 first_gaps=[7, 8, 9, 10, 11, 12, 13]
+HISTORY first=19 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=1 {'boot': 'b55b4bde19db3960', 'source': 'generated', 'generation': '7', 'heap': '308144', 'min_heap': '298788', 'largest': '286720', 'http_stack': '4224', 'sample_stack': '4912', 'monitor_stack': '2772', 'fifo_bytes': '272', 'capacity': '6'}
+COMMANDS accepted=16 median_ms=3.85 max_ms=6.39 expiry_ms=252
+HISTORY first=25 count=18 stored=11 gaps=7 first_gaps=[31, 32, 33, 34, 35, 36, 37]
+HISTORY first=43 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=2 {'boot': 'b55b4bde19db3960', 'source': 'generated', 'generation': '13', 'heap': '308144', 'min_heap': '298772', 'largest': '286720', 'http_stack': '4224', 'sample_stack': '4912', 'monitor_stack': '2740', 'fifo_bytes': '272', 'capacity': '6'}
+COMMANDS accepted=16 median_ms=3.70 max_ms=5.65 expiry_ms=258
+HISTORY first=49 count=18 stored=11 gaps=7 first_gaps=[55, 56, 57, 58, 59, 60, 61]
+HISTORY first=67 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=3 {'boot': 'b55b4bde19db3960', 'source': 'generated', 'generation': '19', 'heap': '308144', 'min_heap': '298772', 'largest': '286720', 'http_stack': '4224', 'sample_stack': '4912', 'monitor_stack': '2740', 'fifo_bytes': '272', 'capacity': '6'}
+PASS
+BEGIN {'boot': 'b55b4bde19db3960', 'source': 'generated', 'generation': '20', 'heap': '308144', 'min_heap': '298772', 'largest': '286720', 'http_stack': '4224', 'sample_stack': '4912', 'monitor_stack': '2740', 'fifo_bytes': '272', 'capacity': '6'}
+SAMPLE boot=b55b4bde19db3960 seq=72 ppm=502 temp_mc=25000 rh_milli=42000 age_ms=1572 error=0 {'first': '67', 'requested': '6', 'offered': '6', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+HISTORY first=73 count=120 stored=120 gaps=0 first_gaps=[]
+TIMING pause_ms=0 max_read_ms=56.81 max_save_ms=4.37 max_ack_ms=305.85 max_ack_interval_ms=314.31
+SAMPLE boot=b55b4bde19db3960 seq=192 ppm=509 temp_mc=25000 rh_milli=42000 age_ms=59 error=0
+PASS
+# final-plus
+FLASH verified elf=2809055d68e07a1a835dba916097584ac3ddaec97962d1609d50f87611079099
+BEGIN {'boot': 'af0927ed2e8a9377', 'source': 'generated', 'generation': '1', 'heap': '268772', 'min_heap': '264956', 'largest': '225280', 'http_stack': '3940', 'sample_stack': '4248', 'monitor_stack': '2496', 'fifo_bytes': '272', 'capacity': '6'}
+EMPTY error=0 {'first': '0', 'requested': '0', 'offered': '0', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+HISTORY first=1 count=24 stored=19 gaps=5 first_gaps=[7, 8, 9, 10, 11]
+TIMING pause_ms=1000 max_read_ms=21.04 max_save_ms=15.32 max_ack_ms=15.53 max_ack_interval_ms=1140.93
+SAMPLE boot=af0927ed2e8a9377 seq=24 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=76 error=0
+PASS
+BEGIN {'boot': 'af0927ed2e8a9377', 'source': 'generated', 'generation': '2', 'heap': '268772', 'min_heap': '261332', 'largest': '221184', 'http_stack': '3684', 'sample_stack': '4248', 'monitor_stack': '2288', 'fifo_bytes': '272', 'capacity': '6'}
+SAMPLE boot=af0927ed2e8a9377 seq=24 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=1130 error=0 {'first': '1', 'requested': '24', 'offered': '24', 'pending': '0', 'dropped': '5', 'running': '0', 'error': '0'}
+HISTORY first=25 count=24 stored=19 gaps=5 first_gaps=[31, 32, 33, 34, 35]
+TIMING pause_ms=1000 max_read_ms=31.14 max_save_ms=20.37 max_ack_ms=19.79 max_ack_interval_ms=1132.71
+SAMPLE boot=af0927ed2e8a9377 seq=48 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=158 error=0
+PASS
+BEGIN {'boot': 'af0927ed2e8a9377', 'source': 'generated', 'generation': '3', 'heap': '268764', 'min_heap': '261312', 'largest': '221184', 'http_stack': '3684', 'sample_stack': '4248', 'monitor_stack': '2288', 'fifo_bytes': '272', 'capacity': '6'}
+SAMPLE boot=af0927ed2e8a9377 seq=48 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=1227 error=0 {'first': '25', 'requested': '24', 'offered': '24', 'pending': '0', 'dropped': '5', 'running': '0', 'error': '0'}
+HISTORY first=49 count=24 stored=16 gaps=8 first_gaps=[55, 56, 57, 58, 59, 60, 62, 63]
+TIMING pause_ms=1000 max_read_ms=130.82 max_save_ms=21.37 max_ack_ms=241.77 max_ack_interval_ms=1364.87
+SAMPLE boot=af0927ed2e8a9377 seq=72 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=139 error=0
+PASS
+BEGIN {'boot': 'af0927ed2e8a9377', 'source': 'generated', 'generation': '4', 'heap': '268760', 'min_heap': '261312', 'largest': '221184', 'http_stack': '3684', 'sample_stack': '4248', 'monitor_stack': '2288', 'fifo_bytes': '272', 'capacity': '6'}
+SAMPLE boot=af0927ed2e8a9377 seq=72 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=1239 error=0 {'first': '49', 'requested': '24', 'offered': '24', 'pending': '0', 'dropped': '8', 'running': '0', 'error': '0'}
+COMMANDS accepted=16 median_ms=8.16 max_ms=24.18 expiry_ms=251
+HISTORY first=73 count=18 stored=9 gaps=9 first_gaps=[79, 80, 81, 82, 83, 84, 85, 86, 87]
+HISTORY first=91 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=1 {'boot': 'af0927ed2e8a9377', 'source': 'generated', 'generation': '10', 'heap': '268760', 'min_heap': '258464', 'largest': '225280', 'http_stack': '3684', 'sample_stack': '4248', 'monitor_stack': '2288', 'fifo_bytes': '272', 'capacity': '6'}
+PASS
+# final-plus-burst
+FLASH verified elf=60c36a609e1f8cd9dfbafe2d0d59fc71cae5af212dedfd4e7a0133b1e9e5ca4c
+BEGIN {'boot': 'c6a481cfb3576671', 'source': 'generated', 'generation': '1', 'heap': '268452', 'min_heap': '264636', 'largest': '225280', 'http_stack': '3940', 'sample_stack': '4248', 'monitor_stack': '2504', 'fifo_bytes': '592', 'capacity': '16'}
+EMPTY error=0 {'first': '0', 'requested': '0', 'offered': '0', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+HISTORY first=1 count=24 stored=24 gaps=0 first_gaps=[]
+TIMING pause_ms=1000 max_read_ms=14.93 max_save_ms=18.44 max_ack_ms=28.36 max_ack_interval_ms=1141.06
+SAMPLE boot=c6a481cfb3576671 seq=24 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=80 error=0
+PASS
+BEGIN {'boot': 'c6a481cfb3576671', 'source': 'generated', 'generation': '2', 'heap': '268452', 'min_heap': '259008', 'largest': '221184', 'http_stack': '3684', 'sample_stack': '4248', 'monitor_stack': '2360', 'fifo_bytes': '592', 'capacity': '16'}
+SAMPLE boot=c6a481cfb3576671 seq=24 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=1103 error=0 {'first': '1', 'requested': '24', 'offered': '24', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+HISTORY first=25 count=24 stored=24 gaps=0 first_gaps=[]
+TIMING pause_ms=1000 max_read_ms=145.61 max_save_ms=19.39 max_ack_ms=189.65 max_ack_interval_ms=1131.17
+SAMPLE boot=c6a481cfb3576671 seq=48 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=636 error=0
+PASS
+BEGIN {'boot': 'c6a481cfb3576671', 'source': 'generated', 'generation': '3', 'heap': '268456', 'min_heap': '259008', 'largest': '221184', 'http_stack': '3684', 'sample_stack': '4248', 'monitor_stack': '2296', 'fifo_bytes': '592', 'capacity': '16'}
+SAMPLE boot=c6a481cfb3576671 seq=48 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=1670 error=0 {'first': '25', 'requested': '24', 'offered': '24', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+HISTORY first=49 count=24 stored=24 gaps=0 first_gaps=[]
+TIMING pause_ms=1000 max_read_ms=46.40 max_save_ms=22.44 max_ack_ms=93.22 max_ack_interval_ms=1217.46
+SAMPLE boot=c6a481cfb3576671 seq=72 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=86 error=0
+PASS
+BEGIN {'boot': 'c6a481cfb3576671', 'source': 'generated', 'generation': '4', 'heap': '268464', 'min_heap': '259008', 'largest': '221184', 'http_stack': '3684', 'sample_stack': '4248', 'monitor_stack': '2296', 'fifo_bytes': '592', 'capacity': '16'}
+SAMPLE boot=c6a481cfb3576671 seq=72 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=1117 error=0 {'first': '49', 'requested': '24', 'offered': '24', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+COMMANDS accepted=16 median_ms=7.86 max_ms=20.04 expiry_ms=255
+HISTORY first=73 count=18 stored=16 gaps=2 first_gaps=[89, 90]
+HISTORY first=91 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=1 {'boot': 'c6a481cfb3576671', 'source': 'generated', 'generation': '10', 'heap': '268460', 'min_heap': '259008', 'largest': '225280', 'http_stack': '3684', 'sample_stack': '4248', 'monitor_stack': '2296', 'fifo_bytes': '592', 'capacity': '16'}
+PASS

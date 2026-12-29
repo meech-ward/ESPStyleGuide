@@ -1,0 +1,4 @@
+Headless Chromium 161.0.8219.4
+PASS  Two browser tabs editing the same revision, losing draft retained until review
+4 connections, 3 edits. Validation, competing update, silent connection, uncertain save, fault, restart and lost reply passed.
+PASS  Duplicate age, six inconsistent reports, 12 s gap, hidden tab, expired plot, silent SET and invalid save reply

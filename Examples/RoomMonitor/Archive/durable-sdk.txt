@@ -1,0 +1,44 @@
+durable elf_sha256=b72a40d92f2f971d192baf50e679cbf25c7d96a5b34d2801e2ececd0a44b6a74
+BEGIN repair
+STORE ready depth=0 capacity=3969
+STORE saved boot=000000000000abc1 seq=1 depth=1 us=21 stack=4091
+SEND boot=000000000000abc1 seq=1 result=refused us=211208 stack=8187
+STORE saved boot=000000000000abc1 seq=2 depth=2 us=2 stack=4091
+RETRY boot=000000000000abc1 seq=1 waited_us=60078723
+SEND boot=000000000000abc1 seq=1 result=ack us=219524 stack=8187
+STORE released boot=000000000000abc1 seq=1 depth=1 us=203 stack=4091
+SEND boot=000000000000abc1 seq=2 result=ack us=200621 stack=8187
+STORE released boot=000000000000abc1 seq=2 depth=0 us=2 stack=4091
+RESULT state=ready queued=0 sent=2 dropped=0 failed=1 retries=1
+TLS offset_us=0 sni=telemetry.test prior=[]
+TLS offset_us=60294793 sni=telemetry.test prior=[]
+TLS offset_us=60507876 sni=telemetry.test prior=[('000000000000abc1', 1, 5000, 850, -1234, 65000)]
+PUT /samples/000000000000abc1/1 b'5000 850 -1234 65000\n'
+PUT /samples/000000000000abc1/1 b'5000 850 -1234 65000\n'
+PUT /samples/000000000000abc1/2 b'10000 860 -1280 66000\n'
+ARCHIVE injected_http=500
+ARCHIVE boot=000000000000abc1 seq=1 effect=stored
+ARCHIVE boot=000000000000abc1 seq=2 effect=stored
+ROWS [('000000000000abc1', 1, 5000, 850, -1234, 65000), ('000000000000abc1', 2, 10000, 860, -1280, 66000)]
+BEGIN lost
+STORE ready depth=0 capacity=3969
+STORE saved boot=000000000000abc2 seq=1 depth=1 us=9 stack=4091
+SEND boot=000000000000abc2 seq=1 result=transport us=106130 stack=8187
+RESULT state=transport queued=1 sent=0 dropped=0 failed=1 retries=0
+TLS offset_us=0 sni=telemetry.test prior=[('000000000000abc1', 1, 5000, 850, -1234, 65000), ('000000000000abc1', 2, 10000, 860, -1280, 66000)]
+PUT /samples/000000000000abc2/1 b'5300 770 21000 42000\n'
+ARCHIVE boot=000000000000abc2 seq=1 effect=stored
+ARCHIVE no_reply_after_commit
+ROWS [('000000000000abc1', 1, 5000, 850, -1234, 65000), ('000000000000abc1', 2, 10000, 860, -1280, 66000), ('000000000000abc2', 1, 5300, 770, 21000, 42000)]
+BEGIN resume
+STORE ready depth=1 capacity=3969
+SEND boot=000000000000abc2 seq=1 result=ack us=200849 stack=8187
+STORE released boot=000000000000abc2 seq=1 depth=0 us=2 stack=4091
+RESULT state=ready queued=0 sent=1 dropped=0 failed=0 retries=0
+TLS offset_us=0 sni=telemetry.test prior=[('000000000000abc1', 1, 5000, 850, -1234, 65000), ('000000000000abc1', 2, 10000, 860, -1280, 66000), ('000000000000abc2', 1, 5300, 770, 21000, 42000)]
+PUT /samples/000000000000abc2/1 b'5300 770 21000 42000\n'
+ARCHIVE boot=000000000000abc2 seq=1 effect=repeat
+ROWS [('000000000000abc1', 1, 5000, 850, -1234, 65000), ('000000000000abc1', 2, 10000, 860, -1280, 66000), ('000000000000abc2', 1, 5300, 770, 21000, 42000)]
+BEGIN empty
+RESULT empty
+ROWS [('000000000000abc1', 1, 5000, 850, -1234, 65000), ('000000000000abc1', 2, 10000, 860, -1280, 66000), ('000000000000abc2', 1, 5300, 770, 21000, 42000)]

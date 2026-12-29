@@ -1,0 +1,22 @@
+SENSE sdk=v6.1.1 chip=esp32s3 flash=8388608 psram=8388608 elf=e546c42dad7c6dd57563d3cf257f3a5edd17db03f285276cefafe19e88a780d6
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=83646 largest=8064 elapsed_us=474365
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=781 max=1620 ac_rms=87.8 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=63652 largest=6093 elapsed_us=473731
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=460 max=1593 ac_rms=122.5 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=48118 largest=4818 elapsed_us=473671
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=432 max=1599 ac_rms=127.3 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS

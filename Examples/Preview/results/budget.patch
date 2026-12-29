@@ -1,0 +1,11 @@
+--- a/main/preview.cpp
++++ b/main/preview.cpp
+@@ -20,7 +20,7 @@
+ namespace {
+ constexpr auto header = 8u;
+ constexpr auto idle_us = 5'000'000;
+-constexpr auto send_budget_us = 50'000;
++constexpr auto send_budget_us = 150'000;
+ constexpr auto external = MALLOC_CAP_SPIRAM | MALLOC_CAP_8BIT;
+ 
+ // Two viewers and one connection that can receive a refusal. Status lives on

@@ -1,0 +1,40 @@
+WIO begin chip=esp32s3 carrier=b2b reset=42 busy=40 cs=41 elf=26d7d3e567057d6b67deb6edc82b6a7f48e31fc735c144b3a5bfa63293f66b80
+WIO step=standby-rc rx=aaaa00 result=ok
+WIO step=standby-status rx=a22200 result=ok
+WIO step=set-gfsk rx=a2a200 result=ok
+WIO step=check-gfsk rx=a2a200 result=ok
+WIO step=set-lora rx=a2a200 result=ok
+WIO step=check-lora rx=a2a201 result=ok
+WIO ready mode=standby-rc type=lora
+WIO begin chip=esp32s3 carrier=b2b reset=42 busy=40 cs=41 elf=26d7d3e567057d6b67deb6edc82b6a7f48e31fc735c144b3a5bfa63293f66b80
+WIO step=standby-rc rx=aaaa00 result=ok
+WIO step=standby-status rx=a22200 result=ok
+WIO step=set-gfsk rx=a2a200 result=ok
+WIO step=check-gfsk rx=a2a200 result=ok
+WIO step=set-lora rx=a2a200 result=ok
+WIO step=check-lora rx=a2a201 result=ok
+WIO ready mode=standby-rc type=lora
+WIO begin chip=esp32s3 carrier=b2b reset=42 busy=40 cs=41 elf=26d7d3e567057d6b67deb6edc82b6a7f48e31fc735c144b3a5bfa63293f66b80
+WIO step=standby-rc rx=aaaa00 result=ok
+WIO step=standby-status rx=a22200 result=ok
+WIO step=set-gfsk rx=a2a200 result=ok
+WIO step=check-gfsk rx=a2a200 result=ok
+WIO step=set-lora rx=a2a200 result=ok
+WIO step=check-lora rx=a2a201 result=ok
+WIO ready mode=standby-rc type=lora
+WIO begin chip=esp32s3 carrier=b2b reset=42 busy=40 cs=41 elf=26d7d3e567057d6b67deb6edc82b6a7f48e31fc735c144b3a5bfa63293f66b80
+WIO step=standby-rc rx=aaaa00 result=ok
+WIO step=standby-status rx=a22200 result=ok
+WIO step=set-gfsk rx=a2a200 result=ok
+WIO step=check-gfsk rx=a2a200 result=ok
+WIO step=set-lora rx=a2a200 result=ok
+WIO step=check-lora rx=a2a201 result=ok
+WIO ready mode=standby-rc type=lora
+WIO begin chip=esp32s3 carrier=b2b reset=42 busy=40 cs=41 elf=26d7d3e567057d6b67deb6edc82b6a7f48e31fc735c144b3a5bfa63293f66b80
+WIO step=standby-rc rx=aaaa00 result=ok
+WIO step=standby-status rx=a22200 result=ok
+WIO step=set-gfsk rx=a2a200 result=ok
+WIO step=check-gfsk rx=a2a200 result=ok
+WIO step=set-lora rx=a2a200 result=ok
+WIO step=check-lora rx=a2a201 result=ok
+WIO ready mode=standby-rc type=lora

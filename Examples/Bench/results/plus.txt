@@ -1,0 +1,224 @@
+ESPLABS protocol=1 sdk=v6.1.1 chip=esp32s3 revision=2 cores=2 mhz=240 flash=16777216 core=0 gcc=15.2.0 cpp=202400 reset=11 profile=size elf=bee37f2a382fa1bcef3ee17757935892354143ff3af411628dbf6f55a4060d7c
+NVS case=first_boot value=64 saved=0 error=0
+NVS case=missing_key value=64 saved=0 error=0
+NVS case=off value=0 saved=1 error=0
+NVS case=saved_default value=64 saved=1 error=0
+RAW mismatch=4354 byte=25
+NVS case=wrong_type value=25 saved=0 error=4355
+NVS case=committed value=173 saved=1 error=0
+PREPARE PASS
+RESTARTING
+ESPLABS protocol=1 sdk=v6.1.1 chip=esp32s3 revision=2 cores=2 mhz=240 flash=16777216 core=0 gcc=15.2.0 cpp=202400 reset=3 profile=size elf=bee37f2a382fa1bcef3ee17757935892354143ff3af411628dbf6f55a4060d7c
+BEGIN
+MEM stage=start free=380932 minimum=380432 stack_left=11056 stack_size=12800
+NVS case=persisted value=173 saved=1 error=0
+BATCH case=open trial=1 count=128 a_us=17590 b_us=19431 c_us=17555
+BATCH case=open trial=2 count=128 a_us=17580 b_us=19437 c_us=17551
+BATCH case=open trial=3 count=128 a_us=17583 b_us=19425 c_us=17565
+BATCH case=open trial=4 count=128 a_us=17590 b_us=19421 c_us=17555
+BATCH case=open trial=5 count=128 a_us=17581 b_us=19425 c_us=17565
+BATCH case=open trial=6 count=128 a_us=17585 b_us=19437 c_us=17542
+BATCH case=open trial=7 count=128 a_us=17591 b_us=19418 c_us=17552
+BATCH case=open trial=8 count=128 a_us=17582 b_us=19437 c_us=17550
+BATCH case=open trial=9 count=128 a_us=17584 b_us=19426 c_us=17564
+BATCH case=open trial=10 count=128 a_us=17590 b_us=19420 c_us=17555
+BATCH case=open trial=11 count=128 a_us=17582 b_us=19425 c_us=17565
+BATCH case=open trial=12 count=128 a_us=17585 b_us=19437 c_us=17541
+BATCH case=held trial=1 count=256 a_us=28595 b_us=28618 c_us=28719
+BATCH case=held trial=2 count=256 a_us=28589 b_us=28613 c_us=28729
+BATCH case=held trial=3 count=256 a_us=28599 b_us=28619 c_us=28719
+BATCH case=held trial=4 count=256 a_us=28580 b_us=28611 c_us=28723
+BATCH case=held trial=5 count=256 a_us=28593 b_us=28619 c_us=28719
+BATCH case=held trial=6 count=256 a_us=28596 b_us=28613 c_us=28725
+BATCH case=held trial=7 count=256 a_us=28579 b_us=28601 c_us=28720
+BATCH case=held trial=8 count=256 a_us=28590 b_us=28615 c_us=28726
+BATCH case=held trial=9 count=256 a_us=28600 b_us=28618 c_us=28720
+BATCH case=held trial=10 count=256 a_us=28580 b_us=28615 c_us=28722
+BATCH case=held trial=11 count=256 a_us=28593 b_us=28617 c_us=28721
+BATCH case=held trial=12 count=256 a_us=28593 b_us=28619 c_us=28723
+MEM stage=storage free=380932 minimum=380432 stack_left=10400 stack_size=12800
+BATCH case=valid trial=1 count=12800 a_us=7543 b_us=8989 c_us=9362 d_us=9630
+BATCH case=valid trial=2 count=12800 a_us=7549 b_us=8983 c_us=9362 d_us=9628
+BATCH case=valid trial=3 count=12800 a_us=7549 b_us=8989 c_us=9356 d_us=9629
+BATCH case=valid trial=4 count=12800 a_us=7549 b_us=8989 c_us=9362 d_us=9623
+BATCH case=valid trial=5 count=12800 a_us=7543 b_us=8988 c_us=9362 d_us=9630
+BATCH case=valid trial=6 count=12800 a_us=7549 b_us=8983 c_us=9362 d_us=9628
+BATCH case=valid trial=7 count=12800 a_us=7549 b_us=8989 c_us=9356 d_us=9629
+BATCH case=valid trial=8 count=12800 a_us=7549 b_us=8989 c_us=9362 d_us=9623
+BATCH case=valid trial=9 count=12800 a_us=7543 b_us=8988 c_us=9362 d_us=9630
+BATCH case=valid trial=10 count=12800 a_us=7549 b_us=8983 c_us=9362 d_us=9628
+BATCH case=valid trial=11 count=12800 a_us=7549 b_us=8989 c_us=9356 d_us=9629
+BATCH case=valid trial=12 count=12800 a_us=7549 b_us=8989 c_us=9362 d_us=9623
+BATCH case=mixed trial=1 count=13312 a_us=7617 b_us=8848 c_us=9061 d_us=9138
+BATCH case=mixed trial=2 count=13312 a_us=7624 b_us=8842 c_us=9061 d_us=9138
+BATCH case=mixed trial=3 count=13312 a_us=7623 b_us=8848 c_us=9055 d_us=9138
+BATCH case=mixed trial=4 count=13312 a_us=7624 b_us=8848 c_us=9061 d_us=9132
+BATCH case=mixed trial=5 count=13312 a_us=7617 b_us=8848 c_us=9061 d_us=9138
+BATCH case=mixed trial=6 count=13312 a_us=7624 b_us=8842 c_us=9061 d_us=9138
+BATCH case=mixed trial=7 count=13312 a_us=7623 b_us=8848 c_us=9055 d_us=9138
+BATCH case=mixed trial=8 count=13312 a_us=7624 b_us=8848 c_us=9061 d_us=9132
+BATCH case=mixed trial=9 count=13312 a_us=7617 b_us=8848 c_us=9061 d_us=9138
+BATCH case=mixed trial=10 count=13312 a_us=7624 b_us=8842 c_us=9061 d_us=9138
+BATCH case=mixed trial=11 count=13312 a_us=7623 b_us=8848 c_us=9055 d_us=9138
+BATCH case=mixed trial=12 count=13312 a_us=7624 b_us=8848 c_us=9061 d_us=9132
+RING trial=1 first=plain rounds=256 samples=24576 plain_us=7785 lab_us=7893 digest=3694198213
+RING trial=2 first=lab rounds=256 samples=24576 plain_us=7791 lab_us=7887 digest=2548538821
+RING trial=3 first=plain rounds=256 samples=24576 plain_us=7785 lab_us=7894 digest=87752133
+RING trial=4 first=lab rounds=256 samples=24576 plain_us=7791 lab_us=7887 digest=585956805
+RING trial=5 first=plain rounds=256 samples=24576 plain_us=7785 lab_us=7894 digest=1228930501
+RING trial=6 first=lab rounds=256 samples=24576 plain_us=7791 lab_us=7887 digest=1563532741
+RING trial=7 first=plain rounds=256 samples=24576 plain_us=7785 lab_us=7894 digest=1505197509
+RING trial=8 first=lab rounds=256 samples=24576 plain_us=7791 lab_us=7887 digest=1644821957
+RING trial=9 first=plain rounds=256 samples=24576 plain_us=7785 lab_us=7894 digest=1095450053
+RING trial=10 first=lab rounds=256 samples=24576 plain_us=7791 lab_us=7887 digest=4175863237
+RING trial=11 first=plain rounds=256 samples=24576 plain_us=7785 lab_us=7894 digest=3237232069
+RING trial=12 first=lab rounds=256 samples=24576 plain_us=7791 lab_us=7887 digest=88849861
+MEM stage=compute free=380932 minimum=380432 stack_left=10400 stack_size=12800
+DELIVERY case=normal produced=100 delivered=100 interior=0 tail=0 refused=0 local=finished end=117 sender_core=1 reader_core=0
+DELIVERY case=middle produced=100 delivered=92 interior=8 tail=0 refused=8 local=finished end=117 sender_core=1 reader_core=0
+DELIVERY case=tail produced=100 delivered=94 interior=0 tail=6 refused=6 local=waiting end=117 sender_core=1 reader_core=0
+TIMER stopped=19 final=19 idle=1
+MEM stage=finish free=380932 minimum=372168 stack_left=10400 stack_size=12800
+END PASS
+BEGIN
+MEM stage=start free=380932 minimum=372168 stack_left=10400 stack_size=12800
+NVS case=persisted value=173 saved=1 error=0
+BATCH case=open trial=1 count=128 a_us=17600 b_us=19406 c_us=17554
+BATCH case=open trial=2 count=128 a_us=17581 b_us=19410 c_us=17552
+BATCH case=open trial=3 count=128 a_us=17583 b_us=19401 c_us=17565
+BATCH case=open trial=4 count=128 a_us=17592 b_us=19401 c_us=17555
+BATCH case=open trial=5 count=128 a_us=17582 b_us=19397 c_us=17565
+BATCH case=open trial=6 count=128 a_us=17584 b_us=19410 c_us=17558
+BATCH case=open trial=7 count=128 a_us=17591 b_us=19398 c_us=17553
+BATCH case=open trial=8 count=128 a_us=17582 b_us=19410 c_us=17551
+BATCH case=open trial=9 count=128 a_us=17584 b_us=19402 c_us=17564
+BATCH case=open trial=10 count=128 a_us=17592 b_us=19400 c_us=17556
+BATCH case=open trial=11 count=128 a_us=17585 b_us=19401 c_us=17573
+BATCH case=open trial=12 count=128 a_us=17584 b_us=19410 c_us=17565
+BATCH case=held trial=1 count=256 a_us=28597 b_us=28621 c_us=28714
+BATCH case=held trial=2 count=256 a_us=28595 b_us=28619 c_us=28723
+BATCH case=held trial=3 count=256 a_us=28604 b_us=28621 c_us=28719
+BATCH case=held trial=4 count=256 a_us=28583 b_us=28616 c_us=28719
+BATCH case=held trial=5 count=256 a_us=28597 b_us=28622 c_us=28719
+BATCH case=held trial=6 count=256 a_us=28592 b_us=28619 c_us=28723
+BATCH case=held trial=7 count=256 a_us=28583 b_us=28612 c_us=28720
+BATCH case=held trial=8 count=256 a_us=28596 b_us=28619 c_us=28723
+BATCH case=held trial=9 count=256 a_us=28605 b_us=28622 c_us=28719
+BATCH case=held trial=10 count=256 a_us=28583 b_us=28616 c_us=28718
+BATCH case=held trial=11 count=256 a_us=28596 b_us=28623 c_us=28718
+BATCH case=held trial=12 count=256 a_us=28593 b_us=28619 c_us=28722
+MEM stage=storage free=380932 minimum=372168 stack_left=10384 stack_size=12800
+BATCH case=valid trial=1 count=12800 a_us=7543 b_us=8989 c_us=9362 d_us=9628
+BATCH case=valid trial=2 count=12800 a_us=7549 b_us=8983 c_us=9362 d_us=9628
+BATCH case=valid trial=3 count=12800 a_us=7549 b_us=8989 c_us=9356 d_us=9629
+BATCH case=valid trial=4 count=12800 a_us=7549 b_us=8989 c_us=9362 d_us=9623
+BATCH case=valid trial=5 count=12800 a_us=7543 b_us=8988 c_us=9362 d_us=9630
+BATCH case=valid trial=6 count=12800 a_us=7549 b_us=8983 c_us=9362 d_us=9628
+BATCH case=valid trial=7 count=12800 a_us=7549 b_us=8989 c_us=9356 d_us=9629
+BATCH case=valid trial=8 count=12800 a_us=7549 b_us=8989 c_us=9362 d_us=9623
+BATCH case=valid trial=9 count=12800 a_us=7543 b_us=8988 c_us=9362 d_us=9630
+BATCH case=valid trial=10 count=12800 a_us=7549 b_us=8983 c_us=9362 d_us=9628
+BATCH case=valid trial=11 count=12800 a_us=7549 b_us=8989 c_us=9356 d_us=9629
+BATCH case=valid trial=12 count=12800 a_us=7549 b_us=8989 c_us=9362 d_us=9623
+BATCH case=mixed trial=1 count=13312 a_us=7617 b_us=8848 c_us=9061 d_us=9138
+BATCH case=mixed trial=2 count=13312 a_us=7624 b_us=8842 c_us=9061 d_us=9138
+BATCH case=mixed trial=3 count=13312 a_us=7623 b_us=8848 c_us=9055 d_us=9138
+BATCH case=mixed trial=4 count=13312 a_us=7624 b_us=8848 c_us=9061 d_us=9132
+BATCH case=mixed trial=5 count=13312 a_us=7617 b_us=8848 c_us=9061 d_us=9138
+BATCH case=mixed trial=6 count=13312 a_us=7624 b_us=8842 c_us=9061 d_us=9138
+BATCH case=mixed trial=7 count=13312 a_us=7623 b_us=8848 c_us=9055 d_us=9138
+BATCH case=mixed trial=8 count=13312 a_us=7624 b_us=8848 c_us=9061 d_us=9132
+BATCH case=mixed trial=9 count=13312 a_us=7617 b_us=8848 c_us=9061 d_us=9138
+BATCH case=mixed trial=10 count=13312 a_us=7624 b_us=8842 c_us=9061 d_us=9138
+BATCH case=mixed trial=11 count=13312 a_us=7623 b_us=8848 c_us=9055 d_us=9138
+BATCH case=mixed trial=12 count=13312 a_us=7624 b_us=8848 c_us=9061 d_us=9132
+RING trial=1 first=plain rounds=256 samples=24576 plain_us=7785 lab_us=7894 digest=3694198213
+RING trial=2 first=lab rounds=256 samples=24576 plain_us=7791 lab_us=7887 digest=2548538821
+RING trial=3 first=plain rounds=256 samples=24576 plain_us=7785 lab_us=7894 digest=87752133
+RING trial=4 first=lab rounds=256 samples=24576 plain_us=7791 lab_us=7887 digest=585956805
+RING trial=5 first=plain rounds=256 samples=24576 plain_us=7785 lab_us=7894 digest=1228930501
+RING trial=6 first=lab rounds=256 samples=24576 plain_us=7791 lab_us=7887 digest=1563532741
+RING trial=7 first=plain rounds=256 samples=24576 plain_us=7785 lab_us=7894 digest=1505197509
+RING trial=8 first=lab rounds=256 samples=24576 plain_us=7791 lab_us=7887 digest=1644821957
+RING trial=9 first=plain rounds=256 samples=24576 plain_us=7785 lab_us=7894 digest=1095450053
+RING trial=10 first=lab rounds=256 samples=24576 plain_us=7791 lab_us=7887 digest=4175863237
+RING trial=11 first=plain rounds=256 samples=24576 plain_us=7785 lab_us=7894 digest=3237232069
+RING trial=12 first=lab rounds=256 samples=24576 plain_us=7791 lab_us=7887 digest=88849861
+MEM stage=compute free=380932 minimum=372168 stack_left=10384 stack_size=12800
+DELIVERY case=normal produced=100 delivered=100 interior=0 tail=0 refused=0 local=finished end=117 sender_core=1 reader_core=0
+DELIVERY case=middle produced=100 delivered=92 interior=8 tail=0 refused=8 local=finished end=117 sender_core=1 reader_core=0
+DELIVERY case=tail produced=100 delivered=94 interior=0 tail=6 refused=6 local=waiting end=117 sender_core=1 reader_core=0
+TIMER stopped=18 final=18 idle=1
+MEM stage=finish free=380932 minimum=372168 stack_left=10384 stack_size=12800
+END PASS
+BEGIN
+MEM stage=start free=380932 minimum=372168 stack_left=10384 stack_size=12800
+NVS case=persisted value=173 saved=1 error=0
+BATCH case=open trial=1 count=128 a_us=17614 b_us=19403 c_us=17555
+BATCH case=open trial=2 count=128 a_us=17586 b_us=19410 c_us=17553
+BATCH case=open trial=3 count=128 a_us=17581 b_us=19404 c_us=17567
+BATCH case=open trial=4 count=128 a_us=17590 b_us=19403 c_us=17558
+BATCH case=open trial=5 count=128 a_us=17582 b_us=19397 c_us=17565
+BATCH case=open trial=6 count=128 a_us=17579 b_us=19409 c_us=17556
+BATCH case=open trial=7 count=128 a_us=17590 b_us=19399 c_us=17555
+BATCH case=open trial=8 count=128 a_us=17580 b_us=19410 c_us=17551
+BATCH case=open trial=9 count=128 a_us=17581 b_us=19394 c_us=17565
+BATCH case=open trial=10 count=128 a_us=17590 b_us=19395 c_us=17555
+BATCH case=open trial=11 count=128 a_us=17582 b_us=19397 c_us=17565
+BATCH case=open trial=12 count=128 a_us=17576 b_us=19404 c_us=17550
+BATCH case=held trial=1 count=256 a_us=28588 b_us=28616 c_us=28718
+BATCH case=held trial=2 count=256 a_us=28600 b_us=28611 c_us=28715
+BATCH case=held trial=3 count=256 a_us=28581 b_us=28607 c_us=28705
+BATCH case=held trial=4 count=256 a_us=28580 b_us=28610 c_us=28720
+BATCH case=held trial=5 count=256 a_us=28596 b_us=28616 c_us=28715
+BATCH case=held trial=6 count=256 a_us=28597 b_us=28613 c_us=28721
+BATCH case=held trial=7 count=256 a_us=28580 b_us=28598 c_us=28721
+BATCH case=held trial=8 count=256 a_us=28598 b_us=28613 c_us=28715
+BATCH case=held trial=9 count=256 a_us=28580 b_us=28605 c_us=28708
+BATCH case=held trial=10 count=256 a_us=28580 b_us=28605 c_us=28720
+BATCH case=held trial=11 count=256 a_us=28597 b_us=28610 c_us=28719
+BATCH case=held trial=12 count=256 a_us=28602 b_us=28608 c_us=28721
+MEM stage=storage free=380932 minimum=372168 stack_left=10384 stack_size=12800
+BATCH case=valid trial=1 count=12800 a_us=7543 b_us=8989 c_us=9363 d_us=9629
+BATCH case=valid trial=2 count=12800 a_us=7549 b_us=8983 c_us=9362 d_us=9628
+BATCH case=valid trial=3 count=12800 a_us=7549 b_us=8989 c_us=9356 d_us=9629
+BATCH case=valid trial=4 count=12800 a_us=7549 b_us=8989 c_us=9362 d_us=9623
+BATCH case=valid trial=5 count=12800 a_us=7543 b_us=8988 c_us=9362 d_us=9630
+BATCH case=valid trial=6 count=12800 a_us=7549 b_us=8983 c_us=9362 d_us=9628
+BATCH case=valid trial=7 count=12800 a_us=7549 b_us=8989 c_us=9356 d_us=9629
+BATCH case=valid trial=8 count=12800 a_us=7549 b_us=8989 c_us=9362 d_us=9623
+BATCH case=valid trial=9 count=12800 a_us=7543 b_us=8988 c_us=9362 d_us=9630
+BATCH case=valid trial=10 count=12800 a_us=7549 b_us=8983 c_us=9362 d_us=9628
+BATCH case=valid trial=11 count=12800 a_us=7549 b_us=8989 c_us=9356 d_us=9629
+BATCH case=valid trial=12 count=12800 a_us=7549 b_us=8989 c_us=9362 d_us=9623
+BATCH case=mixed trial=1 count=13312 a_us=7617 b_us=8848 c_us=9061 d_us=9138
+BATCH case=mixed trial=2 count=13312 a_us=7624 b_us=8842 c_us=9061 d_us=9138
+BATCH case=mixed trial=3 count=13312 a_us=7623 b_us=8848 c_us=9055 d_us=9138
+BATCH case=mixed trial=4 count=13312 a_us=7624 b_us=8848 c_us=9061 d_us=9132
+BATCH case=mixed trial=5 count=13312 a_us=7617 b_us=8848 c_us=9061 d_us=9138
+BATCH case=mixed trial=6 count=13312 a_us=7624 b_us=8842 c_us=9061 d_us=9138
+BATCH case=mixed trial=7 count=13312 a_us=7623 b_us=8848 c_us=9055 d_us=9138
+BATCH case=mixed trial=8 count=13312 a_us=7624 b_us=8848 c_us=9061 d_us=9132
+BATCH case=mixed trial=9 count=13312 a_us=7617 b_us=8848 c_us=9061 d_us=9138
+BATCH case=mixed trial=10 count=13312 a_us=7624 b_us=8842 c_us=9061 d_us=9138
+BATCH case=mixed trial=11 count=13312 a_us=7623 b_us=8848 c_us=9055 d_us=9138
+BATCH case=mixed trial=12 count=13312 a_us=7624 b_us=8848 c_us=9061 d_us=9132
+RING trial=1 first=plain rounds=256 samples=24576 plain_us=7784 lab_us=7893 digest=3694198213
+RING trial=2 first=lab rounds=256 samples=24576 plain_us=7791 lab_us=7887 digest=2548538821
+RING trial=3 first=plain rounds=256 samples=24576 plain_us=7785 lab_us=7894 digest=87752133
+RING trial=4 first=lab rounds=256 samples=24576 plain_us=7791 lab_us=7887 digest=585956805
+RING trial=5 first=plain rounds=256 samples=24576 plain_us=7785 lab_us=7894 digest=1228930501
+RING trial=6 first=lab rounds=256 samples=24576 plain_us=7791 lab_us=7887 digest=1563532741
+RING trial=7 first=plain rounds=256 samples=24576 plain_us=7785 lab_us=7894 digest=1505197509
+RING trial=8 first=lab rounds=256 samples=24576 plain_us=7791 lab_us=7887 digest=1644821957
+RING trial=9 first=plain rounds=256 samples=24576 plain_us=7785 lab_us=7894 digest=1095450053
+RING trial=10 first=lab rounds=256 samples=24576 plain_us=7791 lab_us=7887 digest=4175863237
+RING trial=11 first=plain rounds=256 samples=24576 plain_us=7785 lab_us=7894 digest=3237232069
+RING trial=12 first=lab rounds=256 samples=24576 plain_us=7791 lab_us=7887 digest=88849861
+MEM stage=compute free=380932 minimum=372168 stack_left=10384 stack_size=12800
+DELIVERY case=normal produced=100 delivered=100 interior=0 tail=0 refused=0 local=finished end=117 sender_core=1 reader_core=0
+DELIVERY case=middle produced=100 delivered=92 interior=8 tail=0 refused=8 local=finished end=117 sender_core=1 reader_core=0
+DELIVERY case=tail produced=100 delivered=94 interior=0 tail=6 refused=6 local=waiting end=117 sender_core=1 reader_core=0
+TIMER stopped=19 final=19 idle=1
+MEM stage=finish free=380932 minimum=372168 stack_left=10384 stack_size=12800
+END PASS

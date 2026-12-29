@@ -1,0 +1,31 @@
+ble.cpp.obj matched after stripping debug metadata
+   208 bytes  Examples/RoomMonitor/main/ble.cpp:93:6:void room::{anonymous}::advertise(ble_npl_event*)
+   144 bytes  Examples/RoomMonitor/main/ble.cpp:27:5:int room::{anonymous}::access(uint16_t, uint16_t, ble_gatt_access_ctxt*, void*)
+    80 bytes  Examples/RoomMonitor/main/ble_wire.hpp:58:26:int room::ble::write(auto:5&, const auto:6*) [with auto:5 = room::Service; auto:6 = os_mbuf]
+durable.cpp.obj matched after stripping debug metadata
+   448 bytes  Examples/RoomMonitor/main/request.hpp:49:29:room::archive::Result room::archive::put(const Job&)
+   256 bytes  Examples/RoomMonitor/main/durable.cpp:127:6:void room::archive::{anonymous}::upload_task(void*)
+   208 bytes  Examples/RoomMonitor/main/durable.cpp:50:6:void room::archive::{anonymous}::store_task(void*)
+main.cpp.obj matched after stripping debug metadata
+   176 bytes  Examples/RoomMonitor/main/main.cpp:39:6:void {anonymous}::publish(history::Reading)
+   112 bytes  Examples/RoomMonitor/main/main.cpp:74:17:void app_main()
+    48 bytes  Examples/RoomMonitor/main/main.cpp:33:16:room::Service& {anonymous}::monitor()
+settings.cpp.obj matched after stripping debug metadata
+    64 bytes  Examples/RoomMonitor/main/settings.cpp:32:8:virtual room::Lookup room::Settings::restore()
+    32 bytes  Examples/RoomMonitor/main/settings.cpp:65:6:virtual room::Save room::Settings::write(uint16_t)
+    16 bytes  Examples/RoomMonitor/main/settings.cpp:14:5:int room::Settings::prepare()
+web.cpp.obj matched after stripping debug metadata
+  1168 bytes  Examples/RoomMonitor/main/web.cpp:55:11:esp_err_t room::{anonymous}::answer(httpd_req_t*, room::Outcome, bool)
+   336 bytes  Examples/RoomMonitor/main/web.cpp:48:11:esp_err_t room::{anonymous}::latest(httpd_req_t*)
+   208 bytes  Examples/RoomMonitor/main/web.cpp:113:11:esp_err_t room::start_web(Service&)
+sample.cpp.obj matched after stripping debug metadata
+   144 bytes  Examples/Control/Wifi/main/sample.cpp:103:11:esp_err_t sample(unsigned int, Publish)
+    16 bytes  Examples/Control/Wifi/main/sample.cpp:29:29:esp_err_t {anonymous}::Source::release()
+transfer.cpp.obj matched after stripping debug metadata
+   352 bytes  Examples/HttpsSample/main/transfer.cpp:72:8:telemetry::Result telemetry::put(const char*, const char*, Reading, Trace&)
+   112 bytes  Examples/HttpsSample/main/transfer.cpp:26:6:void telemetry::sync_clock()
+    16 bytes  Examples/HttpsSample/main/transfer.cpp:129:13:const char* telemetry::label(Result)
+flash_ring.cpp.obj matched after stripping debug metadata
+   208 bytes  Examples/OfflineStorage/FlashRing/flash_ring.cpp:381:8:offline::Status offline::FlashRing::acknowledge(offline::Id)
+   176 bytes  Examples/OfflineStorage/FlashRing/flash_ring.cpp:175:8:offline::Status offline::FlashRing::recover()
+   128 bytes  Examples/OfflineStorage/FlashRing/flash_ring.cpp:364:6:offline::Next offline::FlashRing::oldest()

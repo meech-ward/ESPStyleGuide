@@ -1,0 +1,85 @@
+BEGIN {'boot': 'db4f70f4f669c3d0', 'source': 'generated', 'generation': '1', 'heap': '268760', 'min_heap': '263172', 'largest': '225280', 'http_stack': '3948', 'sample_stack': '4248', 'monitor_stack': '2504', 'fifo_bytes': '272'}
+EMPTY error=0 {'first': '0', 'requested': '0', 'offered': '0', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+COMMANDS accepted=16 median_ms=8.08 max_ms=24.48 expiry_ms=251
+HISTORY first=1 count=18 stored=7 gaps=11 first_gaps=[7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+HISTORY first=19 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=1 {'boot': 'db4f70f4f669c3d0', 'source': 'generated', 'generation': '7', 'heap': '268748', 'min_heap': '259876', 'largest': '225280', 'http_stack': '3692', 'sample_stack': '4248', 'monitor_stack': '2296', 'fifo_bytes': '272'}
+COMMANDS accepted=16 median_ms=8.16 max_ms=19.83 expiry_ms=259
+HISTORY first=25 count=18 stored=10 gaps=8 first_gaps=[31, 32, 33, 34, 35, 36, 37, 38]
+HISTORY first=43 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=2 {'boot': 'db4f70f4f669c3d0', 'source': 'generated', 'generation': '13', 'heap': '268756', 'min_heap': '258252', 'largest': '225280', 'http_stack': '3692', 'sample_stack': '4248', 'monitor_stack': '2296', 'fifo_bytes': '272'}
+COMMANDS accepted=16 median_ms=8.52 max_ms=23.24 expiry_ms=257
+HISTORY first=49 count=18 stored=10 gaps=8 first_gaps=[55, 56, 57, 58, 59, 60, 61, 62]
+HISTORY first=67 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=3 {'boot': 'db4f70f4f669c3d0', 'source': 'generated', 'generation': '19', 'heap': '268756', 'min_heap': '258252', 'largest': '225280', 'http_stack': '3692', 'sample_stack': '4248', 'monitor_stack': '2296', 'fifo_bytes': '272'}
+COMMANDS accepted=16 median_ms=8.58 max_ms=11.85 expiry_ms=251
+HISTORY first=73 count=18 stored=10 gaps=8 first_gaps=[79, 80, 81, 82, 83, 84, 85, 86]
+HISTORY first=91 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=4 {'boot': 'db4f70f4f669c3d0', 'source': 'generated', 'generation': '25', 'heap': '268752', 'min_heap': '256784', 'largest': '225280', 'http_stack': '3692', 'sample_stack': '4248', 'monitor_stack': '2296', 'fifo_bytes': '272'}
+COMMANDS accepted=16 median_ms=8.04 max_ms=13.61 expiry_ms=259
+HISTORY first=97 count=18 stored=11 gaps=7 first_gaps=[103, 104, 105, 106, 107, 108, 109]
+HISTORY first=115 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=5 {'boot': 'db4f70f4f669c3d0', 'source': 'generated', 'generation': '31', 'heap': '268760', 'min_heap': '256784', 'largest': '225280', 'http_stack': '3692', 'sample_stack': '4248', 'monitor_stack': '2296', 'fifo_bytes': '272'}
+COMMANDS accepted=16 median_ms=8.16 max_ms=10.76 expiry_ms=259
+HISTORY first=121 count=18 stored=10 gaps=8 first_gaps=[127, 128, 129, 130, 131, 132, 133, 134]
+HISTORY first=139 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=6 {'boot': 'db4f70f4f669c3d0', 'source': 'generated', 'generation': '37', 'heap': '268748', 'min_heap': '256784', 'largest': '225280', 'http_stack': '3692', 'sample_stack': '4248', 'monitor_stack': '2296', 'fifo_bytes': '272'}
+COMMANDS accepted=16 median_ms=8.99 max_ms=35.39 expiry_ms=257
+HISTORY first=145 count=18 stored=10 gaps=8 first_gaps=[151, 152, 153, 154, 155, 156, 157, 158]
+HISTORY first=163 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=7 {'boot': 'db4f70f4f669c3d0', 'source': 'generated', 'generation': '43', 'heap': '268764', 'min_heap': '256784', 'largest': '225280', 'http_stack': '3692', 'sample_stack': '4248', 'monitor_stack': '2296', 'fifo_bytes': '272'}
+COMMANDS accepted=16 median_ms=8.29 max_ms=40.86 expiry_ms=256
+HISTORY first=169 count=18 stored=10 gaps=8 first_gaps=[175, 176, 177, 178, 179, 180, 181, 182]
+HISTORY first=187 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=8 {'boot': 'db4f70f4f669c3d0', 'source': 'generated', 'generation': '49', 'heap': '268752', 'min_heap': '254944', 'largest': '225280', 'http_stack': '3692', 'sample_stack': '4248', 'monitor_stack': '2296', 'fifo_bytes': '272'}
+COMMANDS accepted=16 median_ms=8.21 max_ms=14.48 expiry_ms=259
+HISTORY first=193 count=18 stored=11 gaps=7 first_gaps=[199, 200, 201, 202, 203, 204, 205]
+HISTORY first=211 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=9 {'boot': 'db4f70f4f669c3d0', 'source': 'generated', 'generation': '55', 'heap': '268756', 'min_heap': '254944', 'largest': '221184', 'http_stack': '3692', 'sample_stack': '4248', 'monitor_stack': '2296', 'fifo_bytes': '272'}
+COMMANDS accepted=16 median_ms=8.29 max_ms=25.91 expiry_ms=252
+HISTORY first=217 count=18 stored=10 gaps=8 first_gaps=[223, 224, 225, 226, 227, 228, 229, 230]
+HISTORY first=235 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=10 {'boot': 'db4f70f4f669c3d0', 'source': 'generated', 'generation': '61', 'heap': '268760', 'min_heap': '254944', 'largest': '221184', 'http_stack': '3692', 'sample_stack': '4248', 'monitor_stack': '2296', 'fifo_bytes': '272'}
+PASS
+
+# Six reconnect probes, network addresses omitted
+TRIAL 1
+WIFI drop=ESP_OK
+WIFI disconnected reason=8 rssi=-59
+BEGIN {'boot': 'db4f70f4f669c3d0', 'source': 'generated', 'generation': '62', 'heap': '268592', 'min_heap': '254944', 'largest': '225280', 'http_stack': '3692', 'sample_stack': '4248', 'monitor_stack': '2296', 'fifo_bytes': '272'}
+PASS
+TRIAL 2
+WIFI drop=ESP_OK
+WIFI disconnected reason=8 rssi=-60
+BEGIN {'boot': 'db4f70f4f669c3d0', 'source': 'generated', 'generation': '63', 'heap': '268604', 'min_heap': '254944', 'largest': '225280', 'http_stack': '3692', 'sample_stack': '4248', 'monitor_stack': '2296', 'fifo_bytes': '272'}
+PASS
+TRIAL 3
+WIFI drop=ESP_OK
+WIFI disconnected reason=8 rssi=-60
+BEGIN {'boot': 'db4f70f4f669c3d0', 'source': 'generated', 'generation': '64', 'heap': '268612', 'min_heap': '254944', 'largest': '221184', 'http_stack': '3692', 'sample_stack': '4248', 'monitor_stack': '2296', 'fifo_bytes': '272'}
+PASS
+TRIAL 4
+WIFI drop=ESP_OK
+WIFI disconnected reason=8 rssi=-60
+BEGIN {'boot': 'db4f70f4f669c3d0', 'source': 'generated', 'generation': '65', 'heap': '268592', 'min_heap': '254944', 'largest': '225280', 'http_stack': '3692', 'sample_stack': '4248', 'monitor_stack': '2296', 'fifo_bytes': '272'}
+PASS
+TRIAL 5
+WIFI drop=ESP_OK
+WIFI disconnected reason=8 rssi=-60
+BEGIN {'boot': 'db4f70f4f669c3d0', 'source': 'generated', 'generation': '66', 'heap': '268624', 'min_heap': '254944', 'largest': '225280', 'http_stack': '3692', 'sample_stack': '4248', 'monitor_stack': '2296', 'fifo_bytes': '272'}
+PASS
+TRIAL 6
+WIFI drop=ESP_OK
+WIFI disconnected reason=8 rssi=-60
+BEGIN {'boot': 'db4f70f4f669c3d0', 'source': 'generated', 'generation': '67', 'heap': '268596', 'min_heap': '254944', 'largest': '225280', 'http_stack': '3692', 'sample_stack': '4248', 'monitor_stack': '2296', 'fifo_bytes': '272'}
+PASS

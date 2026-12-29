@@ -1,0 +1,208 @@
+{
+  "elf": "d9b629f83c043e32cc3d4b49a1f5bf8fdbfededd71e3a886cd47bd3417e0a080",
+  "sha256": "5bc837de506adeb7724dc6130477fd2b9951467152087f88be1b5de31a144f6c",
+  "operations": {
+    "save": {
+      "calls": 24,
+      "delayed": 0,
+      "ticks": 0,
+      "median_us": 352.0,
+      "max_us": 359,
+      "median_wait_us": 0.0,
+      "median_outside_wait_us": 352.0
+    },
+    "read_then_save": {
+      "calls": 24,
+      "delayed": 24,
+      "ticks": 24,
+      "median_us": 6516.5,
+      "max_us": 10267,
+      "median_wait_us": 6161.0,
+      "median_outside_wait_us": 355.0
+    },
+    "immediate_release": {
+      "calls": 24,
+      "delayed": 0,
+      "ticks": 0,
+      "median_us": 355.5,
+      "max_us": 365,
+      "median_wait_us": 0.0,
+      "median_outside_wait_us": 355.5
+    },
+    "delayed_release": {
+      "calls": 24,
+      "delayed": 24,
+      "ticks": 24,
+      "median_us": 6449.0,
+      "max_us": 10199,
+      "median_wait_us": 6090.0,
+      "median_outside_wait_us": 359.0
+    }
+  },
+  "phases": [
+    {
+      "offset_us": 0,
+      "operations": {
+        "save": {
+          "calls": 6,
+          "delayed": 0,
+          "ticks": 0,
+          "median_us": 355.0,
+          "max_us": 359,
+          "median_wait_us": 0.0,
+          "median_outside_wait_us": 355.0
+        },
+        "read_then_save": {
+          "calls": 6,
+          "delayed": 6,
+          "ticks": 6,
+          "median_us": 10266.0,
+          "max_us": 10267,
+          "median_wait_us": 9911.0,
+          "median_outside_wait_us": 355.5
+        },
+        "immediate_release": {
+          "calls": 6,
+          "delayed": 0,
+          "ticks": 0,
+          "median_us": 356.0,
+          "max_us": 365,
+          "median_wait_us": 0.0,
+          "median_outside_wait_us": 356.0
+        },
+        "delayed_release": {
+          "calls": 6,
+          "delayed": 6,
+          "ticks": 6,
+          "median_us": 10199.0,
+          "max_us": 10199,
+          "median_wait_us": 9840.0,
+          "median_outside_wait_us": 359.0
+        }
+      }
+    },
+    {
+      "offset_us": 2500,
+      "operations": {
+        "save": {
+          "calls": 6,
+          "delayed": 0,
+          "ticks": 0,
+          "median_us": 352.0,
+          "max_us": 352,
+          "median_wait_us": 0.0,
+          "median_outside_wait_us": 352.0
+        },
+        "read_then_save": {
+          "calls": 6,
+          "delayed": 6,
+          "ticks": 6,
+          "median_us": 7766.0,
+          "max_us": 7767,
+          "median_wait_us": 7411.0,
+          "median_outside_wait_us": 355.0
+        },
+        "immediate_release": {
+          "calls": 6,
+          "delayed": 0,
+          "ticks": 0,
+          "median_us": 355.0,
+          "max_us": 356,
+          "median_wait_us": 0.0,
+          "median_outside_wait_us": 355.0
+        },
+        "delayed_release": {
+          "calls": 6,
+          "delayed": 6,
+          "ticks": 6,
+          "median_us": 7699.0,
+          "max_us": 7699,
+          "median_wait_us": 7340.0,
+          "median_outside_wait_us": 359.0
+        }
+      }
+    },
+    {
+      "offset_us": 5000,
+      "operations": {
+        "save": {
+          "calls": 6,
+          "delayed": 0,
+          "ticks": 0,
+          "median_us": 352.0,
+          "max_us": 352,
+          "median_wait_us": 0.0,
+          "median_outside_wait_us": 352.0
+        },
+        "read_then_save": {
+          "calls": 6,
+          "delayed": 6,
+          "ticks": 6,
+          "median_us": 5266.0,
+          "max_us": 5267,
+          "median_wait_us": 4911.0,
+          "median_outside_wait_us": 355.0
+        },
+        "immediate_release": {
+          "calls": 6,
+          "delayed": 0,
+          "ticks": 0,
+          "median_us": 355.5,
+          "max_us": 356,
+          "median_wait_us": 0.0,
+          "median_outside_wait_us": 355.5
+        },
+        "delayed_release": {
+          "calls": 6,
+          "delayed": 6,
+          "ticks": 6,
+          "median_us": 5199.0,
+          "max_us": 5199,
+          "median_wait_us": 4840.0,
+          "median_outside_wait_us": 359.0
+        }
+      }
+    },
+    {
+      "offset_us": 7500,
+      "operations": {
+        "save": {
+          "calls": 6,
+          "delayed": 0,
+          "ticks": 0,
+          "median_us": 352.0,
+          "max_us": 352,
+          "median_wait_us": 0.0,
+          "median_outside_wait_us": 352.0
+        },
+        "read_then_save": {
+          "calls": 6,
+          "delayed": 6,
+          "ticks": 6,
+          "median_us": 2766.5,
+          "max_us": 2773,
+          "median_wait_us": 2411.0,
+          "median_outside_wait_us": 355.5
+        },
+        "immediate_release": {
+          "calls": 6,
+          "delayed": 0,
+          "ticks": 0,
+          "median_us": 356.0,
+          "max_us": 356,
+          "median_wait_us": 0.0,
+          "median_outside_wait_us": 356.0
+        },
+        "delayed_release": {
+          "calls": 6,
+          "delayed": 6,
+          "ticks": 6,
+          "median_us": 2699.0,
+          "max_us": 2699,
+          "median_wait_us": 2340.0,
+          "median_outside_wait_us": 359.0
+        }
+      }
+    }
+  ]
+}

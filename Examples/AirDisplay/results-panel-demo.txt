@@ -1,0 +1,8 @@
+# C6 with round display, USB power, ESP-IDF 6.1.1. One flash and two USB resets.
+FLASH verified elf=ebb7aa2439973296f85b528f2a7bcbad1a038ffd1f977316b1b711cb805efccb
+BOOT 1
+DEMO touch=ESP_ERR_NOT_FOUND rtc=ESP_OK co2_us=55626 temp_us=56563 rh_us=56391 taps=0 page=0 elf=ebb7aa2439973296f85b528f2a7bcbad1a038ffd1f977316b1b711cb805efccb
+BOOT 2
+DEMO touch=ESP_ERR_NOT_FOUND rtc=ESP_OK co2_us=55627 temp_us=56564 rh_us=56392 taps=0 page=0 elf=ebb7aa2439973296f85b528f2a7bcbad1a038ffd1f977316b1b711cb805efccb
+BOOT 3
+DEMO touch=ESP_ERR_NOT_FOUND rtc=ESP_OK co2_us=55626 temp_us=56564 rh_us=56391 taps=0 page=0 elf=ebb7aa2439973296f85b528f2a7bcbad1a038ffd1f977316b1b711cb805efccb

@@ -1,0 +1,10 @@
+READY port=8443
+ARCHIVE boot=2b63ad2d6183a3ed seq=2 effect=stored
+ARCHIVE no_reply_after_commit
+ARCHIVE boot=2b63ad2d6183a3ed seq=2 effect=repeat
+ARCHIVE boot=2b63ad2d6183a3ed seq=3 effect=stored
+ARCHIVE boot=2b63ad2d6183a3ed seq=4 effect=stored
+ARCHIVE boot=2b63ad2d6183a3ed seq=5 effect=stored
+ARCHIVE boot=2b63ad2d6183a3ed seq=6 effect=stored
+ARCHIVE boot=2b63ad2d6183a3ed seq=7 effect=stored
+ARCHIVE boot=2b63ad2d6183a3ed seq=8 effect=stored

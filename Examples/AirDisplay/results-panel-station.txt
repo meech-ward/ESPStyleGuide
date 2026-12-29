@@ -1,0 +1,149 @@
+# XIAO ESP32-C6 + round screen, ESP-IDF 6.1.1, STATION, 2026-12-14
+# Service requests then USB DISPLAY lines. Wi-Fi addresses and transport diagnostics omitted.
+FLASH verified elf=7fcc663f99294183afdb0a3399cf5ba4f9bf56cfd0a57e29964fd0047d1d9f1f
+STATION request=1 status=200 state=LIVE seq=1 age_ms=0 boot=0123456789abcdef
+STATION request=2 status=200 state=LIVE seq=1 age_ms=1009 boot=0123456789abcdef
+STATION request=3 status=200 state=LIVE seq=1 age_ms=2019 boot=0123456789abcdef
+STATION request=4 status=200 state=LIVE seq=1 age_ms=3030 boot=0123456789abcdef
+STATION request=5 status=200 state=LIVE seq=1 age_ms=4039 boot=0123456789abcdef
+STATION request=6 status=200 state=LIVE seq=2 age_ms=51 boot=0123456789abcdef
+STATION request=7 status=200 state=LIVE seq=2 age_ms=1070 boot=0123456789abcdef
+STATION request=8 status=200 state=LIVE seq=2 age_ms=2094 boot=0123456789abcdef
+STATION request=9 status=200 state=LIVE seq=2 age_ms=3101 boot=0123456789abcdef
+STATION request=10 status=200 state=LIVE seq=2 age_ms=4109 boot=0123456789abcdef
+STATION request=11 status=200 state=LIVE seq=3 age_ms=121 boot=0123456789abcdef
+STATION request=12 status=200 state=LIVE seq=3 age_ms=1129 boot=0123456789abcdef
+STATION request=13 status=200 state=LIVE seq=3 age_ms=2144 boot=0123456789abcdef
+STATION request=14 status=200 state=LIVE seq=3 age_ms=3164 boot=0123456789abcdef
+STATION request=15 status=200 state=LIVE seq=3 age_ms=4172 boot=0123456789abcdef
+STATION request=16 status=200 state=SENSOR seq=3 age_ms=5189 boot=0123456789abcdef
+STATION request=17 status=200 state=SENSOR seq=3 age_ms=6299 boot=0123456789abcdef
+STATION request=18 status=200 state=SENSOR seq=3 age_ms=7309 boot=0123456789abcdef
+STATION request=19 status=200 state=SENSOR seq=3 age_ms=8321 boot=0123456789abcdef
+STATION request=20 status=200 state=SENSOR seq=3 age_ms=9329 boot=0123456789abcdef
+STATION request=21 status=200 state=LIVE seq=3 age_ms=10341 boot=0123456789abcdef
+STATION request=22 status=200 state=LIVE seq=3 age_ms=11349 boot=0123456789abcdef
+STATION request=23 status=200 state=STALE seq=3 age_ms=12361 boot=0123456789abcdef
+STATION request=24 status=200 state=STALE seq=3 age_ms=13369 boot=0123456789abcdef
+STATION request=25 status=200 state=STALE seq=3 age_ms=14381 boot=0123456789abcdef
+STATION request=26 status=200 state=STALE seq=3 age_ms=15389 boot=0123456789abcdef
+STATION request=27 status=200 state=STALE seq=3 age_ms=16400 boot=0123456789abcdef
+STATION request=28 status=200 state=STALE seq=3 age_ms=17410 boot=0123456789abcdef
+STATION request=29 status=200 state=STALE seq=3 age_ms=18420 boot=0123456789abcdef
+STATION request=30 status=200 state=STALE seq=3 age_ms=19440 boot=0123456789abcdef
+STATION request=31 status=200 state=STALE seq=3 age_ms=20451 boot=0123456789abcdef
+STATION request=32 status=200 state=STALE seq=3 age_ms=21461 boot=0123456789abcdef
+STATION request=33 status=503 state=OFFLINE seq=3 age_ms=22470 boot=0123456789abcdef
+STATION request=34 status=503 state=OFFLINE seq=3 age_ms=23481 boot=0123456789abcdef
+STATION request=35 status=503 state=OFFLINE seq=3 age_ms=24491 boot=0123456789abcdef
+STATION request=36 status=503 state=OFFLINE seq=3 age_ms=25500 boot=0123456789abcdef
+STATION request=37 status=200 state=LIVE seq=4 age_ms=0 boot=0123456789abcdef
+STATION request=38 status=200 state=LIVE seq=4 age_ms=1009 boot=0123456789abcdef
+STATION request=39 status=200 state=LIVE seq=4 age_ms=2028 boot=0123456789abcdef
+STATION request=40 status=200 state=LIVE seq=4 age_ms=3048 boot=0123456789abcdef
+STATION request=41 status=200 state=LIVE seq=4 age_ms=4059 boot=0123456789abcdef
+STATION request=42 status=200 state=LIVE seq=5 age_ms=73 boot=0123456789abcdef
+STATION request=43 status=200 state=LIVE seq=5 age_ms=1079 boot=0123456789abcdef
+STATION request=44 status=200 state=LIVE seq=5 age_ms=2088 boot=0123456789abcdef
+STATION request=45 status=200 state=LIVE seq=5 age_ms=3100 boot=0123456789abcdef
+STATION request=46 status=200 state=LIVE seq=5 age_ms=4120 boot=0123456789abcdef
+STATION request=47 status=200 state=LIVE seq=6 age_ms=136 boot=0123456789abcdef
+STATION request=48 status=200 state=LIVE seq=6 age_ms=1148 boot=0123456789abcdef
+STATION request=49 status=200 state=WAITING seq=0 age_ms=0 boot=-
+STATION request=50 status=200 state=WAITING seq=0 age_ms=0 boot=-
+STATION request=51 status=200 state=WAITING seq=0 age_ms=0 boot=-
+STATION request=52 status=200 state=WAITING seq=0 age_ms=0 boot=-
+STATION request=53 status=200 state=LIVE seq=1 age_ms=0 boot=feedfacecafebeef
+STATION request=54 status=200 state=LIVE seq=1 age_ms=1011 boot=feedfacecafebeef
+STATION request=55 status=200 state=LIVE seq=1 age_ms=2039 boot=feedfacecafebeef
+STATION request=56 status=200 state=LIVE seq=1 age_ms=3055 boot=feedfacecafebeef
+STATION request=57 status=200 state=LIVE seq=1 age_ms=4060 boot=feedfacecafebeef
+STATION request=58 status=200 state=LIVE seq=2 age_ms=77 boot=feedfacecafebeef
+STATION request=59 status=200 state=LIVE seq=2 age_ms=1091 boot=feedfacecafebeef
+STATION request=60 status=200 state=LIVE seq=2 age_ms=2101 boot=feedfacecafebeef
+STATION request=61 status=200 state=LIVE seq=2 age_ms=3110 boot=feedfacecafebeef
+STATION request=62 status=200 state=LIVE seq=2 age_ms=4120 boot=feedfacecafebeef
+STATION request=63 status=200 state=LIVE seq=3 age_ms=129 boot=feedfacecafebeef
+STATION request=64 status=200 state=LIVE seq=3 age_ms=1144 boot=feedfacecafebeef
+STATION request=65 status=200 state=LIVE seq=3 age_ms=2149 boot=feedfacecafebeef
+STATION request=66 status=200 state=LIVE seq=3 age_ms=3163 boot=feedfacecafebeef
+STATION request=67 status=200 state=LIVE seq=3 age_ms=4169 boot=feedfacecafebeef
+STATION request=68 status=200 state=LIVE seq=4 age_ms=187 boot=feedfacecafebeef
+STATION request=69 status=200 state=LIVE seq=4 age_ms=1200 boot=feedfacecafebeef
+STATION request=70 status=200 state=LIVE seq=4 age_ms=2209 boot=feedfacecafebeef
+STATION request=71 status=200 state=LIVE seq=4 age_ms=3220 boot=feedfacecafebeef
+STATION request=72 status=200 state=LIVE seq=4 age_ms=4230 boot=feedfacecafebeef
+DISPLAY ready mode=spi port=8110 strip=4800
+DISPLAY startup touch=ESP_ERR_NOT_FOUND rtc=ESP_OK draw_us=54233
+DISPLAY state=LIVE seq=1 age_s=0 page=0 draw_us=56917 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=1
+DISPLAY state=LIVE seq=1 age_s=1 page=0 draw_us=58628 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=2
+DISPLAY state=LIVE seq=1 age_s=2 page=0 draw_us=63089 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=3
+DISPLAY state=LIVE seq=1 age_s=3 page=0 draw_us=71379 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=4
+DISPLAY state=LIVE seq=1 age_s=4 page=0 draw_us=70627 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=5
+DISPLAY state=LIVE seq=2 age_s=0 page=0 draw_us=56982 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=6
+DISPLAY state=LIVE seq=2 age_s=1 page=0 draw_us=57182 hash=00000000 stack=4648 worker=4644 heap=293456 dma=270336 poll=7
+DISPLAY state=LIVE seq=2 age_s=2 page=0 draw_us=57347 hash=00000000 stack=4648 worker=4644 heap=293208 dma=270336 poll=8
+DISPLAY state=LIVE seq=2 age_s=3 page=0 draw_us=57306 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=9
+DISPLAY state=LIVE seq=2 age_s=4 page=0 draw_us=57437 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=10
+DISPLAY state=LIVE seq=3 age_s=0 page=0 draw_us=57499 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=11
+DISPLAY state=LIVE seq=3 age_s=1 page=0 draw_us=57079 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=12
+DISPLAY state=LIVE seq=3 age_s=2 page=0 draw_us=57341 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=13
+DISPLAY state=LIVE seq=3 age_s=3 page=0 draw_us=57348 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=14
+DISPLAY state=LIVE seq=3 age_s=4 page=0 draw_us=57356 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=15
+DISPLAY state=SENSOR seq=3 age_s=5 page=0 draw_us=58035 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=16
+DISPLAY state=SENSOR seq=3 age_s=6 page=0 draw_us=57052 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=17
+DISPLAY state=SENSOR seq=3 age_s=7 page=0 draw_us=57347 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=18
+DISPLAY state=SENSOR seq=3 age_s=8 page=0 draw_us=57331 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=19
+DISPLAY state=SENSOR seq=3 age_s=9 page=0 draw_us=57420 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=20
+DISPLAY state=LIVE seq=3 age_s=10 page=0 draw_us=57545 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=21
+DISPLAY state=LIVE seq=3 age_s=11 page=0 draw_us=57196 hash=00000000 stack=4648 worker=4644 heap=293208 dma=270336 poll=22
+DISPLAY state=STALE seq=3 age_s=12 page=0 draw_us=57500 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=23
+DISPLAY state=STALE seq=3 age_s=13 page=0 draw_us=57411 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=24
+DISPLAY state=STALE seq=3 age_s=14 page=0 draw_us=57414 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=25
+DISPLAY state=STALE seq=3 age_s=15 page=0 draw_us=57341 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=26
+DISPLAY state=STALE seq=3 age_s=16 page=0 draw_us=57427 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=27
+DISPLAY state=STALE seq=3 age_s=17 page=0 draw_us=57366 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=28
+DISPLAY state=STALE seq=3 age_s=18 page=0 draw_us=57349 hash=00000000 stack=4648 worker=4644 heap=293784 dma=278528 poll=29
+DISPLAY state=STALE seq=3 age_s=19 page=0 draw_us=57463 hash=00000000 stack=4648 worker=4644 heap=293804 dma=278528 poll=30
+DISPLAY state=STALE seq=3 age_s=20 page=0 draw_us=57429 hash=00000000 stack=4648 worker=4644 heap=293804 dma=278528 poll=31
+DISPLAY state=STALE seq=3 age_s=21 page=0 draw_us=57506 hash=00000000 stack=4648 worker=4644 heap=293804 dma=278528 poll=32
+DISPLAY state=OFFLINE seq=3 age_s=22 page=0 draw_us=57664 hash=00000000 stack=4648 worker=4644 heap=293804 dma=278528 poll=33
+DISPLAY state=OFFLINE seq=3 age_s=23 page=0 draw_us=58228 hash=00000000 stack=4648 worker=4644 heap=293804 dma=278528 poll=34
+DISPLAY state=OFFLINE seq=3 age_s=24 page=0 draw_us=57413 hash=00000000 stack=4648 worker=4644 heap=293804 dma=278528 poll=35
+DISPLAY state=OFFLINE seq=3 age_s=25 page=0 draw_us=57411 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=36
+DISPLAY state=LIVE seq=4 age_s=0 page=0 draw_us=57497 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=37
+DISPLAY state=LIVE seq=4 age_s=1 page=0 draw_us=74217 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=38
+DISPLAY state=LIVE seq=4 age_s=2 page=0 draw_us=71356 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=39
+DISPLAY state=LIVE seq=4 age_s=3 page=0 draw_us=66004 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=40
+DISPLAY state=LIVE seq=4 age_s=4 page=0 draw_us=57447 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=41
+DISPLAY state=LIVE seq=5 age_s=0 page=0 draw_us=57624 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=42
+DISPLAY state=LIVE seq=5 age_s=1 page=0 draw_us=57119 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=43
+DISPLAY state=LIVE seq=5 age_s=2 page=0 draw_us=57383 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=44
+DISPLAY state=LIVE seq=5 age_s=3 page=0 draw_us=57336 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=45
+DISPLAY state=LIVE seq=5 age_s=4 page=0 draw_us=57493 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=46
+DISPLAY state=LIVE seq=6 age_s=0 page=0 draw_us=58045 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=47
+DISPLAY state=LIVE seq=6 age_s=1 page=0 draw_us=56847 hash=00000000 stack=4648 worker=4628 heap=293228 dma=270336 poll=48
+DISPLAY state=WAITING seq=0 age_s=0 page=0 draw_us=54373 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=49
+DISPLAY state=WAITING seq=0 age_s=0 page=0 draw_us=54373 hash=00000000 stack=4648 worker=4628 heap=293228 dma=270336 poll=50
+DISPLAY state=WAITING seq=0 age_s=0 page=0 draw_us=54373 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=51
+DISPLAY state=WAITING seq=0 age_s=0 page=0 draw_us=54373 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=52
+DISPLAY state=LIVE seq=1 age_s=0 page=0 draw_us=57432 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=53
+DISPLAY state=LIVE seq=1 age_s=1 page=0 draw_us=63654 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=54
+DISPLAY state=LIVE seq=1 age_s=2 page=0 draw_us=70461 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=55
+DISPLAY state=LIVE seq=1 age_s=3 page=0 draw_us=57128 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=56
+DISPLAY state=LIVE seq=1 age_s=4 page=0 draw_us=57449 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=57
+DISPLAY state=LIVE seq=2 age_s=0 page=0 draw_us=57588 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=58
+DISPLAY state=LIVE seq=2 age_s=1 page=0 draw_us=56725 hash=00000000 stack=4648 worker=4628 heap=292980 dma=270336 poll=59
+DISPLAY state=LIVE seq=2 age_s=2 page=0 draw_us=57400 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=60
+DISPLAY state=LIVE seq=2 age_s=3 page=0 draw_us=57268 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=61
+DISPLAY state=LIVE seq=2 age_s=4 page=0 draw_us=57306 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=62
+DISPLAY state=LIVE seq=3 age_s=0 page=0 draw_us=57599 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=63
+DISPLAY state=LIVE seq=3 age_s=1 page=0 draw_us=57047 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=64
+DISPLAY state=LIVE seq=3 age_s=2 page=0 draw_us=57304 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=65
+DISPLAY state=LIVE seq=3 age_s=3 page=0 draw_us=57303 hash=00000000 stack=4648 worker=4628 heap=293812 dma=278528 poll=66
+DISPLAY state=LIVE seq=3 age_s=4 page=0 draw_us=57211 hash=00000000 stack=4648 worker=4628 heap=293812 dma=278528 poll=67
+DISPLAY state=LIVE seq=4 age_s=0 page=0 draw_us=57591 hash=00000000 stack=4648 worker=4628 heap=293812 dma=278528 poll=68
+DISPLAY state=LIVE seq=4 age_s=1 page=0 draw_us=56892 hash=00000000 stack=4648 worker=4628 heap=293812 dma=278528 poll=69
+DISPLAY state=LIVE seq=4 age_s=2 page=0 draw_us=57424 hash=00000000 stack=4648 worker=4628 heap=293812 dma=278528 poll=70
+DISPLAY state=LIVE seq=4 age_s=3 page=0 draw_us=57403 hash=00000000 stack=4648 worker=4628 heap=293812 dma=278528 poll=71
+DISPLAY state=LIVE seq=4 age_s=4 page=0 draw_us=57290 hash=00000000 stack=4648 worker=4628 heap=293812 dma=278528 poll=72

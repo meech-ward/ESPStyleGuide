@@ -1,0 +1,17 @@
+FLASH verified elf=972b6614130f646b1b195a3f5b493f6a8c480fee836b7fd7d4eff0ea8c519468
+WIFI source=ok
+WS connected session=1
+LIGHT BLE connected session=1
+LIGHT BLE left session=1
+WS end attempt=1 session=1 reason=close replies=104 delay_ms=250 heap=246436 minimum=237736 largest=225280 stack=4768
+WS connected session=2
+WS end attempt=2 session=2 reason=close replies=3 delay_ms=250 heap=249336 minimum=237736 largest=229376 stack=4768
+WS end attempt=3 session=2 reason=connect replies=0 delay_ms=500 heap=249336 minimum=237736 largest=229376 stack=4768
+WS end attempt=4 session=2 reason=connect replies=0 delay_ms=1000 heap=249336 minimum=237736 largest=229376 stack=4768
+WS end attempt=5 session=2 reason=connect replies=0 delay_ms=2000 heap=249336 minimum=237736 largest=229376 stack=4768
+WS end attempt=6 session=2 reason=connect replies=0 delay_ms=4000 heap=249336 minimum=237736 largest=229376 stack=4768
+WS end attempt=7 session=2 reason=connect replies=0 delay_ms=4000 heap=249336 minimum=237736 largest=229376 stack=4768
+WS end attempt=8 session=2 reason=connect replies=0 delay_ms=4000 heap=249336 minimum=237736 largest=229376 stack=4768
+WS end attempt=9 session=2 reason=connect replies=0 delay_ms=4000 heap=249336 minimum=237736 largest=229376 stack=4768
+WS end attempt=10 session=2 reason=connect replies=0 delay_ms=4000 heap=249336 minimum=237736 largest=229376 stack=4768
+WIFI source=ok

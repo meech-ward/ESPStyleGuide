@@ -1,0 +1,20 @@
+LINK boot role=ap elf=a80db79389bd35b2139e966e627bfe7c11dbbd62547603e782a2d69a1fb58d52
+LINK country=US channels=48
+LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+WIFI READY role=ap elf=a80db79389bd35b2139e966e627bfe7c11dbbd62547603e782a2d69a1fb58d52
+TEST send=overlength
+WIFI READY role=ap elf=a80db79389bd35b2139e966e627bfe7c11dbbd62547603e782a2d69a1fb58d52
+TEST send=incomplete
+WIFI READY role=ap elf=a80db79389bd35b2139e966e627bfe7c11dbbd62547603e782a2d69a1fb58d52
+TEST send=nul
+WIFI READY role=ap elf=a80db79389bd35b2139e966e627bfe7c11dbbd62547603e782a2d69a1fb58d52
+TEST send=empty
+LINK stopped enable=-1
+LINK boot role=ap elf=a80db79389bd35b2139e966e627bfe7c11dbbd62547603e782a2d69a1fb58d52
+LINK country=US channels=48
+LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+WIFI READY role=ap elf=a80db79389bd35b2139e966e627bfe7c11dbbd62547603e782a2d69a1fb58d52
+WIFI READY role=ap elf=a80db79389bd35b2139e966e627bfe7c11dbbd62547603e782a2d69a1fb58d52
+TEST done

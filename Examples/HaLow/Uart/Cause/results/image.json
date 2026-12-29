@@ -1,0 +1,25 @@
+{
+  "elf": "0ddcad376f45a36a208242b8f58a3718d45d3ca5229eb5f57fec9a5a321d825d",
+  "args": [
+    "--flash-mode",
+    "dio",
+    "--flash-size",
+    "16MB",
+    "--flash-freq",
+    "40m"
+  ],
+  "parts": {
+    "0x0": [
+      18880,
+      "bcc7647a31587c56f369eeb8f4030ec0fd5f6bdbe4685fcaa647d8b83b50a512"
+    ],
+    "0x8000": [
+      3072,
+      "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820"
+    ],
+    "0x10000": [
+      173776,
+      "05b78f6e867c1ae2a4c2e3231e727a0e6314cb4580b1bcd3e3f1179d85128878"
+    ]
+  }
+}

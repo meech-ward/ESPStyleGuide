@@ -1,0 +1,37 @@
+ap UART READY rx=4 tx=5 baud=115200 elf=8616bfa4b533774e17412640d03fdc16f8b85786a5056caa8ec7b1cd721c3a86
+sta UART READY rx=4 tx=5 baud=115200 elf=8616bfa4b533774e17412640d03fdc16f8b85786a5056caa8ec7b1cd721c3a86
+ap profile version=1.6.4.3-28977 bw=2MHz channels=9080,9160,9240 key=WPA-PSK power=6 mcs=255
+sta profile version=1.6.4.3-28977 bw=2MHz channels=9080,9160,9240 key=WPA-PSK power=6 mcs=255
+pair connected freq=9240
+pair disconnected
+pair disconnected
+pair connected freq=9080
+ap profile version=1.6.4.3-28977 bw=2MHz channels=9080,9160,9240 key=WPA-PSK power=6 mcs=255
+sta profile version=1.6.4.3-28977 bw=2MHz channels=9080,9160,9240 key=WPA-PSK power=6 mcs=255
+ap UART READY rx=4 tx=5 baud=115200 elf=8616bfa4b533774e17412640d03fdc16f8b85786a5056caa8ec7b1cd721c3a86
+sta UART READY rx=4 tx=5 baud=115200 elf=8616bfa4b533774e17412640d03fdc16f8b85786a5056caa8ec7b1cd721c3a86
+pair run=5a72d305 ping=sta faults=1
+ap WIRE start role=DROP run=5a72d305
+sta WIRE start role=PING run=5a72d305
+ap WIRE request seq=1 bytes=24
+sta WIRE accepted seq=1 try=1 bytes=24
+ap WIRE echoed seq=1
+sta WIRE reply seq=1 us=38983
+sta WIRE accepted seq=2 try=1 bytes=48
+ap WIRE request seq=2 bytes=48
+ap WIRE echoed seq=2
+sta WIRE reply seq=2 us=60126
+sta WIRE accepted seq=3 try=1 bytes=64
+ap WIRE request seq=3 bytes=64
+ap WIRE echoed seq=3
+sta WIRE reply seq=3 us=60154
+sta WIRE accepted seq=4 try=1 bytes=96
+ap WIRE request seq=4 bytes=96
+ap WIRE echoed seq=4
+sta WIRE reply seq=4 us=80211
+sta WIRE accepted seq=5 try=1 bytes=128
+sta WIRE retry seq=5 us=1000007
+sta WIRE accepted seq=5 try=2 bytes=128
+sta WIRE end error=263 stack=4188 min_free=384808
+ap UART READY rx=4 tx=5 baud=115200 elf=8616bfa4b533774e17412640d03fdc16f8b85786a5056caa8ec7b1cd721c3a86
+sta UART READY rx=4 tx=5 baud=115200 elf=8616bfa4b533774e17412640d03fdc16f8b85786a5056caa8ec7b1cd721c3a86

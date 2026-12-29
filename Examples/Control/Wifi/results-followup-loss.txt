@@ -1,0 +1,25 @@
+# c6
+FLASH verified elf=28dfe2a2a8bf46272892ab8cae1a0ebda5320dd070ded019fb27b0f75e5bc207
+BEGIN {'boot': '538672d907123173', 'source': 'generated', 'generation': '1', 'heap': '308132', 'min_heap': '304088', 'largest': '286720', 'http_stack': '4324', 'sample_stack': '4904', 'monitor_stack': '2808', 'fifo_bytes': '272', 'capacity': '6'}
+EMPTY error=0 {'first': '0', 'requested': '0', 'offered': '0', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+COMMANDS accepted=16 median_ms=3.85 max_ms=6.05 expiry_ms=252
+HISTORY first=1 count=18 stored=11 gaps=7 first_gaps=[7, 8, 9, 10, 11, 12, 13]
+HISTORY first=19 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=1 {'boot': '538672d907123173', 'source': 'generated', 'generation': '7', 'heap': '308136', 'min_heap': '298792', 'largest': '286720', 'http_stack': '4148', 'sample_stack': '4904', 'monitor_stack': '2744', 'fifo_bytes': '272', 'capacity': '6'}
+COMMANDS accepted=16 median_ms=3.93 max_ms=8.02 expiry_ms=257
+HISTORY first=25 count=18 stored=11 gaps=7 first_gaps=[31, 32, 33, 34, 35, 36, 37]
+HISTORY first=43 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=2 {'boot': '538672d907123173', 'source': 'generated', 'generation': '13', 'heap': '308120', 'min_heap': '298788', 'largest': '286720', 'http_stack': '4148', 'sample_stack': '4904', 'monitor_stack': '2744', 'fifo_bytes': '272', 'capacity': '6'}
+COMMANDS accepted=16 median_ms=3.95 max_ms=9.40 expiry_ms=252
+HISTORY first=49 count=18 stored=11 gaps=7 first_gaps=[55, 56, 57, 58, 59, 60, 61]
+HISTORY first=67 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=3 {'boot': '538672d907123173', 'source': 'generated', 'generation': '19', 'heap': '308136', 'min_heap': '298060', 'largest': '286720', 'http_stack': '4148', 'sample_stack': '4904', 'monitor_stack': '2744', 'fifo_bytes': '272', 'capacity': '6'}
+PASS
+BEGIN {'boot': '538672d907123173', 'source': 'generated', 'generation': '20', 'heap': '308132', 'min_heap': '298060', 'largest': '286720', 'http_stack': '4148', 'sample_stack': '4904', 'monitor_stack': '2744', 'fifo_bytes': '272', 'capacity': '6'}
+SAMPLE boot=538672d907123173 seq=72 ppm=502 temp_mc=25000 rh_milli=42000 age_ms=1639 error=0 {'first': '67', 'requested': '6', 'offered': '6', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+HISTORY first=73 count=96 stored=94 gaps=2 first_gaps=[112, 113]
+TIMING pause_ms=0 max_read_ms=700.53 max_save_ms=4.32 max_ack_ms=15.46 max_ack_interval_ms=799.38
+RuntimeError: unexpected loss

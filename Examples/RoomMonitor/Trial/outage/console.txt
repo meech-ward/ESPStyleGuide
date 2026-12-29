@@ -1,0 +1,61 @@
+BEFORE seq=2
+COMMAND CONNECT
+READ boot=7c7e7d8b08ab78eb revision=1 limit=1000 default=0 ppm=554 fault=0 warning=normal latest=none storage_fault=0 uncertain=0 armed=0 roundtrip_us=45182
+CONNECTED target=RoomAir
+END PASS
+AFTER seq=2
+BEFORE seq=2
+COMMAND READ
+READ boot=7c7e7d8b08ab78eb revision=1 limit=1000 default=0 ppm=554 fault=0 warning=normal latest=none storage_fault=0 uncertain=0 armed=1 roundtrip_us=55718
+END PASS
+AFTER seq=2
+BEFORE seq=7
+COMMAND READ
+READ boot=7c7e7d8b08ab78eb revision=1 limit=1000 default=0 ppm=542 fault=0 warning=normal latest=none storage_fault=0 uncertain=0 armed=1 roundtrip_us=29918
+END PASS
+AFTER seq=7
+BEFORE seq=7
+COMMAND SET 900
+SET ppm=900 att=0 roundtrip_us=22453
+END PASS
+AFTER seq=7
+BEFORE seq=7
+COMMAND READ
+READ boot=7c7e7d8b08ab78eb revision=2 limit=900 default=0 ppm=542 fault=0 warning=awaiting latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=21611
+END PASS
+AFTER seq=7
+BEFORE seq=9
+COMMAND READ
+READ boot=7c7e7d8b08ab78eb revision=2 limit=900 default=0 ppm=541 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=26822
+END PASS
+AFTER seq=9
+BEFORE seq=9
+COMMAND SET 1000
+SET ppm=1000 att=0 roundtrip_us=22554
+END PASS
+AFTER seq=9
+BEFORE seq=9
+COMMAND READ
+READ boot=7c7e7d8b08ab78eb revision=3 limit=1000 default=0 ppm=541 fault=0 warning=awaiting latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=27267
+END PASS
+AFTER seq=9
+BEFORE seq=12
+COMMAND READ
+READ boot=7c7e7d8b08ab78eb revision=3 limit=1000 default=0 ppm=539 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=31168
+END PASS
+AFTER seq=12
+BEFORE seq=16
+COMMAND READ
+READ boot=7c7e7d8b08ab78eb revision=3 limit=1000 default=0 ppm=534 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=56690
+END PASS
+AFTER seq=16
+BEFORE seq=16
+COMMAND DISCONNECT
+DOWN reason=534
+END PASS
+AFTER seq=16
+BEFORE seq=16
+COMMAND ID
+ID profile=sense elf_sha256=8168109e112d2b7b2cb1b69c8f4c1b8310d87734d884803c8eaa4da02bc16672 reset=11 target=RoomAir linked=0 sdk=v6.1.1
+END PASS
+AFTER seq=17

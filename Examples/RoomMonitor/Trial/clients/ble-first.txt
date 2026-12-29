@@ -1,0 +1,5 @@
+READY boot=a01e75654b613bda rev=2 limit=1100 mode=stale
+OBSERVED rev=3 limit=400
+SEND SET a01e75654b613bda 2 700
+REPLY result=conflict rev=3 limit=400 round_trip_us=90841
+PASS boot=a01e75654b613bda rev=3 limit=400 latest=conflict

@@ -1,0 +1,50 @@
+READY port=8123 rounds=12 drop=1
+INFO session=1 heap=319036 minimum=315112 largest=303104 stack=5064
+EXCHANGE fragments=3 interleaved_ping=ok order=ok split_bytes=128 joined=2
+ABORT partial=confirmed
+RETRY planned_ms=500 observed_ms=510
+RETRY planned_ms=1000 observed_ms=1012
+RETRY planned_ms=2000 observed_ms=2009
+RETRY planned_ms=4000 observed_ms=4033
+RETRY planned_ms=4000 observed_ms=4005
+INFO session=2 heap=319028 minimum=311620 largest=303104 stack=4848
+REJOIN old=STALE fresh=ok close=ok
+INFO session=3 heap=318824 minimum=311620 largest=303104 stack=4848
+ENDED case=size
+INFO session=4 heap=318824 minimum=311620 largest=303104 stack=4848
+ENDED case=aggregate
+INFO session=5 heap=318612 minimum=311620 largest=303104 stack=4848
+ENDED case=binary
+INFO session=6 heap=318400 minimum=311620 largest=303104 stack=4848
+ENDED case=order
+INFO session=7 heap=318188 minimum=311620 largest=303104 stack=4848
+ENDED case=alphabet
+INFO session=8 heap=317976 minimum=311620 largest=294912 stack=4848
+ENDED case=empty
+INFO session=9 heap=317764 minimum=311620 largest=294912 stack=4848
+ENDED case=incomplete
+INFO session=10 heap=317552 minimum=311620 largest=294912 stack=4848
+ENDED case=stall
+INFO session=11 heap=317340 minimum=311620 largest=294912 stack=4848
+SILENCE pong=ok wrong=expired
+INFO session=12 heap=317128 minimum=311616 largest=294912 stack=4848
+DROP NOW
+Traceback (most recent call last):
+  File "peer.py", line 271, in <module>
+    run(server, args.rounds, args.drop)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "peer.py", line 248, in run
+    client.text(timeout=40)
+    ~~~~~~~~~~~^^^^^^^^^^^^
+  File "peer.py", line 80, in text
+    code, value = self._next(timeout)
+                  ~~~~~~~~~~^^^^^^^^^
+  File "peer.py", line 74, in _next
+    code, data = self._receive(end)
+                 ~~~~~~~~~~~~~^^^^^
+  File "peer.py", line 57, in _receive
+    first, length = self._read(2, end)
+                    ~~~~~~~~~~^^^^^^^^
+  File "peer.py", line 50, in _read
+    chunk = self.sock.recv(size - len(data))
+TimeoutError: timed out

@@ -1,0 +1,30 @@
+FLASH verified elf=1c4d468547336c3573b62e185c292dfc07db0b89bfd980ec02a2a3886f47453c
+BLE connected session=1
+BLE subscribe session=1 enabled=1
+I (13887) NimBLE: GATT procedure initiated: notify;
+I (13887) NimBLE: att_handle=16
+TEST reject_notification=2
+BLE notify_failed session=1 status=6 retry=0
+I (18847) NimBLE: GATT procedure initiated: notify;
+I (18847) NimBLE: att_handle=16
+TEST read_failure=1 after=2
+SAMPLER step=read error=263
+BLE sensor error=263
+TEST reject_notification=4
+BLE notify_failed session=1 status=6 retry=0
+I (21597) NimBLE: GATT procedure initiated: notify;
+I (21597) NimBLE: att_handle=16
+TEST read_failure=2 after=2
+SAMPLER step=read error=263
+BLE sensor error=263
+I (26407) NimBLE: GATT procedure initiated: notify;
+I (26407) NimBLE: att_handle=16
+I (32467) NimBLE: GATT procedure initiated: notify;
+I (32467) NimBLE: att_handle=16
+I (37367) NimBLE: GATT procedure initiated: notify;
+I (37367) NimBLE: att_handle=16
+I (42027) NimBLE: GATT procedure initiated: notify;
+I (42027) NimBLE: att_handle=16
+BLE subscribe session=1 enabled=0
+BLE disconnected session=1 reason=531 updates=7 reads=2 queued=7 skipped=0 superseded=0 failed=2 stack=3612
+BLE advertise name=a17c0001 status=0

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XIAO ESP32-S3 Plus · Cost per operation</title>
+<style>
+:root{color-scheme:light;--ink:#172e32;--muted:#53676b;--line:#d1deda;--green:#00735f;--gray:#556c82;--blue:#3764b4}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f4;color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{margin:0 auto;padding:38px 26px;max-width:1050px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(30px,4vw,44px);letter-spacing:-.04em;line-height:1.1;margin:10px 0 12px}
+h2{font-size:20px;letter-spacing:-.025em}
+small,footer,.sub{color:var(--muted);font-size:14px}
+.tag{font:600 12px/1.45 ui-monospace,monospace;color:var(--green);letter-spacing:.09em;text-transform:uppercase}
+.controls{margin:25px 0 16px;display:grid;grid-template-columns:1.1fr 1fr .8fr;gap:16px}
+label,.column{font-size:13px;font-weight:600}
+input,select{font:inherit;font-size:16px;width:100%;height:46px;color:var(--ink);display:block;background:#fff;border:1px solid #adc1bc;border-radius:8px;margin-top:5px;padding:0 12px;min-width:0}
+select:focus,input:focus{outline:3px solid #6bd6be}
+.main,.budget{background:white;border:1px solid var(--line);border-radius:13px;padding:23px 26px}
+.header,.row{display:grid;grid-template-columns:136px 1fr 115px 115px;align-items:center;gap:15px}
+.header{color:var(--muted);font-size:13px;margin:21px 0 10px}
+.header div:nth-last-child(-n+2),.num{text-align:right}
+.row{padding:13px 0;border-top:1px solid #e4ebe9}
+.name{font-weight:650;line-height:1.35}
+.name small{display:block;font-weight:400;font-size:12px}
+.bar{height:19px;background:#edf1f0;border-radius:4px;overflow:hidden}
+.fill{height:100%;border-radius:4px}
+.num{font-weight:600;white-space:nowrap}
+.note{padding:14px 16px;background:#eaf5ef;color:#115441;margin-top:10px;border-radius:7px}
+#cost{display:block;font-size:14px;margin-top:3px}
+#about{margin-top:14px;max-width:79ch}
+.budget{margin-top:16px}
+table{margin:14px 0 8px;border-collapse:collapse;width:100%;font-size:14px}
+td,th{border-top:1px solid #e4ebe9;padding:9px 4px;text-align:right}
+th{color:var(--muted);font-weight:500}
+th:first-child,td:first-child{text-align:left}
+footer{margin-top:16px;padding:4px}
+details{margin-top:10px}
+summary{cursor:pointer;color:var(--green)}
+code{overflow-wrap:anywhere;display:block;font-size:12px;margin-bottom:6px}
+.over{color:#aa351c}
+@media(max-width:670px){
+ main{padding:24px 14px}.controls{grid-template-columns:1fr 1fr;gap:9px}.controls label:first-child{grid-column:span 2}label{min-width:0}
+ .main,.budget{padding:16px 13px}.header,.row{grid-template-columns:1fr auto auto;gap:6px 12px}
+ .bar{grid-row:2;grid-column:span 3;height:11px}.header div:nth-child(2){display:none}
+ .header,.name small{font-size:11px}.name,.num{font-size:14px}
+ table{font-size:12px}th,td{padding:8px 2px}.sub,footer{font-size:13px}
+}
+</style>
+</head>
+<body>
+<main>
+<div class="tag">XIAO ESP32-S3 Plus &nbsp; / &nbsp; 240 MHz &nbsp; / &nbsp; ESP-IDF 6.1.1</div>
+<h1>How much of one core?</h1>
+<p class="sub">Compare measured work across three firmware builds. Change the operation and rate to estimate its share of a single core.</p>
+<section class="controls" aria-label="Workload">
+<label>Operation<select id="op"></select></label>
+<label>Implementation<select id="variant"></select></label>
+<label>Operations per second<input id="rate" type="number" min="0" step="any" value="10000" required></label>
+</section>
+<section class="main">
+<h2 id="title">Time per operation</h2>
+<div class="header"><div>Build</div><div>Time from zero</div><div>Median</div><div>One core</div></div>
+<div id="rows"></div>
+<div class="note" role="status"><strong id="diff"></strong><span id="cost"></span></div>
+<p id="about" class="sub"></p>
+</section>
+<section class="budget">
+<h2>What each build costs</h2>
+<table><thead><tr><th>Build</th><th>App bytes</th><th>Extra bytes</th><th>Min. free heap</th><th>Min. stack left</th></tr></thead><tbody id="memory"></tbody></table>
+<p class="sub">All sizes in bytes. Selective applies -O2 only to the parser and recorder files. Heap covers internal 8-bit RAM. Stack covers the main task out of 12,800 bytes.</p>
+</section>
+<footer>
+<p>One XIAO ESP32-S3 Plus, 14 December 2026 · GNU C++26 · GCC 15.2.0 · No exceptions or RTTI</p>
+<p>Each time is the median of 36 warm batch averages. The estimate multiplies that elapsed time by the requested rate. It includes test checks and possible interruptions. Values above 100% exceed the time available on one core. Validate real deadlines under application load.</p>
+<details><summary>Measurement sources and firmware identities</summary>
+<p>The project archive includes the USB transcripts under Research/Board. Run <b>./check.sh replay</b> to verify the results. Each digest below identifies the running ELF.</p>
+<div id="sources"></div></details></footer>
+</main>
+<script>
+const data=[{"times": {"open": [137.3671875, 151.76953125, 137.15625], "held": [111.640625, 111.75, 112.16796875], "valid": [0.589765625, 0.702265625, 0.731484375, 0.7521875], "mixed": [0.5726412259615384, 0.6646259014423077, 0.6806640625, 0.6864483173076923], "ring": [0.31689453125, 0.321044921875]}, "app": 179008, "heap": 376372, "stack": 10368, "elf": "bee37f2a382fa1bcef3ee17757935892354143ff3af411628dbf6f55a4060d7c", "file": "results-size.txt"}, {"times": {"open": [137.3359375, 136.75, 137.078125], "held": [111.65625, 111.759765625, 112.177734375], "valid": [0.4312109375, 0.4686328125, 0.4978515625, 0.481171875], "mixed": [0.4201847956730769, 0.4704777644230769, 0.4695387620192308, 0.4484299879807692], "ring": [0.14308675130208331, 0.15557861328125]}, "app": 179936, "heap": 372168, "stack": 10368, "elf": "be8912cc2147b38903e200c82972a10d9b8e9e9d5c849c882a13c62e97d6c8a3", "file": "results-selective.txt"}, {"times": {"open": [134.1171875, 133.71875, 134.3125], "held": [110.388671875, 110.35546875, 110.65625], "valid": [0.45035156249999997, 0.4878125, 0.5044921874999999, 0.4794921875], "mixed": [0.4361853966346154, 0.4695387620192308, 0.48587740384615385, 0.45511568509615385], "ring": [0.15987141927083334, 0.167724609375]}, "app": 194912, "heap": 368648, "stack": 10400, "elf": "3b5460599d7e7edecc01959644a8cb5ccfb1cd835b51d3553f09b5ef8f400c42", "file": "results-speed.txt"}];
+const $=id=>document.getElementById(id);
+const defs={
+ ring:["Record a sample",["Plain ring","Recorder<128>"],"One operation generates a sample, buffers it, retrieves it, checks its value and updates the digest. The two-core delivery test is separate.",10000],
+ valid:["Parse a valid percentage",["Status and output","Direct expected","Guarded expected","Chained expected"],"Each batch processes 12,800 fields covering five valid inputs. Field selection and result checks are included.",1000],
+ mixed:["Parse mixed percentages",["Status and output","Direct expected","Guarded expected","Chained expected"],"Each batch processes 13,312 fields from five valid and eight failing inputs. Earlier exits can shorten a failed parse.",1000],
+ open:["Open, read and close NVS",["C API","IDF C++ handle","Lab load"],"One operation opens the display namespace, reads a saved byte and closes the handle. Read a setting once and keep it in memory when possible.",1],
+ held:["Read with a held handle",["C API","IDF C++ handle","Lab lookup"],"One operation reads an existing saved byte from an open handle. Each batch includes 256 reads. No writes are timed.",1]
+};
+const profiles=[["Size","-Os","#556c82"],["Selective","Two files at -O2","#00735f"],["Speed","-O2","#3764b4"]];
+const fmt=n=>n.toLocaleString("en-US");
+const percent=n=>n===0?"0%":n<.001?"<0.001%":n.toFixed(n<1?3:2)+"%";
+function render(){
+ const op=$("op").value,k=+$("variant").value,rate=$("rate").valueAsNumber;
+ const valid=Number.isFinite(rate)&&rate>=0&&rate<=1e9;
+ const values=data.map(d=>d.times[op][k]), peak=Math.max(...values), micro=["open","held"].includes(op);
+ const label=t=>micro?t.toFixed(2)+" µs":(t*1000).toFixed(1)+" ns";
+ $("title").textContent=defs[op][0];
+ $("rows").innerHTML=profiles.map(([title,flags,color],i)=>{
+ const time=values[i], pct=time*rate/10000;
+ return `<div class="row"><div class="name">${title}<small>${flags}</small></div><div class="bar" aria-hidden="true"><div class="fill" style="width:${time*100/peak}%;background:${color}"></div></div><div class="num">${label(time)}</div><div class="num ${valid&&pct>100?"over":""}">${valid?percent(pct):"—"}</div></div>`
+ }).join("");
+ const change=(values[0]-values[1])/values[0]*100, delta=(values[1]-data[1].times[op][0])*rate/10000;
+ $("diff").textContent=Math.abs(change)<1?"Size and Selective were within 1% for this operation.":"Selective took "+Math.abs(change).toFixed(1)+"% "+(change>0?"less":"more")+" time than Size per operation.";
+ $("cost").textContent=!valid?"Enter a rate between 0 and 1,000,000,000.":rate===0?"At zero operations per second the estimated load is zero.":k===0?"The selected implementation is the reference for this comparison.":"In the Selective build, this uses "+percent(Math.abs(delta))+" of one core "+(delta<0?"less":"more")+" than "+defs[op][1][0]+" at this rate.";
+ $("about").textContent=defs[op][2];
+}
+function update(){
+ const [title,names,about,rate]=defs[$("op").value];
+ $("variant").replaceChildren(...names.map((s,i)=>new Option(s,i)));
+ $("variant").value=names.length===3?"2":"1";
+ $("rate").value=rate;render();
+}
+for(const [id,[name]] of Object.entries(defs))$("op").add(new Option(name,id));
+data.forEach((d,i)=>{
+ const row=$("memory").insertRow();
+ [profiles[i][0],fmt(d.app),i?"+"+fmt(d.app-data[0].app):"—",fmt(d.heap),fmt(d.stack)].forEach(x=>row.insertCell().textContent=x);
+ const code=document.createElement("code");code.textContent=d.file+"  "+d.elf;$("sources").append(code);
+});
+$("op").onchange=update;$("variant").onchange=render;$("rate").oninput=render;update();
+</script></body></html>

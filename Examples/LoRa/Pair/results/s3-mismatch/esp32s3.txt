@@ -1,0 +1,7 @@
+PAIR ready chip=esp32s3 hz=907800000 dbm=-9 elf=5e8b9cd9c58c857f77a5cb7dda2d7dedd4b05524acbb1be3db999189e47c4d9e
+PAIR begin SEND 7149c91c
+PAIR missed seq=1 try=1 ms=391
+PAIR missed seq=1 try=2 ms=390
+PAIR missed seq=1 try=3 ms=390
+PAIR unconfirmed seq=1 sent=3
+PAIR end stack=3188

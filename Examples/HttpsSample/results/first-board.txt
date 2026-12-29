@@ -1,0 +1,21 @@
+FLASH verified elf=61f546db64f6b635db40322a86e05600535b057648219f15dadcb44223c68099
+# USB clock
+TIME invalid
+TIME OK
+# USB join
+WIFI ip=<IPv4>
+# USB source
+WIFI source=ok
+HTTPS seq=1 attempt=1 result=ack status=200 length=6 tls=0 flags=0 retry=0 us=544435 minimum=278744 stack=8968
+HTTPS seq=2 attempt=1 result=busy status=503 length=5 tls=0 flags=0 retry=1 us=490888 minimum=278744 stack=8968
+HTTPS seq=2 attempt=2 result=ack status=200 length=6 tls=0 flags=0 retry=0 us=492932 minimum=278724 stack=8928
+W (27658) HTTP_CLIENT: Connection timed out before data was ready!
+HTTPS seq=3 attempt=1 result=timeout status=0 length=-28679 tls=0 flags=0 retry=1 us=3449215 minimum=278708 stack=8848
+HTTPS seq=3 attempt=2 result=ack status=200 length=6 tls=0 flags=0 retry=0 us=488736 minimum=278552 stack=8848
+HTTPS seq=4 attempt=1 result=size status=200 length=128 tls=0 flags=0 retry=0 us=495133 minimum=278552 stack=8848
+E (28968) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x2700
+E (28968) esp-tls: Failed to open new connection
+E (28968) transport_base: Failed to open a new connection
+E (28968) HTTP_CLIENT: Connection failed, sock < 0
+HTTPS seq=6 attempt=1 result=open status=0 length=0 tls=9984 flags=0 retry=0 us=81890 minimum=278552 stack=8848
+HTTPS FAIL

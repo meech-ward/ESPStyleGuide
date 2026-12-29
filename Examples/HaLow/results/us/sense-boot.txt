@@ -1,0 +1,8 @@
+LINK boot role=station elf=7d624aed79227f86906ab312ad6c36e011f1210d9432a60a4d9bebba764d0f5e
+LINK country=US channels=48
+LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+WIFI READY role=station elf=7d624aed79227f86906ab312ad6c36e011f1210d9432a60a4d9bebba764d0f5e
+WIFI READY role=station elf=7d624aed79227f86906ab312ad6c36e011f1210d9432a60a4d9bebba764d0f5e
+WIFI READY role=station elf=7d624aed79227f86906ab312ad6c36e011f1210d9432a60a4d9bebba764d0f5e
+WIFI READY role=station elf=7d624aed79227f86906ab312ad6c36e011f1210d9432a60a4d9bebba764d0f5e

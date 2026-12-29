@@ -1,0 +1,12 @@
+PAIR ready chip=esp32s3 hz=907800000 dbm=-9 elf=fce694648d10733295fc9134168fbbc012c1d16c94d63839381dcb7fd1b6777a
+PAIR begin LISTEN a8715336
+WAKE report run=a8715336 rf=active
+WAKE event=1 irq=0002 elapsed_us=1100301
+WAKE ignored seq=1
+WAKE event=2 irq=0002 elapsed_us=391278
+WAKE ignored seq=1
+WAKE event=3 irq=0002 elapsed_us=389065
+WAKE ignored seq=1
+WAKE event=4 irq=0200 elapsed_us=1200842
+PAIR received total=0 repeats=0 replies=0 ignored=3
+PAIR end stack=3148

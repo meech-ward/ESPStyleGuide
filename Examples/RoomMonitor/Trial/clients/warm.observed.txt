@@ -1,0 +1,17 @@
+poll=1 boot=2b63ad2d6183a3ed panel=8 ws=8 rev=4 warning=awaiting sent=7 dropped=1 failed=0 min_heap=193928
+poll=2 boot=2b63ad2d6183a3ed panel=9 ws=9 rev=4 warning=normal sent=7 dropped=1 failed=1 min_heap=193928
+poll=3 boot=2b63ad2d6183a3ed panel=9 ws=9 rev=4 warning=normal sent=7 dropped=1 failed=1 min_heap=193928
+poll=4 boot=2b63ad2d6183a3ed panel=9 ws=9 rev=4 warning=normal sent=7 dropped=1 failed=1 min_heap=193928
+poll=5 boot=2b63ad2d6183a3ed panel=9 ws=9 rev=4 warning=normal sent=7 dropped=1 failed=1 min_heap=193928
+poll=6 boot=2b63ad2d6183a3ed panel=10 ws=10 rev=4 warning=normal sent=7 dropped=1 failed=2 min_heap=193928
+poll=7 boot=2b63ad2d6183a3ed panel=10 ws=10 rev=4 warning=normal sent=7 dropped=1 failed=2 min_heap=193928
+poll=8 boot=2b63ad2d6183a3ed panel=11 ws=11 rev=4 warning=normal sent=7 dropped=1 failed=3 min_heap=193928
+poll=9 boot=2b63ad2d6183a3ed panel=11 ws=11 rev=4 warning=normal sent=7 dropped=1 failed=3 min_heap=193928
+poll=10 boot=2b63ad2d6183a3ed panel=11 ws=11 rev=4 warning=normal sent=7 dropped=1 failed=3 min_heap=193928
+poll=11 boot=2b63ad2d6183a3ed panel=12 ws=12 rev=4 warning=normal sent=7 dropped=1 failed=4 min_heap=193928
+poll=12 boot=2b63ad2d6183a3ed panel=12 ws=12 rev=4 warning=normal sent=7 dropped=1 failed=4 min_heap=193928
+poll=13 boot=2b63ad2d6183a3ed panel=12 ws=12 rev=4 warning=normal sent=7 dropped=1 failed=4 min_heap=193928
+poll=14 boot=2b63ad2d6183a3ed panel=13 ws=13 rev=4 warning=normal sent=7 dropped=1 failed=4 min_heap=193928
+poll=15 boot=2b63ad2d6183a3ed panel=13 ws=13 rev=4 warning=normal sent=7 dropped=1 failed=5 min_heap=193928
+poll=16 boot=2b63ad2d6183a3ed panel=13 ws=13 rev=4 warning=normal sent=7 dropped=1 failed=5 min_heap=193928
+PASS  16 matching HTTP, panel and WebSocket checks over 6 panel identities

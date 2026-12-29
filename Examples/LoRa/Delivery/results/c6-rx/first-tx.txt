@@ -1,0 +1,12 @@
+RCP ready chip=esp32c6 elf=9722b8c8f3899dcc5ffdd6de19cfea028f91f5fb7850306b10a187e2afc1f431
+RCP begin TX SEED c900404e 11100111
+RCP state first=1 used=8
+RCP overflow refused=1
+RCP ack id=1 value=1 ms=138
+RCP ack id=2 value=1 ms=141
+RCP ack id=3 value=1 ms=141
+RCP missed id=4 try=1 ms=450
+RCP missed id=4 try=2 ms=449
+RCP missed id=4 try=3 ms=450
+RCP state first=4 used=5
+RCP end stack=2852

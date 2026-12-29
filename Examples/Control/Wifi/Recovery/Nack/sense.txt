@@ -1,0 +1,16 @@
+FLASH verified elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f
+WATCH name=a17c0001
+SCAN attempt=33
+CONNECTED attempt=33
+SUBSCRIBED attempt=33
+AIR attempt=33 transport=read state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+AIR attempt=33 transport=notify state=LIVE boot=b87a886e seq=1 ppm=1047 temp_mc=22207 rh_milli=35227 age_ms=39 error=0
+AIR attempt=33 transport=notify state=LIVE boot=b87a886e seq=2 ppm=1044 temp_mc=22244 rh_milli=35785 age_ms=29 error=0
+AIR attempt=33 transport=notify state=SENSOR boot=b87a886e seq=2 ppm=1044 temp_mc=22244 rh_milli=35785 age_ms=2129 error=264
+AIR attempt=33 transport=notify state=LIVE boot=b87a886e seq=3 ppm=1078 temp_mc=22733 rh_milli=35138 age_ms=30 error=0
+AIR attempt=33 transport=notify state=LIVE boot=b87a886e seq=4 ppm=1059 temp_mc=22586 rh_milli=35575 age_ms=29 error=0
+AIR attempt=33 transport=notify state=LIVE boot=b87a886e seq=5 ppm=1055 temp_mc=22482 rh_milli=35973 age_ms=49 error=0
+AIR attempt=33 transport=timer state=STALE boot=b87a886e seq=5 ppm=1055 temp_mc=22482 rh_milli=35973 age_ms=12044 error=0
+AIR attempt=33 transport=read state=STALE boot=b87a886e seq=5 ppm=1055 temp_mc=22482 rh_milli=35973 age_ms=12094 error=0
+DISCONNECTED attempt=33 reason=534
+STOPPED phase=idle attempts=33 links=18 subscriptions=18 reads=21 notifications=18 drops=0 ignored=0 stack=3472

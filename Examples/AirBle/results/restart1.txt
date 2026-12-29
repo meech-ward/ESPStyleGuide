@@ -1,0 +1,69 @@
+0 >P HELLO
+3 P BLE role=peripheral id=a7e95411 sdk=v6.1.1 elf=952ee85c65792c316a6ae38082576aba6171e80f41fe10c4e394393f2279b8c4 free=385600 min=379756 largest=368640 app_stack_left=4864 host_stack_left=3688
+4 P AIR stats boot=2393ddf4 name=a7e95411 active=0 connected=0 subscribed=0 busy=0 seq=10 reads=13 queued=8 skipped=2 failed=0 disconnects=13 sample_stack=5112
+4 >C HELLO
+9 C BLE role=central id=sense sdk=v6.1.1 elf=35a75330489b854770d0efd4b2056203e0541814636477e5edebb27806b9c334 free=279504 min=279472 largest=237568 app_stack_left=4520 host_stack_left=3180
+12 C CENTRAL phase=idle attempts=17 links=13 subscriptions=13 reads=13 notifications=8 drops=0 ignored=0 stack=3600
+12 >C WATCH 74ad6641
+13 C WATCH name=74ad6641
+13 C SCAN attempt=18
+13 >C STOP
+19 C STOPPED phase=idle attempts=18 links=13 subscriptions=13 reads=13 notifications=8 drops=0 ignored=0 stack=3600
+19 >P START 74ad6641
+24 P AIR start name=74ad6641 status=0
+24 >C WATCH 74ad6641
+24 C WATCH name=74ad6641
+25 C SCAN attempt=19
+181 C CONNECTED attempt=19
+196 P AIR connected session=14
+345 P AIR subscribe session=14 enabled=1
+360 C SUBSCRIBED attempt=19
+375 P AIR read seq=10 age_ms=26115 error=0
+392 C AIR attempt=19 transport=read state=STALE boot=2393ddf4 seq=10 ppm=910 temp_mc=23408 rh_milli=34205 age_ms=26115 error=0
+392 >P SAMPLE 4
+393 P AIR begin count=4 first=11
+5550 P AIR offer boot=2393ddf4 seq=11 ppm=925 temp_mc=23275 rh_milli=33722 time_ms=143934
+5552 P AIR notify seq=11 session=14 status=0
+5567 C AIR attempt=19 transport=notify state=LIVE boot=2393ddf4 seq=11 ppm=925 temp_mc=23275 rh_milli=33722 age_ms=1 error=0
+5567 >P RESET
+7890 C DISCONNECTED attempt=19 reason=520
+7891 C RETRY attempt=19 stage=stream code=520 delay_ms=250
+7892 C AIR attempt=19 transport=link state=OFFLINE boot=2393ddf4 seq=11 ppm=925 temp_mc=23275 rh_milli=33722 age_ms=2327 error=0
+7892 >P HELLO
+7895 P BLE role=peripheral id=idle sdk=v6.1.1 elf=952ee85c65792c316a6ae38082576aba6171e80f41fe10c4e394393f2279b8c4 free=385760 min=385760 largest=368640 app_stack_left=4864 host_stack_left=4108
+7897 P AIR stats boot=9a4da4a7 name=idle active=0 connected=0 subscribed=0 busy=0 seq=0 reads=0 queued=0 skipped=0 failed=0 disconnects=0 sample_stack=5852
+7897 >P START 74ad6641
+7902 P AIR start name=74ad6641 status=0
+8186 C SCAN attempt=20
+8341 C CONNECTED attempt=20
+8356 P AIR connected session=1
+8520 P AIR subscribe session=1 enabled=1
+8535 C SUBSCRIBED attempt=20
+8550 P AIR read seq=0 age_ms=0 error=0
+8566 C AIR attempt=20 transport=read state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+8566 >P SAMPLE 2
+8567 P AIR begin count=2 first=1
+13722 P AIR offer boot=9a4da4a7 seq=1 ppm=917 temp_mc=23494 rh_milli=33690 time_ms=7424
+13725 P AIR notify seq=1 session=1 status=0
+13741 C AIR attempt=20 transport=notify state=LIVE boot=9a4da4a7 seq=1 ppm=917 temp_mc=23494 rh_milli=33690 age_ms=1 error=0
+18622 P AIR offer boot=9a4da4a7 seq=2 ppm=919 temp_mc=23336 rh_milli=34156 time_ms=12324
+18624 P AIR notify seq=2 session=1 status=0
+18631 C AIR attempt=20 transport=notify state=LIVE boot=9a4da4a7 seq=2 ppm=919 temp_mc=23336 rh_milli=34156 age_ms=1 error=0
+19131 P AIR done count=2 offered=2 error=0
+19131 >C STOP
+19140 C DISCONNECTED attempt=20 reason=534
+19142 C STOPPED phase=idle attempts=20 links=15 subscriptions=15 reads=15 notifications=11 drops=0 ignored=0 stack=3584
+19142 >P PAUSE
+19143 P AIR pause status=0
+19143 >P HELLO
+19146 P BLE role=peripheral id=74ad6641 sdk=v6.1.1 elf=952ee85c65792c316a6ae38082576aba6171e80f41fe10c4e394393f2279b8c4 free=382076 min=380772 largest=360448 app_stack_left=4864 host_stack_left=3772
+19148 P AIR stats boot=9a4da4a7 name=74ad6641 active=0 connected=1 subscribed=0 busy=0 seq=2 reads=1 queued=2 skipped=0 failed=0 disconnects=0 sample_stack=5116
+19198 >P HELLO
+19198 P AIR subscribe session=1 enabled=0
+19199 P AIR disconnected session=1 reason=531
+19201 P BLE role=peripheral id=74ad6641 sdk=v6.1.1 elf=952ee85c65792c316a6ae38082576aba6171e80f41fe10c4e394393f2279b8c4 free=385604 min=380772 largest=368640 app_stack_left=4864 host_stack_left=3708
+19203 P AIR stats boot=9a4da4a7 name=74ad6641 active=0 connected=0 subscribed=0 busy=0 seq=2 reads=1 queued=2 skipped=0 failed=0 disconnects=1 sample_stack=5116
+19203 >C HELLO
+19208 C BLE role=central id=sense sdk=v6.1.1 elf=35a75330489b854770d0efd4b2056203e0541814636477e5edebb27806b9c334 free=279504 min=279472 largest=237568 app_stack_left=4520 host_stack_left=3180
+19211 C CENTRAL phase=idle attempts=20 links=15 subscriptions=15 reads=15 notifications=11 drops=0 ignored=0 stack=3584
+19211 END PASS

@@ -1,0 +1,32 @@
+READY
+COMMAND READY FORMAT
+START {"peer":"3d172be4","owner":"web","session":1,"current":0,"percent":0,"on":0,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":242572,"http_stack":4936}
+COMMAND SET 1 101 RANGE
+COMMAND SET broken FORMAT
+DELAYED EXPIRED
+COMMAND SET 1 80 APPLIED
+AFTER_SET {"peer":"3d172be4","owner":"web","session":1,"current":1,"percent":80,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":242544,"http_stack":4424}
+COMMAND SET 1 0 ORDER
+AFTER_TIMEOUT {"peer":"3d172be4","owner":"web","session":1,"current":0,"percent":0,"on":0,"expiries":1,"last_ms":254,"drops":0,"cutoffs":0,"minimum":240284,"http_stack":4424}
+COMMAND SET 2 0 APPLIED
+AFTER_ZERO {"peer":"3d172be4","owner":"web","session":1,"current":1,"percent":0,"on":0,"expiries":1,"last_ms":254,"drops":0,"cutoffs":0,"minimum":240284,"http_stack":4424}
+HOLD 3d172be4
+LOCAL {"peer":"3d172be4","owner":"ble","session":1,"current":0,"percent":0,"on":0,"expiries":3,"last_ms":251,"drops":0,"cutoffs":0,"minimum":240284,"http_stack":4424}
+LOCAL {"peer":"3d172be4","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":3,"last_ms":251,"drops":0,"cutoffs":0,"minimum":237736,"http_stack":4424}
+LOCAL {"peer":"3d172be4","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":3,"last_ms":251,"drops":0,"cutoffs":0,"minimum":237736,"http_stack":4424}
+LOCAL {"peer":"3d172be4","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":3,"last_ms":251,"drops":0,"cutoffs":0,"minimum":237736,"http_stack":4424}
+LOCAL {"peer":"3d172be4","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":3,"last_ms":251,"drops":0,"cutoffs":0,"minimum":237736,"http_stack":4424}
+LOCAL {"peer":"3d172be4","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":3,"last_ms":251,"drops":0,"cutoffs":0,"minimum":237736,"http_stack":4424}
+LOCAL {"peer":"3d172be4","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":3,"last_ms":251,"drops":0,"cutoffs":0,"minimum":237736,"http_stack":4424}
+LOCAL {"peer":"3d172be4","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":3,"last_ms":251,"drops":0,"cutoffs":0,"minimum":237736,"http_stack":4424}
+LOCAL {"peer":"3d172be4","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":3,"last_ms":251,"drops":0,"cutoffs":0,"minimum":237736,"http_stack":4424}
+LOCAL {"peer":"3d172be4","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":3,"last_ms":251,"drops":0,"cutoffs":0,"minimum":237736,"http_stack":4424}
+RELEASE {"peer":"3d172be4","owner":"idle","session":0,"current":0,"percent":0,"on":0,"expiries":3,"last_ms":251,"drops":1,"cutoffs":0,"minimum":237736,"http_stack":4424}
+COMMAND SET 99 90 STALE
+PREEMPTED polls=93 refused=93
+COMMAND READY FORMAT
+REJOIN {"peer":"3d172be4","owner":"web","session":2,"current":0,"percent":0,"on":0,"expiries":3,"last_ms":251,"drops":1,"cutoffs":0,"minimum":237736,"http_stack":4424}
+COMMAND SET 1 70 APPLIED
+RESTORED {"peer":"3d172be4","owner":"web","session":2,"current":1,"percent":70,"on":1,"expiries":3,"last_ms":251,"drops":1,"cutoffs":0,"minimum":237736,"http_stack":4424}
+COMMAND SET 2 0 APPLIED
+PASS old writer rejected, new writer accepted

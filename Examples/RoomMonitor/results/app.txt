@@ -1,0 +1,44 @@
+ROOM boot=0fedcba123456789 storage=0 station=-1 elf=0000000000000000000000000000000000000000000000000000000000000000
+APP PASS startup=station
+ROOM boot=0fedcba123456789 storage=0 station=0 elf=0000000000000000000000000000000000000000000000000000000000000000
+ROOM sampler unavailable=257
+ROOM HTTP status=0 port=80
+APP PASS startup=memory
+ROOM boot=0fedcba123456789 storage=0 station=0 elf=0000000000000000000000000000000000000000000000000000000000000000
+ROOM BLE unavailable=257
+ROOM HTTP status=0 port=80
+APP PASS startup=ble
+ROOM boot=0fedcba123456789 storage=0 station=0 elf=0000000000000000000000000000000000000000000000000000000000000000
+ROOM join failed=-1
+APP PASS startup=join
+ROOM boot=0fedcba123456789 storage=0 station=0 elf=0000000000000000000000000000000000000000000000000000000000000000
+ROOM archive unavailable=257
+ROOM HTTP status=0 port=80
+APP PASS startup=archive
+ROOM boot=0fedcba123456789 storage=0 station=0 elf=0000000000000000000000000000000000000000000000000000000000000000
+ROOM seq=1 ms=5700 ppm=500 temp_mc=25003 rh_milli=37002 rev=1 limit=400 streak=1 archive=no_source stack=0 minimum=0
+APP PASS two readings before CLOCK and JOIN
+ROOM boot=0fedcba123456789 storage=0 station=0 elf=0000000000000000000000000000000000000000000000000000000000000000
+ROOM HTTP status=0 port=80
+PANEL seq=1 status=LIVE age=0
+ROOM seq=1 ms=5700 ppm=500 temp_mc=25003 rh_milli=37002 rev=1 limit=400 streak=1 archive=no_source stack=0 minimum=0
+PANEL seq=2 status=LIVE age=0
+ROOM seq=2 ms=10600 ppm=500 temp_mc=25003 rh_milli=37002 rev=2 limit=450 streak=1 archive=queued stack=0 minimum=0
+PANEL seq=3 status=LIVE age=0
+ROOM seq=3 ms=15770 ppm=500 temp_mc=25003 rh_milli=37002 rev=2 limit=450 streak=2 archive=full stack=0 minimum=0
+SAMPLER step=read error=264
+SAMPLER step=stop error=264
+ROOM fault=264 retry_ms=2000
+PANEL seq=3 status=SENSOR age=4
+SAMPLER step=stop error=264
+ROOM fault=264 retry_ms=2000
+PANEL seq=3 status=SENSOR age=7
+PANEL seq=4 status=LIVE age=0
+ROOM seq=4 ms=29130 ppm=500 temp_mc=25003 rh_milli=37002 rev=2 limit=450 streak=1 archive=queued stack=0 minimum=0
+PANEL seq=5 status=LIVE age=0
+ROOM seq=5 ms=34030 ppm=500 temp_mc=25003 rh_milli=37002 rev=2 limit=450 streak=2 archive=queued stack=0 minimum=0
+API {"boot":"0fedcba123456789","revision":2,"limit":450,"from_default":false,"uncertain":false,"latest":"saved","result":"none","ppm":500,"temp_mc":25003,"rh_milli":37002,"sequence":5,"age_ms":20,"sensor_error":0,"storage_error":0,"warning":"active","streak":2,"uptime_ms":34050,"queued":0,"sent":1,"dropped":2,"failed":2,"retries":1,"heap":0,"min_heap":0,"stack":0}
+SAMPLER step=read error=263
+ROOM fault=263 retry_ms=2000
+PANEL seq=5 status=SENSOR age=14
+APP PASS outage, failed cleanup, fresh owner, stalled conversion

@@ -1,0 +1,21 @@
+FLASH verified elf=35a75330489b854770d0efd4b2056203e0541814636477e5edebb27806b9c334
+WATCH name=a17c0001
+SCAN attempt=1
+CONNECTED attempt=1
+SUBSCRIBED attempt=1
+AIR attempt=1 transport=read state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+AIR attempt=1 transport=notify state=LIVE boot=c19c0362 seq=1 ppm=1069 temp_mc=24541 rh_milli=32580 age_ms=39 error=0
+AIR attempt=1 transport=notify state=LIVE boot=c19c0362 seq=2 ppm=1095 temp_mc=24386 rh_milli=33185 age_ms=49 error=0
+DISCONNECTED attempt=1 reason=520
+RETRY attempt=1 stage=stream code=520 delay_ms=250
+AIR attempt=1 transport=link state=OFFLINE boot=c19c0362 seq=2 ppm=1095 temp_mc=24386 rh_milli=33185 age_ms=4145 error=0
+SCAN attempt=2
+RETRY attempt=2 stage=scan code=13 delay_ms=500
+SCAN attempt=3
+CONNECTED attempt=3
+SUBSCRIBED attempt=3
+AIR attempt=3 transport=read state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+AIR attempt=3 transport=notify state=LIVE boot=8be89701 seq=1 ppm=1114 temp_mc=24375 rh_milli=32720 age_ms=29 error=0
+AIR attempt=3 transport=notify state=LIVE boot=8be89701 seq=2 ppm=1111 temp_mc=24247 rh_milli=33327 age_ms=39 error=0
+AIR attempt=3 transport=notify state=LIVE boot=8be89701 seq=3 ppm=1118 temp_mc=24087 rh_milli=33790 age_ms=9 error=0
+AIR attempt=3 transport=timer state=STALE boot=8be89701 seq=3 ppm=1118 temp_mc=24087 rh_milli=33790 age_ms=12004 error=0

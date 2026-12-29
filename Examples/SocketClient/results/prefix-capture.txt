@@ -1,0 +1,6 @@
+# peer transport
+Connection to <host> closed by remote host.
+client_loop: send disconnect: Broken pipe
+# board transport
+Connection to <host> closed by remote host.
+client_loop: send disconnect: Broken pipe

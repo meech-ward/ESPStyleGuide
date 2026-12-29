@@ -1,0 +1,36 @@
+FLASH verified elf=1386fafdb68b73ef3bc985f2c5a1904afa400326f52485286c041b07b171680a
+FLOW count=6
+INFO boot=45dfc61203306bfb source=scd4x generation=17 heap=303620 min_heap=291500 largest=286720 http_stack=4156 sample_stack=4960 monitor_stack=2688 fifo_bytes=272 capacity=6
+PROGRESS first=101 requested=6 offered=6 pending=0 dropped=0 running=0 error=0
+SAMPLE boot=45dfc61203306bfb seq=106 ppm=991 temp_mc=22679 rh_milli=36606 age_ms=15607 error=0
+START first=107 count=6 boot=45dfc61203306bfb
+ITEM seq=107 ppm=993 temp_mc=23659 rh_milli=34029 time_ms=846984
+COMMIT seq=107 result=inserted
+DROP NOW
+PROBE result=timeout elapsed_ms=3000
+CONNECT attempt=1 delay_ms=250 ready
+INFO boot=45dfc61203306bfb source=scd4x generation=18 heap=305912 min_heap=291500 largest=278528 http_stack=4156 sample_stack=4960 monitor_stack=2688 fifo_bytes=272 capacity=6
+PROGRESS first=107 requested=6 offered=1 pending=1 dropped=0 running=1 error=0
+SAMPLE boot=45dfc61203306bfb seq=107 ppm=993 temp_mc=23659 rh_milli=34029 age_ms=4379 error=0
+ITEM seq=107 ppm=993 temp_mc=23659 rh_milli=34029 time_ms=846984
+COMMIT seq=107 result=duplicate
+ACK seq=107 REMOVED
+ITEM seq=108 ppm=980 temp_mc=23574 rh_milli=34571 time_ms=851884
+COMMIT seq=108 result=inserted
+ACK seq=108 REMOVED
+ITEM seq=109 ppm=973 temp_mc=23422 rh_milli=34984 time_ms=856514
+COMMIT seq=109 result=inserted
+ACK seq=109 REMOVED
+ITEM seq=110 ppm=957 temp_mc=23302 rh_milli=35419 time_ms=861144
+COMMIT seq=110 result=inserted
+ACK seq=110 REMOVED
+ITEM seq=111 ppm=954 temp_mc=23160 rh_milli=35677 time_ms=866044
+COMMIT seq=111 result=inserted
+ACK seq=111 REMOVED
+ITEM seq=112 ppm=943 temp_mc=23045 rh_milli=36040 time_ms=870674
+COMMIT seq=112 result=inserted
+ACK seq=112 REMOVED
+PROGRESS first=107 requested=6 offered=6 pending=0 dropped=0 running=0 error=0
+SAMPLE boot=45dfc61203306bfb seq=112 ppm=943 temp_mc=23045 rh_milli=36040 age_ms=545 error=0
+SQLITE boot=45dfc61203306bfb first=107 stored=6 missing=[] sha256=ebc67c5ab1ada901371d297f6a178a3ca5c62d6c02dcf26a9564e3f831e5e606
+PASS

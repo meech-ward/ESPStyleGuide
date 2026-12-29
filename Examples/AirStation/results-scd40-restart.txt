@@ -1,0 +1,14 @@
+FLASH verified elf=dc82a1d40c8eab8972de969eacd1b1dc79d45ad498d7664d47d3532d1dd7fe54
+INTERRUPT after_sample=1
+AIR target=esp32c6 sda=22 scl=23 address=0x62
+AIR sample=1 elapsed_ms=4630 co2_ppm=988 temp_c=23.20 rh_pct=37.12
+RESET
+BOOT 1
+AIR target=esp32c6 sda=22 scl=23 address=0x62
+AIR sample=1 elapsed_ms=4630 co2_ppm=971 temp_c=23.23 rh_pct=37.03
+AIR sample=2 elapsed_ms=9530 co2_ppm=967 temp_c=22.94 rh_pct=37.49
+AIR sample=3 elapsed_ms=14160 co2_ppm=957 temp_c=22.76 rh_pct=37.93
+AIR sample=4 elapsed_ms=19060 co2_ppm=953 temp_c=22.60 rh_pct=38.30
+AIR sample=5 elapsed_ms=23690 co2_ppm=948 temp_c=22.39 rh_pct=38.65
+AIR sample=6 elapsed_ms=28320 co2_ppm=948 temp_c=22.24 rh_pct=38.92
+AIR PASS

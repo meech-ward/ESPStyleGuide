@@ -1,0 +1,43 @@
+17092 ap RESET
+197983 station RESET
+844604 ap LINK boot role=ap elf=aac4314e633197ae701d8e3e9f28d6203e87707ae27747826b09aa73240860ac
+857733 ap LINK country=US channels=48
+996858 station LINK boot role=station elf=13e890e92e22b20db7eb0c9b735d18ca1c9c16fb1882cef65e6b5c2cbd116281
+1026042 station LINK country=US channels=48
+1544189 ap LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+1618872 ap LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+1622095 ap WIFI READY role=ap elf=aac4314e633197ae701d8e3e9f28d6203e87707ae27747826b09aa73240860ac
+1708665 station LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+1783146 station LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+1786452 station WIFI READY role=station elf=13e890e92e22b20db7eb0c9b735d18ca1c9c16fb1882cef65e6b5c2cbd116281
+1786474 ap TEST join
+2760007 ap LINK up=1 ms=1920
+2760453 ap WIFI ip=192.0.2.1
+2760474 station TEST join
+5516484 station LINK up=1 ms=4524
+5517009 station WIFI ip=192.0.2.2
+5517039 test listen mode=R
+5518420 ap MEDIA listen=R
+5518434 test send fps=5
+16292597 ap MEDIA END role=ap run=675442013 fps=5 audio=500 video=50 bytes=588766 crc=2715237388 elapsed_us=10549413 audio_gap_us=1154934 video_gap_us=1295214 buffer_us=1135375 error=0
+16293825 ap MEDIA late50=175 late100=143 late200=109 late400=104
+16294330 ap MEDIA export=590416
+16962030 ap MEDIA status=0 stack=5748 free=280659 low=239280 psram=8385724
+16962069 station MEDIA END role=station run=675442013 fps=5 audio=500 video=50 bytes=588766 crc=2715237388 elapsed_us=10586003 audio_gap_us=1123637 video_gap_us=1265185 buffer_us=1123843 error=0
+16962078 station MEDIA capture=270 camera=0 pending_in=1 replaced=220 stale=0 taken=50 released=50 pending=1 mic=0 samples=172800 nonzero=172800 varying=540 dma=0 period_us=10785519 camera_stack=2844 mic_stack=2700
+16962085 station MEDIA status=0 stack=5772 free=253707 low=206520 psram=8270048
+16962097 test complete
+16962105 station RESET
+17143296 ap RESET
+17761032 station LINK boot role=station elf=13e890e92e22b20db7eb0c9b735d18ca1c9c16fb1882cef65e6b5c2cbd116281
+17790180 station LINK country=US channels=48
+17970824 ap LINK boot role=ap elf=aac4314e633197ae701d8e3e9f28d6203e87707ae27747826b09aa73240860ac
+17983954 ap LINK country=US channels=48
+18472804 station LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+18547273 station LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+18550609 station WIFI READY role=station elf=13e890e92e22b20db7eb0c9b735d18ca1c9c16fb1882cef65e6b5c2cbd116281
+18665393 ap LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+18740097 ap LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+18743415 ap WIFI READY role=ap elf=aac4314e633197ae701d8e3e9f28d6203e87707ae27747826b09aa73240860ac
+18743438 test idle
+18746852 test done

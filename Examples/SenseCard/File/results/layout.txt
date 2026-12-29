@@ -1,0 +1,17 @@
+xtensa-esp-elf-g++ (crosstool-NG esp-15.2.0_20251204) 15.2.0
+
+33ecef417f5c5aae0f38a490f530d0c1604e1bd5319c71a1fb9cdb62771db7a6  .build/first.elf
+  217296 .build/first.bin
+.dram0.data             15676   1070146816
+.dram0.bss               6800   1070162496
+.flash.text            111996   1107296288
+3fc96abc 00001000 b (anonymous namespace)::create()::data
+3fc92a00 00001020 d (anonymous namespace)::create()::record
+
+2103eeae2e039381e0f89b090917439d1f925972d9f1acb496a5eda96150d078  .build/esp32s3/sense_file.elf
+  213184 .build/esp32s3/sense_file.bin
+.dram0.data             11548   1070146816
+.dram0.bss              10928   1070158368
+.flash.text            112012   1107296288
+3fc96ac0 00001000 b (anonymous namespace)::create()::data
+3fc95aa0 00001020 b (anonymous namespace)::create()::record

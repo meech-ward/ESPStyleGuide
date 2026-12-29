@@ -1,0 +1,51 @@
+CASE tcp both
+receiver_us=2122522
+both camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1602307 hold_us=3904 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000085 send_us=22095 credit_us=1730 free=225999 min=138632 largest=147456 psram=8188908 slots=3 stack=5532 camera_stack=4468 mic_stack=3424
+both A received=100 bytes=64000 tail=0 presend_p95_us=9163 presend_max_us=11984
+both V received=40 bytes=215275 tail=0 presend_p95_us=28234 presend_max_us=28336
+CASE ws both
+receiver_us=2128090
+both camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1604950 hold_us=4398 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000055 send_us=20213 credit_us=7762 free=224439 min=138632 largest=143360 psram=8189044 slots=3 stack=4628 camera_stack=4468 mic_stack=3424
+both A received=100 bytes=64000 tail=0 presend_p95_us=17902 presend_max_us=26948
+both V received=40 bytes=215446 tail=0 presend_p95_us=33408 presend_max_us=35733
+CASE tcp both
+receiver_us=2117051
+both camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1600441 hold_us=1950 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000057 send_us=16258 credit_us=658 free=226007 min=138632 largest=147456 psram=8188908 slots=3 stack=5532 camera_stack=4468 mic_stack=3424
+both A received=100 bytes=64000 tail=0 presend_p95_us=13363 presend_max_us=16538
+both V received=40 bytes=215254 tail=0 presend_p95_us=27301 presend_max_us=27324
+CASE ws both
+receiver_us=2126255
+both camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1603779 hold_us=4799 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000061 send_us=21876 credit_us=7783 free=220875 min=138632 largest=147456 psram=8189044 slots=3 stack=4628 camera_stack=4468 mic_stack=3424
+both A received=100 bytes=64000 tail=0 presend_p95_us=16851 presend_max_us=17864
+both V received=40 bytes=215471 tail=0 presend_p95_us=35861 presend_max_us=36315
+CASE tcp both
+receiver_us=2115223
+both camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1600456 hold_us=2289 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000083 send_us=18987 credit_us=1792 free=229967 min=138632 largest=147456 psram=8188908 slots=3 stack=5532 camera_stack=4468 mic_stack=3424
+both A received=100 bytes=64000 tail=0 presend_p95_us=9553 presend_max_us=14314
+both V received=40 bytes=215552 tail=0 presend_p95_us=27157 presend_max_us=27268
+CASE ws both
+receiver_us=2127287
+both camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1608512 hold_us=8265 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000052 send_us=43509 credit_us=3334 free=221515 min=138632 largest=139264 psram=8189044 slots=3 stack=4628 camera_stack=4468 mic_stack=3424
+both A received=100 bytes=64000 tail=0 presend_p95_us=49836 presend_max_us=54958
+both V received=40 bytes=215363 tail=0 presend_p95_us=37129 presend_max_us=40217
+CASE tcp both
+receiver_us=2119707
+both camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1601321 hold_us=1771 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000079 send_us=25317 credit_us=1721 free=230383 min=138632 largest=147456 psram=8188908 slots=3 stack=5532 camera_stack=4468 mic_stack=3424
+both A received=100 bytes=64000 tail=0 presend_p95_us=9483 presend_max_us=16876
+both V received=40 bytes=215498 tail=0 presend_p95_us=27257 presend_max_us=27510
+CASE ws both
+receiver_us=2131676
+both camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1603506 hold_us=8005 mic=0 blocks=100 dropped=4 dma=0 audio=96 mic_us=2000053 send_us=61614 credit_us=7483 free=223087 min=138632 largest=147456 psram=8189044 slots=3 stack=4628 camera_stack=4468 mic_stack=3424
+both A received=96 bytes=61440 tail=0 presend_p95_us=105715 presend_max_us=115397
+both V received=40 bytes=215561 tail=0 presend_p95_us=51904 presend_max_us=64539
+CASE tcp both
+receiver_us=2117238
+both camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1600439 hold_us=3359 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000068 send_us=30188 credit_us=749 free=227259 min=138632 largest=147456 psram=8188908 slots=3 stack=5532 camera_stack=4468 mic_stack=3424
+both A received=100 bytes=64000 tail=0 presend_p95_us=14474 presend_max_us=31076
+both V received=40 bytes=215534 tail=0 presend_p95_us=27562 presend_max_us=27667
+CASE ws both
+receiver_us=2124189
+both camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1602635 hold_us=8614 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000050 send_us=29645 credit_us=3217 free=221547 min=138632 largest=139264 psram=8189044 slots=3 stack=4628 camera_stack=4468 mic_stack=3424
+both A received=100 bytes=64000 tail=0 presend_p95_us=16650 presend_max_us=31932
+both V received=40 bytes=215336 tail=0 presend_p95_us=36695 presend_max_us=38246
+SenseStream PASS

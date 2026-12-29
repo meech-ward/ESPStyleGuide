@@ -1,0 +1,59 @@
+--- control.cpp
++++ control.cpp
+@@ -1,6 +1,8 @@
+ #include "bench_wifi.h"
+ #include "commands.hpp"
+ #include "sample.hpp"
++#include "transfer.hpp"
++#include "upload.hpp"
+ #include "transport.hpp"
+ 
+ #include <driver/gpio.h>
+@@ -66,13 +68,16 @@
+ #endif
+ 
+ void publish(history::Reading reading) {
++    unsigned sequence;
+     {
+         const std::lock_guard lock{commands.mutex};
+         recorder.offer(reading);
++        sequence = recorder.latest().item->sequence;
+     }
+ #if CONFIG_BT_NIMBLE_ENABLED
+     publish_snapshot();
+ #endif
++    upload::offer(sequence, reading.ppm);
+ }
+ 
+ // HTTPD owns the dial and session objects. The monitor enforces the output
+@@ -297,6 +302,11 @@
+     }
+     if (line == "STATE") {
+         return get_state(request);
++    }
++    if (line == "UPLOAD") {
++        const auto s = upload::stats();
++        return reply(request, "UPLOAD accepted=%u full=%u skipped=%u sent=%u failed=%u stale=%u retries=%u",
++                     s.accepted, s.full, s.skipped, s.sent, s.failed, s.stale, s.retries);
+     }
+     if (line == "INFO") {
+         constexpr auto ram = MALLOC_CAP_INTERNAL | MALLOC_CAP_8BIT;
+@@ -367,7 +377,9 @@
+ extern "C" void app_main() {
+     ESP_ERROR_CHECK(gpio_set_level(led, 1));
+     ESP_ERROR_CHECK(gpio_set_direction(led, GPIO_MODE_INPUT_OUTPUT));
+-    ESP_ERROR_CHECK(bench_wifi_start());
++    ESP_ERROR_CHECK(bench_wifi_init_station());
++    telemetry::sync_clock();
++    ESP_ERROR_CHECK(bench_wifi_join());
+     ESP_ERROR_CHECK(esp_event_handler_register(WIFI_EVENT, WIFI_EVENT_STA_DISCONNECTED,
+         [](void*, esp_event_base_t, std::int32_t, void*) { commands.disconnected(release); }, nullptr));
+ #if CONFIG_BT_NIMBLE_ENABLED
+@@ -385,6 +397,7 @@
+     if (xTaskCreate(enforce_deadline, "led_expiry", 3072, nullptr, 8, &monitor) != pdPASS) {
+         ESP_ERROR_CHECK(ESP_ERR_NO_MEM);
+     }
++    ESP_ERROR_CHECK(upload::start());
+     start_server();
+     std::printf("CONTROL ready source=%s boot=%s\n", source, boot);
+     while (true) {

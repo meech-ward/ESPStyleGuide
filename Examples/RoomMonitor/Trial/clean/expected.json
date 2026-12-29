@@ -1,0 +1,94 @@
+{
+  "capture_sha256": "5d4f7b3808cc057df08671c15f23c56a8f7d67402da361f60b7e4633f709c36e",
+  "through_snapshot": {
+    "boot": "eca5fa7ccc34d5c4",
+    "conversions": 72,
+    "stored": 71,
+    "confirmed": 71,
+    "observed": {
+      "longest_interval_ms": 4910,
+      "ending_at": 26,
+      "longest_delivery_us": 886412,
+      "minimum_sampler_stack": 4028,
+      "minimum_uploader_stack": 4244,
+      "minimum_internal_heap": 189024
+    },
+    "stored_without_ack": [],
+    "unconfirmed_absent": [],
+    "dropped": {
+      "no_source": 1
+    },
+    "fault_reports_before_last": 0,
+    "retries": 0
+  },
+  "full_usb": {
+    "boot": "eca5fa7ccc34d5c4",
+    "first_seq": 1,
+    "last_seq": 75,
+    "ble_service_us_by_att": {},
+    "web_service_us_by_result": {},
+    "panel": {
+      "all_rows_by_state": {
+        "LIVE": 263,
+        "OFFLINE": 56
+      },
+      "same_poll_redraws": 36,
+      "poll_counter_restarts": 0,
+      "skipped_poll_numbers": 10,
+      "other_boot_rows": 0,
+      "panel_ids_before": [],
+      "panel_ids_after": [
+        77
+      ],
+      "monitor_count_before": 3,
+      "monitor_count_after": 1,
+      "first_matched": 4,
+      "last_matched": 74,
+      "matched_rows_by_state": {
+        "LIVE": 259,
+        "OFFLINE": 7
+      },
+      "distinct_matched": 71,
+      "distinct_live": 71,
+      "matched_never_live": [],
+      "unseen_inside": [],
+      "offline_to_live": 7
+    },
+    "longest_interval_ms": 4910,
+    "wifi_after_sample": [
+      [
+        1,
+        "WIFI lease"
+      ],
+      [
+        1,
+        "WIFI source=ok"
+      ]
+    ],
+    "dropped_ids": {
+      "no_source": [
+        1
+      ]
+    },
+    "failed_ids": {},
+    "next_ack_after_failure": [],
+    "queued_without_result": [],
+    "browsers": {
+      "1250": {
+        "first": 3,
+        "last": 71,
+        "distinct": 69,
+        "missed": [],
+        "disconnected_rows": 0
+      },
+      "390": {
+        "first": 3,
+        "last": 71,
+        "distinct": 69,
+        "missed": [],
+        "disconnected_rows": 0
+      },
+      "both": 69
+    }
+  }
+}

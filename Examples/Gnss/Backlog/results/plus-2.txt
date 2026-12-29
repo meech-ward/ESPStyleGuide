@@ -1,0 +1,6 @@
+BACKLOG begin rx=44 baud=9600 timeout_ms=3000 elf=f654fcbd7c6bb6718859b4da1d7fe2ba1bdb6d85e459de6ba6954f56977f2947
+BACKLOG pause ring=2048 before=fix reports=3 initial_ms=2798 stalled_ms=5009 after=timeout buffered=1941 full=1 overflow=9 other=0
+BACKLOG recover ring=2048 reset=waiting state=fix reports=1 recovery_ms=1000
+BACKLOG pause ring=8192 before=fix reports=3 initial_ms=3009 stalled_ms=5009 after=timeout buffered=3195 full=0 overflow=0 other=0
+BACKLOG recover ring=8192 reset=waiting state=fix reports=1 recovery_ms=980
+BACKLOG end stack=2616

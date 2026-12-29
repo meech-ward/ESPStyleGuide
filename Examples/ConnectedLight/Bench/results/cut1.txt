@@ -1,0 +1,58 @@
+# C6 FLASH verified elf=cd6c547c92be267fe1ce9409776d7b9508f5f88fdd084ea68a082e4c314c7484
+# S3 FLASH verified elf=d027c2fedb1f9e9c59e08622828b4ad805c0f70b6b7ed62f4e43eba2b71d8b98
+2903 RELAY READY
+5448 PI USB C6 SOURCE
+5616 C6 WIFI source=ok
+5616 RELAY OK
+7120 C6 WS connected session=1
+7203 PI WS STATUS web 1 0 0 0
+7209 PI START {"peer":"9cc87fb7","owner":"web","session":1,"current":0,"percent":0,"on":0,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":242808,"http_stack":4932}
+7273 PI COMMAND SET 1 0 APPLIED
+7696 PI ZERO {"tick_gap_us":119683,"ble_gap_us":0,"last_on_us":0,"longest_on_us":0,"edges":0,"expired_on":0,"expired_zero":1,"web_cutoffs":0,"ble_writes":0}
+9456 PI DELAYED SET 2 85 320 EXPIRED
+9526 PI COMMAND SET 2 85 APPLIED
+10991 PI BEFORE_DROP {"peer":"9cc87fb7","owner":"web","session":1,"current":1,"percent":85,"on":1,"expiries":1,"last_ms":254,"drops":0,"cutoffs":0,"minimum":241176,"http_stack":4340}
+10992 PI USB C6 DROP
+11177 C6 WIFI disconnected reason=8 rssi=-67
+11178 C6 WIFI drop=ESP_OK
+11178 RELAY OK
+11178 C6 E (22689) transport_base: tcp_read error, errno=Software caused connection abort
+11178 C6 E (22689) transport_ws: Error read data(-2)
+11201 C6 WS end attempt=1 session=1 reason=read replies=4 delay_ms=250 heap=250584 minimum=241176 largest=229376 stack=4784
+11400 C6 E (22939) esp-tls: [sock=57] connect() error: Host is unreachable
+11401 C6 E (22939) transport_base: Failed to open a new connection: 32772
+11401 C6 E (22939) transport_ws: Error connecting to host <IPv4>:8123
+11415 C6 WS end attempt=2 session=1 reason=connect replies=0 delay_ms=500 heap=250616 minimum=241176 largest=233472 stack=4784
+11893 C6 E (23439) esp-tls: [sock=57] connect() error: Host is unreachable
+11900 C6 E (23439) transport_base: Failed to open a new connection: 32772
+11900 C6 E (23439) transport_ws: Error connecting to host <IPv4>:8123
+11901 C6 WS end attempt=3 session=1 reason=connect replies=0 delay_ms=1000 heap=250616 minimum=241176 largest=233472 stack=4784
+12172 C6 W (23709) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+12896 C6 E (24439) esp-tls: [sock=57] connect() error: Host is unreachable
+12896 C6 E (24439) transport_base: Failed to open a new connection: 32772
+12896 C6 E (24439) transport_ws: Error connecting to host <IPv4>:8123
+12899 C6 WS end attempt=4 session=1 reason=connect replies=0 delay_ms=2000 heap=249696 minimum=241176 largest=233472 stack=4784
+13861 C6 WIFI ip=<IPv4>
+14957 C6 W (26499) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:<id>, TALO:<id>, (ssn:1, win:64, cur_ssn:1), CONF:0xc0000005
+14966 C6 WS connected session=2
+15062 PI WS STATUS web 2 0 0 0
+16247 PI WIFI_BACK {"peer":"9cc87fb7","owner":"web","session":2,"current":0,"percent":0,"on":0,"expiries":2,"last_ms":254,"drops":0,"cutoffs":0,"minimum":241176,"http_stack":4340}
+17278 C6 E (28779) transport_ws: Error read data(-1)
+17379 C6 WS end attempt=5 session=2 reason=read replies=1 delay_ms=250 heap=248732 minimum=241176 largest=229376 stack=4704
+17379 PI AFTER_DROP {"tick_gap_us":119683,"ble_gap_us":0,"last_on_us":252098,"longest_on_us":252098,"edges":2,"expired_on":1,"expired_zero":1,"web_cutoffs":0,"ble_writes":0}
+17389 PIERR Traceback (most recent call last):
+17425 PIERR   File "<bench>/ConnectedLight/Bench/experiment.py", line 309, in <module>
+17425 PIERR     {"cut": cut, "hold": hold, "sign": sign, "sustain": sustain}[args.trial](listener, str(args.host))
+17425 PIERR     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+17425 PIERR   File "<bench>/ConnectedLight/Bench/experiment.py", line 93, in cut
+17425 PIERR     require(t["edges"] == 2 and t["web_cutoffs"] == 1 and not t["expired_on"], t)
+17428 PIERR     ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+17428 PIERR   File "<bench>/SocketClient/peer.py", line 18, in require
+17428 PIERR     raise ValueError(detail)
+17428 PIERR ValueError: {'tick_gap_us': 119683, 'ble_gap_us': 0, 'last_on_us': 252098, 'longest_on_us': 252098, 'edges': 2, 'expired_on': 1, 'expired_zero': 1, 'web_cutoffs': 0, 'ble_writes': 0}
+17671 C6 E (29159) esp-tls: [sock=57] delayed connect error: Connection reset by peer
+17679 C6 E (29169) transport_base: Failed to open a new connection: 32772
+17679 C6 E (29169) transport_ws: Error connecting to host <IPv4>:8123
+17679 C6 WS end attempt=6 session=2 reason=connect replies=0 delay_ms=500 heap=249316 minimum=241176 largest=233472 stack=4704
+17679 C6 WIFI source=ok
+17679 RELAY CLOSED

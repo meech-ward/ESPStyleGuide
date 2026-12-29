@@ -1,0 +1,9 @@
+RCP ready chip=esp32s3 elf=ee4648be9da7450117169556682b98a92eb72b7266e60460199ed1ece3941558
+RCP begin TX CUT ac09660d 10011111
+RCP state first=1 used=8
+RCP overflow refused=1
+RCP ack id=1 value=1 ms=146
+RCP ack id=2 value=0 ms=141
+RCP ack id=3 value=0 ms=141
+RCP ack id=4 value=1 ms=141
+RCP cut after=ack id=4

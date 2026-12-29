@@ -1,0 +1,31 @@
+BUILD profile=c6 chip=esp32c6 flash=4MB bytes=133792 header_3=0x20 elf=02c9dce6a28459518deb590bdc7392f0172de4a4f34769f8d23c74567dded5eb app=10f4c51e1ba145cfa1fc0e274308c1d44809a85616cf88f0939b90f23f1379ca bootloader=5f2253ef5406b72dd6fae1af5648fdfb27c333120e7a33b4a6acc908545d7349
+Chip type:          ESP32-C6FH4 (QFN32) (revision v0.1)
+Detected flash size: 4MB
+Hard resetting via RTS pin...
+Chip type:          ESP32-C6FH4 (QFN32) (revision v0.1)
+Hash of data verified.
+Hash of data verified.
+Hash of data verified.
+Hard resetting via RTS pin...
+FLASH verified elf=02c9dce6a28459518deb590bdc7392f0172de4a4f34769f8d23c74567dded5eb
+HELLO sdk=v6.1.1 chip=esp32c6 flash=4194304 boot=792c7e3031a43a64 elf=02c9dce6a28459518deb590bdc7392f0172de4a4f34769f8d23c74567dded5eb
+HELLO sdk=v6.1.1 chip=esp32c6 flash=4194304 boot=792c7e3031a43a64 elf=02c9dce6a28459518deb590bdc7392f0172de4a4f34769f8d23c74567dded5eb
+CHECK configured=4194304 heap_ok=1 free=477592 min=477576 largest=450560 stack_left=3760
+END PASS
+COMMANDS HELLO CHECK
+Chip type:          ESP32-C6FH4 (QFN32) (revision v0.1)
+Detected flash size: 4MB
+Hard resetting via RTS pin...
+HELLO sdk=v6.1.1 chip=esp32c6 flash=4194304 boot=6c0fbe3e53834d41 elf=02c9dce6a28459518deb590bdc7392f0172de4a4f34769f8d23c74567dded5eb
+HELLO sdk=v6.1.1 chip=esp32c6 flash=4194304 boot=6c0fbe3e53834d41 elf=02c9dce6a28459518deb590bdc7392f0172de4a4f34769f8d23c74567dded5eb
+CHECK configured=4194304 heap_ok=1 free=477592 min=477576 largest=450560 stack_left=3760
+END PASS
+COMMANDS HELLO CHECK
+Chip type:          ESP32-C6FH4 (QFN32) (revision v0.1)
+Detected flash size: 4MB
+Hard resetting via RTS pin...
+HELLO sdk=v6.1.1 chip=esp32c6 flash=4194304 boot=fa852de10f70909e elf=02c9dce6a28459518deb590bdc7392f0172de4a4f34769f8d23c74567dded5eb
+HELLO sdk=v6.1.1 chip=esp32c6 flash=4194304 boot=fa852de10f70909e elf=02c9dce6a28459518deb590bdc7392f0172de4a4f34769f8d23c74567dded5eb
+CHECK configured=4194304 heap_ok=1 free=477592 min=477576 largest=450560 stack_left=3760
+END PASS
+COMMANDS HELLO CHECK

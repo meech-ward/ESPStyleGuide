@@ -1,0 +1,4 @@
+.build/
+Examples/Meter/build/
+Examples/Meter/sdkconfig
+Examples/Meter/sdkconfig.old

@@ -1,0 +1,192 @@
+CHECK 1
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=39162 largest=3496 elapsed_us=473843
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1647 max=2104 ac_rms=88.8 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 2
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=38193 largest=3314 elapsed_us=473900
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1462 max=2031 ac_rms=84.9 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 3
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=34873 largest=3279 elapsed_us=473739
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1420 max=2032 ac_rms=88.4 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 4
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=33858 largest=2873 elapsed_us=473656
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1396 max=2032 ac_rms=90.6 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 5
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=33852 largest=2891 elapsed_us=473619
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1386 max=2028 ac_rms=91.6 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 6
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=33467 largest=2859 elapsed_us=473677
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1345 max=2023 ac_rms=94.9 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 7
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=33887 largest=2902 elapsed_us=473769
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1334 max=2020 ac_rms=95.2 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 8
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=33610 largest=2882 elapsed_us=473820
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1324 max=2036 ac_rms=97.1 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 9
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=33180 largest=2840 elapsed_us=473848
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1315 max=2028 ac_rms=98.9 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 10
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=33430 largest=2860 elapsed_us=473782
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1290 max=2042 ac_rms=101.4 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 11
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=33351 largest=2841 elapsed_us=473815
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000069 min=1280 max=2035 ac_rms=101.5 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 12
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=33733 largest=2893 elapsed_us=473694
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000069 min=1279 max=2046 ac_rms=103.5 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 13
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=33029 largest=2807 elapsed_us=473770
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1277 max=2042 ac_rms=104.2 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 14
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=33443 largest=2860 elapsed_us=473744
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1256 max=2047 ac_rms=105.9 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 15
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=33410 largest=2855 elapsed_us=473733
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1245 max=2048 ac_rms=107.8 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 16
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=33555 largest=2859 elapsed_us=473692
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000069 min=1250 max=2049 ac_rms=107.7 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 17
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=32876 largest=2803 elapsed_us=473708
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1244 max=2052 ac_rms=107.2 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 18
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=33586 largest=2870 elapsed_us=473645
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1227 max=2049 ac_rms=108.7 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 19
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=33708 largest=2881 elapsed_us=473664
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1243 max=2058 ac_rms=110.3 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 20
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=33120 largest=2821 elapsed_us=473727
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1228 max=2053 ac_rms=111.1 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 21
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=33486 largest=2858 elapsed_us=473665
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1233 max=2062 ac_rms=111.7 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 22
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=33954 largest=2912 elapsed_us=473649
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1212 max=2051 ac_rms=112.7 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 23
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=33422 largest=2846 elapsed_us=473652
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1214 max=2060 ac_rms=112.8 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+CHECK 24
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=33056 largest=2822 elapsed_us=473705
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1197 max=2062 ac_rms=115.7 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS

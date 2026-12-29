@@ -1,0 +1,36 @@
+FLASH verified elf=d78341171043fe64d640b95a7c00352bb3f40180b4d398d41220d0ee29600d63
+FLOW count=6
+INFO boot=093052a82ac46736 source=scd4x generation=4 heap=243952 min_heap=227904 largest=221184 http_stack=4156 sample_stack=4928 monitor_stack=2700 fifo_bytes=272 capacity=6
+PROGRESS first=1 requested=12 offered=12 pending=0 dropped=0 running=0 error=0
+SAMPLE boot=093052a82ac46736 seq=12 ppm=1085 temp_mc=21710 rh_milli=39243 age_ms=15433 error=0
+START first=13 count=6 boot=093052a82ac46736
+ITEM seq=13 ppm=1059 temp_mc=23659 rh_milli=34786 time_ms=97745
+COMMIT seq=13 result=inserted
+DROP NOW
+PROBE result=timeout elapsed_ms=3002
+CONNECT attempt=1 delay_ms=250 ready
+INFO boot=093052a82ac46736 source=scd4x generation=5 heap=242540 min_heap=227904 largest=221184 http_stack=4156 sample_stack=4928 monitor_stack=2700 fifo_bytes=272 capacity=6
+PROGRESS first=13 requested=6 offered=1 pending=1 dropped=0 running=1 error=0
+SAMPLE boot=093052a82ac46736 seq=13 ppm=1059 temp_mc=23659 rh_milli=34786 age_ms=4368 error=0
+ITEM seq=13 ppm=1059 temp_mc=23659 rh_milli=34786 time_ms=97745
+COMMIT seq=13 result=duplicate
+ACK seq=13 REMOVED
+ITEM seq=14 ppm=1081 temp_mc=23561 rh_milli=35348 time_ms=102655
+COMMIT seq=14 result=inserted
+ACK seq=14 REMOVED
+ITEM seq=15 ppm=1080 temp_mc=23427 rh_milli=35761 time_ms=107285
+COMMIT seq=15 result=inserted
+ACK seq=15 REMOVED
+ITEM seq=16 ppm=1087 temp_mc=23286 rh_milli=36136 time_ms=111915
+COMMIT seq=16 result=inserted
+ACK seq=16 REMOVED
+ITEM seq=17 ppm=1092 temp_mc=23179 rh_milli=36553 time_ms=116815
+COMMIT seq=17 result=inserted
+ACK seq=17 REMOVED
+ITEM seq=18 ppm=1089 temp_mc=23048 rh_milli=36837 time_ms=121445
+COMMIT seq=18 result=inserted
+ACK seq=18 REMOVED
+PROGRESS first=13 requested=6 offered=6 pending=0 dropped=0 running=0 error=0
+SAMPLE boot=093052a82ac46736 seq=18 ppm=1089 temp_mc=23048 rh_milli=36837 age_ms=637 error=0
+SQLITE boot=093052a82ac46736 first=13 stored=6 missing=[] sha256=606b6a825b2214bf3ab80ceaf3c6652a90ac7f00067a700761080cfcba2f3130
+PASS

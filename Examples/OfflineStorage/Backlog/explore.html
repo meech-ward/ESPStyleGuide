@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When does the recorder catch up? · ESP handbook</title>
+<style>
+:root{--ink:#142f38;--faded:#435f68;--teal:#006f65;--blue:#275799;--paper:#f6f7f3;--line:#d8e0dd}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1080px;padding:36px clamp(16px,4vw,48px) 60px;margin:auto}
+header,nav,.legend,.numbers,.knobs,.outputs{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:17px}
+small,header{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--teal)}
+h1,h2{font-weight:650;letter-spacing:-.04em;line-height:1.1;margin:0}
+h1{font-size:clamp(34px,5vw,56px);margin:28px 0 14px}
+h2{font-size:clamp(24px,3vw,32px);margin-top:7px}
+p{max-width:78ch;margin:12px 0;color:var(--faded)}
+section{margin-top:26px;padding:clamp(16px,3vw,30px);background:white;border:1px solid var(--line);border-radius:16px}
+.legend{justify-content:space-between;font-size:14px;font-weight:600}
+.legend span:before{content:'';display:inline-block;width:11px;height:11px;margin-right:6px;border-radius:2px;background:var(--blue)}
+.legend .new:before{background:var(--teal)}
+.legend time{margin-left:auto}
+.chart{--plot:clamp(160px,20vw,225px);margin:22px 3px 0 45px;position:relative;cursor:crosshair;touch-action:pan-y}
+svg{display:block;width:100%;height:var(--plot);overflow:visible}
+.axis{position:absolute;left:-49px;top:-9px;height:calc(var(--plot) + 18px);display:flex;flex-direction:column;justify-content:space-between;text-align:right;color:var(--faded);font-size:12px}
+input[type=range]{display:block;width:calc(100% + 16px);accent-color:var(--ink);margin:8px -8px 6px;cursor:pointer}
+.ticks{display:flex;justify-content:space-between;font-size:12px;color:var(--faded)}
+.numbers,.outputs{margin:20px 0 14px;display:grid;grid-template-columns:repeat(4,1fr)}
+.numbers div,.outputs div{font-size:14px;color:var(--faded)}
+b{display:block;font-size:clamp(22px,3vw,32px);font-weight:620;letter-spacing:-.035em;color:var(--ink)}
+#old{color:var(--blue)}#live{color:var(--teal)}
+button,input{font:inherit}
+button{cursor:pointer;border:1px solid #b4c6c1;color:var(--ink);background:white;border-radius:7px;font-size:14px;padding:8px 13px}
+button:hover,button[aria-pressed=true]{background:#def5ef;border-color:var(--teal)}
+button:focus-visible,input:focus-visible{outline:3px solid #bd6417;outline-offset:2px}
+#observation{background:#f0f5f7;padding:14px 16px;border-radius:8px;min-height:74px;max-width:none;color:var(--ink)}
+.knobs{align-items:end;margin:16px 0 20px}
+label{flex:1;min-width:145px;display:block;font-size:14px;color:var(--faded)}
+input[type=number]{width:100%;padding:9px 11px;display:block;border:1px solid #a7bcb6;border-radius:7px;font-size:18px;color:var(--ink);margin-top:4px}
+.outputs{grid-template-columns:repeat(3,1fr);padding-top:14px;border-top:1px solid var(--line)}
+footer{font-size:14px;margin-top:18px;color:var(--faded)}
+a{color:var(--teal)}
+@media(max-width:640px){main{padding-top:18px}.numbers,.outputs{grid-template-columns:repeat(2,1fr)}nav{display:grid;grid-template-columns:1fr 1fr;gap:6px}button{font-size:13px}.legend{gap:9px}.legend time{margin-left:0}.outputs div:last-child{grid-column:span 2}label{min-width:117px}}
+</style>
+<main>
+<header><span>ESP handbook &nbsp; / &nbsp; Offline storage</span><span>ESP32-C6 · SCD40</span></header>
+<h1>When does the recorder catch up?</h1>
+<p>The sensor started with 3,969 readings waiting in flash. While it sent them to the Pi, it took another 734 readings. The display saw all 734. The recorder missed the first 12.</p>
+<section aria-label="Recorded queue history">
+<div class="legend"><span>Preloaded</span><span class="new">New readings</span><time id="clock"></time></div>
+<div class="chart">
+<div class="axis" aria-hidden="true"><span>3,969</span><span>1,985</span><span>0</span></div>
+<svg viewBox="0 0 1000 200" preserveAspectRatio="none" role="img" aria-labelledby="description">
+<title id="description">Queue depth by conversion. The older records finish at reading 619, with 607 newer records still queued. The queue first empties at reading 728.</title>
+<path stroke="#d8e0dd" stroke-width="1" d="M0 0H1000 M0 100H1000 M0 200H1000"/>
+<path id="under" fill="#15867a"/><path id="over" fill="#3867a5"/>
+<path id="marker" stroke="#11272d" stroke-width="2" vector-effect="non-scaling-stroke" stroke-dasharray="4 3"/>
+</svg>
+<input aria-label="Select conversion" type="range" min="1" max="734" value="619" id="slider">
+<div class="ticks"><span>Reading 1</span><span>734</span></div>
+</div>
+<div class="numbers">
+<div>Reading<b id="seq"></b></div><div>Preloaded left<b id="old"></b></div>
+<div>New in flash<b id="live"></b></div><div>Total pending<b id="total"></b></div>
+</div>
+<nav aria-label="Jump to an event">
+<button data-row="1">Full queue</button><button data-row="13">First save</button>
+<button data-row="619">Last old record</button><button data-row="728">First empty</button>
+</nav>
+<p id="observation" aria-live="polite"></p>
+<footer>USB log order · Each position includes storage events after that conversion up to the next one. The time shown is sensor uptime at acquisition. Release times fall between those markers.</footer>
+</section>
+<section aria-labelledby="heading">
+<small>Planning estimate</small><h2 id="heading">Try a different workload</h2>
+<p>Start with the pending count at the point when delivery resumes. Assume constant rates and one outstanding upload. The recorder must also serve every new arrival.</p>
+<div class="knobs">
+<label>Pending readings<input id="size" type="number" min="1" max="3969" value="3969" step="1"></label>
+<label>Seconds per sample<input id="period" type="number" min=".01" max="86400" value="4.74" step="any"></label>
+<label>Releases per second<input id="rate" type="number" min="0" max="10000" value="1.38" step="any"></label>
+<button id="reset">Use measured rates</button>
+</div>
+<div class="outputs"><div>Net releases / s<b id="net"></b></div><div>Old records cleared<b id="clear"></b></div><div>Queue empty<b id="empty"></b></div></div>
+<p id="budget" aria-live="polite"></p>
+<footer>Allow for startup, retries, stalls and changing rates separately. The captured first release to first empty interval was 56 min 30 s to 56 min 39 s. This model uses average rates and ignores individual event timing.</footer>
+</section>
+<footer>ESP-IDF 6.1.1 · Dedicated 256 KiB flash ring · <a href="README.md">Test procedure</a> · <a href="results/expected.json">Replayed measurements</a></footer>
+</main>
+<script id="measurements" type="application/json">{"bins":[[5495,3969,0],[10395,3969,0],[15026,3969,0],[19926,3969,0],[24556,3969,0],[29185,3969,0],[34085,3969,0],[38716,3969,0],[43615,3969,0],[48246,3969,0],[52875,3969,0],[57776,3965,0],[62416,3958,1],[67326,3952,2],[71972,3945,3],[76606,3938,4],[81506,3932,5],[86146,3926,6],[90785,3919,7],[95686,3913,8],[100336,3906,9],[105256,3899,10],[109906,3893,11],[114545,3886,12],[119447,3880,13],[124076,3874,14],[128706,3867,15],[133606,3861,16],[138236,3854,17],[143136,3848,18],[147775,3842,19],[152677,3835,20],[157306,3829,21],[161947,3822,22],[166845,3816,23],[171476,3809,24],[176376,3803,25],[181006,3797,26],[185647,3792,27],[190546,3785,28],[195176,3779,29],[200076,3772,30],[204706,3766,31],[209336,3759,32],[214236,3753,33],[218876,3747,34],[223537,3740,35],[228436,3734,36],[233078,3727,37],[237979,3721,38],[242606,3715,39],[247236,3708,40],[252136,3701,41],[256766,3695,42],[261667,3689,43],[266305,3682,44],[270936,3675,45],[275837,3669,46],[280466,3662,47],[285366,3656,48],[290006,3649,49],[294907,3643,50],[299538,3636,51],[304166,3630,52],[309066,3623,53],[313697,3616,54],[318596,3609,55],[323226,3603,56],[327856,3597,57],[332765,3590,58],[337396,3583,59],[342297,3577,60],[346926,3571,61],[351560,3564,62],[356456,3557,63],[361086,3550,64],[365996,3544,65],[370626,3537,66],[375256,3530,67],[380155,3524,68],[384786,3518,69],[389685,3511,70],[394317,3505,71],[398946,3498,72],[403846,3491,73],[408476,3485,74],[413376,3479,75],[418006,3472,76],[422906,3466,77],[427535,3459,78],[432166,3452,79],[437076,3446,80],[441705,3439,81],[446606,3433,82],[451235,3426,83],[455866,3419,84],[460765,3413,85],[465396,3406,86],[470296,3400,87],[474926,3394,88],[479556,3387,89],[484456,3380,90],[489086,3373,91],[493986,3367,92],[498626,3360,93],[503255,3353,94],[508156,3347,95],[512786,3340,96],[517686,3334,97],[522355,3327,98],[526986,3321,99],[531896,3315,100],[536526,3308,101],[541426,3302,102],[546055,3296,103],[550697,3288,104],[555595,3282,105],[560226,3275,106],[565125,3269,107],[569756,3262,108],[574386,3256,109],[579286,3249,110],[583916,3242,111],[588815,3236,112],[593447,3230,113],[598075,3223,114],[602976,3217,115],[607605,3210,116],[612506,3204,117],[617135,3197,118],[622035,3191,119],[626665,3184,120],[631306,3177,121],[636206,3171,122],[640835,3164,123],[645736,3158,124],[650366,3151,125],[655006,3145,126],[659906,3138,127],[664535,3132,128],[669436,3125,129],[674065,3119,130],[678697,3112,131],[683595,3106,132],[688226,3099,133],[693126,3093,134],[697757,3086,135],[702396,3079,136],[707296,3073,137],[711926,3067,138],[716826,3060,139],[721457,3054,140],[726086,3047,141],[730986,3040,142],[735617,3033,143],[740516,3028,144],[745145,3021,145],[750045,3014,146],[754675,3008,147],[759306,3001,148],[764206,2994,149],[768836,2988,150],[773736,2981,151],[778367,2975,152],[782996,2968,153],[787896,2962,154],[792526,2955,155],[797426,2948,156],[802056,2943,157],[806685,2936,158],[811585,2929,159],[816228,2923,160],[821167,2916,161],[825796,2910,162],[830426,2904,163],[835326,2897,164],[839955,2891,165],[844856,2884,166],[849496,2878,167],[854136,2871,168],[859043,2864,169],[863686,2858,170],[868316,2851,171],[873216,2844,172],[877846,2837,173],[882746,2831,174],[887375,2824,175],[892276,2818,176],[896905,2811,177],[901536,2804,178],[906447,2798,179],[911075,2791,180],[915976,2784,181],[920606,2778,182],[925236,2771,183],[930135,2764,184],[934766,2757,185],[939666,2751,186],[944296,2745,187],[948925,2738,188],[953825,2732,189],[958456,2725,190],[963356,2718,191],[967987,2712,192],[972615,2705,193],[977516,2698,194],[982145,2692,195],[987046,2685,196],[991678,2678,197],[996576,2672,198],[1001205,2665,199],[1005836,2658,200],[1010736,2652,201],[1015366,2645,202],[1020266,2639,203],[1024895,2632,204],[1029525,2626,205],[1034425,2619,206],[1039057,2612,207],[1043956,2606,208],[1048586,2599,209],[1053216,2593,210],[1058116,2586,211],[1062745,2579,212],[1067646,2573,213],[1072276,2566,214],[1077177,2560,215],[1081806,2553,216],[1086435,2546,217],[1091336,2540,218],[1095966,2533,219],[1100866,2527,220],[1105496,2520,221],[1110126,2513,222],[1115026,2508,223],[1119697,2502,224],[1124596,2495,225],[1129226,2489,226],[1133866,2483,227],[1138766,2476,228],[1143395,2470,229],[1148295,2463,230],[1152925,2457,231],[1157556,2450,232],[1162468,2445,233],[1167114,2438,234],[1171745,2431,235],[1176646,2425,236],[1181275,2418,237],[1186176,2411,238],[1190805,2405,239],[1195715,2398,240],[1200346,2392,241],[1204977,2385,242],[1209876,2378,243],[1214505,2371,244],[1219415,2364,245],[1224046,2359,246],[1228686,2352,247],[1233586,2345,248],[1238215,2338,249],[1243116,2332,250],[1247746,2325,251],[1252376,2319,252],[1257286,2312,253],[1261916,2305,254],[1266817,2299,255],[1271446,2292,256],[1276076,2285,257],[1280976,2279,258],[1285606,2273,259],[1290506,2266,260],[1295136,2259,261],[1299766,2253,262],[1304666,2246,263],[1309306,2239,264],[1314205,2233,265],[1318836,2227,266],[1323466,2220,267],[1328366,2213,268],[1332996,2206,269],[1337895,2199,270],[1342527,2193,271],[1347425,2187,272],[1352056,2180,273],[1356686,2173,274],[1361586,2167,275],[1366216,2160,276],[1371116,2154,277],[1375745,2147,278],[1380376,2141,279],[1385275,2134,280],[1389906,2127,281],[1394805,2121,282],[1399436,2114,283],[1404065,2108,284],[1408965,2102,285],[1413597,2095,286],[1418526,2088,287],[1423156,2082,288],[1427796,2076,289],[1432696,2070,290],[1437326,2063,291],[1442246,2057,292],[1446878,2050,293],[1451505,2043,294],[1456406,2037,295],[1461035,2030,296],[1465936,2024,297],[1470565,2017,298],[1475197,2010,299],[1480096,2004,300],[1484726,1997,301],[1489625,1990,302],[1494256,1984,303],[1498886,1977,304],[1503787,1970,305],[1508416,1963,306],[1513316,1957,307],[1517946,1950,308],[1522846,1943,309],[1527476,1937,310],[1532106,1930,311],[1537016,1923,312],[1541645,1916,313],[1546546,1910,314],[1551176,1904,315],[1555807,1898,316],[1560706,1891,317],[1565346,1884,318],[1570246,1877,319],[1574877,1871,320],[1579506,1864,321],[1584406,1858,322],[1589035,1851,323],[1593936,1844,324],[1598565,1838,325],[1603196,1831,326],[1608096,1825,327],[1612728,1819,328],[1617635,1812,329],[1622266,1806,330],[1626895,1799,331],[1631796,1792,332],[1636426,1785,333],[1641326,1779,334],[1645957,1772,335],[1650855,1766,336],[1655486,1759,337],[1660126,1752,338],[1665026,1746,339],[1669656,1739,340],[1674557,1733,341],[1679187,1726,342],[1683817,1720,343],[1688723,1713,344],[1693355,1706,345],[1698255,1700,346],[1702886,1694,347],[1707516,1687,348],[1712416,1681,349],[1717086,1674,350],[1721985,1667,351],[1726616,1661,352],[1731245,1655,353],[1736146,1648,354],[1740776,1641,355],[1745676,1635,356],[1750306,1628,357],[1754936,1622,358],[1759836,1616,359],[1764465,1609,360],[1769366,1603,361],[1773995,1596,362],[1778626,1589,363],[1783525,1583,364],[1788166,1576,365],[1793066,1571,366],[1797696,1566,367],[1802336,1559,368],[1807236,1553,369],[1811866,1545,370],[1816766,1539,371],[1821396,1533,372],[1826036,1526,373],[1830935,1520,374],[1835566,1513,375],[1840466,1506,376],[1845096,1499,377],[1849997,1493,378],[1854626,1487,379],[1859266,1480,380],[1864166,1473,381],[1868796,1466,382],[1873696,1460,383],[1878326,1453,384],[1882955,1446,385],[1887856,1440,386],[1892496,1433,387],[1897396,1427,388],[1902026,1420,389],[1906676,1413,390],[1911576,1407,391],[1916206,1400,392],[1921106,1394,393],[1925736,1387,394],[1930365,1380,395],[1935266,1374,396],[1939895,1367,397],[1944795,1361,398],[1949425,1355,399],[1954056,1348,400],[1958957,1341,401],[1963585,1334,402],[1968486,1327,403],[1973116,1321,404],[1977746,1314,405],[1982657,1308,406],[1987286,1301,407],[1992186,1295,408],[1996815,1287,409],[2001716,1282,410],[2006346,1275,411],[2010985,1269,412],[2015916,1262,413],[2020546,1256,414],[2025176,1249,415],[2030086,1243,416],[2034715,1237,417],[2039626,1230,418],[2044256,1224,419],[2048886,1217,420],[2053786,1210,421],[2058416,1203,422],[2063316,1197,423],[2067956,1191,424],[2072586,1184,425],[2077486,1177,426],[2082116,1170,427],[2087016,1164,428],[2091645,1158,429],[2096275,1152,430],[2101175,1145,431],[2105807,1138,432],[2110706,1132,433],[2115336,1125,434],[2120236,1119,435],[2124866,1113,436],[2129500,1107,437],[2134397,1100,438],[2139026,1093,439],[2143936,1086,440],[2148566,1080,441],[2153195,1074,442],[2158097,1067,443],[2162727,1060,444],[2167635,1054,445],[2172268,1048,446],[2176915,1041,447],[2181816,1036,448],[2186446,1030,449],[2191345,1023,450],[2195976,1017,451],[2200605,1011,452],[2205506,1004,453],[2210145,999,454],[2215046,993,455],[2219676,987,456],[2224315,980,457],[2229217,973,458],[2233846,966,459],[2238756,960,460],[2243386,954,461],[2248015,947,462],[2252916,940,463],[2257546,933,464],[2262456,927,465],[2267085,920,466],[2271727,914,467],[2276626,907,468],[2281256,900,469],[2286156,894,470],[2290785,887,471],[2295416,880,472],[2300317,874,473],[2304946,867,474],[2309846,861,475],[2314506,855,476],[2319146,848,477],[2324056,842,478],[2328686,835,479],[2333335,829,480],[2338236,824,481],[2342876,818,482],[2347775,811,483],[2352406,804,484],[2357308,797,485],[2361935,791,486],[2366565,784,487],[2371465,777,488],[2376096,771,489],[2380995,764,490],[2385626,757,491],[2390256,751,492],[2395156,744,493],[2399785,737,494],[2404686,731,495],[2409325,725,496],[2413956,718,497],[2418856,711,498],[2423486,706,499],[2428386,700,500],[2433016,693,501],[2437646,686,502],[2442546,680,503],[2447186,673,504],[2452086,667,505],[2456726,660,506],[2461356,653,507],[2466256,647,508],[2470888,639,509],[2475785,633,510],[2480416,627,511],[2485066,620,512],[2489965,613,513],[2494596,606,514],[2499496,600,515],[2504126,593,516],[2509036,587,517],[2513666,581,518],[2518306,574,519],[2523206,568,520],[2527836,561,521],[2532736,554,522],[2537366,548,523],[2541996,541,524],[2546896,535,525],[2551536,528,526],[2556436,521,527],[2561066,515,528],[2565695,508,529],[2570596,502,530],[2575226,495,531],[2580125,489,532],[2584756,482,533],[2589385,475,534],[2594286,469,535],[2598916,462,536],[2603816,456,537],[2608446,450,538],[2613105,444,539],[2618006,438,540],[2622636,431,541],[2627535,424,542],[2632166,418,543],[2636796,412,544],[2641696,405,545],[2646325,398,546],[2651226,392,547],[2655856,385,548],[2660756,378,549],[2665386,372,550],[2670016,365,551],[2674926,359,552],[2679555,352,553],[2684465,345,554],[2689095,339,555],[2693726,332,556],[2698635,326,557],[2703266,319,558],[2708166,312,559],[2712796,306,560],[2717426,299,561],[2722326,293,562],[2726966,286,563],[2731866,280,564],[2736496,273,565],[2741126,266,566],[2746025,259,567],[2750656,253,568],[2755555,247,569],[2760186,240,570],[2764816,233,571],[2769716,226,572],[2774346,219,573],[2779248,213,574],[2783876,207,575],[2788516,200,576],[2793416,193,577],[2798045,186,578],[2802945,180,579],[2807575,173,580],[2812475,167,581],[2817107,160,582],[2821736,153,583],[2826640,147,584],[2831275,140,585],[2836176,133,586],[2840816,127,587],[2845446,120,588],[2850346,114,589],[2854975,107,590],[2859875,100,591],[2864506,94,592],[2869146,87,593],[2874054,81,594],[2878685,74,595],[2883586,67,596],[2888216,61,597],[2892846,54,598],[2897747,47,599],[2902376,41,600],[2907276,36,601],[2911936,30,602],[2916565,23,603],[2921470,17,604],[2926095,10,605],[2930997,5,606],[2935627,0,606],[2940256,0,600],[2945156,0,594],[2949786,0,588],[2954686,0,583],[2959315,0,578],[2963946,0,572],[2968845,0,567],[2973477,0,561],[2978376,0,555],[2983006,0,550],[2987648,0,544],[2992545,0,538],[2997176,0,532],[3002076,0,527],[3006706,0,521],[3011606,0,516],[3016236,0,511],[3020865,0,505],[3025766,0,500],[3030395,0,494],[3035296,0,488],[3039925,0,483],[3044557,0,477],[3049455,0,471],[3054097,0,466],[3058997,0,461],[3063626,0,455],[3068256,0,449],[3073156,0,444],[3077796,0,438],[3082696,0,433],[3087325,0,428],[3091955,0,422],[3096855,0,416],[3101486,0,410],[3106387,0,405],[3111016,0,400],[3115915,0,394],[3120546,0,389],[3125175,0,383],[3130086,0,377],[3134715,0,371],[3139615,0,366],[3144256,0,361],[3148885,0,355],[3153785,0,349],[3158415,0,343],[3163316,0,338],[3167946,0,332],[3172576,0,326],[3177478,0,321],[3182105,0,315],[3187007,0,310],[3191636,0,304],[3196266,0,299],[3201166,0,294],[3205796,0,288],[3210487,0,283],[3215386,0,278],[3220016,0,273],[3224918,0,267],[3229546,0,261],[3234446,0,256],[3239085,0,251],[3243715,0,245],[3248625,0,239],[3253258,0,234],[3257885,0,228],[3262786,0,223],[3267416,0,217],[3272315,0,212],[3276946,0,205],[3281846,0,200],[3286486,0,194],[3291116,0,189],[3296016,0,183],[3300645,0,177],[3305546,0,172],[3310175,0,166],[3314806,0,160],[3319706,0,155],[3324336,0,149],[3329236,0,143],[3333866,0,138],[3338506,0,132],[3343406,0,126],[3348036,0,120],[3352936,0,115],[3357566,0,110],[3362466,0,104],[3367095,0,99],[3371726,0,93],[3376625,0,87],[3381256,0,81],[3386156,0,76],[3390786,0,70],[3395416,0,64],[3400316,0,59],[3404956,0,53],[3409855,0,47],[3414486,0,42],[3419116,0,36],[3424016,0,31],[3428646,0,25],[3433556,0,20],[3438185,0,14],[3442817,0,9],[3447716,0,4],[3452345,0,0],[3457245,0,0],[3461875,0,0],[3466776,0,0],[3471405,0,0],[3476036,0,0],[3480936,0,0]],"capacity":3969,"rejected":12,"span":3475441,"oldReleaseSpan":[2873211,2882480]}</script>
+<script>
+"use strict";
+const get = id => document.getElementById(id);
+const text = (id, value) => get(id).textContent = value;
+const {bins, capacity, rejected, oldReleaseSpan, span} = JSON.parse(get("measurements").textContent);
+const x = i => i*1000/(bins.length-1);
+const y = depth => 200*(1-depth/capacity);
+const line = fn => bins.map((row,i) => x(i).toFixed(2)+" "+y(fn(row)).toFixed(2));
+get("under").setAttribute("d", "M0 200 L"+line(r=>r[2]).join(" L")+" L1000 200 Z");
+get("over").setAttribute("d", "M"+line(r=>r[1]+r[2]).join(" L")+" L"+line(r=>r[2]).reverse().join(" L")+" Z");
+const slider = get("slider");
+const duration = seconds => {
+  if (!Number.isFinite(seconds)) return "Never";
+  if (seconds < 1) return "<1 s";
+  const s = Math.round(seconds);
+  if (s >= 86400) return (s/86400).toFixed(1)+" days";
+  return (s>=3600? Math.floor(s/3600)+" h ":"")+(s>=60? Math.floor(s%3600/60)+" min ":"")+s%60+" s";
+};
+function select(seq) {
+  slider.value = seq;
+  const [ms,old,live] = bins[seq-1];
+  for (const [id,n] of Object.entries({seq,old,live,total:old+live})) text(id,n.toLocaleString("en-US"));
+  text("clock","Uptime "+duration(ms/1000));
+  get("marker").setAttribute("d","M"+x(seq-1)+" 0V200");
+  for(const button of document.querySelectorAll("[data-row]")) button.setAttribute("aria-pressed",Number(button.dataset.row)===seq);
+  text("observation",seq<=rejected ? "The display showed this reading, but flash was full when it arrived. The recorder never received it." :
+    seq===rejected+1 ? "The first new reading entered flash. The recorder still needed to finish the older records ahead of it." :
+    seq===619 ? "At the exact release of the last preloaded record, 607 newer readings were waiting. One more was released before the next conversion, leaving 606." :
+    old ? "The recorder is still receiving the preloaded records. New readings wait behind them in the same queue." :
+    live ? "All preloaded records have been released. The recorder still needs to catch up with newer readings." :
+    "The queue reached zero. The first 12 readings remain missing from the database.");
+}
+slider.oninput = () => select(Number(slider.value));
+for (const btn of document.querySelectorAll("[data-row]")) btn.onclick = () => select(Number(btn.dataset.row));
+document.querySelector("svg").onclick = event => {
+  const box = event.currentTarget.getBoundingClientRect();
+  select(1+Math.round(Math.min(1,Math.max(0,(event.clientX-box.left)/box.width))*(bins.length-1)));
+};
+const inputs = ["size","period","rate"].map(get);
+function calculate() {
+  if (!inputs.every(input=>input.value && input.validity.valid)) {
+    for (const id of ["net","clear","empty"]) text(id,"—");
+    text("budget","Enter 1 to 3,969 whole readings, a positive period and a nonnegative release rate.");
+    return;
+  }
+  const [size,period,rate] = inputs.map(input => input.valueAsNumber);
+  const net = rate - 1/period;
+  text("net",net===0?"0":Number(net.toPrecision(3)).toString());
+  text("clear",duration(size/rate));
+  text("empty",net>0?duration(size/net):"Never");
+  text("budget",net>0 ? "At these rates, new arrivals extend the wait by about "+duration(size/net-size/rate)+"." :
+    net===0 ? "Each new arrival uses one released slot. The queue stays at its starting depth." :
+    "The queue grows faster than the recorder can drain it. Estimated time until full is "+(size===capacity ? "zero." : duration((capacity-size)/(-net))+"."));
+}
+for (const input of inputs) input.oninput = calculate;
+get("reset").onclick = () => {
+  get("size").value=capacity;
+  get("period").value=(span/1000/(bins.length-1)).toFixed(4);
+  get("rate").value=((capacity-1)*2000/(oldReleaseSpan[0]+oldReleaseSpan[1])).toFixed(4);
+  calculate();
+};
+select(619);
+get("reset").click();
+</script>
+</html>

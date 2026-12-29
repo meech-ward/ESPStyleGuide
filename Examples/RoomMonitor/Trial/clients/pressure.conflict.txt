@@ -1,0 +1,7 @@
+request GET
+response boot=1239c5c97bd752c1 revision=1 limit=1000 result=none latest=none sequence=4
+request SET a61896adf08efede 1 920
+response boot=1239c5c97bd752c1 revision=1 limit=1000 result=conflict latest=conflict sequence=4
+request GET
+response boot=1239c5c97bd752c1 revision=1 limit=1000 result=none latest=conflict sequence=4
+PASS  Reused revision, previous boot rejected

@@ -1,0 +1,10 @@
+RCP ready chip=esp32s3 elf=ee4648be9da7450117169556682b98a92eb72b7266e60460199ed1ece3941558
+RCP begin TX RESUME e6f8813a
+RCP state first=4 used=5
+RCP ack id=4 value=0 ms=133
+RCP ack id=5 value=0 ms=141
+RCP ack id=6 value=0 ms=141
+RCP ack id=7 value=0 ms=141
+RCP ack id=8 value=0 ms=141
+RCP state first=9 used=0
+RCP end stack=2404

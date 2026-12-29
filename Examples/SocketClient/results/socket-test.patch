@@ -1,0 +1,111 @@
+--- a/Examples/SocketClient/TransportTest/check.cpp
++++ b/Examples/SocketClient/TransportTest/check.cpp
+@@ -4,6 +4,8 @@
+ #include <bench_wifi.h>
+ #include <esp_timer.h>
+ #include <esp_transport_ws.h>
++#include <lwip/sockets.h>
++#include <cerrno>
+ 
+ #include <cassert>
+ #include <cstdio>
+@@ -39,7 +41,7 @@
+ // Insert a station event after the adapter's last check and immediately
+ // before the application takes ownership or commits a parsed command.
+ enum class Change { none, connect_loss, connect_cycle, pause, cycle, loss, repeat, read_cycle };
+-enum class Setup { tcp, ws, configure, connect, upgrade, upgrade_cycle, open };
++enum class Setup { tcp, ws, configure, connect, upgrade, upgrade_cycle, missing_socket, option_error, option_cycle, open };
+ struct Attempt {
+     Setup setup;
+     int retry_ms;
+@@ -57,6 +59,9 @@
+     {Setup::configure, 1000},
+     {Setup::connect, 2000},
+     {Setup::upgrade, 4000},
++    {Setup::missing_socket, 4000},
++    {Setup::option_error, 4000},
++    {Setup::option_cycle, 4000},
+     {Setup::open, 4000, {{text, "discard", false}}},
+     {Setup::open, 250,
+      {{text, "fi", false, 5}, {text, "rst", false, 5}, {ping, "ok"}, {cont, "second"},
+@@ -84,6 +89,7 @@
+     {Setup::open, 250, {{text, "fresh"}}, {{text, "reply", 5}}, "fresh"},
+ };
+ int tcp, ws;
++bool upgraded{}, queried{}, configured{};
+ bool have_tcp{}, have_ws{}, connected{}, delivered{}, claimed{}, committed{};
+ unsigned session{}, ended{};
+ std::size_t current_attempt{}, read_index{}, write_index{};
+@@ -123,7 +129,29 @@
+     if (current().setup == Setup::upgrade_cycle) {
+         cycle();
+     }
+-    return current().setup == Setup::upgrade ? 503 : 101;
++    upgraded = current().setup != Setup::upgrade;
++    return upgraded ? 101 : 503;
++}
++
++int esp_transport_get_socket(int* handle) {
++    assert(handle == &tcp && have_tcp && have_ws && upgraded && !queried && !connected);
++    queried = true;
++    return current().setup == Setup::missing_socket ? -1 : static_cast<int>(100 + current_attempt);
++}
++
++int fake_setsockopt(int socket, int level, int option, const void* value, socklen_t length) {
++    assert(queried && socket == static_cast<int>(100 + current_attempt));
++    assert(!configured && !connected && level == IPPROTO_TCP && option == TCP_NODELAY);
++    assert(length == sizeof(int) && *static_cast<const int*>(value) == 1);
++    if (current().setup == Setup::option_error) {
++        errno = EINVAL;
++        return -1;
++    }
++    if (current().setup == Setup::option_cycle) {
++        cycle();
++    }
++    configured = true;
++    return 0;
+ }
+ 
+ int esp_transport_poll_read(int*, int timeout) {
+@@ -200,9 +228,14 @@
+         assert(write_index == current().writes.size());
+         assert(delivered == !current().message.empty());
+         assert(ended == session);
++        const auto setup = current().setup;
++        assert(queried == (setup == Setup::open || setup == Setup::missing_socket ||
++                           setup == Setup::option_error || setup == Setup::option_cycle));
++        assert(configured == (setup == Setup::open || setup == Setup::option_cycle));
++        upgraded = queried = configured = false;
+         if (++current_attempt == std::size(attempts)) {
+             assert(session == 19);
+-            std::puts("SocketClient transport checks passed. All 25 attempts settled.");
++            std::puts("SocketClient transport checks passed. All 28 attempts settled.");
+             std::exit(0);
+         }
+         read_index = write_index = 0;
+@@ -224,7 +257,7 @@
+ 
+     outbound::run({
+         .connected = [](unsigned id) {
+-            assert(!connected && current().setup == Setup::open && id == session + 1);
++            assert(configured && !connected && current().setup == Setup::open && id == session + 1);
+             ++session;
+             connected = true;
+             began = clock_ms;
+--- a/Examples/SocketClient/TransportTest/Fakes/esp_transport_tcp.h
++++ b/Examples/SocketClient/TransportTest/Fakes/esp_transport_tcp.h
+@@ -6,3 +6,4 @@
+ int esp_transport_connect(esp_transport_handle_t, const char*, int, int);
+ int esp_transport_read(esp_transport_handle_t, char*, int, int);
+ int esp_transport_poll_read(esp_transport_handle_t, int);
++int esp_transport_get_socket(esp_transport_handle_t);
+--- /dev/null
++++ b/Examples/SocketClient/TransportTest/Fakes/lwip/sockets.h
+@@ -0,0 +1,7 @@
++#pragma once
++
++#include <sys/socket.h>
++#include <netinet/tcp.h>
++
++int fake_setsockopt(int, int, int, const void*, socklen_t);
++#define setsockopt fake_setsockopt

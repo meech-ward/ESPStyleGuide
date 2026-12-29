@@ -1,0 +1,3 @@
+FLASH verified elf=35a75330489b854770d0efd4b2056203e0541814636477e5edebb27806b9c334
+DISCONNECTED attempt=2 reason=534
+STOPPED phase=idle attempts=2 links=2 subscriptions=2 reads=2 notifications=92 drops=0 ignored=0 stack=3552

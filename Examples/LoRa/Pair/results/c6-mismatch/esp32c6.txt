@@ -1,0 +1,7 @@
+PAIR ready chip=esp32c6 hz=907800000 dbm=-9 elf=b4626b48a72f4cd46ef0acd4f986e1ab28f90267785d999c795c57c353c60916
+PAIR begin SEND bdc10a22
+PAIR missed seq=1 try=1 ms=396
+PAIR missed seq=1 try=2 ms=389
+PAIR missed seq=1 try=3 ms=389
+PAIR unconfirmed seq=1 sent=3
+PAIR end stack=3664

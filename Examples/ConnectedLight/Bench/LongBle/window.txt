@@ -1,0 +1,2 @@
+FINAL {"peer":"9a2bbe40","owner":"idle","session":0,"current":0,"percent":0,"on":0,"expiries":0,"last_ms":0,"drops":6,"cutoffs":0,"minimum":247180,"http_stack":4928}
+WINDOW {"tick_gap_us":119903,"ble_gap_us":120208,"last_on_us":29969520,"longest_on_us":29969533,"edges":12,"expired_on":0,"expired_zero":0,"web_cutoffs":0,"ble_writes":1806,"lit_tick_us":5395,"gap_at":295}

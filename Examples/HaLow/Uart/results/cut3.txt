@@ -1,0 +1,21 @@
+ap UART READY rx=4 tx=5 baud=115200 elf=9fadd33f7c512ffbb56cd217082350338e792e40a8355f0fd74e2cf1e472ec05
+sta UART READY rx=4 tx=5 baud=115200 elf=9fadd33f7c512ffbb56cd217082350338e792e40a8355f0fd74e2cf1e472ec05
+ap profile version=1.6.4.3-28977 bw=2MHz channels=9080,9160,9240 key=WPA-PSK power=6 mcs=255
+sta profile version=1.6.4.3-28977 bw=2MHz channels=9080,9160,9240 key=WPA-PSK power=6 mcs=255
+pair connected freq=9240
+sta UART READY rx=4 tx=5 baud=115200 elf=9fadd33f7c512ffbb56cd217082350338e792e40a8355f0fd74e2cf1e472ec05
+cut run=cf7ccd73
+sta WIRE start role=PING run=cf7ccd73
+sta WIRE accepted seq=1 try=1 bytes=24
+cut received seq=1 bytes=24 us=27342
+cut ap_offline us=813369
+sta WIRE end error=264 stack=4172 min_free=384808
+cut stopped us=1012296
+sta UART READY rx=4 tx=5 baud=115200 elf=9fadd33f7c512ffbb56cd217082350338e792e40a8355f0fd74e2cf1e472ec05
+pair disconnected
+pair connected freq=9080
+ap profile version=1.6.4.3-28977 bw=2MHz channels=9080,9160,9240 key=WPA-PSK power=6 mcs=255
+sta profile version=1.6.4.3-28977 bw=2MHz channels=9080,9160,9240 key=WPA-PSK power=6 mcs=255
+ap UART READY rx=4 tx=5 baud=115200 elf=9fadd33f7c512ffbb56cd217082350338e792e40a8355f0fd74e2cf1e472ec05
+sta UART READY rx=4 tx=5 baud=115200 elf=9fadd33f7c512ffbb56cd217082350338e792e40a8355f0fd74e2cf1e472ec05
+pair idle

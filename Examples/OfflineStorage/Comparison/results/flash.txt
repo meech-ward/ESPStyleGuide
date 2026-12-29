@@ -1,0 +1,9 @@
+BENCH store=flash object=48 sample=40 elf=d364ff8534e9ae1d3b64f757e85474a71a0e17b83f94dea3e2864590bfed6b48
+OPEN capacity=3969 depth=0 us=238075 bytes=12 erases=1
+PHASE steady depth=0 writes=512 sum_us=579021 max_us=53517 acks=512 ack_us=449800 ack_max=10163 wall_us=1279960 task_us=780316 bytes=30912 erases=8 stack=7300 heap=469800
+PHASE full depth=3969 writes=3970 sum_us=5566273 max_us=60563 acks=1 ack_us=424 ack_max=424 wall_us=6811355 task_us=4054763 bytes=207960 erases=63 stack=7300 heap=469800
+END PASS
+BENCH store=flash object=48 sample=40 elf=d364ff8534e9ae1d3b64f757e85474a71a0e17b83f94dea3e2864590bfed6b48
+OPEN capacity=3969 depth=3969 us=280711 bytes=0 erases=0
+PHASE drain depth=0 writes=0 sum_us=0 max_us=0 acks=3969 ack_us=2900300 ack_max=10169 wall_us=3739968 task_us=2102066 bytes=31752 erases=0 stack=7300 heap=469800
+END PASS

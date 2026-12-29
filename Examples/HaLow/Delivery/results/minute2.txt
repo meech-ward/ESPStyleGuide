@@ -1,0 +1,159 @@
+18661 ap RESET
+200606 station RESET
+419209 ap LINK boot role=ap elf=4766f991162880010f0fd81709a4c73bddcaba874378a236a2276d3148a7b239
+432255 ap LINK country=US channels=48
+549931 station LINK boot role=station elf=4201bb1371295319a94088fa7b35f8945b0300d6d8098cc8a4a4fdf2b7f1f454
+578223 station LINK country=US channels=48
+1109374 ap LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+1181848 ap LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+1184876 ap WIFI READY role=ap elf=4766f991162880010f0fd81709a4c73bddcaba874378a236a2276d3148a7b239
+1242007 station LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+1313268 station LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+1316462 station WIFI READY role=station elf=4201bb1371295319a94088fa7b35f8945b0300d6d8098cc8a4a4fdf2b7f1f454
+1316501 ap TEST SEED 3953369502 faults
+1328882 ap LINK state run=3953369502 last=0 sum=0
+1328930 station TEST SEED 3953369502 faults
+1338989 station LINK pressure blocked=1024 capacity=8
+1346337 station LINK state run=3953369502 first=1 used=8
+1346373 ap TEST join
+2292344 ap WIFI ip=192.0.2.1
+2292402 station TEST join
+4958689 station WIFI ip=192.0.2.2
+4968240 station LINK send id=1 attempt=1 sent=1
+5104588 ap LINK apply id=1 sum=0
+5123206 station LINK confirmed id=1 used=8
+5129709 station LINK send id=2 attempt=1 sent=1
+5143598 ap LINK apply id=2 sum=7
+5143957 ap LINK drop id=2
+6134191 station LINK send id=2 attempt=2 sent=1
+6139943 ap LINK duplicate id=2 sum=7
+6158143 station LINK confirmed id=2 used=8
+6164763 station LINK send id=3 attempt=1 sent=1
+6181047 ap LINK apply id=3 sum=21
+6198189 station LINK confirmed id=3 used=8
+6204735 station LINK send id=4 attempt=1 sent=1
+6217730 ap LINK apply id=4 sum=42
+6218047 ap LINK hold id=4
+6220448 ap LINK resources stack=6416 free=301320 minimum=299648
+6220478 ap RESET
+6621014 ap LINK boot role=ap elf=4766f991162880010f0fd81709a4c73bddcaba874378a236a2276d3148a7b239
+6634017 ap LINK country=US channels=48
+7301048 ap LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+7373569 ap LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+7376780 ap WIFI READY role=ap elf=4766f991162880010f0fd81709a4c73bddcaba874378a236a2276d3148a7b239
+7376819 ap TEST OPEN 3953369502 faults
+7384139 ap LINK state run=3953369502 last=4 sum=42
+7384212 station LINK send id=4 attempt=2 sent=1
+67405917 ap TEST join
+68351159 ap WIFI ip=192.0.2.1
+77343766 station LINK send id=4 attempt=3 sent=1
+77479207 ap LINK duplicate id=4 sum=42
+77496577 station LINK confirmed id=4 used=8
+77503090 station LINK send id=5 attempt=1 sent=1
+77513699 ap LINK apply id=5 sum=70
+77532623 station LINK confirmed id=5 used=8
+77539067 station LINK send id=6 attempt=1 sent=1
+77552202 ap LINK apply id=6 sum=105
+77568775 station LINK hold id=6
+77571139 station LINK resources stack=6400 free=315316 minimum=311608
+77571176 station RESET
+77920530 station LINK boot role=station elf=4201bb1371295319a94088fa7b35f8945b0300d6d8098cc8a4a4fdf2b7f1f454
+77948890 station LINK country=US channels=48
+78637620 station LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+78708896 station LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+78712061 station WIFI READY role=station elf=4201bb1371295319a94088fa7b35f8945b0300d6d8098cc8a4a4fdf2b7f1f454
+78712096 station TEST OPEN 3953369502 clean
+78722961 station LINK state run=3953369502 first=6 used=8
+78722992 station TEST join
+82797259 station WIFI ip=192.0.2.2
+82805273 station LINK send id=6 attempt=1 sent=1
+82891401 ap LINK duplicate id=6 sum=105
+82915836 station LINK confirmed id=6 used=8
+82923195 station LINK send id=7 attempt=1 sent=1
+83039968 ap LINK apply id=7 sum=147
+83057717 station LINK confirmed id=7 used=8
+83063618 station LINK send id=8 attempt=1 sent=1
+83136852 ap LINK apply id=8 sum=196
+83137292 ap LINK hold id=8
+83139689 ap LINK resources stack=6464 free=301400 minimum=297752
+83139730 station RESET
+83321608 ap RESET
+83503699 station LINK boot role=station elf=4201bb1371295319a94088fa7b35f8945b0300d6d8098cc8a4a4fdf2b7f1f454
+83517327 station LINK country=US channels=48
+83722188 ap LINK boot role=ap elf=4766f991162880010f0fd81709a4c73bddcaba874378a236a2276d3148a7b239
+83735202 ap LINK country=US channels=48
+84206069 station LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+84277366 station LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+84280631 station WIFI READY role=station elf=4201bb1371295319a94088fa7b35f8945b0300d6d8098cc8a4a4fdf2b7f1f454
+84417296 ap LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+84489772 ap LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+84492808 ap WIFI READY role=ap elf=4766f991162880010f0fd81709a4c73bddcaba874378a236a2276d3148a7b239
+84492843 ap TEST OPEN 3953369502 clean
+84500089 ap LINK state run=3953369502 last=8 sum=196
+84500129 station TEST OPEN 3953369502 clean
+84511011 station LINK state run=3953369502 first=8 used=8
+84511051 ap TEST join
+85472328 ap WIFI ip=192.0.2.1
+85472389 station TEST join
+88130409 station WIFI ip=192.0.2.2
+88139841 station LINK send id=8 attempt=1 sent=1
+88266047 ap LINK duplicate id=8 sum=196
+88283795 station LINK confirmed id=8 used=8
+88290310 station LINK send id=9 attempt=1 sent=1
+88301526 ap LINK apply id=9 sum=252
+88319195 station LINK confirmed id=9 used=7
+88325777 station LINK send id=10 attempt=1 sent=1
+88340523 ap LINK apply id=10 sum=315
+88357196 station LINK confirmed id=10 used=6
+88363807 station LINK send id=11 attempt=1 sent=1
+88374502 ap LINK apply id=11 sum=385
+88392181 station LINK confirmed id=11 used=5
+88398805 station LINK send id=12 attempt=1 sent=1
+88409498 ap LINK apply id=12 sum=462
+88427191 station LINK confirmed id=12 used=4
+88433342 station LINK send id=13 attempt=1 sent=1
+88446506 ap LINK apply id=13 sum=546
+88466212 station LINK confirmed id=13 used=3
+88472810 station LINK send id=14 attempt=1 sent=1
+88483475 ap LINK apply id=14 sum=637
+88501186 station LINK confirmed id=14 used=2
+88507806 station LINK send id=15 attempt=1 sent=1
+88520226 ap LINK apply id=15 sum=735
+88544188 station LINK confirmed id=15 used=1
+88550808 station LINK send id=16 attempt=1 sent=1
+88560537 ap LINK apply id=16 sum=840
+88577207 station LINK confirmed id=16 used=0
+88577724 station LINK drained next=17
+88580048 station LINK resources stack=6400 free=315332 minimum=313180
+88580079 test verify
+88580105 station RESET
+88761822 ap RESET
+88943960 station LINK boot role=station elf=4201bb1371295319a94088fa7b35f8945b0300d6d8098cc8a4a4fdf2b7f1f454
+88957711 station LINK country=US channels=48
+89162340 ap LINK boot role=ap elf=4766f991162880010f0fd81709a4c73bddcaba874378a236a2276d3148a7b239
+89175407 ap LINK country=US channels=48
+89636497 station LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+89707710 station LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+89710913 station WIFI READY role=station elf=4201bb1371295319a94088fa7b35f8945b0300d6d8098cc8a4a4fdf2b7f1f454
+89842470 ap LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+89914986 ap LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+89918071 ap WIFI READY role=ap elf=4766f991162880010f0fd81709a4c73bddcaba874378a236a2276d3148a7b239
+89918105 ap TEST OPEN 3953369502 clean
+89925501 ap LINK state run=3953369502 last=16 sum=840
+89925547 station TEST OPEN 3953369502 clean
+89935305 station LINK state run=3953369502 first=17 used=0
+89935342 test complete
+89935363 station RESET
+90116887 ap RESET
+90299001 station LINK boot role=station elf=4201bb1371295319a94088fa7b35f8945b0300d6d8098cc8a4a4fdf2b7f1f454
+90312957 station LINK country=US channels=48
+90517390 ap LINK boot role=ap elf=4766f991162880010f0fd81709a4c73bddcaba874378a236a2276d3148a7b239
+90530453 ap LINK country=US channels=48
+90996750 station LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+91068048 station LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+91071216 station WIFI READY role=station elf=4201bb1371295319a94088fa7b35f8945b0300d6d8098cc8a4a4fdf2b7f1f454
+91202538 ap LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+91275043 ap LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+91278123 ap WIFI READY role=ap elf=4766f991162880010f0fd81709a4c73bddcaba874378a236a2276d3148a7b239
+91278156 test idle
+91280042 test done

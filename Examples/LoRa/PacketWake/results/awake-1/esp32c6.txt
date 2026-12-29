@@ -1,0 +1,12 @@
+PAIR ready chip=esp32c6 hz=907800000 dbm=-9 elf=b4626b48a72f4cd46ef0acd4f986e1ab28f90267785d999c795c57c353c60916
+PAIR begin SEND 3f63bf2e
+PAIR ack seq=1 try=1 ms=118 rssi=-59 snr=12
+PAIR ack seq=2 try=1 ms=111 rssi=-59 snr=13
+PAIR ack seq=3 try=1 ms=111 rssi=-59 snr=12
+PAIR ack seq=4 try=1 ms=111 rssi=-59 snr=12
+PAIR ack seq=5 try=1 ms=111 rssi=-59 snr=12
+PAIR ack seq=6 try=1 ms=111 rssi=-59 snr=13
+PAIR ack seq=7 try=1 ms=111 rssi=-59 snr=13
+PAIR ack seq=8 try=1 ms=111 rssi=-59 snr=13
+PAIR confirmed total=8 sent=8
+PAIR end stack=3664

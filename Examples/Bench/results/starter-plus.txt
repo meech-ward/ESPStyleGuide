@@ -1,0 +1,31 @@
+BUILD profile=plus chip=esp32s3 flash=16MB bytes=150832 header_3=0x40 elf=21583af8eaa0d657698b3bbcfd37c0c6edda4cfdc8ac78f17e27382b193deb19 app=6f0a6cee6084d7977414d16e0505f3affda4195270b327871e1c36379c4b03ea bootloader=bcc7647a31587c56f369eeb8f4030ec0fd5f6bdbe4685fcaa647d8b83b50a512
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Detected flash size: 16MB
+Hard resetting via RTS pin...
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Hash of data verified.
+Hash of data verified.
+Hash of data verified.
+Hard resetting via RTS pin...
+FLASH verified elf=21583af8eaa0d657698b3bbcfd37c0c6edda4cfdc8ac78f17e27382b193deb19
+HELLO sdk=v6.1.1 chip=esp32s3 flash=16777216 boot=8990164c91508ef5 elf=21583af8eaa0d657698b3bbcfd37c0c6edda4cfdc8ac78f17e27382b193deb19
+HELLO sdk=v6.1.1 chip=esp32s3 flash=16777216 boot=8990164c91508ef5 elf=21583af8eaa0d657698b3bbcfd37c0c6edda4cfdc8ac78f17e27382b193deb19
+CHECK configured=16777216 heap_ok=1 free=398552 min=398536 largest=335872 stack_left=3204
+END PASS
+COMMANDS HELLO CHECK
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Detected flash size: 16MB
+Hard resetting via RTS pin...
+HELLO sdk=v6.1.1 chip=esp32s3 flash=16777216 boot=4edf2bc28aecb5d2 elf=21583af8eaa0d657698b3bbcfd37c0c6edda4cfdc8ac78f17e27382b193deb19
+HELLO sdk=v6.1.1 chip=esp32s3 flash=16777216 boot=4edf2bc28aecb5d2 elf=21583af8eaa0d657698b3bbcfd37c0c6edda4cfdc8ac78f17e27382b193deb19
+CHECK configured=16777216 heap_ok=1 free=398552 min=398536 largest=335872 stack_left=3204
+END PASS
+COMMANDS HELLO CHECK
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Detected flash size: 16MB
+Hard resetting via RTS pin...
+HELLO sdk=v6.1.1 chip=esp32s3 flash=16777216 boot=622a327d963846bd elf=21583af8eaa0d657698b3bbcfd37c0c6edda4cfdc8ac78f17e27382b193deb19
+HELLO sdk=v6.1.1 chip=esp32s3 flash=16777216 boot=622a327d963846bd elf=21583af8eaa0d657698b3bbcfd37c0c6edda4cfdc8ac78f17e27382b193deb19
+CHECK configured=16777216 heap_ok=1 free=398552 min=398536 largest=335872 stack_left=3204
+END PASS
+COMMANDS HELLO CHECK

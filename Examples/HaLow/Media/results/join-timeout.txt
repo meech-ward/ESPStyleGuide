@@ -1,0 +1,29 @@
+16489 ap RESET
+198406 station RESET
+844014 ap LINK boot role=ap elf=61fe26664db01c2e75efb639ae17b412fcdd09588a7dcec0896a5a8d616f0d2f
+857306 ap LINK country=US channels=48
+997561 station LINK boot role=station elf=e56343ec6c38f68acb15581f4a55928a9041e99074e11c9c6918850581b91b38
+1026631 station LINK country=US channels=48
+1543432 ap LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+1618249 ap LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+1621464 ap WIFI READY role=ap elf=61fe26664db01c2e75efb639ae17b412fcdd09588a7dcec0896a5a8d616f0d2f
+1714319 station LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+1787786 station LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+1791085 station WIFI READY role=station elf=e56343ec6c38f68acb15581f4a55928a9041e99074e11c9c6918850581b91b38
+1791107 ap TEST join
+2747916 ap LINK up=1 ms=1908
+2748544 ap WIFI ip=192.0.2.1
+2748563 station TEST join
+41830893 station RESET
+42012100 ap RESET
+42630089 station LINK boot role=station elf=e56343ec6c38f68acb15581f4a55928a9041e99074e11c9c6918850581b91b38
+42659293 station LINK country=US channels=48
+42839644 ap LINK boot role=ap elf=61fe26664db01c2e75efb639ae17b412fcdd09588a7dcec0896a5a8d616f0d2f
+42852908 ap LINK country=US channels=48
+43336859 station LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+43410306 station LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+43413606 station WIFI READY role=station elf=e56343ec6c38f68acb15581f4a55928a9041e99074e11c9c6918850581b91b38
+43529013 ap LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+43603856 ap LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+43607148 ap WIFI READY role=ap elf=61fe26664db01c2e75efb639ae17b412fcdd09588a7dcec0896a5a8d616f0d2f
+43607173 test idle

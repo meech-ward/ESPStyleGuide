@@ -1,0 +1,4 @@
+FLASH verified elf=d78341171043fe64d640b95a7c00352bb3f40180b4d398d41220d0ee29600d63
+WIFI disconnected reason=8 rssi=-65
+WIFI drop=ESP_OK
+WIFI ip=<lease>

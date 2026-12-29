@@ -1,0 +1,15 @@
+FLASH verified elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f
+WATCH name=e99fb250
+SCAN attempt=1
+CONNECTED attempt=1
+SUBSCRIBED attempt=1
+AIR attempt=1 transport=read state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+AIR attempt=1 transport=notify state=LIVE boot=e99fb250 seq=1 ppm=1053 temp_mc=21940 rh_milli=36054 age_ms=50 error=0
+AIR attempt=1 transport=notify state=LIVE boot=e99fb250 seq=2 ppm=1069 temp_mc=22015 rh_milli=36599 age_ms=19 error=0
+AIR attempt=1 transport=notify state=LIVE boot=e99fb250 seq=3 ppm=1064 temp_mc=21948 rh_milli=37029 age_ms=28 error=0
+AIR attempt=1 transport=notify state=LIVE boot=e99fb250 seq=4 ppm=1065 temp_mc=21905 rh_milli=37356 age_ms=49 error=0
+AIR attempt=1 transport=notify state=LIVE boot=e99fb250 seq=5 ppm=1064 temp_mc=21857 rh_milli=37725 age_ms=48 error=0
+AIR attempt=1 transport=timer state=STALE boot=e99fb250 seq=5 ppm=1064 temp_mc=21857 rh_milli=37725 age_ms=12048 error=0
+AIR attempt=1 transport=read state=STALE boot=e99fb250 seq=5 ppm=1064 temp_mc=21857 rh_milli=37725 age_ms=12108 error=0
+DISCONNECTED attempt=1 reason=534
+STOPPED phase=idle attempts=1 links=1 subscriptions=1 reads=2 notifications=5 drops=0 ignored=0 stack=3472

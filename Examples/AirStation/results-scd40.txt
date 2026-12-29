@@ -1,0 +1,28 @@
+FLASH verified elf=dc82a1d40c8eab8972de969eacd1b1dc79d45ad498d7664d47d3532d1dd7fe54
+BOOT 1
+AIR target=esp32c6 sda=22 scl=23 address=0x62
+AIR sample=1 elapsed_ms=4630 co2_ppm=1207 temp_c=20.85 rh_pct=41.09
+AIR sample=2 elapsed_ms=9530 co2_ppm=1178 temp_c=20.85 rh_pct=41.31
+AIR sample=3 elapsed_ms=14160 co2_ppm=1183 temp_c=20.81 rh_pct=41.57
+AIR sample=4 elapsed_ms=19060 co2_ppm=1178 temp_c=20.77 rh_pct=41.82
+AIR sample=5 elapsed_ms=23690 co2_ppm=1160 temp_c=20.69 rh_pct=42.05
+AIR sample=6 elapsed_ms=28320 co2_ppm=1141 temp_c=20.65 rh_pct=42.27
+AIR PASS
+BOOT 2
+AIR target=esp32c6 sda=22 scl=23 address=0x62
+AIR sample=1 elapsed_ms=4630 co2_ppm=1058 temp_c=21.83 rh_pct=38.88
+AIR sample=2 elapsed_ms=9530 co2_ppm=1054 temp_c=21.78 rh_pct=39.38
+AIR sample=3 elapsed_ms=14160 co2_ppm=1041 temp_c=21.67 rh_pct=39.77
+AIR sample=4 elapsed_ms=19060 co2_ppm=1028 temp_c=21.55 rh_pct=40.09
+AIR sample=5 elapsed_ms=23690 co2_ppm=1023 temp_c=21.43 rh_pct=40.41
+AIR sample=6 elapsed_ms=28320 co2_ppm=1021 temp_c=21.31 rh_pct=40.71
+AIR PASS
+BOOT 3
+AIR target=esp32c6 sda=22 scl=23 address=0x62
+AIR sample=1 elapsed_ms=4630 co2_ppm=1008 temp_c=22.68 rh_pct=37.89
+AIR sample=2 elapsed_ms=9530 co2_ppm=981 temp_c=22.44 rh_pct=38.35
+AIR sample=3 elapsed_ms=14160 co2_ppm=968 temp_c=22.28 rh_pct=38.73
+AIR sample=4 elapsed_ms=19060 co2_ppm=966 temp_c=22.13 rh_pct=39.09
+AIR sample=5 elapsed_ms=23690 co2_ppm=967 temp_c=22.01 rh_pct=39.41
+AIR sample=6 elapsed_ms=28320 co2_ppm=960 temp_c=21.87 rh_pct=39.75
+AIR PASS

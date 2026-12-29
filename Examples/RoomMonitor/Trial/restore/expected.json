@@ -1,0 +1,101 @@
+{
+  "capture_sha256": "48e3e5933619ee23ae65b7e12188080c7463a9451dbd46b7c00aa1810e89971f",
+  "through_snapshot": {
+    "boot": "2b9f6ea3ec74379a",
+    "conversions": 26,
+    "stored": 25,
+    "confirmed": 25,
+    "observed": {
+      "longest_interval_ms": 4901,
+      "ending_at": 22,
+      "longest_delivery_us": 1097894,
+      "minimum_sampler_stack": 4076,
+      "minimum_uploader_stack": 4244,
+      "minimum_internal_heap": 194504
+    },
+    "stored_without_ack": [],
+    "unconfirmed_absent": [],
+    "dropped": {
+      "no_source": 1
+    },
+    "fault_reports_before_last": 0,
+    "retries": 0
+  },
+  "full_usb": {
+    "boot": "2b9f6ea3ec74379a",
+    "first_seq": 1,
+    "last_seq": 30,
+    "ble_service_us_by_att": {},
+    "web_service_us_by_result": {
+      "saved": {
+        "n": 1,
+        "min": 12520,
+        "median": 12520,
+        "p95": 12520,
+        "max": 12520
+      }
+    },
+    "panel": {
+      "all_rows_by_state": {
+        "LIVE": 108,
+        "OFFLINE": 8
+      },
+      "same_poll_redraws": 7,
+      "poll_counter_restarts": 0,
+      "skipped_poll_numbers": 9,
+      "other_boot_rows": 0,
+      "panel_ids_before": [],
+      "panel_ids_after": [
+        31,
+        32
+      ],
+      "monitor_count_before": 0,
+      "monitor_count_after": 0,
+      "first_matched": 1,
+      "last_matched": 30,
+      "matched_rows_by_state": {
+        "LIVE": 101,
+        "OFFLINE": 3
+      },
+      "distinct_matched": 28,
+      "distinct_live": 28,
+      "matched_never_live": [],
+      "unseen_inside": [
+        28,
+        29
+      ],
+      "offline_to_live": 2
+    },
+    "longest_interval_ms": 4901,
+    "wifi_after_sample": [
+      [
+        1,
+        "WIFI lease"
+      ],
+      [
+        1,
+        "WIFI source=ok"
+      ],
+      [
+        10,
+        "WIFI drop=ESP_OK"
+      ],
+      [
+        10,
+        "WIFI disconnected reason=8 rssi=-65"
+      ],
+      [
+        10,
+        "WIFI lease"
+      ]
+    ],
+    "dropped_ids": {
+      "no_source": [
+        1
+      ]
+    },
+    "failed_ids": {},
+    "next_ack_after_failure": [],
+    "queued_without_result": []
+  }
+}

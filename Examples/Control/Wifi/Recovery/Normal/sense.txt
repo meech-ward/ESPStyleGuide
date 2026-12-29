@@ -1,0 +1,15 @@
+FLASH verified elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f
+WATCH name=da82eaac
+SCAN attempt=32
+CONNECTED attempt=32
+SUBSCRIBED attempt=32
+AIR attempt=32 transport=read state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+AIR attempt=32 transport=notify state=LIVE boot=da82eaac seq=1 ppm=1047 temp_mc=21889 rh_milli=35512 age_ms=29 error=0
+AIR attempt=32 transport=notify state=LIVE boot=da82eaac seq=2 ppm=1048 temp_mc=21929 rh_milli=36115 age_ms=19 error=0
+AIR attempt=32 transport=notify state=LIVE boot=da82eaac seq=3 ppm=1050 temp_mc=22423 rh_milli=35459 age_ms=19 error=0
+AIR attempt=32 transport=notify state=LIVE boot=da82eaac seq=4 ppm=1048 temp_mc=22351 rh_milli=35886 age_ms=19 error=0
+AIR attempt=32 transport=notify state=LIVE boot=da82eaac seq=5 ppm=1047 temp_mc=22247 rh_milli=36283 age_ms=28 error=0
+AIR attempt=32 transport=timer state=STALE boot=da82eaac seq=5 ppm=1047 temp_mc=22247 rh_milli=36283 age_ms=12023 error=0
+AIR attempt=32 transport=read state=STALE boot=da82eaac seq=5 ppm=1047 temp_mc=22247 rh_milli=36283 age_ms=12088 error=0
+DISCONNECTED attempt=32 reason=534
+STOPPED phase=idle attempts=32 links=17 subscriptions=17 reads=19 notifications=12 drops=0 ignored=0 stack=3472

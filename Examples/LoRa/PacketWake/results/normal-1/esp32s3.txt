@@ -1,0 +1,22 @@
+PAIR ready chip=esp32s3 hz=907800000 dbm=-9 elf=fce694648d10733295fc9134168fbbc012c1d16c94d63839381dcb7fd1b6777a
+PAIR begin LISTEN 4ae7b97f
+WAKE report run=4ae7b97f rf=active
+WAKE event=1 irq=0002 elapsed_us=862104
+PAIR deliver seq=1 reply=1 rssi=-59 snr=12
+WAKE event=2 irq=0002 elapsed_us=113943
+PAIR deliver seq=2 reply=1 rssi=-58 snr=12
+WAKE event=3 irq=0002 elapsed_us=110778
+PAIR deliver seq=3 reply=1 rssi=-59 snr=13
+WAKE event=4 irq=0002 elapsed_us=110861
+PAIR deliver seq=4 reply=1 rssi=-57 snr=14
+WAKE event=5 irq=0002 elapsed_us=110879
+PAIR deliver seq=5 reply=1 rssi=-58 snr=13
+WAKE event=6 irq=0002 elapsed_us=110899
+PAIR deliver seq=6 reply=1 rssi=-58 snr=14
+WAKE event=7 irq=0002 elapsed_us=110811
+PAIR deliver seq=7 reply=1 rssi=-59 snr=13
+WAKE event=8 irq=0002 elapsed_us=110747
+PAIR deliver seq=8 reply=1 rssi=-58 snr=14
+WAKE event=9 irq=0200 elapsed_us=1202565
+PAIR received total=8 repeats=0 replies=8 ignored=0
+PAIR end stack=3148

@@ -1,0 +1,5 @@
+WAKE image chip=esp32s3 elf=e0970695029dcdab4a84928ac62f73aa63ef440f356f9c0f8c8371cd4c0c1876
+WAKE idle
+WAKE armed DAMAGE ce6d8921
+WAKE image chip=esp32s3 elf=e0970695029dcdab4a84928ac62f73aa63ef440f356f9c0f8c8371cd4c0c1876
+WAKE stopped reason=invalid-record observed=ce6d8921 reset=deep

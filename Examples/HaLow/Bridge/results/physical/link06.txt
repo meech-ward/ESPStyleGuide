@@ -1,0 +1,45 @@
+UDP START run=1751131866 count=20 timeout_ms=750 gap_ms=100
+UDP REPLY run=1751131866 seq=1 state=ok elapsed_us=8470 ignored=0 error=0
+UDP REPLY run=1751131866 seq=2 state=ok elapsed_us=4234 ignored=0 error=0
+UDP REPLY run=1751131866 seq=3 state=ok elapsed_us=4254 ignored=0 error=0
+UDP REPLY run=1751131866 seq=4 state=ok elapsed_us=3663 ignored=0 error=0
+UDP REPLY run=1751131866 seq=5 state=ok elapsed_us=3864 ignored=0 error=0
+UDP REPLY run=1751131866 seq=6 state=ok elapsed_us=3944 ignored=0 error=0
+UDP REPLY run=1751131866 seq=7 state=ok elapsed_us=3850 ignored=0 error=0
+UDP REPLY run=1751131866 seq=8 state=ok elapsed_us=3878 ignored=0 error=0
+UDP REPLY run=1751131866 seq=9 state=ok elapsed_us=3147 ignored=0 error=0
+UDP REPLY run=1751131866 seq=10 state=ok elapsed_us=3634 ignored=0 error=0
+UDP REPLY run=1751131866 seq=11 state=ok elapsed_us=3936 ignored=0 error=0
+UDP REPLY run=1751131866 seq=12 state=ok elapsed_us=3900 ignored=0 error=0
+UDP REPLY run=1751131866 seq=13 state=ok elapsed_us=3944 ignored=0 error=0
+UDP REPLY run=1751131866 seq=14 state=ok elapsed_us=3863 ignored=0 error=0
+UDP REPLY run=1751131866 seq=15 state=ok elapsed_us=3934 ignored=0 error=0
+UDP REPLY run=1751131866 seq=16 state=ok elapsed_us=3921 ignored=0 error=0
+UDP REPLY run=1751131866 seq=17 state=ok elapsed_us=3881 ignored=0 error=0
+UDP REPLY run=1751131866 seq=18 state=ok elapsed_us=3853 ignored=0 error=0
+UDP REPLY run=1751131866 seq=19 state=ok elapsed_us=6271 ignored=0 error=0
+UDP REPLY run=1751131866 seq=20 state=ok elapsed_us=3887 ignored=0 error=0
+UDP END run=1751131866 sent=20 matched=20 lost=0 ignored=0 errors=0 error=0
+UDP READY
+UDP ECHO run=1751131866 seq=1
+UDP ECHO run=1751131866 seq=2
+UDP ECHO run=1751131866 seq=3
+UDP ECHO run=1751131866 seq=4
+UDP ECHO run=1751131866 seq=5
+UDP ECHO run=1751131866 seq=6
+UDP ECHO run=1751131866 seq=7
+UDP ECHO run=1751131866 seq=8
+UDP ECHO run=1751131866 seq=9
+UDP ECHO run=1751131866 seq=10
+UDP ECHO run=1751131866 seq=11
+UDP ECHO run=1751131866 seq=12
+UDP ECHO run=1751131866 seq=13
+UDP ECHO run=1751131866 seq=14
+UDP ECHO run=1751131866 seq=15
+UDP ECHO run=1751131866 seq=16
+UDP ECHO run=1751131866 seq=17
+UDP ECHO run=1751131866 seq=18
+UDP ECHO run=1751131866 seq=19
+UDP ECHO run=1751131866 seq=20
+TCP END role=station run=203733877 bytes=262144 expected=262144 elapsed_us=439786 error=0
+TCP END role=ap run=203733877 bytes=262144 expected=262144 elapsed_us=427846 error=0

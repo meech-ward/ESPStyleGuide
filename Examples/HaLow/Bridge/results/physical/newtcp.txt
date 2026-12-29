@@ -1,0 +1,2 @@
+TCP END role=station run=1752336333 bytes=4194304 expected=4194304 elapsed_us=8076188 error=0
+TCP END role=ap run=1752336333 bytes=4194304 expected=4194304 elapsed_us=8063051 error=0

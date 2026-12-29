@@ -1,0 +1,69 @@
+BLE role=peripheral id=<boot-name> sdk=v6.1.1 elf=1ce1b60d8eca9375d19c12ffca352c966ea3f431e71d2c590ca1e7b8cdf627e2 free=392000 min=388720 largest=368640 app_stack_left=4864 host_stack_left=4064
+LED percent=0 on=0 disconnects=11 cutoffs=5 expiries=5 last_age_ms=252
+BLE role=central id=sense sdk=v6.1.1 elf=c91e50541ac9a48e1ef342045d4c8f977500c10c7dde80d93d58adaba160075e free=285648 min=285616 largest=245760 app_stack_left=4432 host_stack_left=3088
+CONNECTED scan_link_us=165020 discovery_us=119332
+READ percent=0 on=0 disconnects=11 cutoffs=5 expiries=5 last_age_ms=252
+WRITE seq=1 percent=75 bytes=5 att=0 roundtrip_us=27815
+READ percent=75 on=1 disconnects=11 cutoffs=5 expiries=5 last_age_ms=252
+DROP restarting
+BLE role=peripheral id=<boot-name> sdk=v6.1.1 elf=1ce1b60d8eca9375d19c12ffca352c966ea3f431e71d2c590ca1e7b8cdf627e2 free=389988 min=388716 largest=368640 app_stack_left=4864 host_stack_left=4064
+LED percent=0 on=0 disconnects=11 cutoffs=5 expiries=6 last_age_ms=252
+first observation ms 363
+BLE role=peripheral id=<boot-name> sdk=v6.1.1 elf=1ce1b60d8eca9375d19c12ffca352c966ea3f431e71d2c590ca1e7b8cdf627e2 free=392012 min=388716 largest=368640 app_stack_left=4864 host_stack_left=4064
+LED percent=0 on=0 disconnects=12 cutoffs=5 expiries=6 last_age_ms=252
+second observation ms 2962
+ABRUPT PASS 1
+BLE role=peripheral id=<boot-name> sdk=v6.1.1 elf=1ce1b60d8eca9375d19c12ffca352c966ea3f431e71d2c590ca1e7b8cdf627e2 free=392012 min=388716 largest=368640 app_stack_left=4864 host_stack_left=4064
+LED percent=0 on=0 disconnects=12 cutoffs=5 expiries=6 last_age_ms=252
+BLE role=central id=sense sdk=v6.1.1 elf=c91e50541ac9a48e1ef342045d4c8f977500c10c7dde80d93d58adaba160075e free=285952 min=285952 largest=245760 app_stack_left=4512 host_stack_left=3344
+CONNECTED scan_link_us=134262 discovery_us=134286
+READ percent=0 on=0 disconnects=12 cutoffs=5 expiries=6 last_age_ms=252
+WRITE seq=1 percent=75 bytes=5 att=0 roundtrip_us=27770
+READ percent=75 on=1 disconnects=12 cutoffs=5 expiries=6 last_age_ms=252
+DROP restarting
+BLE role=peripheral id=<boot-name> sdk=v6.1.1 elf=1ce1b60d8eca9375d19c12ffca352c966ea3f431e71d2c590ca1e7b8cdf627e2 free=389992 min=388716 largest=368640 app_stack_left=4864 host_stack_left=4064
+LED percent=0 on=0 disconnects=12 cutoffs=5 expiries=7 last_age_ms=250
+first observation ms 362
+BLE role=peripheral id=<boot-name> sdk=v6.1.1 elf=1ce1b60d8eca9375d19c12ffca352c966ea3f431e71d2c590ca1e7b8cdf627e2 free=392016 min=388716 largest=368640 app_stack_left=4864 host_stack_left=4064
+LED percent=0 on=0 disconnects=13 cutoffs=5 expiries=7 last_age_ms=250
+second observation ms 2962
+ABRUPT PASS 2
+BLE role=peripheral id=<boot-name> sdk=v6.1.1 elf=1ce1b60d8eca9375d19c12ffca352c966ea3f431e71d2c590ca1e7b8cdf627e2 free=392016 min=388716 largest=368640 app_stack_left=4864 host_stack_left=4064
+LED percent=0 on=0 disconnects=13 cutoffs=5 expiries=7 last_age_ms=250
+BLE role=central id=sense sdk=v6.1.1 elf=c91e50541ac9a48e1ef342045d4c8f977500c10c7dde80d93d58adaba160075e free=285952 min=285952 largest=245760 app_stack_left=4512 host_stack_left=3344
+CONNECTED scan_link_us=220054 discovery_us=119298
+READ percent=0 on=0 disconnects=13 cutoffs=5 expiries=7 last_age_ms=250
+WRITE seq=1 percent=75 bytes=5 att=0 roundtrip_us=42285
+READ percent=75 on=1 disconnects=13 cutoffs=5 expiries=7 last_age_ms=250
+DROP restarting
+BLE role=peripheral id=<boot-name> sdk=v6.1.1 elf=1ce1b60d8eca9375d19c12ffca352c966ea3f431e71d2c590ca1e7b8cdf627e2 free=389996 min=388716 largest=368640 app_stack_left=4864 host_stack_left=4064
+LED percent=0 on=0 disconnects=13 cutoffs=5 expiries=8 last_age_ms=252
+first observation ms 363
+BLE role=peripheral id=<boot-name> sdk=v6.1.1 elf=1ce1b60d8eca9375d19c12ffca352c966ea3f431e71d2c590ca1e7b8cdf627e2 free=392008 min=388716 largest=368640 app_stack_left=4864 host_stack_left=4064
+LED percent=0 on=0 disconnects=14 cutoffs=5 expiries=8 last_age_ms=252
+second observation ms 2962
+ABRUPT PASS 3
+CONNECTED scan_link_us=125566 discovery_us=134095
+READ percent=0 on=0 disconnects=14 cutoffs=5 expiries=8 last_age_ms=252
+WRITE seq=1 percent=80 bytes=1 att=13 roundtrip_us=27771
+WRITE seq=2 percent=60 bytes=5 att=0 roundtrip_us=28232
+READ percent=60 on=1 disconnects=14 cutoffs=5 expiries=8 last_age_ms=252
+WRITE seq=2 percent=0 bytes=5 att=128 roundtrip_us=27799
+WRITE seq=1 percent=0 bytes=5 att=128 roundtrip_us=28241
+WRITE seq=3 percent=101 bytes=5 att=129 roundtrip_us=28308
+READ percent=60 on=1 disconnects=14 cutoffs=5 expiries=8 last_age_ms=252
+WRITE seq=3 percent=0 bytes=5 att=0 roundtrip_us=27734
+READ percent=0 on=0 disconnects=14 cutoffs=5 expiries=8 last_age_ms=252
+WRITE seq=4 percent=-25 bytes=5 att=0 roundtrip_us=27782
+READ percent=-25 on=1 disconnects=14 cutoffs=5 expiries=8 last_age_ms=252
+WRITE seq=4 percent=80 bytes=5 att=128 roundtrip_us=24241
+READ percent=0 on=0 disconnects=14 cutoffs=5 expiries=9 last_age_ms=254
+WRITE seq=5 percent=70 bytes=5 att=0 roundtrip_us=27791
+CONNECTED scan_link_us=105501 discovery_us=119260
+READ percent=0 on=0 disconnects=15 cutoffs=6 expiries=9 last_age_ms=254
+WRITE seq=1 percent=10 bytes=5 att=0 roundtrip_us=27685
+READ percent=10 on=1 disconnects=15 cutoffs=6 expiries=9 last_age_ms=254
+WRITE seq=2 percent=0 bytes=5 att=0 roundtrip_us=27674
+READ percent=0 on=0 disconnects=15 cutoffs=6 expiries=9 last_age_ms=254
+BLE role=central id=sense sdk=v6.1.1 elf=c91e50541ac9a48e1ef342045d4c8f977500c10c7dde80d93d58adaba160075e free=285648 min=285616 largest=245760 app_stack_left=4432 host_stack_left=3088
+END PASS

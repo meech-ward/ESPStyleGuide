@@ -1,0 +1,122 @@
+LOOP transport=ws case=EARLY
+W (2670) httpd_ws: httpd_ws_get_frame_type: Failed to read header byte (socket FD invalid), closing socket now
+STREAM cancelled acquired=0 returned=0 blocks=0 camera=0 mic=0 dma=0 warmup=0 replaced=0 dropped=0 video=0 audio=0 v_pending=0 a_pending=0 v_failed=0 a_failed=0 slots=3 join_us=145750 free=324007 psram=8123960 camera_stack=4524 mic_stack=3912
+SINK cancelled video=0 audio=0 before_us=113 close_us=161511
+LOOP END PASS
+LOOP transport=tcp case=BOTH
+MIC local_min=1312 local_max=2025 samples=32000
+END camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1600572 hold_us=1239 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000069 send_us=9752 credit_us=705 free=322763 min=252068 largest=245760 psram=8123824 slots=3 stack=5520 camera_stack=4524 mic_stack=3432
+SINK video=40 audio=100 jpeg_bytes=215983 pcm_bytes=64000 video_age=27309 audio_age=5569 recovery_us=0 elapsed_us=2134199 stack=5564
+LOOP END PASS
+LOOP transport=tcp case=EARLY
+STREAM cancelled acquired=0 returned=0 blocks=0 camera=0 mic=0 dma=0 warmup=0 replaced=0 dropped=0 video=0 audio=0 v_pending=0 a_pending=0 v_failed=0 a_failed=0 slots=3 join_us=151578 free=323583 psram=8123824 camera_stack=4524 mic_stack=3432
+SINK cancelled video=0 audio=0 before_us=94 close_us=168337
+LOOP END PASS
+LOOP transport=ws case=BOTH
+MIC local_min=1086 local_max=2013 samples=32000
+END camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1600615 hold_us=1406 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000049 send_us=9846 credit_us=8812 free=319179 min=250480 largest=245760 psram=8123960 slots=3 stack=4636 camera_stack=4524 mic_stack=3432
+SINK video=40 audio=100 jpeg_bytes=215525 pcm_bytes=64000 video_age=27334 audio_age=13031 recovery_us=0 elapsed_us=2117516 stack=5548
+LOOP END PASS
+LOOP transport=ws case=WARM
+W (11210) httpd_ws: httpd_ws_get_frame_type: Failed to read header byte (socket FD invalid), closing socket now
+MIC local_min=1017 local_max=1804 samples=1600
+STREAM cancelled acquired=0 returned=0 blocks=5 camera=0 mic=0 dma=0 warmup=2 replaced=0 dropped=1 video=0 audio=0 v_pending=0 a_pending=4 v_failed=0 a_failed=0 slots=3 join_us=31233 free=323131 psram=8123960 camera_stack=4524 mic_stack=3432
+SINK cancelled video=0 audio=0 before_us=185121 close_us=45101
+LOOP END PASS
+LOOP transport=tcp case=BOTH
+MIC local_min=1024 local_max=2024 samples=32000
+END camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1600565 hold_us=1242 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000074 send_us=8028 credit_us=697 free=321883 min=250480 largest=245760 psram=8123824 slots=3 stack=5520 camera_stack=4524 mic_stack=3432
+SINK video=40 audio=100 jpeg_bytes=215446 pcm_bytes=64000 video_age=27343 audio_age=5986 recovery_us=0 elapsed_us=2134695 stack=5548
+LOOP END PASS
+LOOP transport=tcp case=WARM
+MIC local_min=987 local_max=1817 samples=1600
+STREAM cancelled acquired=0 returned=0 blocks=5 camera=0 mic=0 dma=0 warmup=2 replaced=0 dropped=1 video=0 audio=0 v_pending=0 a_pending=4 v_failed=0 a_failed=0 slots=3 join_us=37236 free=322707 psram=8123824 camera_stack=4524 mic_stack=3432
+SINK cancelled video=0 audio=0 before_us=185437 close_us=50018
+LOOP END PASS
+LOOP transport=ws case=BOTH
+MIC local_min=994 local_max=2021 samples=32000
+END camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1602013 hold_us=3961 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000002 send_us=9551 credit_us=7138 free=318339 min=249804 largest=241664 psram=8123960 slots=3 stack=4636 camera_stack=4524 mic_stack=3432
+SINK video=40 audio=100 jpeg_bytes=215465 pcm_bytes=64000 video_age=26384 audio_age=562 recovery_us=0 elapsed_us=2113342 stack=5548
+LOOP END PASS
+LOOP transport=ws case=CANCEL
+W (20290) httpd_ws: httpd_ws_get_frame_type: Failed to read header byte (socket FD invalid), closing socket now
+MIC local_min=979 local_max=2035 samples=7040
+STREAM cancelled acquired=6 returned=6 blocks=22 camera=0 mic=0 dma=0 warmup=4 replaced=1 dropped=0 video=4 audio=20 v_pending=1 a_pending=2 v_failed=0 a_failed=0 slots=2 join_us=42203 free=322283 psram=8123960 camera_stack=4524 mic_stack=3432
+SINK cancelled video=4 audio=20 before_us=515710 close_us=61173
+LOOP END PASS
+LOOP transport=tcp case=BOTH
+MIC local_min=967 local_max=2024 samples=32000
+END camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1600587 hold_us=1242 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000065 send_us=6029 credit_us=704 free=321039 min=249424 largest=245760 psram=8123824 slots=3 stack=5520 camera_stack=4524 mic_stack=3432
+SINK video=40 audio=100 jpeg_bytes=215765 pcm_bytes=64000 video_age=27288 audio_age=6509 recovery_us=0 elapsed_us=2134596 stack=5548
+LOOP END PASS
+LOOP transport=tcp case=CANCEL
+MIC local_min=954 local_max=2037 samples=6720
+STREAM cancelled acquired=6 returned=6 blocks=21 camera=0 mic=0 dma=0 warmup=4 replaced=0 dropped=0 video=5 audio=19 v_pending=1 a_pending=2 v_failed=0 a_failed=0 slots=2 join_us=29930 free=321847 psram=8123824 camera_stack=4524 mic_stack=3432
+SINK cancelled video=5 audio=19 before_us=516557 close_us=42404
+LOOP END PASS
+LOOP transport=ws case=BOTH
+MIC local_min=956 local_max=2040 samples=32000
+END camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1600603 hold_us=1255 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000073 send_us=10446 credit_us=8202 free=317399 min=248732 largest=241664 psram=8123960 slots=3 stack=4636 camera_stack=4524 mic_stack=3432
+SINK video=40 audio=100 jpeg_bytes=215517 pcm_bytes=64000 video_age=27490 audio_age=10114 recovery_us=0 elapsed_us=2114031 stack=5548
+LOOP END PASS
+LOOP transport=ws case=EARLY
+W (29890) httpd_ws: httpd_ws_get_frame_type: Failed to read header byte (socket FD invalid), closing socket now
+STREAM cancelled acquired=0 returned=0 blocks=0 camera=0 mic=0 dma=0 warmup=0 replaced=0 dropped=0 video=0 audio=0 v_pending=0 a_pending=0 v_failed=0 a_failed=0 slots=3 join_us=141442 free=321435 psram=8123960 camera_stack=4524 mic_stack=3432
+SINK cancelled video=0 audio=0 before_us=77 close_us=161543
+LOOP END PASS
+LOOP transport=tcp case=BOTH
+MIC local_min=932 local_max=2045 samples=32000
+END camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1600582 hold_us=1238 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000071 send_us=7076 credit_us=689 free=320183 min=248732 largest=241664 psram=8123824 slots=3 stack=5520 camera_stack=4524 mic_stack=3432
+SINK video=40 audio=100 jpeg_bytes=215227 pcm_bytes=64000 video_age=27996 audio_age=7280 recovery_us=0 elapsed_us=2135064 stack=5548
+LOOP END PASS
+LOOP transport=tcp case=EARLY
+STREAM cancelled acquired=0 returned=0 blocks=0 camera=0 mic=0 dma=0 warmup=0 replaced=0 dropped=0 video=0 audio=0 v_pending=0 a_pending=0 v_failed=0 a_failed=0 slots=3 join_us=145407 free=321011 psram=8123824 camera_stack=4524 mic_stack=3432
+SINK cancelled video=0 audio=0 before_us=98 close_us=163264
+LOOP END PASS
+LOOP transport=ws case=BOTH
+MIC local_min=920 local_max=2047 samples=32000
+END camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1601779 hold_us=3175 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000070 send_us=10578 credit_us=10951 free=316755 min=248064 largest=241664 psram=8123960 slots=3 stack=4636 camera_stack=4524 mic_stack=3432
+SINK video=40 audio=100 jpeg_bytes=215664 pcm_bytes=64000 video_age=26434 audio_age=9261 recovery_us=0 elapsed_us=2119254 stack=5548
+LOOP END PASS
+LOOP transport=ws case=WARM
+W (38230) httpd_ws: httpd_ws_get_frame_type: Failed to read header byte (socket FD invalid), closing socket now
+MIC local_min=924 local_max=1830 samples=1600
+STREAM cancelled acquired=0 returned=0 blocks=5 camera=0 mic=0 dma=0 warmup=2 replaced=0 dropped=1 video=0 audio=0 v_pending=0 a_pending=4 v_failed=0 a_failed=0 slots=3 join_us=30872 free=321011 psram=8123960 camera_stack=4524 mic_stack=3432
+SINK cancelled video=0 audio=0 before_us=184059 close_us=50018
+LOOP END PASS
+LOOP transport=tcp case=BOTH
+MIC local_min=906 local_max=2062 samples=32000
+END camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1600569 hold_us=1235 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000065 send_us=5822 credit_us=704 free=319975 min=248064 largest=241664 psram=8123824 slots=3 stack=5520 camera_stack=4524 mic_stack=3432
+SINK video=40 audio=100 jpeg_bytes=215540 pcm_bytes=64000 video_age=27991 audio_age=7594 recovery_us=0 elapsed_us=2135041 stack=5548
+LOOP END PASS
+LOOP transport=tcp case=WARM
+MIC local_min=901 local_max=1830 samples=1600
+STREAM cancelled acquired=0 returned=0 blocks=5 camera=0 mic=0 dma=0 warmup=2 replaced=0 dropped=1 video=0 audio=0 v_pending=0 a_pending=4 v_failed=0 a_failed=0 slots=3 join_us=37107 free=321011 psram=8123824 camera_stack=4524 mic_stack=3432
+SINK cancelled video=0 audio=0 before_us=190907 close_us=50018
+LOOP END PASS
+LOOP transport=ws case=BOTH
+MIC local_min=894 local_max=2063 samples=32000
+END camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1600605 hold_us=1239 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000046 send_us=10156 credit_us=8438 free=316855 min=248064 largest=241664 psram=8123960 slots=3 stack=4636 camera_stack=4524 mic_stack=3432
+SINK video=40 audio=100 jpeg_bytes=215276 pcm_bytes=64000 video_age=27671 audio_age=14626 recovery_us=0 elapsed_us=2119462 stack=5548
+LOOP END PASS
+LOOP transport=ws case=CANCEL
+W (46520) httpd_ws: httpd_ws_get_frame_type: Failed to read header byte (socket FD invalid), closing socket now
+MIC local_min=906 local_max=2068 samples=7040
+STREAM cancelled acquired=6 returned=6 blocks=22 camera=0 mic=0 dma=0 warmup=4 replaced=0 dropped=0 video=5 audio=19 v_pending=1 a_pending=3 v_failed=0 a_failed=0 slots=2 join_us=20545 free=321011 psram=8123960 camera_stack=4524 mic_stack=3432
+SINK cancelled video=5 audio=19 before_us=518014 close_us=39674
+LOOP END PASS
+LOOP transport=tcp case=BOTH
+MIC local_min=911 local_max=2095 samples=32000
+END camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1600666 hold_us=1388 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000010 send_us=6940 credit_us=694 free=316831 min=248064 largest=241664 psram=8123824 slots=3 stack=5520 camera_stack=4524 mic_stack=3432
+SINK video=40 audio=100 jpeg_bytes=215325 pcm_bytes=64000 video_age=27451 audio_age=11409 recovery_us=0 elapsed_us=2138089 stack=5548
+LOOP END PASS
+LOOP transport=tcp case=CANCEL
+MIC local_min=898 local_max=2072 samples=6720
+STREAM cancelled acquired=6 returned=6 blocks=21 camera=0 mic=0 dma=0 warmup=4 replaced=0 dropped=0 video=5 audio=19 v_pending=1 a_pending=2 v_failed=0 a_failed=0 slots=2 join_us=29813 free=321011 psram=8123824 camera_stack=4524 mic_stack=3432
+SINK cancelled video=5 audio=19 before_us=514554 close_us=42405
+LOOP END PASS
+LOOP transport=ws case=BOTH
+MIC local_min=913 local_max=2074 samples=32000
+END camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1600570 hold_us=1248 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000074 send_us=9587 credit_us=10085 free=316763 min=248064 largest=241664 psram=8123960 slots=3 stack=4636 camera_stack=4524 mic_stack=3432
+SINK video=40 audio=100 jpeg_bytes=215568 pcm_bytes=64000 video_age=27318 audio_age=8537 recovery_us=0 elapsed_us=2113196 stack=5548
+LOOP END PASS

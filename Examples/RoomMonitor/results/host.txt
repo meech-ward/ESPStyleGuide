@@ -1,0 +1,54 @@
+RoomMonitor service, flash failure, concurrent edits, wire and panel checks passed.
+RoomMonitor BLE console, peripheral and service passed on the host.
+WEB edit result=saved service_us=0
+SET reply payload writes [1, -1] after one save.
+WEB edit result=conflict service_us=0
+WEB edit result=saved service_us=0
+RoomMonitor HTTP and WebSocket handlers passed.
+ARCHIVE seq=1 result=ack us=0 minimum=0 stack=0
+ARCHIVE seq=2 result=busy us=0 minimum=0 stack=0
+ARCHIVE seq=3 result=bad_reply us=0 minimum=0 stack=0
+ARCHIVE seq=4 result=bad_reply us=0 minimum=0 stack=0
+ARCHIVE seq=6 result=ack us=0 minimum=0 stack=0
+ARCHIVE seq=8 result=retired us=0 minimum=0 stack=0
+ARCHIVE seq=9 result=retired us=0 minimum=0 stack=0
+ARCHIVE seq=10 result=retired us=0 minimum=0 stack=0
+ARCHIVE seq=11 result=retired us=0 minimum=0 stack=0
+ARCHIVE open tls=9984 flags=0
+ARCHIVE seq=12 result=certificate us=0 minimum=0 stack=0
+ARCHIVE seq=13 result=refused us=0 minimum=0 stack=0
+ARCHIVE seq=14 result=ack us=0 minimum=0 stack=0
+ARCHIVE seq=15 result=ack us=0 minimum=0 stack=0
+ARCHIVE seq=4294967295 result=ack us=0 minimum=0 stack=0
+Archive worker passed. 20 offers, 17 attempts, 5 receipts, 9 failed, 6 dropped.
+ARCHIVE boot=fedcba9876543210 seq=1 effect=stored
+ARCHIVE no_reply_after_commit
+ARCHIVE boot=fedcba9876543210 seq=1 effect=repeat
+ARCHIVE boot=fedcba9876543210 seq=1 effect=repeat
+ARCHIVE boot=fedcba9876543210 seq=1 effect=conflict
+ARCHIVE boot=fedcba9876543210 seq=1 effect=conflict
+ARCHIVE boot=fedcba9876543210 seq=1 effect=conflict
+ARCHIVE boot=fedcba9876543210 seq=1 effect=conflict
+ARCHIVE boot=0000000000000001 seq=1 effect=stored
+ARCHIVE boot=fedcba9876543210 seq=4294967295 effect=stored
+.ARCHIVE boot=fedcba9876543210 seq=1 effect=stored
+..
+----------------------------------------------------------------------
+Ran 3 tests in 2.472s
+
+OK
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.053s
+
+OK
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.093s
+
+OK

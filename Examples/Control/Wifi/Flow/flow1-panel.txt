@@ -1,0 +1,36 @@
+# source_boot=45dfc61203306bfb
+FLASH verified elf=a3164ed032ebb607a6a1fcab0121d5069ec27e26c407fbfe6877f20fd746adb5
+DISPLAY state=STALE seq=94 age_s=224 page=0 draw_us=57495 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=583
+DISPLAY state=STALE seq=94 age_s=225 page=0 draw_us=57498 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=584
+DISPLAY state=STALE seq=94 age_s=226 page=0 draw_us=57482 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=585
+DISPLAY state=STALE seq=94 age_s=228 page=0 draw_us=57952 hash=00000000 stack=4648 worker=4648 heap=290076 dma=270336 poll=586
+DISPLAY state=STALE seq=94 age_s=229 page=0 draw_us=57423 hash=00000000 stack=4648 worker=4648 heap=289900 dma=270336 poll=586
+DISPLAY state=OFFLINE seq=94 age_s=230 page=0 draw_us=57467 hash=00000000 stack=4648 worker=4648 heap=290536 dma=270336 poll=587
+DISPLAY state=OFFLINE seq=94 age_s=231 page=0 draw_us=57080 hash=00000000 stack=4648 worker=4648 heap=289900 dma=270336 poll=587
+DISPLAY state=OFFLINE seq=94 age_s=232 page=0 draw_us=57428 hash=00000000 stack=4648 worker=4648 heap=290536 dma=270336 poll=588
+DISPLAY state=LIVE seq=96 age_s=0 page=0 draw_us=59018 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=589
+DISPLAY state=LIVE seq=96 age_s=1 page=0 draw_us=58187 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=590
+DISPLAY state=LIVE seq=96 age_s=2 page=0 draw_us=58797 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=591
+DISPLAY state=LIVE seq=96 age_s=4 page=0 draw_us=66092 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=592
+DISPLAY state=LIVE seq=97 age_s=0 page=0 draw_us=59006 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=593
+DISPLAY state=LIVE seq=97 age_s=1 page=0 draw_us=58186 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=594
+DISPLAY state=LIVE seq=97 age_s=3 page=0 draw_us=58887 hash=00000000 stack=4648 worker=4648 heap=289736 dma=270336 poll=594
+DISPLAY state=LIVE seq=97 age_s=3 page=0 draw_us=58887 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=595
+DISPLAY state=LIVE seq=97 age_s=4 page=0 draw_us=58740 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=596
+DISPLAY state=LIVE seq=98 age_s=1 page=0 draw_us=58981 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=597
+DISPLAY state=LIVE seq=98 age_s=2 page=0 draw_us=58260 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=598
+DISPLAY state=LIVE seq=98 age_s=3 page=0 draw_us=58740 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=599
+DISPLAY state=LIVE seq=98 age_s=5 page=0 draw_us=63679 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=600
+DISPLAY state=LIVE seq=99 age_s=1 page=0 draw_us=58453 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=601
+DISPLAY state=LIVE seq=99 age_s=2 page=0 draw_us=58224 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=602
+DISPLAY state=LIVE seq=99 age_s=3 page=0 draw_us=60034 hash=00000000 stack=4648 worker=4648 heap=290208 dma=270336 poll=603
+DISPLAY state=LIVE seq=100 age_s=0 page=0 draw_us=59323 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=604
+DISPLAY state=LIVE seq=100 age_s=1 page=0 draw_us=58951 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=605
+DISPLAY state=LIVE seq=100 age_s=3 page=0 draw_us=59403 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=606
+DISPLAY state=LIVE seq=100 age_s=4 page=0 draw_us=61040 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=607
+DISPLAY state=LIVE seq=100 age_s=6 page=0 draw_us=64157 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=608
+DISPLAY state=LIVE seq=100 age_s=7 page=0 draw_us=59228 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=609
+DISPLAY state=LIVE seq=100 age_s=8 page=0 draw_us=59257 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=610
+DISPLAY state=LIVE seq=100 age_s=9 page=0 draw_us=59377 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=611
+DISPLAY state=LIVE seq=100 age_s=11 page=0 draw_us=65686 hash=00000000 stack=4648 worker=4648 heap=290324 dma=270336 poll=612
+DISPLAY state=STALE seq=100 age_s=12 page=0 draw_us=69015 hash=00000000 stack=4648 worker=4648 heap=289960 dma=270336 poll=613

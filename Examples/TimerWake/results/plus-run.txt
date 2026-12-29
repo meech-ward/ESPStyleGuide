@@ -1,0 +1,12 @@
+WAKE image chip=esp32s3 elf=162143509f393a547a6c748f16f61b73670dd9741149587300289b604c147741
+WAKE idle
+WAKE armed RUN 0365e090
+WAKE image chip=esp32s3 elf=162143509f393a547a6c748f16f61b73670dd9741149587300289b604c147741
+WAKE recovered run=0365e090 reset=deep timer_bit=16
+WAKE light step=1 request_us=100000 elapsed_us=91558 uptime_us=1529732 causes=16
+WAKE light step=2 request_us=500000 elapsed_us=499937 uptime_us=2029702 causes=16
+WAKE light step=3 request_us=1000000 elapsed_us=1000035 uptime_us=3029744 causes=16
+WAKE deep step=1 request_us=500000 elapsed_us=593959 uptime_us=3835 causes=16
+WAKE deep step=2 request_us=1500000 elapsed_us=1594013 uptime_us=3835 causes=16
+WAKE deep step=3 request_us=3000000 elapsed_us=3094034 uptime_us=3835 causes=16
+WAKE end stack=3156

@@ -1,0 +1,122 @@
+Chromium 161.0.8219.4
+Drafts ready
+0.0 0 Connected Sample #26  554 In use · 1000 ppm  False 790 2b63ad2d6183a3ed
+0.0 1 Connected Sample #26  554 In use · 1000 ppm  False 800 2b63ad2d6183a3ed
+1.8 0 Connected Sample #27  554 In use · 1000 ppm  False 790 2b63ad2d6183a3ed
+2.5 1 Connected Sample #27  554 In use · 1000 ppm  False 800 2b63ad2d6183a3ed
+6.4 0 Connected Sample #28  554 In use · 1000 ppm  False 790 2b63ad2d6183a3ed
+6.5 1 Connected Sample #28  554 In use · 1000 ppm  False 800 2b63ad2d6183a3ed
+11.4 0 Connected Sample #29  556 In use · 1000 ppm  False 790 2b63ad2d6183a3ed
+11.8 1 Connected Sample #29  556 In use · 1000 ppm  False 800 2b63ad2d6183a3ed
+16.1 1 Connected Sample #30  558 In use · 1000 ppm  False 800 2b63ad2d6183a3ed
+16.8 0 Connected Sample #30  558 In use · 1000 ppm  False 790 2b63ad2d6183a3ed
+20.7 0 Connected Sample #31  559 In use · 1000 ppm  False 790 2b63ad2d6183a3ed
+21.3 1 Connected Sample #31  559 In use · 1000 ppm  False 800 2b63ad2d6183a3ed
+25.1 1 Connected Sample #32  560 In use · 1000 ppm  False 800 2b63ad2d6183a3ed
+26.6 0 Connected Sample #32  560 In use · 1000 ppm  False 790 2b63ad2d6183a3ed
+30.8 0 Connected Sample #33  562 In use · 1000 ppm  False 790 2b63ad2d6183a3ed
+30.8 1 Connected Sample #33  562 In use · 1000 ppm  False 800 2b63ad2d6183a3ed
+34.7 1 Connected Sample #34  563 In use · 1000 ppm  False 800 2b63ad2d6183a3ed
+35.4 0 Connected Sample #34  563 In use · 1000 ppm  False 790 2b63ad2d6183a3ed
+40.8 1 Connected Sample #35  563 In use · 1000 ppm  False 800 2b63ad2d6183a3ed
+41.1 0 Connected Sample #35  563 In use · 1000 ppm  False 790 2b63ad2d6183a3ed
+44.3 0 Connected Sample #36  563 In use · 1000 ppm  False 790 2b63ad2d6183a3ed
+44.7 1 Connected Sample #36  563 In use · 1000 ppm  False 800 2b63ad2d6183a3ed
+49.3 0 Connected Sample #37  563 In use · 1000 ppm  False 790 2b63ad2d6183a3ed
+49.3 1 Connected Sample #37  563 In use · 1000 ppm  False 800 2b63ad2d6183a3ed
+53.9 0 Connected Sample #38  564 In use · 1000 ppm  False 790 2b63ad2d6183a3ed
+54.6 1 Connected Sample #38  564 In use · 1000 ppm  False 800 2b63ad2d6183a3ed
+58.5 1 Connected Sample #39  564 In use · 1000 ppm  False 800 2b63ad2d6183a3ed
+59.2 0 Connected Sample #39  564 In use · 1000 ppm  False 790 2b63ad2d6183a3ed
+63.5 0 Connected Sample #40  565 In use · 1000 ppm  False 790 2b63ad2d6183a3ed
+63.5 1 Connected Sample #40  565 In use · 1000 ppm  False 800 2b63ad2d6183a3ed
+68.4 0 Connected Sample #41  564 In use · 1000 ppm  False 790 2b63ad2d6183a3ed
+68.4 1 Connected Sample #41  564 In use · 1000 ppm  False 800 2b63ad2d6183a3ed
+75.5 0 Reconnecting Last reading #41  564 Last limit · 1000 ppm  True 790 2b63ad2d6183a3ed
+75.5 1 Reconnecting Last reading #41  564 Last limit · 1000 ppm  True 800 2b63ad2d6183a3ed
+76.6 0 Connected Sample #1  590 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+76.7 1 Refreshing Last reading #41  564 Last limit · 1000 ppm  True 800 2b63ad2d6183a3ed
+77.0 1 Connected Sample #1  590 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+79.9 0 Connected Sample #2  605 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+79.9 1 Connected Sample #2  605 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+83.8 0 Connected Sample #3  606 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+84.1 1 Connected Sample #3  606 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+89.1 0 Connected Sample #4  598 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+89.1 1 Connected Sample #4  598 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+94.4 0 Connected Sample #5  592 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+94.4 1 Connected Sample #5  592 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+99.0 0 Connected Sample #6  590 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+99.0 1 Connected Sample #6  590 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+102.9 0 Connected Sample #7  588 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+102.9 1 Connected Sample #7  588 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+108.3 0 Connected Sample #8  585 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+108.3 1 Connected Sample #8  585 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+113.6 0 Connected Sample #9  583 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+113.6 1 Connected Sample #9  583 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+117.8 0 Connected Sample #10  583 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+117.8 1 Connected Sample #10  583 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+122.1 0 Connected Sample #11  582 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+122.1 1 Connected Sample #11  582 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+127.1 0 Connected Sample #12  579 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+127.1 1 Connected Sample #12  579 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+131.3 0 Connected Sample #13  576 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+131.3 1 Connected Sample #13  576 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+136.3 0 Connected Sample #14  574 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+136.3 1 Connected Sample #14  574 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+141.7 0 Connected Sample #15  572 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+141.7 1 Connected Sample #15  572 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+145.9 0 Connected Sample #16  568 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+145.9 1 Connected Sample #16  568 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+150.9 0 Connected Sample #17  568 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+150.9 1 Connected Sample #17  568 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+155.2 0 Connected Sample #18  569 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+155.2 1 Connected Sample #18  569 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+159.8 0 Reconnecting Last reading #18  569 Last limit · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+159.8 1 Reconnecting Last reading #18  569 Last limit · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+160.5 0 Refreshing Last reading #18  569 Last limit · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+160.5 1 Refreshing Last reading #18  569 Last limit · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+160.9 0 Connected Sample #19  570 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+160.9 1 Connected Sample #19  570 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+165.1 0 Connected Sample #20  570 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+165.1 1 Connected Sample #20  570 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+169.4 0 Connected Sample #21  571 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+170.1 1 Connected Sample #21  571 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+174.7 0 Connected Sample #22  571 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+174.7 1 Connected Sample #22  571 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+179.0 0 Connected Sample #23  572 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+179.0 1 Connected Sample #23  572 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+183.9 0 Connected Sample #24  573 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+184.7 1 Connected Sample #24  573 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+188.5 1 Connected Sample #25  574 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+188.9 0 Connected Sample #25  574 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+193.9 1 Connected Sample #26  574 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+194.2 0 Connected Sample #26  574 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+198.1 1 Connected Sample #27  574 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+198.5 0 Connected Sample #27  574 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+202.4 0 Connected Sample #28  574 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+203.4 1 Connected Sample #28  574 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+207.4 1 Connected Sample #29  574 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+207.7 0 Connected Sample #29  574 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+212.7 0 Connected Sample #30  574 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+212.7 1 Connected Sample #30  574 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+216.9 0 Connected Sample #31  574 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+216.9 1 Connected Sample #31  574 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+221.6 0 Connected Sample #32  575 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+222.3 1 Connected Sample #32  575 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+226.6 1 Connected Sample #33  575 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+226.9 0 Connected Sample #33  575 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+230.9 0 Connected Sample #34  576 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+231.6 1 Connected Sample #34  576 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+235.9 1 Connected Sample #35  577 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+236.2 0 Connected Sample #35  577 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+240.9 1 Connected Sample #36  577 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+241.3 0 Connected Sample #36  577 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+245.2 0 Connected Sample #37  578 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+246.3 1 Connected Sample #37  578 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+250.2 0 Connected Sample #38  579 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+250.5 1 Connected Sample #38  579 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+255.5 0 Connected Sample #39  579 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+255.5 1 Connected Sample #39  579 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+259.4 0 Connected Sample #40  580 In use · 1000 ppm Settings changed. Use current before editing. True 790 a61896adf08efede
+259.8 1 Connected Sample #40  580 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede
+264.8 1 Connected Sample #41  581 In use · 1000 ppm Settings changed. Use current before editing. True 800 a61896adf08efede

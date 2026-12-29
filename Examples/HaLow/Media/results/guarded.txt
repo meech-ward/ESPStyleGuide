@@ -1,0 +1,73 @@
+16435 ap RESET
+198306 station RESET
+846064 ap LINK boot role=ap elf=4b0e4cd6676d4b42a5e1b9f91420383e0178a230f79b746f39de923d7e86c107
+859297 ap LINK country=US channels=48
+1005008 station LINK boot role=station elf=2cdb79e1c8e4f8f350001cc9f130bb63280cbb6c6bdf3aea49e1f1ea3d549b93
+1034158 station LINK country=US channels=48
+1535264 ap LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+1610387 ap LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+1613549 ap WIFI READY role=ap elf=4b0e4cd6676d4b42a5e1b9f91420383e0178a230f79b746f39de923d7e86c107
+1714243 station LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+1758295 station LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+1761623 station WIFI READY role=station elf=2cdb79e1c8e4f8f350001cc9f130bb63280cbb6c6bdf3aea49e1f1ea3d549b93
+1761645 ap TEST join
+2746518 ap LINK up=1 ms=1901
+2747109 ap WIFI ip=192.0.2.1
+2747131 station TEST join
+5481398 station LINK up=1 ms=4481
+5481898 station WIFI ip=192.0.2.2
+5481935 test listen mode=U
+5484745 ap MEDIA listen=U
+5484775 test send fps=5
+5485368 station MEDIA pacing=U
+15474728 station UDP SENT run=1 audio=495 video=49 fragments=246
+15758005 station UDP END role=station run=1 audio=495 video=49 bytes=581437 audio_lost=5 video_lost=1 audio_late=0 video_late=0 audio_gap_us=78265 video_gap_us=260823 bad=0 elapsed_us=10266912 error=0
+15764038 station MEDIA capture=257 camera=0 pending_in=1 replaced=207 stale=0 taken=50 released=50 pending=1 mic=0 samples=164160 nonzero=164160 varying=513 dma=0 period_us=10273831 camera_stack=2840 mic_stack=2696
+15765943 station MEDIA status=0 stack=4780 free=261975 low=216160 psram=8270048
+15910953 ap UDP END role=ap run=1 audio=495 video=49 bytes=581437 audio_lost=5 video_lost=1 audio_late=0 video_late=0 audio_gap_us=78265 video_gap_us=260823 bad=0 elapsed_us=10258686 error=0
+15913496 ap MEDIA status=0 stack=3772 free=268187 low=230372 psram=8385724
+15913525 test listen mode=V
+15914091 ap MEDIA listen=V
+15914108 test send fps=5
+15915674 station MEDIA pacing=V
+25905425 station UDP SENT run=2 audio=500 video=50 fragments=250
+26188634 station UDP END role=station run=2 audio=500 video=50 bytes=590141 audio_lost=0 video_lost=0 audio_late=0 video_late=1 audio_gap_us=45623 video_gap_us=241006 bad=0 elapsed_us=10265909 error=0
+26194443 station MEDIA capture=257 camera=0 pending_in=1 replaced=207 stale=0 taken=50 released=50 pending=1 mic=0 samples=164480 nonzero=164480 varying=514 dma=0 period_us=10274886 camera_stack=2840 mic_stack=2696
+26196407 station MEDIA status=0 stack=4780 free=261759 low=216160 psram=8270048
+26344441 ap UDP END role=ap run=2 audio=500 video=50 bytes=590141 audio_lost=0 video_lost=0 audio_late=0 video_late=1 audio_gap_us=45623 video_gap_us=241006 bad=0 elapsed_us=10400412 error=0
+26348539 ap MEDIA status=0 stack=3772 free=268187 low=230372 psram=8385724
+26348568 test listen mode=V
+26349202 ap MEDIA listen=V
+26349217 test send fps=5
+26350633 station MEDIA pacing=V
+36341321 station UDP SENT run=3 audio=500 video=50 fragments=250
+36634244 station UDP END role=station run=3 audio=500 video=50 bytes=590159 audio_lost=0 video_lost=0 audio_late=0 video_late=0 audio_gap_us=55424 video_gap_us=228200 bad=0 elapsed_us=10276591 error=0
+36640220 station MEDIA capture=257 camera=0 pending_in=1 replaced=207 stale=0 taken=50 released=50 pending=1 mic=0 samples=164480 nonzero=164480 varying=514 dma=0 period_us=10285257 camera_stack=2840 mic_stack=2696
+36642270 station MEDIA status=0 stack=4780 free=262191 low=216160 psram=8270048
+36778771 ap UDP END role=ap run=3 audio=500 video=50 bytes=590159 audio_lost=0 video_lost=0 audio_late=0 video_late=0 audio_gap_us=55424 video_gap_us=228200 bad=0 elapsed_us=10400518 error=0
+36781378 ap MEDIA status=0 stack=3772 free=268187 low=230372 psram=8385724
+36781406 test listen mode=U
+36781901 ap MEDIA listen=U
+36781911 test send fps=5
+36784653 station MEDIA pacing=U
+46774597 station UDP SENT run=4 audio=500 video=50 fragments=250
+47056220 station UDP END role=station run=4 audio=495 video=48 bytes=576099 audio_lost=5 video_lost=2 audio_late=0 video_late=0 audio_gap_us=191420 video_gap_us=585250 bad=0 elapsed_us=10264725 error=0
+47062414 station MEDIA capture=257 camera=0 pending_in=1 replaced=207 stale=0 taken=50 released=50 pending=1 mic=0 samples=164160 nonzero=164160 varying=513 dma=0 period_us=10273086 camera_stack=2840 mic_stack=2696
+47064361 station MEDIA status=0 stack=4780 free=259807 low=216160 psram=8270048
+47211914 ap UDP END role=ap run=4 audio=495 video=48 bytes=576099 audio_lost=5 video_lost=2 audio_late=0 video_late=0 audio_gap_us=191420 video_gap_us=585250 bad=0 elapsed_us=10401296 error=0
+47214481 ap MEDIA status=0 stack=3772 free=268435 low=224632 psram=8385724
+47214508 test complete
+47214515 station RESET
+47395913 ap RESET
+48014626 station LINK boot role=station elf=2cdb79e1c8e4f8f350001cc9f130bb63280cbb6c6bdf3aea49e1f1ea3d549b93
+48043764 station LINK country=US channels=48
+48225574 ap LINK boot role=ap elf=4b0e4cd6676d4b42a5e1b9f91420383e0178a230f79b746f39de923d7e86c107
+48238810 ap LINK country=US channels=48
+48718844 station LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+48762913 station LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+48766305 station WIFI READY role=station elf=2cdb79e1c8e4f8f350001cc9f130bb63280cbb6c6bdf3aea49e1f1ea3d549b93
+48919799 ap LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+48994844 ap LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+48998066 ap WIFI READY role=ap elf=4b0e4cd6676d4b42a5e1b9f91420383e0178a230f79b746f39de923d7e86c107
+48998088 test idle
+49001303 test done

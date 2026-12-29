@@ -1,0 +1,22 @@
+{
+  "current": {
+    "elf": "a99b3e96335b66771e2cf6142ca67a2eb41289e6ef4aa2f21fe57c3e759837f3",
+    "app": "2a184cbb44c27bcedd6863fc8663cae9a855dd9e6f6d61211cee9c57d48f2dd8",
+    "size": 1075472
+  },
+  "fast": {
+    "elf": "9d2967e63a341b2970759c068925406fc0d9420814f09262044fc010863c447f",
+    "app": "d3d0184f177ce0e8306adcf5f0ff063da3bdae72c8c60daf24ab3d7904e6e2c1",
+    "size": 1075440
+  },
+  "shared": {
+    "elf": "1e50653000ade5d7fa7e278fe27d85e935cc01027f97f8d833d12628c547a23f",
+    "app": "999be2807784ac3da4e3848fcbc17b4041a22f5da735f7a34958e30e90782c89",
+    "size": 1075440
+  },
+  "separate": {
+    "elf": "8bfafe69248f3ae912887ad90199c38955d2933a1d9cec45b22616a1ac836997",
+    "app": "1d12b54ebf1cbccf78d917cdc19ced55c1a250eef697b64b1e6b696e348eb960",
+    "size": 1075392
+  }
+}

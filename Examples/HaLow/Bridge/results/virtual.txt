@@ -1,0 +1,49 @@
+Isolated 192.0.2.1 -> 192.0.2.2: ARP failed, no peer entry or ping reply.
+Isolated 192.0.2.2 -> 192.0.2.1: ARP failed, no peer entry or ping reply.
+UDP START run=662095367 count=20 timeout_ms=750 gap_ms=100
+UDP REPLY run=662095367 seq=1 state=ok elapsed_us=731 ignored=0 error=0
+UDP REPLY run=662095367 seq=2 state=ok elapsed_us=108 ignored=0 error=0
+UDP REPLY run=662095367 seq=3 state=ok elapsed_us=116 ignored=0 error=0
+UDP REPLY run=662095367 seq=4 state=ok elapsed_us=112 ignored=0 error=0
+UDP REPLY run=662095367 seq=5 state=ok elapsed_us=251 ignored=0 error=0
+UDP REPLY run=662095367 seq=6 state=ok elapsed_us=209 ignored=0 error=0
+UDP REPLY run=662095367 seq=7 state=ok elapsed_us=79 ignored=0 error=0
+UDP REPLY run=662095367 seq=8 state=ok elapsed_us=95 ignored=0 error=0
+UDP REPLY run=662095367 seq=9 state=ok elapsed_us=97 ignored=0 error=0
+UDP REPLY run=662095367 seq=10 state=ok elapsed_us=152 ignored=0 error=0
+UDP REPLY run=662095367 seq=11 state=ok elapsed_us=96 ignored=0 error=0
+UDP REPLY run=662095367 seq=12 state=ok elapsed_us=133 ignored=0 error=0
+UDP REPLY run=662095367 seq=13 state=ok elapsed_us=126 ignored=0 error=0
+UDP REPLY run=662095367 seq=14 state=ok elapsed_us=101 ignored=0 error=0
+UDP REPLY run=662095367 seq=15 state=ok elapsed_us=127 ignored=0 error=0
+UDP REPLY run=662095367 seq=16 state=ok elapsed_us=117 ignored=0 error=0
+UDP REPLY run=662095367 seq=17 state=ok elapsed_us=152 ignored=0 error=0
+UDP REPLY run=662095367 seq=18 state=ok elapsed_us=87 ignored=0 error=0
+UDP REPLY run=662095367 seq=19 state=ok elapsed_us=103 ignored=0 error=0
+UDP REPLY run=662095367 seq=20 state=ok elapsed_us=153 ignored=0 error=0
+UDP END run=662095367 sent=20 matched=20 lost=0 ignored=0 errors=0 error=0
+UDP READY
+UDP ECHO run=662095367 seq=1
+UDP ECHO run=662095367 seq=2
+UDP ECHO run=662095367 seq=3
+UDP ECHO run=662095367 seq=4
+UDP ECHO run=662095367 seq=5
+UDP ECHO run=662095367 seq=6
+UDP ECHO run=662095367 seq=7
+UDP ECHO run=662095367 seq=8
+UDP ECHO run=662095367 seq=9
+UDP ECHO run=662095367 seq=10
+UDP ECHO run=662095367 seq=11
+UDP ECHO run=662095367 seq=12
+UDP ECHO run=662095367 seq=13
+UDP ECHO run=662095367 seq=14
+UDP ECHO run=662095367 seq=15
+UDP ECHO run=662095367 seq=16
+UDP ECHO run=662095367 seq=17
+UDP ECHO run=662095367 seq=18
+UDP ECHO run=662095367 seq=19
+UDP ECHO run=662095367 seq=20
+TCP END role=station run=280787944 bytes=262144 expected=262144 elapsed_us=1709 error=0
+TCP END role=ap run=280787944 bytes=262144 expected=262144 elapsed_us=1184 error=0
+Isolated 192.0.2.1 -> 192.0.2.2: ARP failed, no peer entry or ping reply.
+Isolated 192.0.2.2 -> 192.0.2.1: ARP failed, no peer entry or ping reply.

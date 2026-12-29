@@ -1,0 +1,92 @@
+LOCAL boot elf=8922b933e25b7d094ff875372bec388a664a7a4b77b9a8f3177e5f17cac378be
+UDP START run=1 count=20 timeout_ms=750 gap_ms=100
+UDP END run=1 sent=0 matched=0 lost=0 ignored=0 errors=1 error=22
+UDP START run=1 count=20 timeout_ms=750 gap_ms=100
+UDP END run=1 sent=0 matched=0 lost=0 ignored=0 errors=1 error=22
+UDP START run=1 count=0 timeout_ms=750 gap_ms=100
+UDP END run=1 sent=0 matched=0 lost=0 ignored=0 errors=1 error=22
+UDP START run=1 count=1 timeout_ms=0 gap_ms=100
+UDP END run=1 sent=0 matched=0 lost=0 ignored=0 errors=1 error=22
+UDP START run=16909060 count=5 timeout_ms=400 gap_ms=0
+UDP REPLY run=16909060 seq=1 state=ok elapsed_us=3709 ignored=0 error=0
+UDP REPLY run=16909060 seq=2 state=timeout elapsed_us=401901 ignored=6 error=0
+UDP REPLY run=16909060 seq=3 state=ok elapsed_us=4778 ignored=1 error=0
+UDP REPLY run=16909060 seq=4 state=ok elapsed_us=3827 ignored=0 error=0
+UDP REPLY run=16909060 seq=5 state=timeout elapsed_us=401516 ignored=1 error=0
+UDP END run=16909060 sent=5 matched=3 lost=2 ignored=8 errors=0 error=0
+UDP START run=16909060 count=1 timeout_ms=150 gap_ms=0
+UDP REPLY run=16909060 seq=1 state=timeout elapsed_us=150961 ignored=5 error=0
+UDP END run=16909060 sent=1 matched=0 lost=1 ignored=5 errors=0 error=0
+UDP READY
+UDP ECHO run=16909060 seq=1
+UDP START run=4275878552 count=3 timeout_ms=150 gap_ms=10
+UDP ECHO run=4275878552 seq=1
+UDP REPLY run=4275878552 seq=1 state=ok elapsed_us=4297 ignored=0 error=0
+UDP ECHO run=4275878552 seq=2
+UDP REPLY run=4275878552 seq=2 state=ok elapsed_us=3366 ignored=0 error=0
+UDP ECHO run=4275878552 seq=3
+UDP REPLY run=4275878552 seq=3 state=ok elapsed_us=4065 ignored=0 error=0
+UDP END run=4275878552 sent=3 matched=3 lost=0 ignored=0 errors=0 error=0
+UDP READY
+LOCAL ok pass=1 elapsed_us=2614726 stack_free_min=6828
+UDP START run=1 count=20 timeout_ms=750 gap_ms=100
+UDP END run=1 sent=0 matched=0 lost=0 ignored=0 errors=1 error=22
+UDP START run=1 count=20 timeout_ms=750 gap_ms=100
+UDP END run=1 sent=0 matched=0 lost=0 ignored=0 errors=1 error=22
+UDP START run=1 count=0 timeout_ms=750 gap_ms=100
+UDP END run=1 sent=0 matched=0 lost=0 ignored=0 errors=1 error=22
+UDP START run=1 count=1 timeout_ms=0 gap_ms=100
+UDP END run=1 sent=0 matched=0 lost=0 ignored=0 errors=1 error=22
+UDP START run=16909060 count=5 timeout_ms=400 gap_ms=0
+UDP REPLY run=16909060 seq=1 state=ok elapsed_us=3634 ignored=0 error=0
+UDP REPLY run=16909060 seq=2 state=timeout elapsed_us=401293 ignored=6 error=0
+UDP REPLY run=16909060 seq=3 state=ok elapsed_us=4922 ignored=1 error=0
+UDP REPLY run=16909060 seq=4 state=ok elapsed_us=4276 ignored=0 error=0
+UDP REPLY run=16909060 seq=5 state=timeout elapsed_us=401856 ignored=1 error=0
+UDP END run=16909060 sent=5 matched=3 lost=2 ignored=8 errors=0 error=0
+UDP START run=16909060 count=1 timeout_ms=150 gap_ms=0
+UDP REPLY run=16909060 seq=1 state=timeout elapsed_us=151034 ignored=5 error=0
+UDP END run=16909060 sent=1 matched=0 lost=1 ignored=5 errors=0 error=0
+UDP READY
+UDP ECHO run=16909060 seq=1
+UDP START run=4275878552 count=3 timeout_ms=150 gap_ms=10
+UDP ECHO run=4275878552 seq=1
+UDP REPLY run=4275878552 seq=1 state=ok elapsed_us=3502 ignored=0 error=0
+UDP ECHO run=4275878552 seq=2
+UDP REPLY run=4275878552 seq=2 state=ok elapsed_us=3994 ignored=0 error=0
+UDP ECHO run=4275878552 seq=3
+UDP REPLY run=4275878552 seq=3 state=ok elapsed_us=4065 ignored=0 error=0
+UDP END run=4275878552 sent=3 matched=3 lost=0 ignored=0 errors=0 error=0
+UDP READY
+LOCAL ok pass=2 elapsed_us=2614186 stack_free_min=6828
+UDP START run=1 count=20 timeout_ms=750 gap_ms=100
+UDP END run=1 sent=0 matched=0 lost=0 ignored=0 errors=1 error=22
+UDP START run=1 count=20 timeout_ms=750 gap_ms=100
+UDP END run=1 sent=0 matched=0 lost=0 ignored=0 errors=1 error=22
+UDP START run=1 count=0 timeout_ms=750 gap_ms=100
+UDP END run=1 sent=0 matched=0 lost=0 ignored=0 errors=1 error=22
+UDP START run=1 count=1 timeout_ms=0 gap_ms=100
+UDP END run=1 sent=0 matched=0 lost=0 ignored=0 errors=1 error=22
+UDP START run=16909060 count=5 timeout_ms=400 gap_ms=0
+UDP REPLY run=16909060 seq=1 state=ok elapsed_us=3714 ignored=0 error=0
+UDP REPLY run=16909060 seq=2 state=timeout elapsed_us=402284 ignored=6 error=0
+UDP REPLY run=16909060 seq=3 state=ok elapsed_us=4935 ignored=1 error=0
+UDP REPLY run=16909060 seq=4 state=ok elapsed_us=3464 ignored=0 error=0
+UDP REPLY run=16909060 seq=5 state=timeout elapsed_us=401637 ignored=1 error=0
+UDP END run=16909060 sent=5 matched=3 lost=2 ignored=8 errors=0 error=0
+UDP START run=16909060 count=1 timeout_ms=150 gap_ms=0
+UDP REPLY run=16909060 seq=1 state=timeout elapsed_us=151028 ignored=5 error=0
+UDP END run=16909060 sent=1 matched=0 lost=1 ignored=5 errors=0 error=0
+UDP READY
+UDP ECHO run=16909060 seq=1
+UDP START run=4275878552 count=3 timeout_ms=150 gap_ms=10
+UDP ECHO run=4275878552 seq=1
+UDP REPLY run=4275878552 seq=1 state=ok elapsed_us=3438 ignored=0 error=0
+UDP ECHO run=4275878552 seq=2
+UDP REPLY run=4275878552 seq=2 state=ok elapsed_us=3441 ignored=0 error=0
+UDP ECHO run=4275878552 seq=3
+UDP REPLY run=4275878552 seq=3 state=ok elapsed_us=4057 ignored=0 error=0
+UDP END run=4275878552 sent=3 matched=3 lost=0 ignored=0 errors=0 error=0
+UDP READY
+LOCAL ok pass=3 elapsed_us=2614179 stack_free_min=6828
+LOCAL done

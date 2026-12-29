@@ -1,0 +1,85 @@
+# C6 FLASH verified elf=1a231f3300fafb53d83084f38f0170e04f3129424a52f071308959a369f52684
+# S3 FLASH verified elf=d027c2fedb1f9e9c59e08622828b4ad805c0f70b6b7ed62f4e43eba2b71d8b98
+1330 RELAY READY
+2404 PI USB C6 SOURCE
+3331 C6 W (13538) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:<id>, TALO:<id>, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+3447 C6 WIFI source=ok
+3517 RELAY OK
+3534 C6 WS connected session=1
+3604 PI WS SESSION 1
+3707 PI WS STATUS idle 0 0 0 0
+3729 PI START {"peer":"8572bb62","owner":"idle","session":0,"current":0,"percent":0,"on":0,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":242980,"http_stack":4928}
+3730 PI USB S3 LINK 8572bb62
+3912 C6 LIGHT BLE connected session=1
+4090 S3 CONNECTED scan_link_us=124633 discovery_us=179383
+4090 S3 END PASS
+4090 RELAY OK
+4153 PI WS STATUS idle 0 0 0 0
+4231 PI COMMAND SET 1 1 -1 RANGE
+4327 PI COMMAND SET 1 1 0 APPLIED
+4338 PI ZERO {"peer":"8572bb62","owner":"web","session":1,"current":1,"percent":0,"on":0,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":240948,"http_stack":4416}
+4338 PI USB S3 WRITE 1 60 131
+4408 S3 WRITE seq=1 percent=60 bytes=5 att=131 roundtrip_us=18929
+4408 S3 END PASS
+4408 RELAY OK
+4433 PI WS STATUS web 1 1 0 0
+4529 PI COMMAND SET 1 2 40 APPLIED
+4529 PI USB S3 READ 40
+4585 S3 READ percent=40 on=1 disconnects=0 cutoffs=0 expiries=0 last_age_ms=0
+4585 S3 END PASS
+4585 RELAY OK
+4663 PI RENEWED {"peer":"8572bb62","owner":"web","session":1,"current":1,"percent":40,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":240572,"http_stack":4416}
+4664 PI COMMAND SET 1 2 90 ORDER
+5262 PI FREE {"peer":"8572bb62","owner":"idle","session":0,"current":0,"percent":0,"on":0,"expiries":1,"last_ms":500,"drops":0,"cutoffs":0,"minimum":240232,"http_stack":4416}
+5263 PI USB S3 WRITE 1 60 0
+5335 S3 WRITE seq=1 percent=60 bytes=5 att=0 roundtrip_us=27822
+5336 S3 END PASS
+5336 RELAY OK
+5358 PI TAKEN {"peer":"8572bb62","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":1,"last_ms":500,"drops":0,"cutoffs":0,"minimum":240232,"http_stack":4416}
+5372 PI WS STATUS ble 1 1 60 1
+5454 PI COMMAND SET 1 3 30 BUSY
+5454 PI USB S3 WRITE 1 60 128
+5614 S3 WRITE seq=1 percent=60 bytes=5 att=128 roundtrip_us=59848
+5614 S3 END PASS
+5614 RELAY OK
+6191 PI COMMAND SET 1 3 30 APPLIED
+6272 PI RECLAIMED {"peer":"8572bb62","owner":"web","session":1,"current":1,"percent":30,"on":1,"expiries":2,"last_ms":502,"drops":0,"cutoffs":0,"minimum":240232,"http_stack":4416}
+6272 PI USB S3 LEAVE
+6441 S3 LEFT
+6444 S3 END PASS
+6445 RELAY OK
+6464 C6 LIGHT BLE left session=1
+6505 PI OTHER_LEFT {"peer":"8572bb62","owner":"web","session":1,"current":1,"percent":30,"on":1,"expiries":2,"last_ms":502,"drops":1,"cutoffs":0,"minimum":240232,"http_stack":4416}
+7104 PI DELAYED SET 1 4 80 540 EXPIRED
+7547 PI WS STATUS idle 0 0 0 0
+7547 PI COMMAND SET 1 4 50 APPLIED
+7556 C6 WS end attempt=1 session=1 reason=close replies=14 delay_ms=250 heap=246500 minimum=240232 largest=229376 stack=4736
+7658 C6 WS connected session=2
+7702 PI WS SESSION 2
+7803 PI WS STATUS idle 0 0 0 0
+8211 PI COMMAND SET 1 5 100 STALE
+8211 PI USB S3 LINK 8572bb62
+8630 C6 LIGHT BLE connected session=2
+8802 S3 CONNECTED scan_link_us=119062 discovery_us=179376
+8809 S3 END PASS
+8809 RELAY OK
+8829 PI USB S3 WRITE 1 70 0
+9038 S3 WRITE seq=1 percent=70 bytes=5 att=0 roundtrip_us=26776
+9038 S3 END PASS
+9038 RELAY OK
+9058 PI COMMAND SET 2 1 60 BUSY
+9058 PI USB S3 LEAVE
+9092 S3 LEFT
+9092 S3 END PASS
+9093 RELAY OK
+9093 C6 LIGHT BLE left session=2
+9147 PI HOLDER_LEFT {"peer":"8572bb62","owner":"idle","session":0,"current":0,"percent":0,"on":0,"expiries":3,"last_ms":504,"drops":2,"cutoffs":1,"minimum":240232,"http_stack":4416}
+9158 PI COMMAND SET 2 1 60 APPLIED
+9235 PI FINAL {"peer":"8572bb62","owner":"web","session":2,"current":1,"percent":60,"on":1,"expiries":3,"last_ms":504,"drops":2,"cutoffs":1,"minimum":240232,"http_stack":4416}
+9260 PI CLOSED {"peer":"8572bb62","owner":"idle","session":0,"current":0,"percent":0,"on":0,"expiries":3,"last_ms":504,"drops":2,"cutoffs":1,"minimum":240232,"http_stack":4416}
+9266 PI USB C6 PAUSE
+9266 C6 WS end attempt=2 session=2 reason=close replies=5 delay_ms=250 heap=249372 minimum=240232 largest=229376 stack=4736
+9291 C6 WIFI source=ok
+9291 RELAY OK
+9294 PI PASS sign
+9446 RELAY CLOSED

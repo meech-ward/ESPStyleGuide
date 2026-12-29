@@ -1,0 +1,111 @@
+--- main/exchange.cpp
++++ main/exchange.cpp
+@@ -11,6 +11,7 @@
+ #include <cinttypes>
+ #include <cstdio>
+ #include <expected>
++#include <optional>
+ 
+ namespace wnb {
+ namespace {
+@@ -116,26 +117,20 @@
+     return write_stage(reader, {packet.bytes.data(), packet.size});
+ }
+ 
+-// A receiver can see a repeated request for the last completed sequence.
+-// A sender only accepts the reply to its current request.
+-std::expected<unsigned, esp_err_t> receive(Reader& reader, const Link& link, unsigned seq,
+-                                           bool reply, Time deadline) {
++esp_err_t receive(Reader& reader, const Link& link, unsigned seq, bool reply, Time deadline) {
+     for (;;) {
+         const auto event = reader.next(deadline);
+         if (!event) {
+-            return std::unexpected(event.error());
++            return event.error();
+         }
+         if (event->kind == Event::Kind::line) {
+             if (event->data == "ERROR" || event->data == "OK") {
+-                return std::unexpected(ESP_ERR_INVALID_RESPONSE);
++                return ESP_ERR_INVALID_RESPONSE;
+             }
+             continue;
+         }
+         if (matches(event->data, link, seq, reply)) {
+-            return seq;
+-        }
+-        if (!reply && seq > 1 && matches(event->data, link, seq - 1, false)) {
+-            return seq - 1;
++            return ESP_OK;
+         }
+         std::printf("WIRE ignored seq=%u bytes=%zu\n", seq, event->data.size());
+     }
+@@ -149,14 +144,14 @@
+                 return err;
+             }
+             std::printf("WIRE accepted seq=%u try=%u bytes=%zu\n", seq, attempt, frame_size(seq));
+-            const auto reply = receive(reader, link, seq, true, started + second);
++            const auto err = receive(reader, link, seq, true, started + second);
+             const auto elapsed = esp_timer_get_time() - started;
+-            if (reply) {
++            if (err == ESP_OK) {
+                 std::printf("WIRE reply seq=%u us=%" PRId64 "\n", seq, elapsed);
+                 break;
+             }
+-            if (reply.error() != ESP_ERR_TIMEOUT || attempt >= 2) {
+-                return reply.error();
++            if (err != ESP_ERR_TIMEOUT || attempt >= 2) {
++                return err;
+             }
+             std::printf("WIRE retry seq=%u us=%" PRId64 "\n", seq, elapsed);
+         }
+@@ -166,29 +161,18 @@
+ }
+ 
+ esp_err_t echo(Reader& reader, const Link& link, bool faults) {
+-    unsigned next = 1;
+-    auto deadline = esp_timer_get_time() + 6 * second;
+-    for (;;) {
+-        const auto received = receive(reader, link, next, false, deadline);
+-        if (!received) {
+-            // Stay available through the sender's last retry, then stop.
+-            if (next == rounds + 1 && received.error() == ESP_ERR_TIMEOUT) {
+-                return ESP_OK;
+-            }
+-            return received.error();
+-        }
+-        const unsigned seq = *received;
+-        const bool repeat = seq < next;
+-        std::printf("WIRE %s seq=%u bytes=%zu\n", repeat ? "repeat" : "request", seq, frame_size(seq));
+-        if (!repeat) {
+-            ++next;
+-            deadline = esp_timer_get_time() + (seq == rounds ? 2 : 6) * second;
+-        }
+-        if (faults && !repeat && (seq == 7 || seq == rounds)) {
+-            std::printf("WIRE drop seq=%u\n", seq);
++    bool dropped{};
++    for (unsigned seq = 1; seq <= rounds;) {
++        if (auto err = receive(reader, link, seq, false, esp_timer_get_time() + 6 * second); err != ESP_OK) {
++            return err;
++        }
++        std::printf("WIRE request seq=%u bytes=%zu\n", seq, frame_size(seq));
++        if (faults && seq == 7 && !dropped) {
++            dropped = true;
++            std::puts("WIRE drop seq=7");
+             continue;
+         }
+-        if (faults && !repeat && seq == 11) {
++        if (faults && seq == 11) {
+             // Send an old reply of the same size just before the real one.
+             if (auto err = send(reader, link, 6, true); err != ESP_OK) {
+                 return err;
+@@ -200,7 +184,9 @@
+             return err;
+         }
+         std::printf("WIRE echoed seq=%u\n", seq);
+-    }
++        ++seq;
++    }
++    return ESP_OK;
+ }
+ }  // namespace
+ 

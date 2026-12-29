@@ -1,0 +1,510 @@
+{
+  "pauses": [
+    {
+      "app": "poll",
+      "initial": {
+        "app": "poll",
+        "co2": 863,
+        "reading_ms": 33764,
+        "limit": 0,
+        "warning": "off",
+        "raw": "CO2 863 ppm at 33764 ms since boot\nSensor OK (0)\nThreshold 0 ppm, saved\nWarning off"
+      },
+      "resumed": [
+        {
+          "app": "poll",
+          "co2": 863,
+          "reading_ms": 52554,
+          "limit": 400,
+          "warning": "on",
+          "raw": "CO2 863 ppm at 52554 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+        },
+        {
+          "app": "poll",
+          "co2": 863,
+          "reading_ms": 52554,
+          "limit": 400,
+          "warning": "on",
+          "raw": "CO2 863 ppm at 52554 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+        },
+        {
+          "app": "poll",
+          "co2": 863,
+          "reading_ms": 52554,
+          "limit": 400,
+          "warning": "on",
+          "raw": "CO2 863 ppm at 52554 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+        },
+        {
+          "app": "poll",
+          "co2": 863,
+          "reading_ms": 57454,
+          "limit": 400,
+          "warning": "on",
+          "raw": "CO2 863 ppm at 57454 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+        },
+        {
+          "app": "poll",
+          "co2": 863,
+          "reading_ms": 57454,
+          "limit": 400,
+          "warning": "on",
+          "raw": "CO2 863 ppm at 57454 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+        },
+        {
+          "app": "poll",
+          "co2": 863,
+          "reading_ms": 57454,
+          "limit": 400,
+          "warning": "on",
+          "raw": "CO2 863 ppm at 57454 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+        },
+        {
+          "app": "poll",
+          "co2": 863,
+          "reading_ms": 57454,
+          "limit": 400,
+          "warning": "on",
+          "raw": "CO2 863 ppm at 57454 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+        }
+      ],
+      "seconds": 19,
+      "fresh": {
+        "app": "poll",
+        "co2": 863,
+        "reading_ms": 47924,
+        "limit": 400,
+        "warning": "on",
+        "raw": "CO2 863 ppm at 47924 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+      }
+    },
+    {
+      "app": "poll",
+      "initial": {
+        "app": "poll",
+        "co2": 887,
+        "reading_ms": 19384,
+        "limit": 0,
+        "warning": "off",
+        "raw": "CO2 887 ppm at 19384 ms since boot\nSensor OK (0)\nThreshold 0 ppm, saved\nWarning off"
+      },
+      "resumed": [
+        {
+          "app": "poll",
+          "co2": 893,
+          "reading_ms": 38444,
+          "limit": 400,
+          "warning": "on",
+          "raw": "CO2 893 ppm at 38444 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+        },
+        {
+          "app": "poll",
+          "co2": 893,
+          "reading_ms": 38444,
+          "limit": 400,
+          "warning": "on",
+          "raw": "CO2 893 ppm at 38444 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+        },
+        {
+          "app": "poll",
+          "co2": 893,
+          "reading_ms": 38444,
+          "limit": 400,
+          "warning": "on",
+          "raw": "CO2 893 ppm at 38444 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+        },
+        {
+          "app": "poll",
+          "co2": 892,
+          "reading_ms": 43074,
+          "limit": 400,
+          "warning": "on",
+          "raw": "CO2 892 ppm at 43074 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+        },
+        {
+          "app": "poll",
+          "co2": 892,
+          "reading_ms": 43074,
+          "limit": 400,
+          "warning": "on",
+          "raw": "CO2 892 ppm at 43074 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+        },
+        {
+          "app": "poll",
+          "co2": 892,
+          "reading_ms": 43074,
+          "limit": 400,
+          "warning": "on",
+          "raw": "CO2 892 ppm at 43074 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+        },
+        {
+          "app": "poll",
+          "co2": 892,
+          "reading_ms": 43074,
+          "limit": 400,
+          "warning": "on",
+          "raw": "CO2 892 ppm at 43074 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+        }
+      ],
+      "seconds": 18,
+      "fresh": {
+        "app": "poll",
+        "co2": 893,
+        "reading_ms": 28914,
+        "limit": 400,
+        "warning": "on",
+        "raw": "CO2 893 ppm at 28914 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+      }
+    },
+    {
+      "app": "poll",
+      "initial": {
+        "app": "poll",
+        "co2": 892,
+        "reading_ms": 47974,
+        "limit": 0,
+        "warning": "off",
+        "raw": "CO2 892 ppm at 47974 ms since boot\nSensor OK (0)\nThreshold 0 ppm, saved\nWarning off"
+      },
+      "resumed": [
+        {
+          "app": "poll",
+          "co2": 890,
+          "reading_ms": 76294,
+          "limit": 400,
+          "warning": "on",
+          "raw": "CO2 890 ppm at 76294 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+        },
+        {
+          "app": "poll",
+          "co2": 890,
+          "reading_ms": 76294,
+          "limit": 400,
+          "warning": "on",
+          "raw": "CO2 890 ppm at 76294 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+        },
+        {
+          "app": "poll",
+          "co2": 889,
+          "reading_ms": 81194,
+          "limit": 400,
+          "warning": "on",
+          "raw": "CO2 889 ppm at 81194 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+        },
+        {
+          "app": "poll",
+          "co2": 889,
+          "reading_ms": 81194,
+          "limit": 400,
+          "warning": "on",
+          "raw": "CO2 889 ppm at 81194 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+        },
+        {
+          "app": "poll",
+          "co2": 889,
+          "reading_ms": 81194,
+          "limit": 400,
+          "warning": "on",
+          "raw": "CO2 889 ppm at 81194 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+        }
+      ],
+      "seconds": 25,
+      "fresh": {
+        "app": "poll",
+        "co2": 892,
+        "reading_ms": 62134,
+        "limit": 400,
+        "warning": "on",
+        "raw": "CO2 892 ppm at 62134 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+      }
+    },
+    {
+      "app": "push",
+      "initial": {
+        "app": "push",
+        "co2": 877,
+        "reading_ms": 33884,
+        "limit": 0,
+        "warning": "off",
+        "raw": "{\"rev\":8,\"co2_ppm\":877,\"reading_time_ms\":33884,\"seq\":7,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":0,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"disabled\"}"
+      },
+      "resumed": [
+        {
+          "app": "push",
+          "co2": 877,
+          "reading_ms": 33884,
+          "limit": 400,
+          "warning": "off",
+          "raw": "{\"rev\":9,\"co2_ppm\":877,\"reading_time_ms\":33884,\"seq\":7,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"ok\"}"
+        },
+        {
+          "app": "push",
+          "co2": 876,
+          "reading_ms": 38514,
+          "limit": 400,
+          "warning": "off",
+          "raw": "{\"rev\":10,\"co2_ppm\":876,\"reading_time_ms\":38514,\"seq\":8,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"ok\"}"
+        },
+        {
+          "app": "push",
+          "co2": 876,
+          "reading_ms": 43414,
+          "limit": 400,
+          "warning": "on",
+          "raw": "{\"rev\":11,\"co2_ppm\":876,\"reading_time_ms\":43414,\"seq\":9,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"active\"}"
+        },
+        {
+          "app": "push",
+          "co2": 876,
+          "reading_ms": 43414,
+          "limit": 400,
+          "warning": "on",
+          "raw": "{\"rev\":12,\"co2_ppm\":876,\"reading_time_ms\":43414,\"seq\":9,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"active\"}"
+        },
+        {
+          "app": "push",
+          "co2": 875,
+          "reading_ms": 48045,
+          "limit": 400,
+          "warning": "on",
+          "raw": "{\"rev\":13,\"co2_ppm\":875,\"reading_time_ms\":48045,\"seq\":10,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"active\"}"
+        },
+        {
+          "app": "push",
+          "co2": 876,
+          "reading_ms": 52674,
+          "limit": 400,
+          "warning": "on",
+          "raw": "{\"rev\":14,\"co2_ppm\":876,\"reading_time_ms\":52674,\"seq\":11,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"active\"}"
+        },
+        {
+          "app": "push",
+          "co2": 875,
+          "reading_ms": 57574,
+          "limit": 400,
+          "warning": "on",
+          "raw": "{\"rev\":15,\"co2_ppm\":875,\"reading_time_ms\":57574,\"seq\":12,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"active\"}"
+        }
+      ],
+      "seconds": 19,
+      "fresh": {
+        "app": "push",
+        "co2": 876,
+        "reading_ms": 43414,
+        "limit": 400,
+        "warning": "on",
+        "raw": "{\"rev\":12,\"co2_ppm\":876,\"reading_time_ms\":43414,\"seq\":9,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"active\"}"
+      }
+    },
+    {
+      "app": "push",
+      "initial": {
+        "app": "push",
+        "co2": 876,
+        "reading_ms": 133285,
+        "limit": 0,
+        "warning": "off",
+        "raw": "{\"rev\":34,\"co2_ppm\":876,\"reading_time_ms\":133285,\"seq\":28,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":0,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"disabled\"}"
+      },
+      "resumed": [
+        {
+          "app": "push",
+          "co2": 876,
+          "reading_ms": 133285,
+          "limit": 400,
+          "warning": "off",
+          "raw": "{\"rev\":35,\"co2_ppm\":876,\"reading_time_ms\":133285,\"seq\":28,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"ok\"}"
+        },
+        {
+          "app": "push",
+          "co2": 875,
+          "reading_ms": 138184,
+          "limit": 400,
+          "warning": "off",
+          "raw": "{\"rev\":36,\"co2_ppm\":875,\"reading_time_ms\":138184,\"seq\":29,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"ok\"}"
+        },
+        {
+          "app": "push",
+          "co2": 875,
+          "reading_ms": 142814,
+          "limit": 400,
+          "warning": "on",
+          "raw": "{\"rev\":37,\"co2_ppm\":875,\"reading_time_ms\":142814,\"seq\":30,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"active\"}"
+        },
+        {
+          "app": "push",
+          "co2": 875,
+          "reading_ms": 147724,
+          "limit": 400,
+          "warning": "on",
+          "raw": "{\"rev\":38,\"co2_ppm\":875,\"reading_time_ms\":147724,\"seq\":31,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"active\"}"
+        },
+        {
+          "app": "push",
+          "co2": 875,
+          "reading_ms": 152354,
+          "limit": 400,
+          "warning": "on",
+          "raw": "{\"rev\":39,\"co2_ppm\":875,\"reading_time_ms\":152354,\"seq\":32,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"active\"}"
+        },
+        {
+          "app": "push",
+          "co2": 875,
+          "reading_ms": 156984,
+          "limit": 400,
+          "warning": "on",
+          "raw": "{\"rev\":40,\"co2_ppm\":875,\"reading_time_ms\":156984,\"seq\":33,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"active\"}"
+        }
+      ],
+      "seconds": 18,
+      "fresh": {
+        "app": "push",
+        "co2": 875,
+        "reading_ms": 142814,
+        "limit": 400,
+        "warning": "on",
+        "raw": "{\"rev\":37,\"co2_ppm\":875,\"reading_time_ms\":142814,\"seq\":30,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"active\"}"
+      }
+    },
+    {
+      "app": "push",
+      "initial": {
+        "app": "push",
+        "co2": 875,
+        "reading_ms": 161884,
+        "limit": 0,
+        "warning": "off",
+        "raw": "{\"rev\":42,\"co2_ppm\":875,\"reading_time_ms\":161884,\"seq\":34,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":0,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"disabled\"}"
+      },
+      "resumed": [
+        {
+          "app": "push",
+          "co2": 875,
+          "reading_ms": 161884,
+          "limit": 400,
+          "warning": "off",
+          "raw": "{\"rev\":43,\"co2_ppm\":875,\"reading_time_ms\":161884,\"seq\":34,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"ok\"}"
+        },
+        {
+          "app": "push",
+          "co2": 876,
+          "reading_ms": 166514,
+          "limit": 400,
+          "warning": "off",
+          "raw": "{\"rev\":44,\"co2_ppm\":876,\"reading_time_ms\":166514,\"seq\":35,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"ok\"}"
+        },
+        {
+          "app": "push",
+          "co2": 876,
+          "reading_ms": 171414,
+          "limit": 400,
+          "warning": "on",
+          "raw": "{\"rev\":45,\"co2_ppm\":876,\"reading_time_ms\":171414,\"seq\":36,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"active\"}"
+        },
+        {
+          "app": "push",
+          "co2": 876,
+          "reading_ms": 176045,
+          "limit": 400,
+          "warning": "on",
+          "raw": "{\"rev\":46,\"co2_ppm\":876,\"reading_time_ms\":176045,\"seq\":37,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"active\"}"
+        },
+        {
+          "app": "push",
+          "co2": 876,
+          "reading_ms": 180674,
+          "limit": 400,
+          "warning": "on",
+          "raw": "{\"rev\":47,\"co2_ppm\":876,\"reading_time_ms\":180674,\"seq\":38,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"active\"}"
+        },
+        {
+          "app": "push",
+          "co2": 877,
+          "reading_ms": 185574,
+          "limit": 400,
+          "warning": "on",
+          "raw": "{\"rev\":48,\"co2_ppm\":877,\"reading_time_ms\":185574,\"seq\":39,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"active\"}"
+        },
+        {
+          "app": "push",
+          "co2": 877,
+          "reading_ms": 190204,
+          "limit": 400,
+          "warning": "on",
+          "raw": "{\"rev\":49,\"co2_ppm\":877,\"reading_time_ms\":190204,\"seq\":40,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"active\"}"
+        },
+        {
+          "app": "push",
+          "co2": 877,
+          "reading_ms": 195104,
+          "limit": 400,
+          "warning": "on",
+          "raw": "{\"rev\":50,\"co2_ppm\":877,\"reading_time_ms\":195104,\"seq\":41,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"active\"}"
+        }
+      ],
+      "seconds": 25,
+      "fresh": {
+        "app": "push",
+        "co2": 876,
+        "reading_ms": 171414,
+        "limit": 400,
+        "warning": "on",
+        "raw": "{\"rev\":45,\"co2_ppm\":876,\"reading_time_ms\":171414,\"seq\":36,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"active\"}"
+      }
+    }
+  ],
+  "overlap": {
+    "poll": [
+      {
+        "app": "poll",
+        "co2": 889,
+        "reading_ms": 90724,
+        "limit": 0,
+        "warning": "off",
+        "raw": "CO2 889 ppm at 90724 ms since boot\nSensor OK (0)\nThreshold 0 ppm, saved\nWarning off"
+      },
+      {
+        "app": "poll",
+        "co2": 888,
+        "reading_ms": 119044,
+        "limit": 400,
+        "warning": "on",
+        "raw": "CO2 888 ppm at 119044 ms since boot\nSensor OK (0)\nThreshold 400 ppm, saved\nWarning ON"
+      },
+      {
+        "app": "poll",
+        "co2": 887,
+        "reading_ms": 138124,
+        "limit": 0,
+        "warning": "off",
+        "raw": "CO2 887 ppm at 138124 ms since boot\nSensor OK (0)\nThreshold 0 ppm, saved\nWarning off"
+      }
+    ],
+    "push": [
+      {
+        "app": "push",
+        "co2": 907,
+        "reading_ms": 19544,
+        "limit": 0,
+        "warning": "off",
+        "raw": "{\"rev\":5,\"co2_ppm\":907,\"reading_time_ms\":19544,\"seq\":4,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":0,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"disabled\"}"
+      },
+      {
+        "app": "push",
+        "co2": 892,
+        "reading_ms": 48134,
+        "limit": 400,
+        "warning": "on",
+        "raw": "{\"rev\":12,\"co2_ppm\":892,\"reading_time_ms\":48134,\"seq\":10,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":400,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"active\"}"
+      },
+      {
+        "app": "push",
+        "co2": 892,
+        "reading_ms": 66944,
+        "limit": 0,
+        "warning": "off",
+        "raw": "{\"rev\":17,\"co2_ppm\":892,\"reading_time_ms\":66944,\"seq\":14,\"sensor\":\"ok\",\"sensor_error\":0,\"threshold_ppm\":0,\"threshold_source\":\"saved\",\"storage_error\":0,\"save_uncertain\":false,\"warning\":\"disabled\"}"
+      }
+    ]
+  }
+}

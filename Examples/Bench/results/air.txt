@@ -1,0 +1,39 @@
+Chip type:          ESP32-C6FH4 (QFN32) (revision v0.1)
+Detected flash size: 4MB
+Hard resetting via RTS pin...
+Chip type:          ESP32-C6FH4 (QFN32) (revision v0.1)
+Hash of data verified.
+Hash of data verified.
+Hash of data verified.
+Hard resetting via RTS pin...
+FLASH verified elf=bb2cee5488f59034214a90a0b4c932af3a232d490de66d8eef62fc29910295cc
+BOOT 1
+AIR target=esp32c6 sda=22 scl=23 address=0x62
+E (1632) i2c.master: I2C transaction timeout detected
+E (1632) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+AIR step=probe error=ESP_ERR_TIMEOUT code=263
+AIR FAIL
+BOOT 2
+AIR target=esp32c6 sda=22 scl=23 address=0x62
+E (1632) i2c.master: I2C transaction timeout detected
+E (1632) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+AIR step=probe error=ESP_ERR_TIMEOUT code=263
+AIR FAIL
+BOOT 3
+AIR target=esp32c6 sda=22 scl=23 address=0x62
+E (1632) i2c.master: I2C transaction timeout detected
+E (1632) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+AIR step=probe error=ESP_ERR_TIMEOUT code=263
+AIR FAIL
+BOOT 4
+AIR target=esp32c6 sda=22 scl=23 address=0x62
+E (1632) i2c.master: I2C transaction timeout detected
+E (1632) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+AIR step=probe error=ESP_ERR_TIMEOUT code=263
+AIR FAIL
+BOOT 5
+AIR target=esp32c6 sda=22 scl=23 address=0x62
+E (1632) i2c.master: I2C transaction timeout detected
+E (1632) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+AIR step=probe error=ESP_ERR_TIMEOUT code=263
+AIR FAIL

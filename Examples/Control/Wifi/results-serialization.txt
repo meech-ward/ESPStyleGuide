@@ -1,0 +1,57 @@
+# Original Plus
+FLASH verified elf=2809055d68e07a1a835dba916097584ac3ddaec97962d1609d50f87611079099
+OBS phase=reader pause_ms=1500 seq=6 snapshot_ms=27.66 pin_after=1 expiry_ms=255
+OBS phase=sender pause_ms=400 seq=6 snapshot_ms=329.72 pin_after=1 expiry_ms=251
+OBS phase=sender pause_ms=1500 seq=6 snapshot_ms=1429.68 pin_after=1 expiry_ms=252
+OBS phase=reader pause_ms=1500 seq=6 snapshot_ms=28.56 pin_after=1 expiry_ms=253
+OBS phase=sender pause_ms=400 seq=6 snapshot_ms=337.83 pin_after=1 expiry_ms=256
+OBS phase=sender pause_ms=1500 seq=6 snapshot_ms=1432.31 pin_after=1 expiry_ms=252
+OBS phase=reader pause_ms=1500 seq=6 snapshot_ms=27.91 pin_after=1 expiry_ms=253
+OBS phase=sender pause_ms=400 seq=6 snapshot_ms=327.05 pin_after=1 expiry_ms=258
+OBS phase=sender pause_ms=1500 seq=6 snapshot_ms=1429.85 pin_after=1 expiry_ms=255
+# Candidate Plus
+FLASH verified elf=db3f7b8e29f2b611c76e9dda89f35c3bd79af2b84340ecab5f58dc5eb9311654
+BEGIN {'boot': '58f228661b853e0e', 'source': 'generated', 'generation': '1', 'heap': '268872', 'min_heap': '265068', 'largest': '225280', 'http_stack': '3924', 'sample_stack': '4240', 'monitor_stack': '2504', 'fifo_bytes': '272', 'capacity': '6'}
+EMPTY error=0 {'first': '0', 'requested': '0', 'offered': '0', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+COMMANDS accepted=16 median_ms=8.33 max_ms=13.14 expiry_ms=259
+HISTORY first=1 count=18 stored=11 gaps=7 first_gaps=[7, 8, 9, 10, 11, 12, 13]
+HISTORY first=19 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=1 {'boot': '58f228661b853e0e', 'source': 'generated', 'generation': '7', 'heap': '268872', 'min_heap': '260388', 'largest': '221184', 'http_stack': '3684', 'sample_stack': '4240', 'monitor_stack': '2296', 'fifo_bytes': '272', 'capacity': '6'}
+COMMANDS accepted=16 median_ms=8.12 max_ms=17.67 expiry_ms=256
+HISTORY first=25 count=18 stored=10 gaps=8 first_gaps=[31, 32, 33, 34, 35, 36, 37, 38]
+HISTORY first=43 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=2 {'boot': '58f228661b853e0e', 'source': 'generated', 'generation': '13', 'heap': '268872', 'min_heap': '259860', 'largest': '225280', 'http_stack': '3684', 'sample_stack': '4240', 'monitor_stack': '2296', 'fifo_bytes': '272', 'capacity': '6'}
+COMMANDS accepted=16 median_ms=8.51 max_ms=12.66 expiry_ms=259
+HISTORY first=49 count=18 stored=10 gaps=8 first_gaps=[55, 56, 57, 58, 59, 60, 61, 62]
+HISTORY first=67 count=6 stored=6 gaps=0 first_gaps=[]
+RETRY duplicate=1 conflict=1 stale_ack=rejected latest=independent recovery=ok
+END run=3 {'boot': '58f228661b853e0e', 'source': 'generated', 'generation': '19', 'heap': '268876', 'min_heap': '259860', 'largest': '221184', 'http_stack': '3684', 'sample_stack': '4240', 'monitor_stack': '2296', 'fifo_bytes': '272', 'capacity': '6'}
+PASS
+OBS phase=reader pause_ms=1500 seq=72 snapshot_ms=23.98 pin_after=1 expiry_ms=258
+OBS phase=sender pause_ms=400 seq=72 snapshot_ms=325.46 pin_after=1 expiry_ms=250
+OBS phase=sender pause_ms=1500 seq=72 snapshot_ms=1420.59 pin_after=1 expiry_ms=255
+OBS phase=reader pause_ms=1500 seq=72 snapshot_ms=41.32 pin_after=1 expiry_ms=256
+OBS phase=sender pause_ms=400 seq=72 snapshot_ms=330.06 pin_after=1 expiry_ms=254
+OBS phase=sender pause_ms=1500 seq=72 snapshot_ms=1439.22 pin_after=1 expiry_ms=254
+OBS phase=reader pause_ms=1500 seq=72 snapshot_ms=29.77 pin_after=1 expiry_ms=259
+OBS phase=sender pause_ms=400 seq=72 snapshot_ms=335.84 pin_after=1 expiry_ms=253
+OBS phase=sender pause_ms=1500 seq=72 snapshot_ms=1429.94 pin_after=1 expiry_ms=259
+BEGIN {'boot': '58f228661b853e0e', 'source': 'generated', 'generation': '29', 'heap': '268724', 'min_heap': '258108', 'largest': '221184', 'http_stack': '3684', 'sample_stack': '4240', 'monitor_stack': '2296', 'fifo_bytes': '272', 'capacity': '6'}
+SAMPLE boot=58f228661b853e0e seq=72 ppm=502 temp_mc=25000 rh_milli=42000 age_ms=15931 error=0 {'first': '67', 'requested': '6', 'offered': '6', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+HISTORY first=73 count=48 stored=48 gaps=0 first_gaps=[]
+TIMING pause_ms=0 max_read_ms=24.02 max_save_ms=4.09 max_ack_ms=23.59 max_ack_interval_ms=208.21
+SAMPLE boot=58f228661b853e0e seq=120 ppm=503 temp_mc=25000 rh_milli=42000 age_ms=70 error=0
+PASS
+# One second receive timeout
+FLASH verified elf=098bf42213e9cab4df444e9ca1ef41668a83747c3eeccdf2b11103d7480d349c
+OBS phase=reader pause_ms=1500 seq=6 snapshot_ms=61.91 closed=0 pin_after=1 expiry_ms=256
+OBS phase=sender pause_ms=400 seq=6 snapshot_ms=331.25 closed=0 pin_after=1 expiry_ms=250
+OBS phase=sender pause_ms=1500 seq=6 snapshot_ms=928.31 closed=1 pin_after=1 expiry_ms=256
+OBS phase=reader pause_ms=1500 seq=6 snapshot_ms=27.70 closed=0 pin_after=1 expiry_ms=257
+OBS phase=sender pause_ms=400 seq=6 snapshot_ms=335.94 closed=0 pin_after=1 expiry_ms=255
+OBS phase=sender pause_ms=1500 seq=6 snapshot_ms=969.69 closed=1 pin_after=1 expiry_ms=253
+OBS phase=reader pause_ms=1500 seq=6 snapshot_ms=39.47 closed=0 pin_after=1 expiry_ms=253
+OBS phase=sender pause_ms=400 seq=6 snapshot_ms=326.56 closed=0 pin_after=1 expiry_ms=257
+OBS phase=sender pause_ms=1500 seq=6 snapshot_ms=926.96 closed=1 pin_after=1 expiry_ms=252

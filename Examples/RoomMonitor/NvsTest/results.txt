@@ -1,0 +1,26 @@
+malformed=type status=4355 restored=888
+malformed=value status=259 restored=888
+cut=0 second=-1 follow=-1 result=uncertain status=24577 active=1200 revision=2 warning=active restored=1200
+cut=1 second=-1 follow=-1 result=uncertain status=24577 active=1200 revision=2 warning=active restored=1200
+cut=2 second=-1 follow=-1 result=uncertain status=24577 active=1200 revision=2 warning=active restored=1200
+cut=3 second=-1 follow=-1 result=uncertain status=24577 active=1200 revision=2 warning=active restored=1200
+cut=4 second=-1 follow=-1 result=uncertain status=24577 active=1200 revision=2 warning=active restored=1200
+cut=5 second=-1 follow=-1 result=uncertain status=24577 active=1200 revision=2 warning=active restored=1200
+cut=6 second=-1 follow=-1 result=uncertain status=24577 active=1200 revision=2 warning=active restored=1200
+cut=7 second=-1 follow=-1 result=uncertain status=24577 active=1200 revision=2 warning=active restored=1200
+cut=8 second=-1 follow=-1 result=uncertain status=24577 active=1200 revision=2 warning=active restored=1200
+cut=9 second=-1 follow=-1 result=uncertain status=24577 active=1200 revision=2 warning=active restored=900
+cut=10 second=-1 follow=-1 result=uncertain status=4360 active=1200 revision=2 warning=active restored=900
+cut=11 second=-1 follow=-1 result=saved status=0 active=900 revision=2 warning=awaiting restored=900
+first saved restored=900 trials=1
+first uncertain restored=1200 trials=9
+first uncertain restored=900 trials=2
+followup trials=48
+second failed restored=1200 trials=80
+second failed restored=900 trials=10
+second saved restored=1400 trials=29
+second uncertain restored=1200 trials=73
+second uncertain restored=1400 trials=22
+second uncertain restored=900 trials=17
+third_edit trials=231
+Passed 522 write budgets and 2 malformed setting trials. Shared NVS unchanged.

@@ -1,0 +1,6 @@
+BATCH boot=1164174e0f41e3c0 first=1 requested=5 stored=5 offered=5 dropped=0 error=0
+ROW seq=1 ppm=1058 temp_mc=22356 rh_milli=35396 time_ms=17795
+ROW seq=2 ppm=1063 temp_mc=22362 rh_milli=35967 time_ms=22695
+ROW seq=3 ppm=1062 temp_mc=22330 rh_milli=36384 time_ms=27325
+ROW seq=4 ppm=1062 temp_mc=22223 rh_milli=36779 time_ms=32225
+ROW seq=5 ppm=1062 temp_mc=22143 rh_milli=37099 time_ms=37165

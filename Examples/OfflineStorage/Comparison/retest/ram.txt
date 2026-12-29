@@ -1,0 +1,9 @@
+BENCH store=ram object=5128 sample=40 elf=efbbbd18adc1362c064bae7119bd922cf4902eb334bdc6d876b74d9d44ce83ad
+OPEN capacity=128 depth=0 us=4 bytes=0 erases=0
+PHASE steady depth=0 writes=512 sum_us=1053 max_us=37 acks=512 ack_us=844 ack_max=16 wall_us=379951 task_us=4111 bytes=0 erases=0 stack=7696 heap=467376
+PHASE full depth=128 writes=129 sum_us=257 max_us=2 acks=1 ack_us=2 ack_max=2 wall_us=80020 task_us=529 bytes=0 erases=0 stack=7520 heap=467376
+END PASS
+BENCH store=ram object=5128 sample=40 elf=efbbbd18adc1362c064bae7119bd922cf4902eb334bdc6d876b74d9d44ce83ad
+OPEN capacity=128 depth=0 us=3 bytes=0 erases=0
+PHASE drain depth=0 writes=0 sum_us=0 max_us=0 acks=0 ack_us=0 ack_max=0 wall_us=12 task_us=74 bytes=0 erases=0 stack=7680 heap=467376
+END PASS

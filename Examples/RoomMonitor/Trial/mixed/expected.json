@@ -1,0 +1,206 @@
+{
+  "capture_sha256": "225dc1ea2a0e2869a1e3975b25ed993cdc6124137828a2dc1b1aea73927605c9",
+  "through_snapshot": {
+    "boot": "a01e75654b613bda",
+    "conversions": 74,
+    "stored": 67,
+    "confirmed": 67,
+    "observed": {
+      "longest_interval_ms": 4911,
+      "ending_at": 2,
+      "longest_delivery_us": 1013519,
+      "minimum_sampler_stack": 4028,
+      "minimum_uploader_stack": 4244,
+      "minimum_internal_heap": 183368
+    },
+    "stored_without_ack": [],
+    "unconfirmed_absent": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "dropped": {
+      "no_source": 1
+    },
+    "fault_reports_before_last": 0,
+    "retries": 6
+  },
+  "full_usb": {
+    "boot": "a01e75654b613bda",
+    "first_seq": 1,
+    "last_seq": 82,
+    "ble_service_us_by_att": {
+      "129": {
+        "n": 1,
+        "min": 124,
+        "median": 124,
+        "p95": 124,
+        "max": 124
+      },
+      "128": {
+        "n": 1,
+        "min": 120,
+        "median": 120,
+        "p95": 120,
+        "max": 120
+      },
+      "0": {
+        "n": 3,
+        "min": 6514,
+        "median": 11161,
+        "p95": 12784,
+        "max": 12784
+      }
+    },
+    "web_service_us_by_result": {
+      "saved": {
+        "n": 1,
+        "min": 10219,
+        "median": 10219,
+        "p95": 10219,
+        "max": 10219
+      },
+      "conflict": {
+        "n": 1,
+        "min": 221,
+        "median": 221,
+        "p95": 221,
+        "max": 221
+      }
+    },
+    "panel": {
+      "all_rows_by_state": {
+        "LIVE": 294,
+        "OFFLINE": 9
+      },
+      "same_poll_redraws": 13,
+      "poll_counter_restarts": 0,
+      "skipped_poll_numbers": 0,
+      "other_boot_rows": 0,
+      "panel_ids_before": [],
+      "panel_ids_after": [],
+      "monitor_count_before": 0,
+      "monitor_count_after": 3,
+      "first_matched": 1,
+      "last_matched": 79,
+      "matched_rows_by_state": {
+        "LIVE": 294,
+        "OFFLINE": 9
+      },
+      "distinct_matched": 79,
+      "distinct_live": 79,
+      "matched_never_live": [],
+      "unseen_inside": [],
+      "offline_to_live": 7
+    },
+    "longest_interval_ms": 4911,
+    "wifi_after_sample": [
+      [
+        1,
+        "WIFI lease"
+      ],
+      [
+        1,
+        "WIFI source=ok"
+      ],
+      [
+        21,
+        "WIFI drop=ESP_OK"
+      ],
+      [
+        21,
+        "WIFI disconnected reason=8 rssi=-65"
+      ],
+      [
+        21,
+        "WIFI lease"
+      ]
+    ],
+    "dropped_ids": {
+      "no_source": [
+        1
+      ]
+    },
+    "failed_ids": {
+      "transport": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    "next_ack_after_failure": [
+      35
+    ],
+    "queued_without_result": [
+      82
+    ],
+    "browsers": {
+      "1250": {
+        "first": 4,
+        "last": 74,
+        "distinct": 70,
+        "missed": [
+          21
+        ],
+        "disconnected_rows": 1
+      },
+      "390": {
+        "first": 4,
+        "last": 74,
+        "distinct": 70,
+        "missed": [
+          21
+        ],
+        "disconnected_rows": 2
+      },
+      "both": 70
+    },
+    "s3": {
+      "read_roundtrip_us": {
+        "n": 72,
+        "min": 17759,
+        "median": 33271.5,
+        "p95": 72044,
+        "max": 76755
+      },
+      "set_roundtrip_us_by_att": {
+        "129": {
+          "n": 1,
+          "min": 61013,
+          "median": 61013,
+          "p95": 61013,
+          "max": 61013
+        },
+        "128": {
+          "n": 1,
+          "min": 36808,
+          "median": 36808,
+          "p95": 36808,
+          "max": 36808
+        },
+        "0": {
+          "n": 3,
+          "min": 23207,
+          "median": 52046,
+          "p95": 54982,
+          "max": 54982
+        }
+      },
+      "failed_stages": {
+        "offline": 1
+      },
+      "checked_windows": {
+        "reads": 61,
+        "first": 17,
+        "last": 77,
+        "spanning_conversion": 0
+      }
+    }
+  }
+}

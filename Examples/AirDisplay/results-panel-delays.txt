@@ -1,0 +1,44 @@
+# XIAO ESP32-C6 + round screen, ESP-IDF 6.1.1, panel-fixture, 2026-12-14
+# Pi events followed by USB DISPLAY lines. Wi-Fi addresses and SDK diagnostics omitted.
+FLASH verified elf=f4379cfeae5d70b92a4646fd0e094c3971ca100767328f0405fc0943b603df84
+# Same image and startup as results-panel-recovery.txt, with SOURCE cleared between tests.
+DELAY seq=1 header=0 body=0 tail=0 elapsed_ms=1 local=sent
+DELAY seq=2 header=1700 body=0 tail=0 elapsed_ms=1701 local=sent
+DELAY seq=3 header=0 body=0 tail=0 elapsed_ms=1 local=sent
+DELAY seq=4 header=0 body=0 tail=1700 elapsed_ms=1701 local=sent
+DELAY seq=5 header=0 body=0 tail=0 elapsed_ms=1 local=sent
+DELAY seq=6 header=750 body=750 tail=750 elapsed_ms=2252 local=sent
+DELAY seq=7 header=0 body=0 tail=0 elapsed_ms=1 local=sent
+DELAY seq=8 header=0 body=0 tail=0 elapsed_ms=1 local=sent
+DELAY seq=9 header=1700 body=0 tail=0 elapsed_ms=1701 local=sent
+DELAY seq=10 header=0 body=0 tail=0 elapsed_ms=1 local=sent
+DELAY seq=11 header=0 body=0 tail=1700 elapsed_ms=1701 local=sent
+DELAY seq=12 header=0 body=0 tail=0 elapsed_ms=1 local=sent
+DELAY seq=13 header=750 body=750 tail=750 elapsed_ms=2252 local=sent
+DELAY seq=14 header=0 body=0 tail=0 elapsed_ms=1 local=sent
+DISPLAY ready mode=spi port=8110 strip=4800
+DISPLAY startup touch=ESP_ERR_NOT_FOUND rtc=ESP_OK draw_us=54312
+DISPLAY state=LIVE seq=1 age_s=0 page=0 draw_us=57842 hash=00000000 stack=4648 worker=4628 heap=293784 dma=278528 poll=1
+DISPLAY state=LIVE seq=1 age_s=1 page=0 draw_us=57950 hash=00000000 stack=4648 worker=4628 heap=293268 dma=270336 poll=1
+DISPLAY state=OFFLINE seq=1 age_s=2 page=0 draw_us=59065 hash=00000000 stack=4648 worker=4628 heap=293572 dma=270336 poll=2
+DISPLAY state=LIVE seq=3 age_s=0 page=0 draw_us=57730 hash=00000000 stack=4648 worker=4628 heap=293784 dma=278528 poll=3
+DISPLAY state=LIVE seq=3 age_s=1 page=0 draw_us=60166 hash=00000000 stack=4648 worker=4628 heap=293268 dma=270336 poll=3
+DISPLAY state=LIVE seq=4 age_s=1 page=0 draw_us=58028 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=4
+DISPLAY state=LIVE seq=5 age_s=0 page=0 draw_us=59049 hash=00000000 stack=4648 worker=4628 heap=293784 dma=278528 poll=5
+DISPLAY state=LIVE seq=5 age_s=1 page=0 draw_us=65757 hash=00000000 stack=4648 worker=4628 heap=293268 dma=270336 poll=5
+DISPLAY state=LIVE seq=5 age_s=3 page=0 draw_us=58184 hash=00000000 stack=4648 worker=4628 heap=293268 dma=270336 poll=5
+DISPLAY state=LIVE seq=6 age_s=2 page=0 draw_us=57890 hash=00000000 stack=4648 worker=4628 heap=293784 dma=278528 poll=6
+DISPLAY state=LIVE seq=7 age_s=0 page=0 draw_us=58452 hash=00000000 stack=4648 worker=4628 heap=293784 dma=278528 poll=7
+DISPLAY state=LIVE seq=8 age_s=0 page=0 draw_us=58206 hash=00000000 stack=4648 worker=4628 heap=293784 dma=278528 poll=8
+DISPLAY state=LIVE seq=8 age_s=1 page=0 draw_us=57833 hash=00000000 stack=4648 worker=4628 heap=293268 dma=270336 poll=8
+DISPLAY state=OFFLINE seq=8 age_s=2 page=0 draw_us=58142 hash=00000000 stack=4648 worker=4628 heap=293572 dma=270336 poll=9
+DISPLAY state=LIVE seq=10 age_s=0 page=0 draw_us=59643 hash=00000000 stack=4648 worker=4628 heap=293784 dma=278528 poll=10
+DISPLAY state=LIVE seq=10 age_s=1 page=0 draw_us=59693 hash=00000000 stack=4648 worker=4628 heap=293268 dma=270336 poll=10
+DISPLAY state=LIVE seq=11 age_s=1 page=0 draw_us=57894 hash=00000000 stack=4648 worker=4628 heap=293804 dma=278528 poll=11
+DISPLAY state=LIVE seq=12 age_s=0 page=0 draw_us=57742 hash=00000000 stack=4648 worker=4628 heap=293784 dma=278528 poll=12
+DISPLAY state=LIVE seq=12 age_s=1 page=0 draw_us=63722 hash=00000000 stack=4648 worker=4628 heap=293268 dma=270336 poll=12
+DISPLAY state=LIVE seq=12 age_s=3 page=0 draw_us=57335 hash=00000000 stack=4648 worker=4628 heap=293268 dma=270336 poll=12
+DISPLAY state=LIVE seq=13 age_s=2 page=0 draw_us=57977 hash=00000000 stack=4648 worker=4628 heap=293784 dma=278528 poll=13
+DISPLAY state=LIVE seq=14 age_s=0 page=0 draw_us=57421 hash=00000000 stack=4648 worker=4628 heap=293784 dma=278528 poll=14
+DISPLAY state=OFFLINE seq=14 age_s=1 page=0 draw_us=56679 hash=00000000 stack=4648 worker=4628 heap=293784 dma=278528 poll=15
+DISPLAY state=OFFLINE seq=14 age_s=2 page=0 draw_us=63965 hash=00000000 stack=4648 worker=4628 heap=293784 dma=278528 poll=16

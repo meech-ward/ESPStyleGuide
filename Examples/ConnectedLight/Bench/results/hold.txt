@@ -1,0 +1,459 @@
+# C6 FLASH verified elf=cd6c547c92be267fe1ce9409776d7b9508f5f88fdd084ea68a082e4c314c7484
+# S3 FLASH verified elf=d027c2fedb1f9e9c59e08622828b4ad805c0f70b6b7ed62f4e43eba2b71d8b98
+1072 RELAY READY
+2352 PI USB C6 SOURCE
+2430 C6 WIFI source=ok
+2430 RELAY OK
+2558 C6 W (13189) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:<id>, TALO:<id>, (ssn:1, win:64, cur_ssn:1), CONF:0xc0000005
+2569 C6 WS connected session=1
+2649 PI WS STATUS web 1 0 0 0
+2669 PI START {"peer":"12183044","owner":"web","session":1,"current":0,"percent":0,"on":0,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":240888,"http_stack":4936}
+2669 PI USB S3 HOLD 12183044
+2703 RELAY OK
+2950 C6 LIGHT BLE connected session=1
+3116 S3 CONNECTED scan_link_us=229539 discovery_us=179454
+3158 S3 READ percent=0 on=0 disconnects=0 cutoffs=0 expiries=0 last_age_ms=0
+3207 S3 WRITE seq=1 percent=60 bytes=5 att=0 roundtrip_us=58169
+3294 S3 WRITE seq=2 percent=60 bytes=5 att=0 roundtrip_us=49165
+3406 S3 WRITE seq=3 percent=60 bytes=5 att=0 roundtrip_us=54168
+3505 S3 WRITE seq=4 percent=60 bytes=5 att=0 roundtrip_us=59148
+3564 S3 WRITE seq=5 percent=60 bytes=5 att=0 roundtrip_us=19164
+3671 S3 WRITE seq=6 percent=60 bytes=5 att=0 roundtrip_us=24157
+3811 S3 WRITE seq=7 percent=60 bytes=5 att=0 roundtrip_us=59158
+3864 S3 WRITE seq=8 percent=60 bytes=5 att=0 roundtrip_us=19160
+3969 S3 WRITE seq=9 percent=60 bytes=5 att=0 roundtrip_us=24148
+4085 S3 WRITE seq=10 percent=60 bytes=5 att=0 roundtrip_us=29146
+4172 S3 WRITE seq=11 percent=60 bytes=5 att=0 roundtrip_us=19194
+4270 S3 WRITE seq=12 percent=60 bytes=5 att=0 roundtrip_us=24131
+4397 S3 WRITE seq=13 percent=60 bytes=5 att=0 roundtrip_us=29137
+4464 S3 WRITE seq=14 percent=60 bytes=5 att=0 roundtrip_us=19143
+4569 S3 WRITE seq=15 percent=60 bytes=5 att=0 roundtrip_us=24146
+4678 S3 WRITE seq=16 percent=60 bytes=5 att=0 roundtrip_us=29121
+4791 S3 WRITE seq=17 percent=60 bytes=5 att=0 roundtrip_us=19157
+4917 S3 WRITE seq=18 percent=60 bytes=5 att=0 roundtrip_us=24130
+4974 S3 WRITE seq=19 percent=60 bytes=5 att=0 roundtrip_us=29142
+5080 S3 WRITE seq=20 percent=60 bytes=5 att=0 roundtrip_us=34150
+5213 S3 WRITE seq=21 percent=60 bytes=5 att=0 roundtrip_us=39176
+5311 S3 WRITE seq=22 percent=60 bytes=5 att=0 roundtrip_us=59130
+5372 S3 WRITE seq=23 percent=60 bytes=5 att=0 roundtrip_us=19144
+5470 S3 WRITE seq=24 percent=60 bytes=5 att=0 roundtrip_us=24141
+5578 S3 WRITE seq=25 percent=60 bytes=5 att=0 roundtrip_us=29161
+5682 S3 WRITE seq=26 percent=60 bytes=5 att=0 roundtrip_us=34132
+5800 S3 WRITE seq=27 percent=60 bytes=5 att=0 roundtrip_us=39141
+5879 S3 WRITE seq=28 percent=60 bytes=5 att=0 roundtrip_us=29137
+6004 S3 WRITE seq=29 percent=60 bytes=5 att=0 roundtrip_us=34147
+6084 S3 WRITE seq=30 percent=60 bytes=5 att=0 roundtrip_us=39146
+6205 S3 WRITE seq=31 percent=60 bytes=5 att=0 roundtrip_us=44180
+6309 S3 WRITE seq=32 percent=60 bytes=5 att=0 roundtrip_us=64126
+6399 S3 WRITE seq=33 percent=60 bytes=5 att=0 roundtrip_us=54151
+6493 S3 WRITE seq=34 percent=60 bytes=5 att=0 roundtrip_us=44134
+6595 S3 WRITE seq=35 percent=60 bytes=5 att=0 roundtrip_us=49142
+6700 S3 WRITE seq=36 percent=60 bytes=5 att=0 roundtrip_us=54151
+6811 S3 WRITE seq=37 percent=60 bytes=5 att=0 roundtrip_us=59156
+6909 S3 WRITE seq=38 percent=60 bytes=5 att=0 roundtrip_us=64122
+6952 PI POLL {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":239552,"http_stack":4424}
+7014 S3 WRITE seq=39 percent=60 bytes=5 att=0 roundtrip_us=69158
+7051 PI COMMAND SET 1 0 STALE
+7051 PI USB C6 DROP
+7063 C6 WIFI disconnected reason=8 rssi=-65
+7071 C6 WIFI drop=ESP_OK
+7071 RELAY OK
+7071 C6 E (17699) transport_base: tcp_read error, errno=Software caused connection abort
+7071 C6 E (17699) transport_ws: Error read data(-2)
+7074 C6 WS end attempt=1 session=1 reason=read replies=2 delay_ms=250 heap=248552 minimum=236560 largest=229376 stack=4752
+7109 S3 WRITE seq=40 percent=60 bytes=5 att=0 roundtrip_us=44136
+7166 S3 WRITE seq=41 percent=60 bytes=5 att=0 roundtrip_us=19177
+7270 S3 WRITE seq=42 percent=60 bytes=5 att=0 roundtrip_us=24128
+7315 C6 E (17949) esp-tls: [sock=57] connect() error: Host is unreachable
+7320 C6 E (17949) transport_base: Failed to open a new connection: 32772
+7320 C6 E (17949) transport_ws: Error connecting to host <IPv4>:8123
+7322 C6 WS end attempt=2 session=1 reason=connect replies=0 delay_ms=500 heap=248580 minimum=236560 largest=229376 stack=4752
+7374 S3 WRITE seq=43 percent=60 bytes=5 att=0 roundtrip_us=29120
+7469 S3 WRITE seq=44 percent=60 bytes=5 att=0 roundtrip_us=19143
+7569 S3 WRITE seq=45 percent=60 bytes=5 att=0 roundtrip_us=24138
+7676 S3 WRITE seq=46 percent=60 bytes=5 att=0 roundtrip_us=29119
+7764 S3 WRITE seq=47 percent=60 bytes=5 att=0 roundtrip_us=19144
+7827 C6 E (18449) esp-tls: [sock=57] connect() error: Host is unreachable
+7827 C6 E (18449) transport_base: Failed to open a new connection: 32772
+7827 C6 E (18449) transport_ws: Error connecting to host <IPv4>:8123
+7827 C6 WS end attempt=3 session=1 reason=connect replies=0 delay_ms=1000 heap=248580 minimum=236560 largest=229376 stack=4752
+7872 S3 WRITE seq=48 percent=60 bytes=5 att=0 roundtrip_us=24133
+7975 S3 WRITE seq=49 percent=60 bytes=5 att=0 roundtrip_us=29144
+8064 S3 WRITE seq=50 percent=60 bytes=5 att=0 roundtrip_us=19140
+8189 C6 W (18819) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+8234 S3 WRITE seq=51 percent=60 bytes=5 att=0 roundtrip_us=54170
+8338 S3 WRITE seq=52 percent=60 bytes=5 att=0 roundtrip_us=89128
+8365 S3 WRITE seq=53 percent=60 bytes=5 att=0 roundtrip_us=19150
+8469 S3 WRITE seq=54 percent=60 bytes=5 att=0 roundtrip_us=24150
+8575 S3 WRITE seq=55 percent=60 bytes=5 att=0 roundtrip_us=29152
+8669 S3 WRITE seq=56 percent=60 bytes=5 att=0 roundtrip_us=19134
+8770 S3 WRITE seq=57 percent=60 bytes=5 att=0 roundtrip_us=24158
+8820 C6 E (19449) esp-tls: [sock=57] connect() error: Host is unreachable
+8820 C6 E (19449) transport_base: Failed to open a new connection: 32772
+8820 C6 E (19449) transport_ws: Error connecting to host <IPv4>:8123
+8821 C6 WS end attempt=4 session=1 reason=connect replies=0 delay_ms=2000 heap=247680 minimum=236560 largest=229376 stack=4752
+8876 S3 WRITE seq=58 percent=60 bytes=5 att=0 roundtrip_us=29133
+8966 S3 WRITE seq=59 percent=60 bytes=5 att=0 roundtrip_us=19160
+9071 S3 WRITE seq=60 percent=60 bytes=5 att=0 roundtrip_us=24134
+9174 S3 WRITE seq=61 percent=60 bytes=5 att=0 roundtrip_us=29161
+9283 S3 WRITE seq=62 percent=60 bytes=5 att=0 roundtrip_us=34112
+9389 S3 WRITE seq=63 percent=60 bytes=5 att=0 roundtrip_us=39147
+9477 S3 WRITE seq=64 percent=60 bytes=5 att=0 roundtrip_us=29129
+9590 S3 WRITE seq=65 percent=60 bytes=5 att=0 roundtrip_us=19157
+9671 S3 WRITE seq=66 percent=60 bytes=5 att=0 roundtrip_us=24122
+9790 S3 WRITE seq=67 percent=60 bytes=5 att=0 roundtrip_us=44118
+9827 C6 WIFI ip=<IPv4>
+9911 S3 WRITE seq=68 percent=60 bytes=5 att=0 roundtrip_us=34137
+9984 S3 WRITE seq=69 percent=60 bytes=5 att=0 roundtrip_us=39145
+10078 S3 WRITE seq=70 percent=60 bytes=5 att=0 roundtrip_us=29126
+10186 S3 WRITE seq=71 percent=60 bytes=5 att=0 roundtrip_us=34161
+10301 S3 WRITE seq=72 percent=60 bytes=5 att=0 roundtrip_us=54140
+10389 S3 WRITE seq=73 percent=60 bytes=5 att=0 roundtrip_us=44155
+10496 S3 WRITE seq=74 percent=60 bytes=5 att=0 roundtrip_us=49114
+10599 S3 WRITE seq=75 percent=60 bytes=5 att=0 roundtrip_us=54136
+10690 S3 WRITE seq=76 percent=60 bytes=5 att=0 roundtrip_us=44133
+10810 S3 WRITE seq=77 percent=60 bytes=5 att=0 roundtrip_us=64149
+10851 C6 W (21479) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:<id>, TALO:<id>, (ssn:1, win:64, cur_ssn:1), CONF:0xc0000005
+10896 C6 WS connected session=2
+10900 S3 WRITE seq=78 percent=60 bytes=5 att=0 roundtrip_us=54133
+11004 S3 WRITE seq=79 percent=60 bytes=5 att=0 roundtrip_us=59156
+11110 S3 WRITE seq=80 percent=60 bytes=5 att=0 roundtrip_us=64199
+11204 S3 WRITE seq=81 percent=60 bytes=5 att=0 roundtrip_us=54185
+11308 S3 WRITE seq=82 percent=60 bytes=5 att=0 roundtrip_us=59130
+11404 S3 WRITE seq=83 percent=60 bytes=5 att=0 roundtrip_us=49160
+11499 S3 WRITE seq=84 percent=60 bytes=5 att=0 roundtrip_us=54090
+11622 S3 WRITE seq=85 percent=60 bytes=5 att=0 roundtrip_us=74168
+11694 S3 WRITE seq=86 percent=60 bytes=5 att=0 roundtrip_us=49140
+11802 S3 WRITE seq=87 percent=60 bytes=5 att=0 roundtrip_us=54145
+11904 S3 WRITE seq=88 percent=60 bytes=5 att=0 roundtrip_us=59146
+11964 S3 WRITE seq=89 percent=60 bytes=5 att=0 roundtrip_us=19161
+12099 S3 WRITE seq=90 percent=60 bytes=5 att=0 roundtrip_us=54188
+12207 S3 WRITE seq=91 percent=60 bytes=5 att=0 roundtrip_us=59173
+12264 S3 WRITE seq=92 percent=60 bytes=5 att=0 roundtrip_us=19145
+12369 S3 WRITE seq=93 percent=60 bytes=5 att=0 roundtrip_us=24165
+12474 S3 WRITE seq=94 percent=60 bytes=5 att=0 roundtrip_us=29135
+12483 PI WS STATUS ble 1 1 60 1
+12569 S3 WRITE seq=95 percent=60 bytes=5 att=0 roundtrip_us=19170
+12672 S3 WRITE seq=96 percent=60 bytes=5 att=0 roundtrip_us=24139
+12774 S3 WRITE seq=97 percent=60 bytes=5 att=0 roundtrip_us=29160
+12866 S3 WRITE seq=98 percent=60 bytes=5 att=0 roundtrip_us=19147
+12985 S3 WRITE seq=99 percent=60 bytes=5 att=0 roundtrip_us=39152
+13074 S3 WRITE seq=100 percent=60 bytes=5 att=0 roundtrip_us=29138
+13164 S3 WRITE seq=101 percent=60 bytes=5 att=0 roundtrip_us=19186
+13269 S3 WRITE seq=102 percent=60 bytes=5 att=0 roundtrip_us=24122
+13374 S3 WRITE seq=103 percent=60 bytes=5 att=0 roundtrip_us=29140
+13479 S3 WRITE seq=104 percent=60 bytes=5 att=0 roundtrip_us=34123
+13592 S3 WRITE seq=105 percent=60 bytes=5 att=0 roundtrip_us=39143
+13625 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+13636 PI COMMAND SET 1 0 STALE
+13709 S3 WRITE seq=106 percent=60 bytes=5 att=0 roundtrip_us=29127
+13767 S3 WRITE seq=107 percent=60 bytes=5 att=0 roundtrip_us=19146
+13884 S3 WRITE seq=108 percent=60 bytes=5 att=0 roundtrip_us=39135
+13917 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+13989 S3 WRITE seq=109 percent=60 bytes=5 att=0 roundtrip_us=44145
+14085 S3 WRITE seq=110 percent=60 bytes=5 att=0 roundtrip_us=34135
+14173 S3 WRITE seq=111 percent=60 bytes=5 att=0 roundtrip_us=24168
+14278 S3 WRITE seq=112 percent=60 bytes=5 att=0 roundtrip_us=29136
+14379 S3 WRITE seq=113 percent=60 bytes=5 att=0 roundtrip_us=34159
+14484 S3 WRITE seq=114 percent=60 bytes=5 att=0 roundtrip_us=39131
+14589 S3 WRITE seq=115 percent=60 bytes=5 att=0 roundtrip_us=44145
+14697 S3 WRITE seq=116 percent=60 bytes=5 att=0 roundtrip_us=49135
+14790 S3 WRITE seq=117 percent=60 bytes=5 att=0 roundtrip_us=39161
+14894 S3 WRITE seq=118 percent=60 bytes=5 att=0 roundtrip_us=44140
+14995 S3 WRITE seq=119 percent=60 bytes=5 att=0 roundtrip_us=49154
+15103 S3 WRITE seq=120 percent=60 bytes=5 att=0 roundtrip_us=54187
+15207 S3 WRITE seq=121 percent=60 bytes=5 att=0 roundtrip_us=59185
+15316 S3 WRITE seq=122 percent=60 bytes=5 att=0 roundtrip_us=64139
+15346 PI COMMAND SET 1 0 STALE
+15419 S3 WRITE seq=123 percent=60 bytes=5 att=0 roundtrip_us=54141
+15508 S3 WRITE seq=124 percent=60 bytes=5 att=0 roundtrip_us=59132
+15595 S3 WRITE seq=125 percent=60 bytes=5 att=0 roundtrip_us=49187
+15719 S3 WRITE seq=126 percent=60 bytes=5 att=0 roundtrip_us=69135
+15819 S3 WRITE seq=127 percent=60 bytes=5 att=0 roundtrip_us=74160
+15932 S3 WRITE seq=128 percent=60 bytes=5 att=0 roundtrip_us=79138
+16002 S3 WRITE seq=129 percent=60 bytes=5 att=0 roundtrip_us=54162
+16105 S3 WRITE seq=130 percent=60 bytes=5 att=0 roundtrip_us=59190
+16166 S3 WRITE seq=131 percent=60 bytes=5 att=0 roundtrip_us=19170
+16301 S3 WRITE seq=132 percent=60 bytes=5 att=0 roundtrip_us=54142
+16410 S3 WRITE seq=133 percent=60 bytes=5 att=0 roundtrip_us=59172
+16466 S3 WRITE seq=134 percent=60 bytes=5 att=0 roundtrip_us=19150
+16569 S3 WRITE seq=135 percent=60 bytes=5 att=0 roundtrip_us=24147
+16678 S3 WRITE seq=136 percent=60 bytes=5 att=0 roundtrip_us=29142
+16700 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+16711 PI COMMAND SET 1 0 STALE
+16765 S3 WRITE seq=137 percent=60 bytes=5 att=0 roundtrip_us=19183
+16871 S3 WRITE seq=138 percent=60 bytes=5 att=0 roundtrip_us=24142
+16976 S3 WRITE seq=139 percent=60 bytes=5 att=0 roundtrip_us=29169
+17065 S3 WRITE seq=140 percent=60 bytes=5 att=0 roundtrip_us=19153
+17170 S3 WRITE seq=141 percent=60 bytes=5 att=0 roundtrip_us=24178
+17308 S3 WRITE seq=142 percent=60 bytes=5 att=0 roundtrip_us=29121
+17431 S3 WRITE seq=143 percent=60 bytes=5 att=0 roundtrip_us=79146
+17469 S3 WRITE seq=144 percent=60 bytes=5 att=0 roundtrip_us=24127
+17574 S3 WRITE seq=145 percent=60 bytes=5 att=0 roundtrip_us=29152
+17679 S3 WRITE seq=146 percent=60 bytes=5 att=0 roundtrip_us=34131
+17773 S3 WRITE seq=147 percent=60 bytes=5 att=0 roundtrip_us=24139
+17874 S3 WRITE seq=148 percent=60 bytes=5 att=0 roundtrip_us=29138
+17967 S3 WRITE seq=149 percent=60 bytes=5 att=0 roundtrip_us=19164
+18085 S3 WRITE seq=150 percent=60 bytes=5 att=0 roundtrip_us=39127
+18197 S3 WRITE seq=151 percent=60 bytes=5 att=0 roundtrip_us=44164
+18282 S3 WRITE seq=152 percent=60 bytes=5 att=0 roundtrip_us=34133
+18318 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+18373 S3 WRITE seq=153 percent=60 bytes=5 att=0 roundtrip_us=24153
+18438 PI COMMAND SET 1 0 STALE
+18482 S3 WRITE seq=154 percent=60 bytes=5 att=0 roundtrip_us=29131
+18580 S3 WRITE seq=155 percent=60 bytes=5 att=0 roundtrip_us=34145
+18652 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+18690 S3 WRITE seq=156 percent=60 bytes=5 att=0 roundtrip_us=39135
+18727 PI COMMAND SET 1 0 STALE
+18790 S3 WRITE seq=157 percent=60 bytes=5 att=0 roundtrip_us=44145
+18894 S3 WRITE seq=158 percent=60 bytes=5 att=0 roundtrip_us=49134
+18945 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+18990 S3 WRITE seq=159 percent=60 bytes=5 att=0 roundtrip_us=39164
+19090 S3 WRITE seq=160 percent=60 bytes=5 att=0 roundtrip_us=44113
+19194 S3 WRITE seq=161 percent=60 bytes=5 att=0 roundtrip_us=49186
+19301 S3 WRITE seq=162 percent=60 bytes=5 att=0 roundtrip_us=54128
+19407 S3 WRITE seq=163 percent=60 bytes=5 att=0 roundtrip_us=59144
+19501 S3 WRITE seq=164 percent=60 bytes=5 att=0 roundtrip_us=49132
+19604 S3 WRITE seq=165 percent=60 bytes=5 att=0 roundtrip_us=54147
+19715 S3 WRITE seq=166 percent=60 bytes=5 att=0 roundtrip_us=59132
+19832 S3 WRITE seq=167 percent=60 bytes=5 att=0 roundtrip_us=64134
+19920 S3 WRITE seq=168 percent=60 bytes=5 att=0 roundtrip_us=69137
+20020 S3 WRITE seq=169 percent=60 bytes=5 att=0 roundtrip_us=74158
+20094 S3 WRITE seq=170 percent=60 bytes=5 att=0 roundtrip_us=49428
+20200 S3 WRITE seq=171 percent=60 bytes=5 att=0 roundtrip_us=54165
+20307 S3 WRITE seq=172 percent=60 bytes=5 att=0 roundtrip_us=59137
+20364 PI COMMAND SET 1 0 STALE
+20394 S3 WRITE seq=173 percent=60 bytes=5 att=0 roundtrip_us=49185
+20501 S3 WRITE seq=174 percent=60 bytes=5 att=0 roundtrip_us=54128
+20584 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+20595 PI COMMAND SET 1 0 STALE
+20604 S3 WRITE seq=175 percent=60 bytes=5 att=0 roundtrip_us=59144
+20675 S3 WRITE seq=176 percent=60 bytes=5 att=0 roundtrip_us=19153
+20772 S3 WRITE seq=177 percent=60 bytes=5 att=0 roundtrip_us=24165
+20876 S3 WRITE seq=178 percent=60 bytes=5 att=0 roundtrip_us=29140
+20876 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+20888 PI COMMAND SET 1 0 STALE
+20967 S3 WRITE seq=179 percent=60 bytes=5 att=0 roundtrip_us=19173
+21080 S3 WRITE seq=180 percent=60 bytes=5 att=0 roundtrip_us=24147
+21120 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+21175 S3 WRITE seq=181 percent=60 bytes=5 att=0 roundtrip_us=29189
+21193 PI COMMAND SET 1 0 STALE
+21264 S3 WRITE seq=182 percent=60 bytes=5 att=0 roundtrip_us=19110
+21376 S3 WRITE seq=183 percent=60 bytes=5 att=0 roundtrip_us=24124
+21409 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+21410 PI COMMAND SET 1 0 STALE
+21483 S3 WRITE seq=184 percent=60 bytes=5 att=0 roundtrip_us=29134
+21564 S3 WRITE seq=185 percent=60 bytes=5 att=0 roundtrip_us=19166
+21633 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+21672 S3 WRITE seq=186 percent=60 bytes=5 att=0 roundtrip_us=24116
+21697 PI COMMAND SET 1 0 STALE
+21777 S3 WRITE seq=187 percent=60 bytes=5 att=0 roundtrip_us=29124
+21866 S3 WRITE seq=188 percent=60 bytes=5 att=0 roundtrip_us=19143
+21913 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+21930 PI COMMAND SET 1 0 STALE
+21969 S3 WRITE seq=189 percent=60 bytes=5 att=0 roundtrip_us=24156
+22075 S3 WRITE seq=190 percent=60 bytes=5 att=0 roundtrip_us=29122
+22148 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+22164 S3 WRITE seq=191 percent=60 bytes=5 att=0 roundtrip_us=19186
+22209 PI COMMAND SET 1 0 STALE
+22289 S3 WRITE seq=192 percent=60 bytes=5 att=0 roundtrip_us=39127
+22390 S3 WRITE seq=193 percent=60 bytes=5 att=0 roundtrip_us=44150
+22428 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+22439 PI COMMAND SET 1 0 STALE
+22467 S3 WRITE seq=194 percent=60 bytes=5 att=0 roundtrip_us=19141
+22571 S3 WRITE seq=195 percent=60 bytes=5 att=0 roundtrip_us=24147
+22661 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+22678 S3 WRITE seq=196 percent=60 bytes=5 att=0 roundtrip_us=29131
+22720 PI COMMAND SET 1 0 STALE
+22781 S3 WRITE seq=197 percent=60 bytes=5 att=0 roundtrip_us=34160
+22884 S3 WRITE seq=198 percent=60 bytes=5 att=0 roundtrip_us=39143
+22939 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+22954 PI COMMAND SET 1 0 STALE
+22989 S3 WRITE seq=199 percent=60 bytes=5 att=0 roundtrip_us=44162
+23082 S3 WRITE seq=200 percent=60 bytes=5 att=0 roundtrip_us=34136
+23174 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+23189 S3 WRITE seq=201 percent=60 bytes=5 att=0 roundtrip_us=39187
+23236 PI COMMAND SET 1 0 STALE
+23294 S3 WRITE seq=202 percent=60 bytes=5 att=0 roundtrip_us=44118
+23397 S3 WRITE seq=203 percent=60 bytes=5 att=0 roundtrip_us=49142
+23452 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+23466 PI COMMAND SET 1 0 STALE
+23499 S3 WRITE seq=204 percent=60 bytes=5 att=0 roundtrip_us=54147
+23620 S3 WRITE seq=205 percent=60 bytes=5 att=0 roundtrip_us=59155
+23680 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+23709 S3 WRITE seq=206 percent=60 bytes=5 att=0 roundtrip_us=49122
+23746 PI COMMAND SET 1 0 STALE
+23801 S3 WRITE seq=207 percent=60 bytes=5 att=0 roundtrip_us=54128
+23907 S3 WRITE seq=208 percent=60 bytes=5 att=0 roundtrip_us=59139
+23962 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+23972 PI COMMAND SET 1 0 STALE
+24009 S3 WRITE seq=209 percent=60 bytes=5 att=0 roundtrip_us=64154
+24114 S3 WRITE seq=210 percent=60 bytes=5 att=0 roundtrip_us=69211
+24222 S3 WRITE seq=211 percent=60 bytes=5 att=0 roundtrip_us=74169
+24254 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+24277 PI COMMAND SET 1 0 STALE
+24294 S3 WRITE seq=212 percent=60 bytes=5 att=0 roundtrip_us=49140
+24400 S3 WRITE seq=213 percent=60 bytes=5 att=0 roundtrip_us=54158
+24497 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+24504 S3 WRITE seq=214 percent=60 bytes=5 att=0 roundtrip_us=59138
+24563 PI COMMAND SET 1 0 STALE
+24594 S3 WRITE seq=215 percent=60 bytes=5 att=0 roundtrip_us=49176
+24702 S3 WRITE seq=216 percent=60 bytes=5 att=0 roundtrip_us=54138
+24782 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+24797 PI COMMAND SET 1 0 STALE
+24807 S3 WRITE seq=217 percent=60 bytes=5 att=0 roundtrip_us=59161
+24864 S3 WRITE seq=218 percent=60 bytes=5 att=0 roundtrip_us=19147
+24971 S3 WRITE seq=219 percent=60 bytes=5 att=0 roundtrip_us=24159
+25079 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+25092 PI COMMAND SET 1 0 STALE
+25104 S3 WRITE seq=220 percent=60 bytes=5 att=0 roundtrip_us=59177
+25164 S3 WRITE seq=221 percent=60 bytes=5 att=0 roundtrip_us=19180
+25272 S3 WRITE seq=222 percent=60 bytes=5 att=0 roundtrip_us=24138
+25308 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+25377 S3 WRITE seq=223 percent=60 bytes=5 att=0 roundtrip_us=29148
+25382 PI COMMAND SET 1 0 STALE
+25529 S3 WRITE seq=224 percent=60 bytes=5 att=0 roundtrip_us=19139
+25579 S3 WRITE seq=225 percent=60 bytes=5 att=0 roundtrip_us=24156
+25619 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+25619 PI COMMAND SET 1 0 STALE
+25675 S3 WRITE seq=226 percent=60 bytes=5 att=0 roundtrip_us=29130
+25767 S3 WRITE seq=227 percent=60 bytes=5 att=0 roundtrip_us=19160
+25870 S3 WRITE seq=228 percent=60 bytes=5 att=0 roundtrip_us=24150
+25894 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+25908 PI COMMAND SET 1 0 STALE
+25974 S3 WRITE seq=229 percent=60 bytes=5 att=0 roundtrip_us=29157
+26065 S3 WRITE seq=230 percent=60 bytes=5 att=0 roundtrip_us=19149
+26128 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+26146 PI COMMAND SET 1 0 STALE
+26170 S3 WRITE seq=231 percent=60 bytes=5 att=0 roundtrip_us=24172
+26296 S3 WRITE seq=232 percent=60 bytes=5 att=0 roundtrip_us=29122
+26382 S3 WRITE seq=233 percent=60 bytes=5 att=0 roundtrip_us=34164
+26413 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+26423 PI COMMAND SET 1 0 STALE
+26484 S3 WRITE seq=234 percent=60 bytes=5 att=0 roundtrip_us=39131
+26589 S3 WRITE seq=235 percent=60 bytes=5 att=0 roundtrip_us=44138
+26642 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+26665 S3 WRITE seq=236 percent=60 bytes=5 att=0 roundtrip_us=19145
+26711 PI COMMAND SET 1 0 STALE
+26769 S3 WRITE seq=237 percent=60 bytes=5 att=0 roundtrip_us=24156
+26876 S3 WRITE seq=238 percent=60 bytes=5 att=0 roundtrip_us=29137
+26929 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+26942 PI COMMAND SET 1 0 STALE
+26979 S3 WRITE seq=239 percent=60 bytes=5 att=0 roundtrip_us=34156
+27084 S3 WRITE seq=240 percent=60 bytes=5 att=0 roundtrip_us=39121
+27156 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+27180 S3 WRITE seq=241 percent=60 bytes=5 att=0 roundtrip_us=29185
+27225 PI COMMAND SET 1 0 STALE
+27282 S3 WRITE seq=242 percent=60 bytes=5 att=0 roundtrip_us=34111
+27386 S3 WRITE seq=243 percent=60 bytes=5 att=0 roundtrip_us=39131
+27448 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+27452 PI COMMAND SET 1 0 STALE
+27489 S3 WRITE seq=244 percent=60 bytes=5 att=0 roundtrip_us=44128
+27596 S3 WRITE seq=245 percent=60 bytes=5 att=0 roundtrip_us=49146
+27701 S3 WRITE seq=246 percent=60 bytes=5 att=0 roundtrip_us=54132
+27795 S3 WRITE seq=247 percent=60 bytes=5 att=0 roundtrip_us=44135
+27899 S3 WRITE seq=248 percent=60 bytes=5 att=0 roundtrip_us=49125
+27999 S3 WRITE seq=249 percent=60 bytes=5 att=0 roundtrip_us=54150
+28105 S3 WRITE seq=250 percent=60 bytes=5 att=0 roundtrip_us=59196
+28211 S3 WRITE seq=251 percent=60 bytes=5 att=0 roundtrip_us=64164
+28316 S3 WRITE seq=252 percent=60 bytes=5 att=0 roundtrip_us=69136
+28406 S3 WRITE seq=253 percent=60 bytes=5 att=0 roundtrip_us=59158
+28495 S3 WRITE seq=254 percent=60 bytes=5 att=0 roundtrip_us=49138
+28599 S3 WRITE seq=255 percent=60 bytes=5 att=0 roundtrip_us=54132
+28723 S3 WRITE seq=256 percent=60 bytes=5 att=0 roundtrip_us=74141
+28750 S3 WRITE seq=255 percent=0 bytes=5 att=128 roundtrip_us=28385
+28824 S3 WRITE seq=1 percent=0 bytes=5 att=128 roundtrip_us=73407
+28855 S3 READ percent=60 on=1 disconnects=0 cutoffs=0 expiries=0 last_age_ms=0
+28929 S3 WRITE seq=257 percent=60 bytes=5 att=0 roundtrip_us=73021
+29004 S3 WRITE seq=258 percent=60 bytes=5 att=0 roundtrip_us=49157
+29109 S3 WRITE seq=259 percent=60 bytes=5 att=0 roundtrip_us=54199
+29170 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+29189 PI COMMAND SET 1 0 STALE
+29214 S3 WRITE seq=260 percent=60 bytes=5 att=0 roundtrip_us=59161
+29304 S3 WRITE seq=261 percent=60 bytes=5 att=0 roundtrip_us=49144
+29410 S3 WRITE seq=262 percent=60 bytes=5 att=0 roundtrip_us=54155
+29515 S3 WRITE seq=263 percent=60 bytes=5 att=0 roundtrip_us=59122
+29619 S3 WRITE seq=264 percent=60 bytes=5 att=0 roundtrip_us=64141
+29709 S3 WRITE seq=265 percent=60 bytes=5 att=0 roundtrip_us=54136
+29829 S3 WRITE seq=266 percent=60 bytes=5 att=0 roundtrip_us=74147
+29925 S3 WRITE seq=267 percent=60 bytes=5 att=0 roundtrip_us=64129
+29984 S3 WRITE seq=268 percent=60 bytes=5 att=0 roundtrip_us=24139
+30016 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+30019 PI COMMAND SET 1 0 STALE
+30091 S3 WRITE seq=269 percent=60 bytes=5 att=0 roundtrip_us=29136
+30177 S3 WRITE seq=270 percent=60 bytes=5 att=0 roundtrip_us=19152
+30239 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+30279 S3 WRITE seq=271 percent=60 bytes=5 att=0 roundtrip_us=24122
+30316 PI COMMAND SET 1 0 STALE
+30391 S3 WRITE seq=272 percent=60 bytes=5 att=0 roundtrip_us=29125
+30492 S3 WRITE seq=273 percent=60 bytes=5 att=0 roundtrip_us=19149
+30535 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+30582 S3 WRITE seq=274 percent=60 bytes=5 att=0 roundtrip_us=24132
+30603 PI COMMAND SET 1 0 STALE
+30699 S3 WRITE seq=275 percent=60 bytes=5 att=0 roundtrip_us=29107
+30790 S3 WRITE seq=276 percent=60 bytes=5 att=0 roundtrip_us=19144
+30827 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+30875 PI COMMAND SET 1 0 STALE
+30895 S3 WRITE seq=277 percent=60 bytes=5 att=0 roundtrip_us=24116
+30986 S3 WRITE seq=278 percent=60 bytes=5 att=0 roundtrip_us=29152
+31063 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+31089 S3 WRITE seq=279 percent=60 bytes=5 att=0 roundtrip_us=34113
+31118 PI COMMAND SET 1 0 STALE
+31194 S3 WRITE seq=280 percent=60 bytes=5 att=0 roundtrip_us=39153
+31299 S3 WRITE seq=281 percent=60 bytes=5 att=0 roundtrip_us=44119
+31335 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+31346 PI COMMAND SET 1 0 STALE
+31388 S3 WRITE seq=282 percent=60 bytes=5 att=0 roundtrip_us=19144
+31480 S3 WRITE seq=283 percent=60 bytes=5 att=0 roundtrip_us=24126
+31562 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+31586 S3 WRITE seq=284 percent=60 bytes=5 att=0 roundtrip_us=29125
+31632 PI COMMAND SET 1 0 STALE
+31690 S3 WRITE seq=285 percent=60 bytes=5 att=0 roundtrip_us=34149
+31794 S3 WRITE seq=286 percent=60 bytes=5 att=0 roundtrip_us=39140
+31848 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+31861 PI COMMAND SET 1 0 STALE
+31899 S3 WRITE seq=287 percent=60 bytes=5 att=0 roundtrip_us=44118
+31998 S3 WRITE seq=288 percent=60 bytes=5 att=0 roundtrip_us=34137
+32078 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+32101 S3 WRITE seq=289 percent=60 bytes=5 att=0 roundtrip_us=39408
+32146 PI COMMAND SET 1 0 STALE
+32199 S3 WRITE seq=290 percent=60 bytes=5 att=0 roundtrip_us=44153
+32304 S3 WRITE seq=291 percent=60 bytes=5 att=0 roundtrip_us=49126
+32360 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+32372 PI COMMAND SET 1 0 STALE
+32410 S3 WRITE seq=292 percent=60 bytes=5 att=0 roundtrip_us=54123
+32508 S3 WRITE seq=293 percent=60 bytes=5 att=0 roundtrip_us=44121
+32591 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+32605 S3 WRITE seq=294 percent=60 bytes=5 att=0 roundtrip_us=49140
+32658 PI COMMAND SET 1 0 STALE
+32722 S3 WRITE seq=295 percent=60 bytes=5 att=0 roundtrip_us=54123
+32816 S3 WRITE seq=296 percent=60 bytes=5 att=0 roundtrip_us=59129
+32901 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+32901 PI COMMAND SET 1 0 STALE
+32941 S3 WRITE seq=297 percent=60 bytes=5 att=0 roundtrip_us=64133
+33037 S3 WRITE seq=298 percent=60 bytes=5 att=0 roundtrip_us=69137
+33129 S3 WRITE seq=299 percent=60 bytes=5 att=0 roundtrip_us=59153
+33172 PI HOLD {"peer":"12183044","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":236560,"http_stack":4424}
+33180 PI COMMAND SET 1 0 STALE
+33211 S3 WRITE seq=300 percent=60 bytes=5 att=0 roundtrip_us=49138
+33239 S3 READ percent=60 on=1 disconnects=0 cutoffs=0 expiries=0 last_age_ms=0
+33280 S3 WRITE seq=301 percent=0 bytes=5 att=0 roundtrip_us=28088
+33350 S3 READ percent=0 on=0 disconnects=0 cutoffs=0 expiries=0 last_age_ms=0
+33373 S3 BLE role=central id=sense sdk=v6.1.1 elf=d027c2fedb1f9e9c59e08622828b4ad805c0f70b6b7ed62f4e43eba2b71d8b98 free=285648 min=285632 largest=245760 app_stack_left=4512 host_stack_left=3088
+33378 S3 END PASS
+33378 C6 LIGHT BLE left session=1
+33399 PI HOLD {"peer":"12183044","owner":"idle","session":0,"current":0,"percent":0,"on":0,"expiries":0,"last_ms":0,"drops":1,"cutoffs":0,"minimum":236560,"http_stack":4424}
+33399 PI USB S3 WAIT
+33537 RELAY OK
+33586 PI COMMAND SET 1 0 STALE
+33590 C6 WS end attempt=5 session=2 reason=close replies=49 delay_ms=250 heap=246196 minimum=236560 largest=229376 stack=4752
+33895 C6 WS connected session=3
+34002 PI WS STATUS web 3 0 0 0
+34003 PI TIMING {"tick_gap_us":119660,"ble_gap_us":210014,"last_on_us":30088364,"longest_on_us":30088364,"edges":2,"expired_on":0,"expired_zero":0,"web_cutoffs":0,"ble_writes":301}
+34089 PI COMMAND SET 1 0 APPLIED
+34095 PI USB C6 PAUSE
+34106 C6 WS end attempt=6 session=3 reason=close replies=2 delay_ms=250 heap=248848 minimum=236560 largest=229376 stack=4752
+34117 C6 WIFI source=ok
+34117 RELAY OK
+34130 PI PASS hold
+34255 RELAY CLOSED

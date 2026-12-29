@@ -1,0 +1,121 @@
+ROOM boot=f36f6b657d042558 storage=0 station=0 elf=724018758726c8c985a112aea725ec5cd92a44d494522a6e13cfe521e27a2a51
+STORE ready depth=4 capacity=3969
+TIME OK
+ROOM seq=1 ms=5495 ppm=599 temp_mc=27515 rh_milli=25698 rev=1 limit=1000 streak=0 archive=queued stack=4100 minimum=237200
+STORE saved boot=f36f6b657d042558 seq=1 depth=5 us=756 stack=3136
+WIFI lease
+ROOM HTTP status=0 port=80
+WIFI source=ok
+SEND boot=7f2d84cfec35596c seq=7 result=ack us=2919457 stack=4100
+STORE released boot=7f2d84cfec35596c seq=7 depth=4 us=11043 stack=2976
+ROOM seq=2 ms=10395 ppm=586 temp_mc=27099 rh_milli=26184 rev=1 limit=1000 streak=0 archive=queued stack=4084 minimum=193648
+STORE saved boot=f36f6b657d042558 seq=2 depth=5 us=693 stack=2976
+SEND boot=7f2d84cfec35596c seq=8 result=busy us=2849827 stack=4100
+ROOM seq=3 ms=15025 ppm=583 temp_mc=26832 rh_milli=26583 rev=1 limit=1000 streak=0 archive=queued stack=4084 minimum=191792
+STORE saved boot=f36f6b657d042558 seq=3 depth=6 us=685 stack=2976
+SEND boot=7f2d84cfec35596c seq=8 result=ack us=2781941 stack=4100
+STORE released boot=7f2d84cfec35596c seq=8 depth=5 us=6888 stack=2976
+SEND boot=7f2d84cfec35596c seq=9 result=busy us=3879324 stack=4100
+ROOM seq=4 ms=19925 ppm=582 temp_mc=26597 rh_milli=26955 rev=1 limit=1000 streak=0 archive=queued stack=4068 minimum=191792
+STORE saved boot=f36f6b657d042558 seq=4 depth=6 us=709 stack=2976
+SEND boot=7f2d84cfec35596c seq=9 result=ack us=2882982 stack=4100
+STORE released boot=7f2d84cfec35596c seq=9 depth=5 us=5853 stack=2976
+ROOM seq=5 ms=24555 ppm=577 temp_mc=26383 rh_milli=27308 rev=1 limit=1000 streak=0 archive=queued stack=4068 minimum=191792
+STORE saved boot=f36f6b657d042558 seq=5 depth=6 us=681 stack=2976
+SEND boot=7f2d84cfec35596c seq=10 result=busy us=2857506 stack=4100
+ROOM seq=6 ms=29186 ppm=574 temp_mc=26178 rh_milli=27585 rev=1 limit=1000 streak=0 archive=queued stack=4068 minimum=191792
+STORE saved boot=f36f6b657d042558 seq=6 depth=7 us=712 stack=2976
+SEND boot=7f2d84cfec35596c seq=10 result=ack us=2880189 stack=4100
+STORE released boot=7f2d84cfec35596c seq=10 depth=6 us=8521 stack=2976
+SEND boot=f36f6b657d042558 seq=1 result=busy us=2852970 stack=4100
+ROOM seq=7 ms=34086 ppm=574 temp_mc=25975 rh_milli=27878 rev=1 limit=1000 streak=0 archive=queued stack=4068 minimum=191716
+STORE saved boot=f36f6b657d042558 seq=7 depth=7 us=700 stack=2976
+SEND boot=f36f6b657d042558 seq=1 result=ack us=2886539 stack=4100
+STORE released boot=f36f6b657d042558 seq=1 depth=6 us=2323 stack=2976
+SEND boot=f36f6b657d042558 seq=2 result=busy us=2860364 stack=4100
+ROOM seq=8 ms=38715 ppm=571 temp_mc=25833 rh_milli=28147 rev=1 limit=1000 streak=0 archive=queued stack=4068 minimum=191716
+STORE saved boot=f36f6b657d042558 seq=8 depth=7 us=720 stack=2976
+SEND boot=f36f6b657d042558 seq=2 result=ack us=2789056 stack=4100
+STORE released boot=f36f6b657d042558 seq=2 depth=6 us=8924 stack=2976
+ROOM seq=9 ms=43615 ppm=570 temp_mc=25668 rh_milli=28461 rev=1 limit=1000 streak=0 archive=queued stack=4068 minimum=191716
+STORE saved boot=f36f6b657d042558 seq=9 depth=7 us=698 stack=2976
+SEND boot=f36f6b657d042558 seq=3 result=busy us=2844029 stack=4100
+SEND boot=f36f6b657d042558 seq=3 result=ack us=2886931 stack=4100
+STORE released boot=f36f6b657d042558 seq=3 depth=6 us=1955 stack=2976
+ROOM seq=10 ms=48245 ppm=569 temp_mc=25507 rh_milli=28670 rev=1 limit=1000 streak=0 archive=queued stack=4068 minimum=191716
+STORE saved boot=f36f6b657d042558 seq=10 depth=7 us=690 stack=2976
+SEND boot=f36f6b657d042558 seq=4 result=busy us=2861069 stack=4100
+ROOM seq=11 ms=52875 ppm=569 temp_mc=25360 rh_milli=28927 rev=1 limit=1000 streak=0 archive=queued stack=4052 minimum=191716
+STORE saved boot=f36f6b657d042558 seq=11 depth=8 us=694 stack=2976
+SEND boot=f36f6b657d042558 seq=4 result=ack us=2883475 stack=4100
+STORE released boot=f36f6b657d042558 seq=4 depth=7 us=5289 stack=2976
+SEND boot=f36f6b657d042558 seq=5 result=busy us=2857678 stack=4100
+ROOM seq=12 ms=57775 ppm=569 temp_mc=25230 rh_milli=29125 rev=1 limit=1000 streak=0 archive=queued stack=4052 minimum=191716
+STORE saved boot=f36f6b657d042558 seq=12 depth=8 us=695 stack=2976
+SEND boot=f36f6b657d042558 seq=5 result=ack us=2880357 stack=4100
+STORE released boot=f36f6b657d042558 seq=5 depth=7 us=9113 stack=2924
+ROOM seq=13 ms=62406 ppm=570 temp_mc=25134 rh_milli=29303 rev=1 limit=1000 streak=0 archive=queued stack=4052 minimum=191716
+STORE saved boot=f36f6b657d042558 seq=13 depth=8 us=703 stack=2924
+SEND boot=f36f6b657d042558 seq=6 result=busy us=2853567 stack=4100
+SEND boot=f36f6b657d042558 seq=6 result=ack us=2784392 stack=4100
+STORE released boot=f36f6b657d042558 seq=6 depth=7 us=4260 stack=2924
+ROOM seq=14 ms=67305 ppm=569 temp_mc=24995 rh_milli=29482 rev=1 limit=1000 streak=0 archive=queued stack=4052 minimum=191716
+STORE saved boot=f36f6b657d042558 seq=14 depth=8 us=691 stack=2924
+SEND boot=f36f6b657d042558 seq=7 result=busy us=2858432 stack=4100
+ROOM seq=15 ms=71935 ppm=570 temp_mc=24888 rh_milli=29645 rev=1 limit=1000 streak=0 archive=queued stack=4052 minimum=191716
+STORE saved boot=f36f6b657d042558 seq=15 depth=9 us=702 stack=2924
+SEND boot=f36f6b657d042558 seq=7 result=ack us=2789865 stack=4100
+STORE released boot=f36f6b657d042558 seq=7 depth=8 us=8813 stack=2924
+SEND boot=f36f6b657d042558 seq=8 result=busy us=2842493 stack=4100
+ROOM seq=16 ms=76835 ppm=570 temp_mc=24816 rh_milli=29780 rev=1 limit=1000 streak=0 archive=queued stack=4052 minimum=191716
+STORE saved boot=f36f6b657d042558 seq=16 depth=9 us=761 stack=2924
+SEND boot=f36f6b657d042558 seq=8 result=ack us=3193235 stack=4100
+STORE released boot=f36f6b657d042558 seq=8 depth=8 us=6232 stack=2924
+ROOM seq=17 ms=81466 ppm=569 temp_mc=24725 rh_milli=29926 rev=1 limit=1000 streak=0 archive=queued stack=4052 minimum=191716
+STORE saved boot=f36f6b657d042558 seq=17 depth=9 us=693 stack=2924
+SEND boot=f36f6b657d042558 seq=9 result=busy us=2857173 stack=4100
+SEND boot=f36f6b657d042558 seq=9 result=ack us=2879714 stack=4100
+STORE released boot=f36f6b657d042558 seq=9 depth=8 us=9621 stack=2924
+ROOM seq=18 ms=86095 ppm=567 temp_mc=24642 rh_milli=30025 rev=1 limit=1000 streak=0 archive=queued stack=4052 minimum=191716
+STORE saved boot=f36f6b657d042558 seq=18 depth=9 us=691 stack=2924
+SEND boot=f36f6b657d042558 seq=10 result=busy us=2852943 stack=4100
+ROOM seq=19 ms=90995 ppm=567 temp_mc=24549 rh_milli=30150 rev=1 limit=1000 streak=0 archive=queued stack=4052 minimum=191716
+STORE saved boot=f36f6b657d042558 seq=19 depth=10 us=683 stack=2924
+SEND boot=f36f6b657d042558 seq=10 result=ack us=2886728 stack=4100
+STORE released boot=f36f6b657d042558 seq=10 depth=9 us=2094 stack=2924
+SEND boot=f36f6b657d042558 seq=11 result=busy us=2859040 stack=4100
+ROOM seq=20 ms=95625 ppm=567 temp_mc=24509 rh_milli=30314 rev=1 limit=1000 streak=0 archive=queued stack=4052 minimum=191716
+STORE saved boot=f36f6b657d042558 seq=20 depth=10 us=683 stack=2924
+SEND boot=f36f6b657d042558 seq=11 result=ack us=2882900 stack=4100
+STORE released boot=f36f6b657d042558 seq=11 depth=9 us=6212 stack=2924
+ROOM seq=21 ms=100525 ppm=567 temp_mc=24463 rh_milli=30397 rev=1 limit=1000 streak=0 archive=queued stack=4052 minimum=191716
+STORE saved boot=f36f6b657d042558 seq=21 depth=10 us=686 stack=2924
+SEND boot=f36f6b657d042558 seq=12 result=busy us=2858055 stack=4100
+SEND boot=f36f6b657d042558 seq=12 result=ack us=2880356 stack=4100
+STORE released boot=f36f6b657d042558 seq=12 depth=9 us=8388 stack=2924
+SEND boot=f36f6b657d042558 seq=13 result=ack us=721314 stack=4100
+STORE released boot=f36f6b657d042558 seq=13 depth=8 us=6100 stack=2924
+ROOM seq=22 ms=105158 ppm=568 temp_mc=24397 rh_milli=30526 rev=1 limit=1000 streak=0 archive=queued stack=4052 minimum=191716
+STORE saved boot=f36f6b657d042558 seq=22 depth=9 us=717 stack=2924
+SEND boot=f36f6b657d042558 seq=14 result=ack us=691537 stack=4100
+STORE released boot=f36f6b657d042558 seq=14 depth=8 us=5873 stack=2924
+SEND boot=f36f6b657d042558 seq=15 result=ack us=629378 stack=4100
+STORE released boot=f36f6b657d042558 seq=15 depth=7 us=7981 stack=2924
+SEND boot=f36f6b657d042558 seq=16 result=ack us=1304071 stack=4100
+STORE released boot=f36f6b657d042558 seq=16 depth=6 us=2661 stack=2924
+SEND boot=f36f6b657d042558 seq=17 result=ack us=608241 stack=4100
+STORE released boot=f36f6b657d042558 seq=17 depth=5 us=9256 stack=2924
+SEND boot=f36f6b657d042558 seq=18 result=ack us=708093 stack=4100
+STORE released boot=f36f6b657d042558 seq=18 depth=4 us=9374 stack=2924
+SEND boot=f36f6b657d042558 seq=19 result=ack us=705759 stack=4100
+STORE released boot=f36f6b657d042558 seq=19 depth=3 us=1798 stack=2924
+ROOM seq=23 ms=109786 ppm=567 temp_mc=24335 rh_milli=30536 rev=1 limit=1000 streak=0 archive=queued stack=4052 minimum=191716
+STORE saved boot=f36f6b657d042558 seq=23 depth=4 us=699 stack=2924
+SEND boot=f36f6b657d042558 seq=20 result=ack us=606397 stack=4100
+STORE released boot=f36f6b657d042558 seq=20 depth=3 us=940 stack=2924
+SEND boot=f36f6b657d042558 seq=21 result=ack us=615602 stack=4100
+STORE released boot=f36f6b657d042558 seq=21 depth=2 us=1861 stack=2924
+SEND boot=f36f6b657d042558 seq=22 result=ack us=706904 stack=4100
+STORE released boot=f36f6b657d042558 seq=22 depth=1 us=10579 stack=2924
+SEND boot=f36f6b657d042558 seq=23 result=ack us=703753 stack=4100
+STORE released boot=f36f6b657d042558 seq=23 depth=0 us=2954 stack=2924

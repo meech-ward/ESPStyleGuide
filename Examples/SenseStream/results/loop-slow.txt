@@ -1,0 +1,40 @@
+LOOP transport=ws case=SLOW
+END camera=0 acquired=40 returned=40 replaced=9 video=31 camera_us=1600702 hold_us=1499 mic=0 blocks=0 dropped=0 dma=0 audio=0 mic_us=0 send_us=399928 credit_us=6919 free=312899 min=255232 largest=237568 psram=8123960 slots=3 stack=4636 camera_stack=4540 mic_stack=0
+SINK video=31 audio=0 jpeg_bytes=166859 pcm_bytes=0 video_age=27967 audio_age=0 recovery_us=0 elapsed_us=1923446 stack=5564
+LOOP END PASS
+LOOP transport=ws case=SLOW
+END camera=0 acquired=40 returned=40 replaced=8 video=32 camera_us=1600693 hold_us=2177 mic=0 blocks=0 dropped=0 dma=0 audio=0 mic_us=0 send_us=388845 credit_us=7216 free=309871 min=255012 largest=237568 psram=8123960 slots=3 stack=4636 camera_stack=4540 mic_stack=0
+SINK video=32 audio=0 jpeg_bytes=172276 pcm_bytes=0 video_age=56155 audio_age=0 recovery_us=0 elapsed_us=1923117 stack=5564
+LOOP END PASS
+LOOP transport=ws case=SLOW
+END camera=0 acquired=40 returned=40 replaced=8 video=32 camera_us=1600630 hold_us=2052 mic=0 blocks=0 dropped=0 dma=0 audio=0 mic_us=0 send_us=388874 credit_us=8326 free=309755 min=254760 largest=237568 psram=8123960 slots=3 stack=4636 camera_stack=4540 mic_stack=0
+SINK video=32 audio=0 jpeg_bytes=172335 pcm_bytes=0 video_age=55858 audio_age=0 recovery_us=0 elapsed_us=1917117 stack=5564
+LOOP END PASS
+LOOP transport=ws case=SLOW
+END camera=0 acquired=40 returned=40 replaced=8 video=32 camera_us=1600686 hold_us=2203 mic=0 blocks=0 dropped=0 dma=0 audio=0 mic_us=0 send_us=388927 credit_us=8647 free=309535 min=254392 largest=233472 psram=8123960 slots=3 stack=4636 camera_stack=4540 mic_stack=0
+SINK video=32 audio=0 jpeg_bytes=172228 pcm_bytes=0 video_age=55859 audio_age=0 recovery_us=0 elapsed_us=1913220 stack=5564
+LOOP END PASS
+LOOP transport=ws case=SLOW
+END camera=0 acquired=40 returned=40 replaced=9 video=31 camera_us=1600665 hold_us=1734 mic=0 blocks=0 dropped=0 dma=0 audio=0 mic_us=0 send_us=400353 credit_us=9107 free=311935 min=254196 largest=237568 psram=8123960 slots=3 stack=4636 camera_stack=4540 mic_stack=0
+SINK video=31 audio=0 jpeg_bytes=167049 pcm_bytes=0 video_age=28699 audio_age=0 recovery_us=0 elapsed_us=1911305 stack=5564
+LOOP END PASS
+LOOP transport=ws case=SLOW
+END camera=0 acquired=40 returned=40 replaced=8 video=32 camera_us=1600699 hold_us=2128 mic=0 blocks=0 dropped=0 dma=0 audio=0 mic_us=0 send_us=388591 credit_us=9510 free=309027 min=254168 largest=233472 psram=8123960 slots=3 stack=4636 camera_stack=4540 mic_stack=0
+SINK video=32 audio=0 jpeg_bytes=172140 pcm_bytes=0 video_age=55642 audio_age=0 recovery_us=0 elapsed_us=1922543 stack=5564
+LOOP END PASS
+LOOP transport=ws case=SLOW
+END camera=0 acquired=40 returned=40 replaced=8 video=32 camera_us=1600638 hold_us=2075 mic=0 blocks=0 dropped=0 dma=0 audio=0 mic_us=0 send_us=388854 credit_us=7395 free=308807 min=253780 largest=233472 psram=8123960 slots=3 stack=4636 camera_stack=4540 mic_stack=0
+SINK video=32 audio=0 jpeg_bytes=172180 pcm_bytes=0 video_age=56240 audio_age=0 recovery_us=0 elapsed_us=1922229 stack=5564
+LOOP END PASS
+LOOP transport=ws case=SLOW
+END camera=0 acquired=40 returned=40 replaced=8 video=32 camera_us=1600674 hold_us=2037 mic=0 blocks=0 dropped=0 dma=0 audio=0 mic_us=0 send_us=388831 credit_us=8041 free=308687 min=253540 largest=233472 psram=8123960 slots=3 stack=4636 camera_stack=4540 mic_stack=0
+SINK video=32 audio=0 jpeg_bytes=172261 pcm_bytes=0 video_age=56182 audio_age=0 recovery_us=0 elapsed_us=1916316 stack=5564
+LOOP END PASS
+LOOP transport=ws case=SLOW
+END camera=0 acquired=40 returned=40 replaced=9 video=31 camera_us=1600702 hold_us=1645 mic=0 blocks=0 dropped=0 dma=0 audio=0 mic_us=0 send_us=399689 credit_us=7591 free=311179 min=253488 largest=237568 psram=8123960 slots=3 stack=4636 camera_stack=4540 mic_stack=0
+SINK video=31 audio=0 jpeg_bytes=166728 pcm_bytes=0 video_age=28591 audio_age=0 recovery_us=0 elapsed_us=1920507 stack=5564
+LOOP END PASS
+LOOP transport=ws case=SLOW
+END camera=0 acquired=40 returned=40 replaced=8 video=32 camera_us=1600694 hold_us=2328 mic=0 blocks=0 dropped=0 dma=0 audio=0 mic_us=0 send_us=388929 credit_us=8664 free=308211 min=253132 largest=233472 psram=8123960 slots=3 stack=4636 camera_stack=4540 mic_stack=0
+SINK video=32 audio=0 jpeg_bytes=171978 pcm_bytes=0 video_age=53165 audio_age=0 recovery_us=0 elapsed_us=1918021 stack=5564
+LOOP END PASS

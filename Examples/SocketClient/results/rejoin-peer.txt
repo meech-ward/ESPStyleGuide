@@ -1,0 +1,58 @@
+READY port=8123 rounds=12 drop=1
+INFO session=52 heap=315856 minimum=306836 largest=294912 stack=4848
+EXCHANGE fragments=3 interleaved_ping=ok order=ok split_bytes=128 joined=2
+ABORT partial=confirmed
+RETRY planned_ms=500 observed_ms=510
+RETRY planned_ms=1000 observed_ms=1012
+RETRY planned_ms=2000 observed_ms=2008
+RETRY planned_ms=4000 observed_ms=4063
+RETRY planned_ms=4000 observed_ms=4007
+INFO session=53 heap=315876 minimum=306836 largest=294912 stack=4848
+REJOIN old=STALE fresh=ok close=ok
+INFO session=54 heap=315876 minimum=306836 largest=294912 stack=4848
+ENDED case=size
+INFO session=55 heap=315876 minimum=306836 largest=294912 stack=4848
+ENDED case=aggregate
+INFO session=56 heap=315876 minimum=306836 largest=294912 stack=4848
+ENDED case=binary
+INFO session=57 heap=315884 minimum=306836 largest=294912 stack=4848
+ENDED case=order
+INFO session=58 heap=315876 minimum=306836 largest=294912 stack=4848
+ENDED case=alphabet
+INFO session=59 heap=315876 minimum=306836 largest=294912 stack=4848
+ENDED case=empty
+INFO session=60 heap=315876 minimum=306836 largest=294912 stack=4848
+ENDED case=incomplete
+INFO session=61 heap=315876 minimum=306836 largest=294912 stack=4848
+ENDED case=stall
+INFO session=62 heap=315876 minimum=306836 largest=294912 stack=4848
+SILENCE pong=ok wrong=expired
+INFO session=63 heap=315876 minimum=306836 largest=294912 stack=4848
+DROP NOW
+INFO session=64 heap=315712 minimum=306836 largest=294912 stack=4848
+DROP previous=replacement recovery=ok
+INFO session=65 heap=315712 minimum=306836 largest=294912 stack=4848
+STEADY round=1 replies=20 close=ok
+INFO session=66 heap=315712 minimum=306836 largest=294912 stack=4848
+STEADY round=2 replies=20 close=ok
+INFO session=67 heap=315712 minimum=306836 largest=294912 stack=4848
+STEADY round=3 replies=20 close=ok
+INFO session=68 heap=315464 minimum=306836 largest=294912 stack=4848
+STEADY round=4 replies=20 close=ok
+INFO session=69 heap=315712 minimum=306836 largest=294912 stack=4848
+STEADY round=5 replies=20 close=ok
+INFO session=70 heap=315712 minimum=306836 largest=294912 stack=4848
+STEADY round=6 replies=20 close=ok
+INFO session=71 heap=315712 minimum=306836 largest=294912 stack=4848
+STEADY round=7 replies=20 close=ok
+INFO session=72 heap=315712 minimum=306836 largest=294912 stack=4848
+STEADY round=8 replies=20 close=ok
+INFO session=73 heap=315712 minimum=306836 largest=294912 stack=4848
+STEADY round=9 replies=20 close=ok
+INFO session=74 heap=315712 minimum=306836 largest=294912 stack=4848
+STEADY round=10 replies=20 close=ok
+INFO session=75 heap=315712 minimum=306836 largest=294912 stack=4848
+STEADY round=11 replies=20 close=ok
+INFO session=76 heap=315712 minimum=306836 largest=294912 stack=4848
+STEADY round=12 replies=20 close=ok
+PASS sessions=25 steady=240

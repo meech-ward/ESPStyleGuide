@@ -1,0 +1,31 @@
+--- main/exchange.cpp
++++ main/exchange.cpp
+@@ -62,15 +62,20 @@
+             }
+             const auto decoded = decoder_.push(input_[cursor_++]);
+             if (!decoded) {
++                std::puts("WIRE diagnostic decoder=1");
+                 return std::unexpected(ESP_ERR_INVALID_RESPONSE);
+             }
+             if (*decoded) {
+                 if (esp_timer_get_time() >= deadline) {
++                    std::puts("WIRE diagnostic late=1");
+                     return std::unexpected(ESP_ERR_INVALID_RESPONSE);
+                 }
+                 return **decoded;
+             }
+         }
++        if (decoder_.partial()) {
++            std::puts("WIRE diagnostic partial=1");
++        }
+         return std::unexpected(decoder_.partial() ? ESP_ERR_INVALID_RESPONSE : ESP_ERR_TIMEOUT);
+     }
+ 
+@@ -129,6 +134,7 @@
+         }
+         if (event->kind == Event::Kind::line) {
+             if (event->data == "ERROR" || event->data == "OK") {
++                std::printf("WIRE diagnostic negative=%d\n", event->data == "ERROR");
+                 return std::unexpected(ESP_ERR_INVALID_RESPONSE);
+             }
+             continue;

@@ -1,0 +1,53 @@
+--- main/exchange.cpp
++++ main/exchange.cpp
+@@ -84,7 +84,7 @@
+ 
+ // The two OKs acknowledge different stages of one local transaction.
+ // Never retry an ambiguous write. The modem might still expect binary data.
+-esp_err_t write_stage(Reader& reader, unsigned stage, std::string_view bytes) {
++esp_err_t write_stage(Reader& reader, std::string_view bytes) {
+     if (uart_write_bytes(radio, bytes.data(), bytes.size()) != static_cast<int>(bytes.size())) {
+         return ESP_FAIL;
+     }
+@@ -92,11 +92,9 @@
+     for (;;) {
+         const auto response = reader.next(deadline);
+         if (!response) {
+-            std::printf("WIRE wait stage=%u error=%d\n", stage, response.error());
+             return response.error();
+         }
+         if (response->kind == Event::Kind::frame || response->data == "ERROR") {
+-            std::printf("WIRE unexpected stage=%u frame=%d\n", stage, response->kind == Event::Kind::frame);
+             return ESP_ERR_INVALID_RESPONSE;
+         }
+         if (response->data == "OK") {
+@@ -112,10 +110,10 @@
+     if (!packet.size || n <= 0 || static_cast<std::size_t>(n) >= sizeof(command)) {
+         return ESP_ERR_INVALID_SIZE;
+     }
+-    if (auto err = write_stage(reader, 1, command); err != ESP_OK) {
++    if (auto err = write_stage(reader, command); err != ESP_OK) {
+         return err;
+     }
+-    return write_stage(reader, 2, {packet.bytes.data(), packet.size});
++    return write_stage(reader, {packet.bytes.data(), packet.size});
+ }
+ 
+ // A receiver can see a repeated request for the last completed sequence.
+@@ -161,7 +159,6 @@
+                 return reply.error();
+             }
+             std::printf("WIRE retry seq=%u us=%" PRId64 "\n", seq, elapsed);
+-            vTaskDelay(pdMS_TO_TICKS(170));
+         }
+         vTaskDelay(pdMS_TO_TICKS(40));
+     }
+@@ -191,8 +188,6 @@
+             std::printf("WIRE drop seq=%u\n", seq);
+             continue;
+         }
+-        // Give the modem the same turnaround time in both directions.
+-        vTaskDelay(pdMS_TO_TICKS(40));
+         if (faults && !repeat && seq == 11) {
+             // Send an old reply of the same size just before the real one.
+             if (auto err = send(reader, link, 6, true); err != ESP_OK) {

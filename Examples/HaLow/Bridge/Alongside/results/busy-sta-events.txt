@@ -1,0 +1,5 @@
+664 video launch
+3177008 video first ack
+3177080 usb launch ping=sta
+14096255 usb exit status=1
+24351762 video exit status=0

@@ -1,0 +1,8 @@
+config LIGHT_DESK_SIGN
+    bool "Desk sign with first-write ownership"
+    default n
+
+config LIGHT_EXPERIMENT
+    bool "Bench timing counters and one scheduled NimBLE host reset"
+    depends on !LIGHT_DESK_SIGN
+    default n

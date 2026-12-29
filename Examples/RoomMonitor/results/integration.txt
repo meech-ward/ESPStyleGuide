@@ -1,0 +1,12 @@
+ARCHIVE boot=face000000000001 seq=1 effect=stored
+ARCHIVE no_reply_after_commit
+ARCHIVE boot=face000000000001 seq=1 effect=repeat
+ARCHIVE boot=face000000000001 seq=2 effect=stored
+ARCHIVE boot=face000000000001 seq=3 effect=stored
+ARCHIVE boot=face000000000001 seq=4 effect=stored
+ARCHIVE boot=face000000000001 seq=5 effect=stored
+ARCHIVE boot=face000000000001 seq=7 effect=stored
+PASS  Browser limit, two different conversions, blocked receiver, overflow, fault and recovery
+ARCHIVE boot=face000000000002 seq=1 effect=stored
+PASS  Concurrent WebSockets, stale draft, uncertain save, reboot, old edit rejected
+PASS  SQLite has exactly seven expected rows across two boots after lost ACK and one drop

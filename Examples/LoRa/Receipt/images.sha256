@@ -1,0 +1,10 @@
+395fc1b5988cd164b2f4732b5a4a2b64fecc23b9d8cf3ab68de192b6e18f12b3  .build/c6-header/esp32c6/wio_receipt.elf
+39ae77704b6cc482370e23b4c2072fa49fcdca37efb35ccb54126f78c3847121  .build/c6-header/esp32c6/wio_receipt.bin
+5f2253ef5406b72dd6fae1af5648fdfb27c333120e7a33b4a6acc908545d7349  .build/c6-header/esp32c6/bootloader/bootloader.bin
+7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820  .build/c6-header/esp32c6/partition_table/partition-table.bin
+3a4de695e96621297bc7479dad41558304546dfc66909afa0e11f676d8a7cdea  .build/c6-header/esp32c6/flash_args
+fccbbe54f5b447717cd70c2e8ddbb41175f16da8f8e2d58b7105fb3089cb90da  .build/s3-b2b/esp32s3/wio_receipt.elf
+a5d17003e70a2cbdb6251947c393be8f6733cb4864813b29cad996cabbcb6182  .build/s3-b2b/esp32s3/wio_receipt.bin
+cdee770c45e71f52b1e17e51ea8d77b391de04acec362001277315ec19681a96  .build/s3-b2b/esp32s3/bootloader/bootloader.bin
+7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820  .build/s3-b2b/esp32s3/partition_table/partition-table.bin
+3c46c90e4623355f2059f6d07d7d6799d19b3af08c43be0ac91d5d6f458b7b4e  .build/s3-b2b/esp32s3/flash_args

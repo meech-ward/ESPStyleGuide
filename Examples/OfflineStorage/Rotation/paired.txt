@@ -1,0 +1,62 @@
+boot=e0151e8673b10e24 source_sha256=cf2801f4d9463092943b868c2da803fe64d954e39ab7ade78ebc5cede9963596
+RTT in us at 1000 ppm. R = rotation. C = control. Differences are R minus C.
+
+GET
+pooled medians 101235.0 101287.5 difference=-52.5
+paired medians higher/equal/lower=4/0/6 median=-163.75 range=-1434.00..+402.00
+paired peaks   higher/equal/lower=4/0/6 median=-2911.00 range=-298901.00..+245444.00
+seqs     calls   median R median C    delta   peak R peak C   delta  peak R overlap
+109/112  10/10  101401.0 101713.5   -312.5   130501 117993  +12508  overlap
+172/175  10/10  101209.0 100807.0   +402.0   103249 103187     +62  outside
+235/238  10/10  100799.0 101081.5   -282.5   145251 106281  +38970  overlap
+298/301   10/9  100935.0 101553.0   -618.0   118660 201035  -82375  outside
+361/364  10/10  100548.5 100593.5    -45.0   107809 120060  -12251  overlap
+424/427  10/10  100866.5 100744.5   +122.0   104095 105194   -1099  outside
+487/490   10/7  101405.0 102839.0  -1434.0   106968 405869 -298901  outside
+550/553   10/9  101386.5 101326.0    +60.5   102692 107415   -4723  outside
+613/616   10/9  101285.0 101132.0   +153.0   108239 136280  -28041  overlap
+676/679    6/8  101292.5 101655.0   -362.5   484803 239359 +245444  overlap
+Counts R then C (overlap/uncertain/outside), widest boundary in us, changes vs 1000 ppm
+  100 ppm    13/4/79    10/1/81  width=12975  added=0 removed=0 relabeled=0
+ 1000 ppm    13/4/79    10/1/81  width=14542  added=0 removed=0 relabeled=0
+10000 ppm    13/4/79    10/1/81  width=32556  added=0 removed=0 relabeled=0
+
+READ
+pooled medians 43635.0 43662.0 difference=-27.0
+paired medians higher/equal/lower=6/0/4 median=+51.00 range=-15000.00..+15081.00
+paired peaks   higher/equal/lower=6/0/4 median=+14738.00 range=-44977.00..+45027.00
+seqs     calls   median R median C    delta   peak R peak C   delta  peak R overlap
+109/112   9/10   28739.0  43678.0 -14939.0    58682  73683  -15001  outside
+172/175  11/11   43670.0  58670.0 -15000.0    88581  73174  +15407  overlap
+235/238  10/11   28648.5  43627.0 -14978.5    88645  58679  +29966  overlap
+298/301  10/11   58575.5  43633.0 +14942.5    88609  58711  +29898  overlap
+361/364  10/11   43606.0  28667.0 +14939.0    58625  73659  -15034  overlap
+424/427  10/10   58596.0  43609.0 +14987.0    73074  58647  +14427  outside
+487/490  10/10   58618.0  58588.0    +30.0    58689  73655  -14966  outside
+550/553  10/11   58668.0  43587.0 +15081.0   103696  58669  +45027  overlap
+613/616  10/10   28654.5  28658.0     -3.5    28696  73673  -44977  outside
+676/679  10/10   58678.5  58606.5    +72.0    73726  58677  +15049  outside
+Counts R then C (overlap/uncertain/outside), widest boundary in us, changes vs 1000 ppm
+  100 ppm     9/0/91    4/1/100  width=  732  added=0 removed=0 relabeled=0
+ 1000 ppm     9/0/91    4/1/100  width= 1208  added=0 removed=0 relabeled=0
+10000 ppm     9/0/91    4/1/100  width= 3218  added=0 removed=0 relabeled=0
+
+SET
+pooled medians 56066.0 41124.0 difference=+14942.0
+paired medians higher/equal/lower=6/0/4 median=+7481.25 range=-29989.50..+22219.50
+paired peaks   higher/equal/lower=10/0/0 median=+14982.50 range=+43.00..+44583.00
+seqs     calls   median R median C    delta   peak R peak C   delta  peak R overlap
+109/112  10/10   56066.5  41151.0 +14915.5   101096  71097  +29999  overlap
+172/175  10/10   56059.5  33840.0 +22219.5    71134  56119  +15015  outside
+235/238  11/10   56080.0  56033.0    +47.0    71185  56117  +15068  outside
+298/301  11/11   41100.0  56027.0 -14927.0    56171  56090     +81  outside
+361/364  10/10   56129.0  41077.0 +15052.0    71163  71086     +77  overlap
+424/427  11/11   41081.0  56068.0 -14987.0    71108  56126  +14982  outside
+487/490  10/10   41126.5  26126.5 +15000.0   100829  56246  +44583  overlap
+550/553  10/11   26111.5  56101.0 -29989.5    71115  71058     +57  overlap
+613/616  10/11   71095.0  56094.0 +15001.0    86131  71148  +14983  overlap
+676/679  10/11   26093.0  41121.0 -15028.0    56170  56127     +43  overlap
+Counts R then C (overlap/uncertain/outside), widest boundary in us, changes vs 1000 ppm
+  100 ppm     9/0/94     6/0/99  width=  732  added=0 removed=0 relabeled=0
+ 1000 ppm     9/0/94     6/0/99  width= 1208  added=0 removed=0 relabeled=0
+10000 ppm     9/0/94     6/0/99  width= 3218  added=0 removed=0 relabeled=0

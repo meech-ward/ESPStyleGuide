@@ -1,0 +1,36 @@
+FLASH verified elf=1386fafdb68b73ef3bc985f2c5a1904afa400326f52485286c041b07b171680a
+FLOW count=6
+INFO boot=45dfc61203306bfb source=scd4x generation=15 heap=307092 min_heap=291500 largest=286720 http_stack=4156 sample_stack=4960 monitor_stack=2688 fifo_bytes=272 capacity=6
+PROGRESS first=95 requested=6 offered=6 pending=0 dropped=0 running=0 error=0
+SAMPLE boot=45dfc61203306bfb seq=100 ppm=1046 temp_mc=22105 rh_milli=37311 age_ms=18262 error=0
+START first=101 count=6 boot=45dfc61203306bfb
+ITEM seq=101 ppm=1007 temp_mc=23152 rh_milli=34713 time_ms=802474
+COMMIT seq=101 result=inserted
+DROP NOW
+PROBE result=timeout elapsed_ms=3002
+CONNECT attempt=1 delay_ms=250 ready
+INFO boot=45dfc61203306bfb source=scd4x generation=16 heap=305888 min_heap=291500 largest=286720 http_stack=4156 sample_stack=4960 monitor_stack=2688 fifo_bytes=272 capacity=6
+PROGRESS first=101 requested=6 offered=1 pending=1 dropped=0 running=1 error=0
+SAMPLE boot=45dfc61203306bfb seq=101 ppm=1007 temp_mc=23152 rh_milli=34713 age_ms=3446 error=0
+ITEM seq=101 ppm=1007 temp_mc=23152 rh_milli=34713 time_ms=802474
+COMMIT seq=101 result=duplicate
+ACK seq=101 REMOVED
+ITEM seq=102 ppm=1001 temp_mc=23104 rh_milli=35196 time_ms=807384
+COMMIT seq=102 result=inserted
+ACK seq=102 REMOVED
+ITEM seq=103 ppm=998 temp_mc=22984 rh_milli=35624 time_ms=812014
+COMMIT seq=103 result=inserted
+ACK seq=103 REMOVED
+ITEM seq=104 ppm=995 temp_mc=22880 rh_milli=35996 time_ms=816644
+COMMIT seq=104 result=inserted
+ACK seq=104 REMOVED
+ITEM seq=105 ppm=994 temp_mc=22786 rh_milli=36332 time_ms=821544
+COMMIT seq=105 result=inserted
+ACK seq=105 REMOVED
+ITEM seq=106 ppm=991 temp_mc=22679 rh_milli=36606 time_ms=826174
+COMMIT seq=106 result=inserted
+ACK seq=106 REMOVED
+PROGRESS first=101 requested=6 offered=6 pending=0 dropped=0 running=0 error=0
+SAMPLE boot=45dfc61203306bfb seq=106 ppm=991 temp_mc=22679 rh_milli=36606 age_ms=621 error=0
+SQLITE boot=45dfc61203306bfb first=101 stored=6 missing=[] sha256=029b53380966a999348db199c3bf43581f99875ff4623961829d27ab40eb270a
+PASS

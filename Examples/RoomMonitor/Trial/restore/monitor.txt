@@ -1,0 +1,68 @@
+ROOM boot=2b9f6ea3ec74379a storage=0 station=0 elf=24cea9eab4e546abaa7b674197331ad31ac569d17427803ee565706f4afa616e
+TIME OK
+ROOM seq=1 ms=5285 ppm=623 temp_mc=28012 rh_milli=29812 rev=1 limit=925 streak=0 archive=no_source stack=4092 minimum=241672
+WIFI lease
+ROOM HTTP status=0 port=80
+WIFI source=ok
+WEB edit result=saved service_us=12520
+ROOM seq=2 ms=9925 ppm=607 temp_mc=27585 rh_milli=30343 rev=2 limit=1000 streak=0 archive=queued stack=4092 minimum=220184
+ARCHIVE seq=2 result=ack us=626789 minimum=196780 stack=4340
+ROOM seq=3 ms=14825 ppm=596 temp_mc=27299 rh_milli=30806 rev=2 limit=1000 streak=0 archive=queued stack=4092 minimum=196780
+ARCHIVE seq=3 result=ack us=643656 minimum=196780 stack=4340
+ROOM seq=4 ms=19455 ppm=583 temp_mc=27019 rh_milli=31275 rev=2 limit=1000 streak=0 archive=queued stack=4092 minimum=196780
+ARCHIVE seq=4 result=ack us=620858 minimum=196780 stack=4340
+ROOM seq=5 ms=24355 ppm=583 temp_mc=26808 rh_milli=31730 rev=2 limit=1000 streak=0 archive=queued stack=4092 minimum=196780
+ARCHIVE seq=5 result=ack us=752960 minimum=196520 stack=4340
+ROOM seq=6 ms=28985 ppm=584 temp_mc=26570 rh_milli=32110 rev=2 limit=1000 streak=0 archive=queued stack=4092 minimum=196520
+ARCHIVE seq=6 result=ack us=614009 minimum=196520 stack=4324
+ROOM seq=7 ms=33616 ppm=588 temp_mc=26386 rh_milli=32462 rev=2 limit=1000 streak=0 archive=queued stack=4092 minimum=196520
+ARCHIVE seq=7 result=ack us=899974 minimum=196432 stack=4324
+ROOM seq=8 ms=38515 ppm=590 temp_mc=26199 rh_milli=32790 rev=2 limit=1000 streak=0 archive=queued stack=4092 minimum=196432
+ARCHIVE seq=8 result=ack us=748534 minimum=194860 stack=4324
+ROOM seq=9 ms=43146 ppm=590 temp_mc=26041 rh_milli=33092 rev=2 limit=1000 streak=0 archive=queued stack=4092 minimum=194860
+ARCHIVE seq=9 result=ack us=713069 minimum=194860 stack=4324
+ROOM seq=10 ms=48045 ppm=590 temp_mc=25865 rh_milli=33397 rev=2 limit=1000 streak=0 archive=queued stack=4092 minimum=194860
+ARCHIVE seq=10 result=ack us=707716 minimum=194860 stack=4324
+WIFI drop=ESP_OK
+WIFI disconnected reason=8 rssi=-65
+WIFI lease
+ROOM seq=11 ms=52676 ppm=590 temp_mc=25692 rh_milli=33642 rev=2 limit=1000 streak=0 archive=queued stack=4092 minimum=194860
+ARCHIVE seq=11 result=ack us=680269 minimum=194860 stack=4324
+ROOM seq=12 ms=57575 ppm=590 temp_mc=25577 rh_milli=33964 rev=2 limit=1000 streak=0 archive=queued stack=4092 minimum=194860
+ARCHIVE seq=12 result=ack us=699447 minimum=194860 stack=4324
+ROOM seq=13 ms=62205 ppm=590 temp_mc=25446 rh_milli=34148 rev=2 limit=1000 streak=0 archive=queued stack=4092 minimum=194860
+ARCHIVE seq=13 result=ack us=1097894 minimum=194860 stack=4324
+ROOM seq=14 ms=66835 ppm=591 temp_mc=25374 rh_milli=34351 rev=2 limit=1000 streak=0 archive=queued stack=4092 minimum=194860
+ARCHIVE seq=14 result=ack us=662985 minimum=194860 stack=4324
+ROOM seq=15 ms=71735 ppm=591 temp_mc=25256 rh_milli=34528 rev=2 limit=1000 streak=0 archive=queued stack=4092 minimum=194860
+ARCHIVE seq=15 result=ack us=669368 minimum=194860 stack=4324
+ROOM seq=16 ms=76365 ppm=590 temp_mc=25150 rh_milli=34722 rev=2 limit=1000 streak=0 archive=queued stack=4092 minimum=194860
+ARCHIVE seq=16 result=ack us=656617 minimum=194860 stack=4324
+ROOM seq=17 ms=81265 ppm=590 temp_mc=25040 rh_milli=34920 rev=2 limit=1000 streak=0 archive=queued stack=4092 minimum=194860
+ARCHIVE seq=17 result=ack us=670879 minimum=194860 stack=4324
+ROOM seq=18 ms=85895 ppm=589 temp_mc=24971 rh_milli=35096 rev=2 limit=1000 streak=0 archive=queued stack=4076 minimum=194860
+ARCHIVE seq=18 result=ack us=639661 minimum=194860 stack=4324
+ROOM seq=19 ms=90525 ppm=590 temp_mc=24877 rh_milli=35239 rev=2 limit=1000 streak=0 archive=queued stack=4076 minimum=194860
+ARCHIVE seq=19 result=ack us=754129 minimum=194860 stack=4324
+ROOM seq=20 ms=95425 ppm=591 temp_mc=24840 rh_milli=35372 rev=2 limit=1000 streak=0 archive=queued stack=4076 minimum=194860
+ARCHIVE seq=20 result=ack us=635537 minimum=194860 stack=4244
+ROOM seq=21 ms=100055 ppm=593 temp_mc=24746 rh_milli=35456 rev=2 limit=1000 streak=0 archive=queued stack=4076 minimum=194860
+ARCHIVE seq=21 result=ack us=619865 minimum=194860 stack=4244
+ROOM seq=22 ms=104956 ppm=594 temp_mc=24717 rh_milli=35599 rev=2 limit=1000 streak=0 archive=queued stack=4076 minimum=194860
+ARCHIVE seq=22 result=ack us=840416 minimum=194504 stack=4244
+ROOM seq=23 ms=109585 ppm=595 temp_mc=24621 rh_milli=35697 rev=2 limit=1000 streak=0 archive=queued stack=4076 minimum=194504
+ARCHIVE seq=23 result=ack us=606858 minimum=194504 stack=4244
+ROOM seq=24 ms=114216 ppm=596 temp_mc=24562 rh_milli=35766 rev=2 limit=1000 streak=0 archive=queued stack=4076 minimum=194504
+ARCHIVE seq=24 result=ack us=686638 minimum=194504 stack=4244
+ROOM seq=25 ms=119115 ppm=597 temp_mc=24527 rh_milli=35879 rev=2 limit=1000 streak=0 archive=queued stack=4076 minimum=194504
+ARCHIVE seq=25 result=ack us=702035 minimum=194504 stack=4244
+ROOM seq=26 ms=123745 ppm=599 temp_mc=24482 rh_milli=35975 rev=2 limit=1000 streak=0 archive=queued stack=4076 minimum=194504
+ARCHIVE seq=26 result=ack us=684875 minimum=194504 stack=4244
+ROOM seq=27 ms=128645 ppm=599 temp_mc=24447 rh_milli=36051 rev=2 limit=1000 streak=0 archive=queued stack=4076 minimum=194504
+ARCHIVE seq=27 result=ack us=692370 minimum=194504 stack=4244
+ROOM seq=28 ms=133275 ppm=599 temp_mc=24426 rh_milli=36057 rev=2 limit=1000 streak=0 archive=queued stack=4076 minimum=194504
+ARCHIVE seq=28 result=ack us=1082765 minimum=194504 stack=4244
+ROOM seq=29 ms=138175 ppm=601 temp_mc=24391 rh_milli=36062 rev=2 limit=1000 streak=0 archive=queued stack=4076 minimum=194504
+ARCHIVE seq=29 result=ack us=691883 minimum=194504 stack=4244
+ROOM seq=30 ms=142805 ppm=601 temp_mc=24346 rh_milli=36078 rev=2 limit=1000 streak=0 archive=queued stack=4076 minimum=194504
+ARCHIVE seq=30 result=ack us=694606 minimum=194504 stack=4244

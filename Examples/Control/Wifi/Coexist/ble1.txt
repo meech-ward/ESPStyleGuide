@@ -1,0 +1,37 @@
+FLASH verified elf=35a75330489b854770d0efd4b2056203e0541814636477e5edebb27806b9c334
+WATCH name=2ac46736
+SCAN attempt=1
+CONNECTED attempt=1
+SUBSCRIBED attempt=1
+AIR attempt=1 transport=read state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=1 ppm=1110 temp_mc=22073 rh_milli=35871 age_ms=39 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=2 ppm=1102 temp_mc=22127 rh_milli=36472 age_ms=39 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=3 ppm=1106 temp_mc=22087 rh_milli=36849 age_ms=49 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=4 ppm=1098 temp_mc=22020 rh_milli=37218 age_ms=28 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=5 ppm=1090 temp_mc=21958 rh_milli=37560 age_ms=39 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=6 ppm=1088 temp_mc=21913 rh_milli=37841 age_ms=29 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=7 ppm=1087 temp_mc=21852 rh_milli=38196 age_ms=29 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=8 ppm=1086 temp_mc=21814 rh_milli=38393 age_ms=49 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=9 ppm=1087 temp_mc=21790 rh_milli=38679 age_ms=19 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=10 ppm=1086 temp_mc=21764 rh_milli=38856 age_ms=29 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=11 ppm=1086 temp_mc=21745 rh_milli=39037 age_ms=49 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=12 ppm=1085 temp_mc=21710 rh_milli=39243 age_ms=9 error=0
+AIR attempt=1 transport=timer state=STALE boot=2ac46736 seq=12 ppm=1085 temp_mc=21710 rh_milli=39243 age_ms=12009 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=13 ppm=1059 temp_mc=23659 rh_milli=34786 age_ms=49 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=14 ppm=1081 temp_mc=23561 rh_milli=35348 age_ms=49 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=15 ppm=1080 temp_mc=23427 rh_milli=35761 age_ms=39 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=16 ppm=1087 temp_mc=23286 rh_milli=36136 age_ms=9 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=17 ppm=1092 temp_mc=23179 rh_milli=36553 age_ms=29 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=18 ppm=1089 temp_mc=23048 rh_milli=36837 age_ms=9 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=19 ppm=1128 temp_mc=24437 rh_milli=34305 age_ms=19 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=20 ppm=1115 temp_mc=24167 rh_milli=34791 age_ms=19 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=21 ppm=1106 temp_mc=24015 rh_milli=35241 age_ms=49 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=22 ppm=1095 temp_mc=23814 rh_milli=35659 age_ms=18 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=23 ppm=1098 temp_mc=23654 rh_milli=36068 age_ms=19 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=24 ppm=1094 temp_mc=23518 rh_milli=36417 age_ms=9 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=25 ppm=1092 temp_mc=23376 rh_milli=36750 age_ms=49 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=26 ppm=1093 temp_mc=23272 rh_milli=36973 age_ms=19 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=27 ppm=1091 temp_mc=23165 rh_milli=37308 age_ms=29 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=28 ppm=1091 temp_mc=23040 rh_milli=37566 age_ms=39 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=29 ppm=1116 temp_mc=25040 rh_milli=33610 age_ms=19 error=0
+AIR attempt=1 transport=notify state=LIVE boot=2ac46736 seq=30 ppm=1097 temp_mc=24757 rh_milli=34165 age_ms=49 error=0

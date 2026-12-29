@@ -1,0 +1,158 @@
+{
+  "station": {
+    "offline_first": 6,
+    "offline_last": 132,
+    "saved_offline": 127,
+    "disconnect_to_lease_ms": [
+      597480,
+      607021
+    ],
+    "lease_to_last_offline_release_ms": [
+      85260,
+      95060
+    ],
+    "lease_to_empty_ms": [
+      99420,
+      109220
+    ],
+    "first_empty_release": 154,
+    "serialized_to_last_offline_release_us": 91518851,
+    "serialized_to_empty_us": 107431453,
+    "new_readings_while_draining": 22,
+    "released_while_draining": 149
+  },
+  "load": {
+    "conversions": 165,
+    "cadence_ms": {
+      "n": 164,
+      "min": 4629,
+      "median": 4631.0,
+      "p95": 4900,
+      "max": 4910
+    },
+    "longest_ending_at": 145,
+    "minimum_stack_bytes": {
+      "sampler": 4052,
+      "storage": 2876,
+      "upload": 4100
+    },
+    "minimum_internal_heap_bytes": 182044,
+    "peak_depth": 127,
+    "capacity": 3969,
+    "peak_percent": 3.2,
+    "saved_us": {
+      "n": 165,
+      "min": 551,
+      "median": 570,
+      "p95": 1245,
+      "max": 57406,
+      "slowest_seq": 118
+    },
+    "released_us": {
+      "n": 165,
+      "min": 930,
+      "median": 6394,
+      "p95": 10354,
+      "max": 12084,
+      "slowest_seq": 152
+    },
+    "saved_during_hold_us": {
+      "n": 127,
+      "min": 551,
+      "median": 569,
+      "p95": 1245,
+      "max": 57406,
+      "slowest_seq": 118
+    },
+    "saved_outside_hold_us": {
+      "n": 38,
+      "min": 678,
+      "median": 703.0,
+      "p95": 1493,
+      "max": 2227,
+      "slowest_seq": 1
+    },
+    "sends": {
+      "transport": 1,
+      "ack": 165
+    },
+    "send_us": {
+      "n": 166,
+      "min": 605471,
+      "median": 705996.5,
+      "p95": 811062,
+      "max": 2035338
+    }
+  },
+  "ble": {
+    "read_roundtrip_us": {
+      "n": 21,
+      "min": 17803,
+      "median": 24657,
+      "p95": 48216,
+      "max": 75184
+    },
+    "offline_read_windows": [
+      9,
+      9,
+      17,
+      36,
+      55,
+      63,
+      64,
+      81,
+      96,
+      119,
+      128
+    ],
+    "catchup_read_windows": [
+      134,
+      136,
+      138,
+      140,
+      142,
+      142
+    ],
+    "edit_service_us": [
+      11010,
+      4787
+    ],
+    "edit_roundtrip_us": [
+      29709,
+      18434
+    ]
+  },
+  "panel": {
+    "retained_seq": 4,
+    "oldest_retained_s": 607,
+    "offline_age_span_s": 601,
+    "resumed_seq": 132,
+    "offline_rows": 544,
+    "distinct_live": 38,
+    "non_hold_offline_rows": 7,
+    "polls_after_resume": 120,
+    "offline_polls_after_resume": 6,
+    "retained_per_offline_poll_after_resume": [
+      132,
+      134,
+      137,
+      144,
+      160,
+      164
+    ],
+    "last_matched": 165
+  },
+  "web": {
+    "polls": 90,
+    "first": 132,
+    "last": 154,
+    "distinct": 23,
+    "released_at_start": 9,
+    "released_at_end": 149
+  },
+  "sha256": {
+    "console.txt": "878019a65aa3812fb2cafc15ea24e27dbcdcc367e43952c640c8c17311b340c5",
+    "panel.txt": "f8c2f189b1fc9ec2a02748eddcf34a0d99e23f697caa92850bf077ff4b559a3b",
+    "web.txt": "42c2e4f40032c3e65fdce15751ea484a6b785ca945f291a90d829409896cfe86"
+  }
+}

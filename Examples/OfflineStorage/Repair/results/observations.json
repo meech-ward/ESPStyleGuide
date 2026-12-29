@@ -1,0 +1,41 @@
+{
+  "before_first_commit": "ARCHIVE injected_http=500",
+  "api": [
+    {
+      "boot": "3fb83c020972eb27",
+      "sequence": 2,
+      "outbox": "certificate",
+      "queued": 2,
+      "sent": 0,
+      "failed": 1,
+      "retries": 0
+    },
+    {
+      "boot": "ed57e893773e30c9",
+      "sequence": 7,
+      "outbox": "refused",
+      "queued": 11,
+      "sent": 0,
+      "failed": 1,
+      "retries": 0
+    },
+    {
+      "boot": "ed57e893773e30c9",
+      "sequence": 13,
+      "outbox": "refused",
+      "queued": 17,
+      "sent": 0,
+      "failed": 1,
+      "retries": 0
+    },
+    {
+      "boot": "ed57e893773e30c9",
+      "sequence": 18,
+      "outbox": "ready",
+      "queued": 0,
+      "sent": 22,
+      "failed": 1,
+      "retries": 1
+    }
+  ]
+}

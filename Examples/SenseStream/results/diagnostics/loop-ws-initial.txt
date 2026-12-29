@@ -1,0 +1,56 @@
+LOOP transport=ws case=AUDIO
+MIC local_min=1275 local_max=2436 samples=32000
+END camera=0 acquired=0 returned=0 replaced=0 video=0 camera_us=0 hold_us=0 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000076 send_us=6617 credit_us=5795 free=317887 min=250588 largest=241664 psram=8123960 slots=3 stack=4636 camera_stack=0 mic_stack=3432
+SINK video=0 audio=100 jpeg_bytes=0 pcm_bytes=64000 video_age=0 audio_age=5308 recovery_us=0 elapsed_us=2118390 stack=5564
+W (29916) httpd_txrx: httpd_sock_err: error in recv : 104
+W (29916) httpd_ws: httpd_ws_get_frame_type: Failed to read header byte (socket FD invalid), closing socket now
+LOOP transport=ws case=VIDEO
+END camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1600687 hold_us=1230 mic=0 blocks=0 dropped=0 dma=0 audio=0 mic_us=0 send_us=7197 credit_us=8026 free=320195 min=250588 largest=245760 psram=8123960 slots=3 stack=4636 camera_stack=4492 mic_stack=0
+SINK video=40 audio=0 jpeg_bytes=215791 pcm_bytes=0 video_age=28474 audio_age=0 recovery_us=0 elapsed_us=1927242 stack=5564
+W (32136) httpd_txrx: httpd_sock_err: error in recv : 104
+W (32136) httpd_ws: httpd_ws_get_frame_type: Failed to read header byte (socket FD invalid), closing socket now
+LOOP transport=ws case=FOUR
+END camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1600665 hold_us=1217 mic=0 blocks=0 dropped=0 dma=0 audio=0 mic_us=0 send_us=7192 credit_us=7760 free=320199 min=250588 largest=225280 psram=8123960 slots=3 stack=4636 camera_stack=4492 mic_stack=0
+SINK video=40 audio=0 jpeg_bytes=215470 pcm_bytes=0 video_age=29024 audio_age=0 recovery_us=0 elapsed_us=1928848 stack=5564
+W (34356) httpd_txrx: httpd_sock_err: error in recv : 104
+W (34356) httpd_ws: httpd_ws_get_frame_type: Failed to read header byte (socket FD invalid), closing socket now
+LOOP transport=ws case=BRIEF
+MIC local_min=1309 local_max=2464 samples=32000
+END camera=0 acquired=40 returned=40 replaced=30 video=10 camera_us=1599853 hold_us=3175 mic=0 blocks=100 dropped=64 dma=0 audio=36 mic_us=2001048 send_us=1316614 credit_us=1213978 free=316815 min=249112 largest=241664 psram=8123960 slots=3 stack=4636 camera_stack=4492 mic_stack=3432
+SINK video=10 audio=36 jpeg_bytes=53896 pcm_bytes=23040 video_age=200497 audio_age=2503923 recovery_us=20273 elapsed_us=3342513 stack=5564
+W (37986) httpd_txrx: httpd_sock_err: error in recv : 104
+W (37986) httpd_ws: httpd_ws_get_frame_type: Failed to read header byte (socket FD invalid), closing socket now
+LOOP transport=ws case=PAUSE
+MIC local_min=1279 local_max=2435 samples=32000
+END camera=0 acquired=40 returned=40 replaced=12 video=28 camera_us=1600553 hold_us=2659 mic=0 blocks=100 dropped=21 dma=0 audio=79 mic_us=2000065 send_us=9718 credit_us=497607 free=317795 min=248972 largest=241664 psram=8123960 slots=3 stack=4636 camera_stack=4492 mic_stack=3432
+SINK video=28 audio=79 jpeg_bytes=150837 pcm_bytes=50560 video_age=30490 audio_age=498748 recovery_us=20421 elapsed_us=2119402 stack=5564
+W (40396) httpd_txrx: httpd_sock_err: error in recv : 104
+W (40396) httpd_ws: httpd_ws_get_frame_type: Failed to read header byte (socket FD invalid), closing socket now
+LOOP transport=ws case=LONG
+MIC local_min=1233 local_max=2437 samples=64000
+END camera=0 acquired=80 returned=80 replaced=70 video=10 camera_us=3199205 hold_us=3214 mic=0 blocks=200 dropped=149 dma=0 audio=51 mic_us=4000063 send_us=10184 credit_us=1996863 free=317807 min=248972 largest=241664 psram=8123960 slots=3 stack=4636 camera_stack=4492 mic_stack=3432
+SINK video=10 audio=51 jpeg_bytes=53868 pcm_bytes=32640 video_age=304049 audio_age=1997835 recovery_us=21237 elapsed_us=4119171 stack=5564
+W (44806) httpd_txrx: httpd_sock_err: error in recv : 104
+W (44806) httpd_ws: httpd_ws_get_frame_type: Failed to read header byte (socket FD invalid), closing socket now
+LOOP transport=ws case=TAIL
+MIC local_min=1218 local_max=2444 samples=32000
+END camera=0 acquired=0 returned=0 replaced=0 video=0 camera_us=0 hold_us=0 mic=0 blocks=100 dropped=96 dma=0 audio=4 mic_us=2000014 send_us=6715 credit_us=2654815 free=320199 min=248972 largest=245760 psram=8123960 slots=3 stack=4636 camera_stack=0 mic_stack=3432
+SINK video=0 audio=4 jpeg_bytes=0 pcm_bytes=2560 video_age=0 audio_age=2531026 recovery_us=0 elapsed_us=3882531 stack=5564
+W (48976) httpd_txrx: httpd_sock_err: error in recv : 104
+W (48976) httpd_ws: httpd_ws_get_frame_type: Failed to read header byte (socket FD invalid), closing socket now
+LOOP transport=ws case=SLOW
+W (52456) httpd_ws: httpd_ws_send_frame_async: Failed to send WS payload
+STREAM cancelled acquired=40 returned=40 blocks=0
+LOOP failed at data index=6
+LOOP failed case=SLOW
+LOOP transport=ws case=CANCEL
+W (53266) httpd_ws: httpd_ws_get_frame_type: Failed to read header byte (socket FD invalid), closing socket now
+MIC local_min=1282 local_max=2424 samples=7040
+STREAM cancelled acquired=6 returned=6 blocks=22
+LOOP transport=ws case=BOTH
+MIC local_min=1224 local_max=2413 samples=32000
+END camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1600566 hold_us=1228 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000058 send_us=10658 credit_us=7250 free=317371 min=248524 largest=241664 psram=8123960 slots=3 stack=4636 camera_stack=4492 mic_stack=3432
+SINK video=40 audio=100 jpeg_bytes=215468 pcm_bytes=64000 video_age=27774 audio_age=15376 recovery_us=0 elapsed_us=2118594 stack=5548
+W (55676) httpd_txrx: httpd_sock_err: error in recv : 104
+W (55676) httpd_ws: httpd_ws_get_frame_type: Failed to read header byte (socket FD invalid), closing socket now
+LOOP END FAIL

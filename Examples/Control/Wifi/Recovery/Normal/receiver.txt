@@ -1,0 +1,21 @@
+START boot=98269234da82eaac normal=1
+BEGIN {'boot': '98269234da82eaac', 'source': 'scd4x', 'generation': '3', 'heap': '243900', 'min_heap': '233372', 'largest': '225280', 'http_stack': '4152', 'sample_stack': '4928', 'monitor_stack': '2744', 'fifo_bytes': '272', 'capacity': '6'}
+EMPTY error=0 {'first': '0', 'requested': '0', 'offered': '0', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+HISTORY first=1 count=2 stored=2 gaps=0 first_gaps=[]
+TIMING pause_ms=0 max_read_ms=44.93 max_save_ms=4.16 max_ack_ms=5.51 max_ack_interval_ms=5225.07
+SAMPLE boot=98269234da82eaac seq=2 ppm=1048 temp_mc=21929 rh_milli=36115 age_ms=590 error=0
+PASS
+BEGIN {'boot': '98269234da82eaac', 'source': 'scd4x', 'generation': '4', 'heap': '243796', 'min_heap': '231792', 'largest': '225280', 'http_stack': '4152', 'sample_stack': '4928', 'monitor_stack': '2712', 'fifo_bytes': '272', 'capacity': '6'}
+SAMPLE boot=98269234da82eaac seq=2 ppm=1048 temp_mc=21929 rh_milli=36115 age_ms=1310 error=0 {'first': '1', 'requested': '2', 'offered': '2', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+HISTORY first=3 count=3 stored=3 gaps=0 first_gaps=[]
+TIMING pause_ms=0 max_read_ms=615.15 max_save_ms=4.11 max_ack_ms=8.82 max_ack_interval_ms=5210.29
+SAMPLE boot=98269234da82eaac seq=5 ppm=1047 temp_mc=22247 rh_milli=36283 age_ms=584 error=0
+PASS
+ATTEMPT 1 2 2 2 0 0
+ATTEMPT 3 3 3 3 0 0
+SAVED 1 1047 21889 35512 18425
+SAVED 2 1048 21929 36115 23325
+SAVED 3 1050 22423 35459 29835
+SAVED 4 1048 22351 35886 34745
+SAVED 5 1047 22247 36283 39406
+PASS same boot, two batches, five readings

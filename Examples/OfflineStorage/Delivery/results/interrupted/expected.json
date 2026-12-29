@@ -1,0 +1,51 @@
+{
+  "capture_sha256": "21b4e22fc7e7a42a2596003fa6b025bd0d403a47dca67e21e82e098c5a9de8bf",
+  "readings": 9,
+  "released": 9,
+  "max_depth": 2,
+  "sends": 9,
+  "retries": 0,
+  "receiver": {
+    "stored": 9,
+    "effects": {
+      "stored": 9,
+      "repeat": 1
+    },
+    "needs_interrupted_send": [
+      [
+        "98641627a3ac0756",
+        3
+      ]
+    ]
+  },
+  "boots": [
+    {
+      "boot": "98641627a3ac0756",
+      "elf": "724018758726c8c985a112aea725ec5cd92a44d494522a6e13cfe521e27a2a51",
+      "capacity": 3969,
+      "recovered": 0,
+      "saved": 3,
+      "released": 2,
+      "depth": 1,
+      "max_depth": 1,
+      "sends": {
+        "ack": 2
+      },
+      "longest_interval_ms": 4900
+    },
+    {
+      "boot": "5f651a642e412e55",
+      "elf": "724018758726c8c985a112aea725ec5cd92a44d494522a6e13cfe521e27a2a51",
+      "capacity": 3969,
+      "recovered": 1,
+      "saved": 6,
+      "released": 7,
+      "depth": 0,
+      "max_depth": 2,
+      "sends": {
+        "ack": 7
+      },
+      "longest_interval_ms": 4901
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+FLASH verified elf=8a2d96fc092cf1bf1632d22f4a05dcaede173a11fd0dbe13e98149d0ed3b7b79
+TIME OK
+WIFI scan_channel=11 rssi=-66
+WIFI ip=<IPv4>
+916 RELAY READY
+1895 PI USB C6 SOURCE
+1931 C6 WIFI source=ok
+1931 RELAY OK
+2009 PI INFO boot=8d2b8863e99fb250 source=scd4x generation=2 heap=233920 min_heap=228780 largest=217088 http_stack=4100 sample_stack=5240 monitor_stack=2668 fifo_bytes=272 capacity=6
+2015 PI UPLOAD accepted=0 full=0 skipped=0 sent=0 failed=0 stale=0 retries=0
+2025 PI STARTED count=5
+7248 C6 I (20903) NimBLE: GATT procedure initiated: notify;
+7248 C6 I (20903) NimBLE: att_handle=16
+7298 C6 E (20953) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x2700
+7298 C6 E (20953) esp-tls: Failed to open new connection
+7298 C6 WIFI source=ok
+7301 RELAY FAILED fatal board diagnostic
+Deck rejected trial

@@ -1,0 +1,114 @@
+{
+  "capture_sha256": "1b55a119c7f837691c5960ef727f10840f95f0403f9933ab87e49ba152f32003",
+  "through_snapshot": {
+    "boot": "2b63ad2d6183a3ed",
+    "conversions": 26,
+    "stored": 18,
+    "confirmed": 18,
+    "observed": {
+      "longest_interval_ms": 4901,
+      "ending_at": 20,
+      "longest_delivery_us": 2067312,
+      "minimum_sampler_stack": 4064,
+      "minimum_uploader_stack": 4248,
+      "minimum_internal_heap": 193928
+    },
+    "stored_without_ack": [],
+    "unconfirmed_absent": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "dropped": {
+      "no_source": 1
+    },
+    "fault_reports_before_last": 0,
+    "retries": 8
+  },
+  "full_usb": {
+    "boot": "2b63ad2d6183a3ed",
+    "first_seq": 1,
+    "last_seq": 38,
+    "ble_service_us_by_att": {},
+    "web_service_us_by_result": {
+      "saved": {
+        "n": 3,
+        "min": 1709,
+        "median": 6628,
+        "p95": 9143,
+        "max": 9143
+      },
+      "conflict": {
+        "n": 1,
+        "min": 226,
+        "median": 226,
+        "p95": 226,
+        "max": 226
+      }
+    },
+    "panel": {
+      "all_rows_by_state": {
+        "LIVE": 62,
+        "OFFLINE": 10
+      },
+      "same_poll_redraws": 14,
+      "poll_counter_restarts": 0,
+      "skipped_poll_numbers": 1,
+      "other_boot_rows": 0,
+      "panel_ids_before": [],
+      "panel_ids_after": [
+        39,
+        40,
+        41
+      ],
+      "monitor_count_before": 23,
+      "monitor_count_after": 0,
+      "first_matched": 24,
+      "last_matched": 38,
+      "matched_rows_by_state": {
+        "LIVE": 53,
+        "OFFLINE": 5
+      },
+      "distinct_matched": 15,
+      "distinct_live": 15,
+      "matched_never_live": [],
+      "unseen_inside": [],
+      "offline_to_live": 3
+    },
+    "longest_interval_ms": 4901,
+    "wifi_after_sample": [
+      [
+        1,
+        "WIFI lease"
+      ],
+      [
+        1,
+        "WIFI source=ok"
+      ]
+    ],
+    "dropped_ids": {
+      "no_source": [
+        1
+      ]
+    },
+    "failed_ids": {
+      "transport": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "next_ack_after_failure": [
+      16
+    ],
+    "queued_without_result": []
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "capture_sha256": "a6d69d506fc3b5913c331e9f42c24830e1a585af35ece9c26b870fdb256e05b0",
+  "through_snapshot": {
+    "boot": "7c7e7d8b08ab78eb",
+    "conversions": 18,
+    "stored": 10,
+    "confirmed": 10,
+    "observed": {
+      "longest_interval_ms": 4901,
+      "ending_at": 4,
+      "longest_delivery_us": 1129618,
+      "minimum_sampler_stack": 4092,
+      "minimum_uploader_stack": 4180,
+      "minimum_internal_heap": 190988
+    },
+    "stored_without_ack": [],
+    "unconfirmed_absent": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "dropped": {
+      "no_source": 1
+    },
+    "fault_reports_before_last": 0,
+    "retries": 7,
+    "worker": {
+      "busy": [],
+      "repeated": [],
+      "first_results": {
+        "ack": 10,
+        "transport": 7
+      },
+      "retried": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "skipped": [],
+      "wait_us": {
+        "n": 17,
+        "min": 2020,
+        "median": 2234,
+        "p95": 2380,
+        "max": 2380
+      },
+      "first_us": {
+        "n": 17,
+        "min": 6535,
+        "median": 639329,
+        "p95": 1129566,
+        "max": 1129566
+      },
+      "second_us": {
+        "n": 7,
+        "min": 6699,
+        "median": 8013,
+        "p95": 8143,
+        "max": 8143
+      }
+    }
+  },
+  "full_usb": {
+    "boot": "7c7e7d8b08ab78eb",
+    "first_seq": 1,
+    "last_seq": 23,
+    "ble_service_us_by_att": {
+      "0": {
+        "n": 2,
+        "min": 4758,
+        "median": 4789.5,
+        "p95": 4821,
+        "max": 4821
+      }
+    },
+    "web_service_us_by_result": {},
+    "panel": {
+      "all_rows_by_state": {
+        "LIVE": 50,
+        "OFFLINE": 34
+      },
+      "same_poll_redraws": 19,
+      "poll_counter_restarts": 0,
+      "skipped_poll_numbers": 0,
+      "other_boot_rows": 0,
+      "panel_ids_before": [],
+      "panel_ids_after": [],
+      "monitor_count_before": 0,
+      "monitor_count_after": 1,
+      "first_matched": 1,
+      "last_matched": 22,
+      "matched_rows_by_state": {
+        "LIVE": 50,
+        "OFFLINE": 34
+      },
+      "distinct_matched": 15,
+      "distinct_live": 15,
+      "matched_never_live": [],
+      "unseen_inside": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "offline_to_live": 2
+    },
+    "longest_interval_ms": 4901,
+    "wifi_after_sample": [
+      [
+        1,
+        "WIFI lease"
+      ],
+      [
+        1,
+        "WIFI source=ok"
+      ],
+      [
+        6,
+        "WIFI disconnected reason=8 rssi=-64"
+      ],
+      [
+        6,
+        "WIFI drop=ESP_OK"
+      ],
+      [
+        13,
+        "WIFI lease"
+      ]
+    ],
+    "dropped_ids": {
+      "no_source": [
+        1
+      ]
+    },
+    "failed_ids": {
+      "transport": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    "next_ack_after_failure": [
+      14
+    ],
+    "queued_without_result": [
+      23
+    ],
+    "s3": {
+      "read_roundtrip_us": {
+        "n": 8,
+        "min": 21611,
+        "median": 30543.0,
+        "p95": 56690,
+        "max": 56690
+      },
+      "set_roundtrip_us_by_att": {
+        "0": {
+          "n": 2,
+          "min": 22453,
+          "median": 22503.5,
+          "p95": 22554,
+          "max": 22554
+        }
+      },
+      "failed_stages": {}
+    },
+    "outage": {
+      "offline_ids": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "conversion_span_ms": 28320,
+      "read_windows": [
+        7,
+        7,
+        9,
+        9,
+        12
+      ],
+      "edit_windows": [
+        7,
+        9
+      ],
+      "save_service_us": [
+        4758,
+        4821
+      ],
+      "minimum_ble_stack": 4528,
+      "retained_seq": 6,
+      "oldest_retained_s": 38,
+      "first_live_and_ack": 14
+    }
+  }
+}

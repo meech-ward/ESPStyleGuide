@@ -1,0 +1,54 @@
+FLASH verified elf=a58a3f7dfba4debc1c18d6b4c6977911b210aa13ce4ef9c15fe4c19f4ce8feeb
+TIME OK
+WIFI ip=<IPv4>
+546 RELAY READY
+1519 PI USB C6 SOURCE
+1577 C6 WIFI source=ok
+1577 RELAY OK
+1664 PI INFO boot=1164174e0f41e3c0 source=scd4x generation=2 heap=233760 min_heap=228476 largest=212992 http_stack=4096 sample_stack=5240 monitor_stack=2696 fifo_bytes=272 capacity=6
+1674 PI UPLOAD accepted=0 full=0 skipped=0 sent=0 failed=0 stale=0 retries=0
+1684 PI STARTED count=5
+6868 C6 I (18202) NimBLE: GATT procedure initiated: notify; 
+6868 C6 I (18202) NimBLE: att_handle=16
+7079 PI ITEM seq=1 ppm=1058 temp_mc=22356 rh_milli=35396 time_ms=17795
+7088 PI COMMITTED seq=1 ack=REMOVED
+7104 PI SAMPLE boot=1164174e0f41e3c0 seq=1 ppm=1058 temp_mc=22356 rh_milli=35396 age_ms=249 error=0
+7180 PI UPLOAD accepted=1 full=0 skipped=0 sent=0 failed=0 stale=0 retries=0
+11797 C6 I (23132) NimBLE: GATT procedure initiated: notify; 
+11797 C6 I (23132) NimBLE: att_handle=16
+11893 PI ITEM seq=2 ppm=1063 temp_mc=22362 rh_milli=35967 time_ms=22695
+11901 PI COMMITTED seq=2 ack=REMOVED
+11916 PI SAMPLE boot=1164174e0f41e3c0 seq=2 ppm=1063 temp_mc=22362 rh_milli=35967 age_ms=162 error=0
+11921 PI UPLOAD accepted=2 full=0 skipped=0 sent=0 failed=0 stale=0 retries=0
+16397 PI ITEM seq=3 ppm=1062 temp_mc=22330 rh_milli=36384 time_ms=27325
+16407 PI COMMITTED seq=3 ack=REMOVED
+16422 PI SAMPLE boot=1164174e0f41e3c0 seq=3 ppm=1062 temp_mc=22330 rh_milli=36384 age_ms=40 error=0
+16426 C6 I (27762) NimBLE: GATT procedure initiated: notify; 
+16427 C6 I (27762) NimBLE: att_handle=16
+16495 PI UPLOAD accepted=3 full=0 skipped=0 sent=0 failed=0 stale=0 retries=0
+21334 C6 I (32662) NimBLE: GATT procedure initiated: notify; 
+21334 C6 I (32662) NimBLE: att_handle=16
+21415 PI ITEM seq=4 ppm=1062 temp_mc=22223 rh_milli=36779 time_ms=32225
+21421 PI COMMITTED seq=4 ack=REMOVED
+21437 PI SAMPLE boot=1164174e0f41e3c0 seq=4 ppm=1062 temp_mc=22223 rh_milli=36779 age_ms=154 error=0
+21444 PI UPLOAD accepted=3 full=1 skipped=0 sent=0 failed=0 stale=0 retries=0
+21444 PI PENDING in_flight=1 waiting=2 full=1
+25020 C6 HTTPS seq=1 ppm=1058 attempt=1 result=ack status=200 length=6 header_error=0 tls=0 flags=0 retry=0 us=664997 minimum=193940 stack=4288
+25736 C6 HTTPS seq=2 ppm=1063 attempt=1 result=ack status=200 length=6 header_error=0 tls=0 flags=0 retry=0 us=720053 minimum=191044 stack=4192
+26246 C6 I (37582) NimBLE: GATT procedure initiated: notify; 
+26246 C6 I (37582) NimBLE: att_handle=16
+26335 PI ITEM seq=5 ppm=1062 temp_mc=22143 rh_milli=37099 time_ms=37165
+26348 PI COMMITTED seq=5 ack=REMOVED
+26364 PI SAMPLE boot=1164174e0f41e3c0 seq=5 ppm=1062 temp_mc=22143 rh_milli=37099 age_ms=138 error=0
+26369 PI UPLOAD accepted=4 full=1 skipped=0 sent=2 failed=0 stale=0 retries=0
+26377 C6 HTTPS seq=3 ppm=1062 attempt=1 result=ack status=200 length=6 header_error=0 tls=0 flags=0 retry=0 us=640947 minimum=191044 stack=4192
+27085 C6 HTTPS seq=5 ppm=1062 attempt=1 result=ack status=200 length=6 header_error=0 tls=0 flags=0 retry=0 us=684621 minimum=191044 stack=4192
+27255 PI PROGRESS first=1 requested=5 offered=5 pending=0 dropped=0 running=0 error=0
+27256 PI UPLOAD accepted=4 full=1 skipped=0 sent=4 failed=0 stale=0 retries=0
+27268 PI INFO boot=1164174e0f41e3c0 source=scd4x generation=2 heap=232924 min_heap=191044 largest=180224 http_stack=4096 sample_stack=5240 monitor_stack=2664 fifo_bytes=272 capacity=6
+27268 PI USB C6 PAUSE
+27305 C6 WIFI source=ok
+27305 RELAY OK
+27308 PI PASS committed=5 confirmed=4 unconfirmed=0 full=1
+27355 C6 W (38682) httpd_ws: httpd_ws_get_frame_type: Failed to read header byte (socket FD invalid), closing socket now
+27480 RELAY CLOSED

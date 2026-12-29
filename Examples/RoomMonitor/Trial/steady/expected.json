@@ -1,0 +1,108 @@
+{
+  "capture_sha256": "6901997ba304325a6b9a51cd01b7e3aee2dab8a2c1bf41cde74688a7e8211b69",
+  "through_snapshot": {
+    "boot": "a61896adf08efede",
+    "conversions": 70,
+    "stored": 65,
+    "confirmed": 65,
+    "observed": {
+      "longest_interval_ms": 4904,
+      "ending_at": 24,
+      "longest_delivery_us": 3681219,
+      "minimum_sampler_stack": 4028,
+      "minimum_uploader_stack": 4228,
+      "minimum_internal_heap": 189476
+    },
+    "stored_without_ack": [],
+    "unconfirmed_absent": [
+      24,
+      25,
+      26,
+      27
+    ],
+    "dropped": {
+      "no_source": 1
+    },
+    "fault_reports_before_last": 0,
+    "retries": 4
+  },
+  "full_usb": {
+    "boot": "a61896adf08efede",
+    "first_seq": 1,
+    "last_seq": 81,
+    "ble_service_us_by_att": {},
+    "web_service_us_by_result": {},
+    "panel": {
+      "all_rows_by_state": {
+        "LIVE": 298,
+        "OFFLINE": 37
+      },
+      "same_poll_redraws": 51,
+      "poll_counter_restarts": 0,
+      "skipped_poll_numbers": 0,
+      "other_boot_rows": 0,
+      "panel_ids_before": [],
+      "panel_ids_after": [
+        82,
+        83
+      ],
+      "monitor_count_before": 0,
+      "monitor_count_after": 0,
+      "first_matched": 1,
+      "last_matched": 81,
+      "matched_rows_by_state": {
+        "LIVE": 293,
+        "OFFLINE": 31
+      },
+      "distinct_matched": 80,
+      "distinct_live": 80,
+      "matched_never_live": [],
+      "unseen_inside": [
+        70
+      ],
+      "offline_to_live": 23
+    },
+    "longest_interval_ms": 4904,
+    "wifi_after_sample": [
+      [
+        1,
+        "WIFI lease"
+      ],
+      [
+        1,
+        "WIFI source=ok"
+      ],
+      [
+        18,
+        "WIFI drop=ESP_OK"
+      ],
+      [
+        18,
+        "WIFI disconnected reason=8 rssi=-64"
+      ],
+      [
+        18,
+        "WIFI lease"
+      ]
+    ],
+    "dropped_ids": {
+      "no_source": [
+        1
+      ]
+    },
+    "failed_ids": {
+      "busy": [
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    "next_ack_after_failure": [
+      28
+    ],
+    "queued_without_result": [
+      81
+    ]
+  }
+}

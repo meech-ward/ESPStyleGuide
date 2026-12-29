@@ -1,0 +1,20 @@
+--- a/halow/components/mm-iot-sdk/framework/morselib/src/umac/datapath/umac_datapath.c
++++ b/halow/components/mm-iot-sdk/framework/morselib/src/umac/datapath/umac_datapath.c
+@@ -529,9 +529,14 @@
+ #if !(defined(MMWLAN_AP_DISABLED) && MMWLAN_AP_DISABLED)
+     if (vif == MMWLAN_VIF_AP &&
+         mm_mac_addr_is_equal(umac_ap_peek_bssid(umacd), dot11_get_ra(header)) &&
+-        umac_interface_addr_matches_mac_addr(umac_connection_get_stad(umacd), dot11_get_da(header)))
+-    {
+-        vif = MMWLAN_VIF_STA;
++        umac_interface_get_vif_id(umacd, UMAC_INTERFACE_STA) != MMDRV_VIF_ID_INVALID)
++    {
++        /* An AP-only host has no local station to receive this frame. */
++        struct umac_sta_data *local_sta = umac_connection_get_stad(umacd);
++        if (local_sta != NULL && umac_interface_addr_matches_mac_addr(local_sta, dot11_get_da(header)))
++        {
++            vif = MMWLAN_VIF_STA;
++        }
+     }
+ #endif
+ 

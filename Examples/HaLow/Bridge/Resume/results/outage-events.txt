@@ -1,0 +1,11 @@
+ 18.332 pair connected freq=9080
+ 18.333 traffic begin lead_seconds=4
+ 22.518 withdrawing AP
+ 23.428 pair disconnected
+ 23.430 offline begin seconds=8
+ 33.082 pair disconnected
+ 33.082 offline end us=9666088
+ 35.278 pair connected freq=9080
+ 38.318 pair idle
+ 45.015 probe finished status=0
+ 45.016 control finished status=0

@@ -1,0 +1,3 @@
+config SENSE_STREAM_LOOPBACK
+    bool "Local USB-triggered audience instead of wireless provisioning"
+    default n

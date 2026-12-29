@@ -1,0 +1,72 @@
+ROOM boot=03915084b62199e9 storage=0 station=0 elf=95f8f36b2141398864838f700ffdfe175af08577f86f5f2b4da3d4b985ec5506
+TIME OK
+ROOM seq=1 ms=5207 ppm=527 temp_mc=27604 rh_milli=25406 rev=1 limit=1000 streak=0 archive=no_source stack=4108 minimum=241424
+WIFI lease
+ROOM HTTP status=0 port=80
+WIFI source=ok
+ROOM seq=2 ms=10105 ppm=515 temp_mc=27219 rh_milli=25887 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=229176
+ROOM seq=3 ms=14745 ppm=511 temp_mc=26987 rh_milli=26378 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=198272
+ARCHIVE seq=2 result=ack us=6029326 minimum=198272 stack=4276
+RETRY seq=2 wait_us=2201 first_us=2953860 first=busy waiting=0 backoff_us=242629 second_us=2832721 result=ack
+ROOM seq=4 ms=19375 ppm=507 temp_mc=26741 rh_milli=26725 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=197384
+ARCHIVE seq=3 result=ack us=6245180 minimum=196732 stack=4196
+RETRY seq=3 wait_us=1394028 first_us=3067759 first=busy waiting=0 backoff_us=246918 second_us=2930390 result=ack
+ROOM seq=5 ms=24275 ppm=504 temp_mc=26525 rh_milli=27054 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=196732
+ARCHIVE seq=4 result=busy us=2860668 minimum=196732 stack=4196
+RETRY seq=4 wait_us=3011758 first_us=2860605 first=busy waiting=1 backoff_us=0 second_us=0 result=busy
+ROOM seq=6 ms=28905 ppm=496 temp_mc=26322 rh_milli=27424 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=196460
+ARCHIVE seq=5 result=ack us=6450151 minimum=196460 stack=4196
+RETRY seq=5 wait_us=974810 first_us=2762338 first=busy waiting=0 backoff_us=241579 second_us=3446117 result=ack
+ROOM seq=7 ms=33806 ppm=501 temp_mc=26154 rh_milli=27704 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=196460
+ARCHIVE seq=6 result=busy us=2862707 minimum=196460 stack=4196
+RETRY seq=6 wait_us=2798438 first_us=2862643 first=busy waiting=1 backoff_us=0 second_us=0 result=busy
+ROOM seq=8 ms=38436 ppm=498 temp_mc=25951 rh_milli=27965 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=196460
+ARCHIVE seq=7 result=ack us=5940144 minimum=196460 stack=4196
+RETRY seq=7 wait_us=763469 first_us=2866004 first=busy waiting=0 backoff_us=249170 second_us=2824853 result=ack
+ROOM seq=9 ms=43335 ppm=497 temp_mc=25793 rh_milli=28217 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=196460
+ARCHIVE seq=8 result=busy us=2862052 minimum=196460 stack=4196
+RETRY seq=8 wait_us=2075926 first_us=2861982 first=busy waiting=1 backoff_us=0 second_us=0 result=busy
+ROOM seq=10 ms=47965 ppm=497 temp_mc=25654 rh_milli=28482 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=196460
+ARCHIVE seq=9 result=ack us=5940309 minimum=196460 stack=4196
+RETRY seq=9 wait_us=40522 first_us=2864869 first=busy waiting=0 backoff_us=243310 second_us=2832013 result=ack
+ROOM seq=11 ms=52596 ppm=497 temp_mc=25510 rh_milli=28750 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=196460
+ARCHIVE seq=10 result=ack us=5942274 minimum=196460 stack=4196
+RETRY seq=10 wait_us=1353333 first_us=2861379 first=busy waiting=0 backoff_us=244003 second_us=2836775 result=ack
+ROOM seq=12 ms=57495 ppm=497 temp_mc=25379 rh_milli=28965 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=196460
+ARCHIVE seq=11 result=busy us=2856058 minimum=196460 stack=4196
+RETRY seq=11 wait_us=2667891 first_us=2855994 first=busy waiting=1 backoff_us=0 second_us=0 result=busy
+ROOM seq=13 ms=62125 ppm=497 temp_mc=25275 rh_milli=29104 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=196460
+ARCHIVE seq=12 result=ack us=6041779 minimum=196460 stack=4196
+RETRY seq=12 wait_us=626515 first_us=2869215 first=busy waiting=0 backoff_us=243122 second_us=2929326 result=ack
+ARCHIVE seq=13 result=ack us=617926 minimum=196460 stack=4196
+RETRY seq=13 wait_us=2040842 first_us=617874 first=ack waiting=0 backoff_us=0 second_us=0 result=ack
+ROOM seq=14 ms=67025 ppm=498 temp_mc=25147 rh_milli=29317 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=196460
+ARCHIVE seq=14 result=ack us=616954 minimum=196460 stack=4196
+RETRY seq=14 wait_us=2171 first_us=616902 first=ack waiting=0 backoff_us=0 second_us=0 result=ack
+ROOM seq=15 ms=71655 ppm=499 temp_mc=25048 rh_milli=29483 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=196460
+ARCHIVE seq=15 result=ack us=705201 minimum=196460 stack=4196
+RETRY seq=15 wait_us=2736 first_us=705149 first=ack waiting=0 backoff_us=0 second_us=0 result=ack
+ROOM seq=16 ms=76285 ppm=499 temp_mc=24968 rh_milli=29665 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=196460
+ARCHIVE seq=16 result=ack us=785381 minimum=196460 stack=4196
+RETRY seq=16 wait_us=2270 first_us=785329 first=ack waiting=0 backoff_us=0 second_us=0 result=ack
+ROOM seq=17 ms=81185 ppm=499 temp_mc=24880 rh_milli=29798 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=196460
+ARCHIVE seq=17 result=ack us=697899 minimum=196460 stack=4196
+RETRY seq=17 wait_us=2203 first_us=697848 first=ack waiting=0 backoff_us=0 second_us=0 result=ack
+ROOM seq=18 ms=85815 ppm=499 temp_mc=24797 rh_milli=29923 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=196460
+ARCHIVE seq=18 result=ack us=676087 minimum=196460 stack=4196
+RETRY seq=18 wait_us=2724 first_us=676035 first=ack waiting=0 backoff_us=0 second_us=0 result=ack
+ROOM seq=19 ms=90716 ppm=499 temp_mc=24765 rh_milli=30126 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=196460
+ARCHIVE seq=19 result=ack us=691874 minimum=196460 stack=4196
+RETRY seq=19 wait_us=2198 first_us=691822 first=ack waiting=0 backoff_us=0 second_us=0 result=ack
+ROOM seq=20 ms=95345 ppm=499 temp_mc=24696 rh_milli=30159 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=196460
+ARCHIVE seq=20 result=ack us=677088 minimum=196460 stack=4196
+RETRY seq=20 wait_us=2186 first_us=677036 first=ack waiting=0 backoff_us=0 second_us=0 result=ack
+ROOM seq=21 ms=100245 ppm=499 temp_mc=24631 rh_milli=30335 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=196460
+ARCHIVE seq=21 result=ack us=682359 minimum=196460 stack=4196
+RETRY seq=21 wait_us=2280 first_us=682307 first=ack waiting=0 backoff_us=0 second_us=0 result=ack
+ROOM seq=22 ms=104875 ppm=498 temp_mc=24581 rh_milli=30410 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=196460
+ARCHIVE seq=22 result=ack us=667214 minimum=196460 stack=4196
+RETRY seq=22 wait_us=2222 first_us=667162 first=ack waiting=0 backoff_us=0 second_us=0 result=ack
+ROOM seq=23 ms=109505 ppm=498 temp_mc=24506 rh_milli=30515 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=196460
+ARCHIVE seq=23 result=ack us=641255 minimum=196460 stack=4196
+RETRY seq=23 wait_us=2224 first_us=641203 first=ack waiting=0 backoff_us=0 second_us=0 result=ack

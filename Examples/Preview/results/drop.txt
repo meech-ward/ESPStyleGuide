@@ -1,0 +1,2 @@
+WIFI drop=ESP_OK
+WIFI disconnected reason=8 rssi=-60

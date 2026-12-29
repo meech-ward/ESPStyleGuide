@@ -1,0 +1,254 @@
+FLASH verified elf=1386fafdb68b73ef3bc985f2c5a1904afa400326f52485286c041b07b171680a
+TRIAL count=60 outage=0
+INFO boot=45dfc61203306bfb source=scd4x generation=8 heap=307268 min_heap=291500 largest=286720 http_stack=4156 sample_stack=4960 monitor_stack=2688 fifo_bytes=272 capacity=6
+PROGRESS first=23 requested=6 offered=6 pending=0 dropped=0 running=0 error=0
+SAMPLE boot=45dfc61203306bfb seq=28 ppm=916 temp_mc=22856 rh_milli=36970 age_ms=17231 error=0
+START first=29 count=60 boot=45dfc61203306bfb
+ITEM seq=29 ppm=903 temp_mc=23601 rh_milli=34606 time_ms=201524
+COMMIT seq=29 result=inserted
+INFO boot=45dfc61203306bfb source=scd4x generation=9 heap=306052 min_heap=291500 largest=286720 http_stack=4156 sample_stack=4960 monitor_stack=2688 fifo_bytes=272 capacity=6
+ITEM seq=29 ppm=903 temp_mc=23601 rh_milli=34606 time_ms=201524
+COMMIT seq=29 result=duplicate
+SAMPLE boot=45dfc61203306bfb seq=29 ppm=903 temp_mc=23601 rh_milli=34606 age_ms=244 error=0
+ACK seq=29 REMOVED
+ITEM seq=30 ppm=909 temp_mc=23446 rh_milli=35157 time_ms=206424
+COMMIT seq=30 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=30 ppm=909 temp_mc=23446 rh_milli=35157 age_ms=99 error=0
+ACK seq=30 REMOVED
+ITEM seq=31 ppm=913 temp_mc=23264 rh_milli=35613 time_ms=211054
+COMMIT seq=31 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=31 ppm=913 temp_mc=23264 rh_milli=35613 age_ms=179 error=0
+ACK seq=31 REMOVED
+ITEM seq=32 ppm=914 temp_mc=23112 rh_milli=36046 time_ms=215954
+COMMIT seq=32 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=32 ppm=914 temp_mc=23112 rh_milli=36046 age_ms=53 error=0
+ACK seq=32 REMOVED
+ITEM seq=33 ppm=906 temp_mc=22955 rh_milli=36426 time_ms=220584
+COMMIT seq=33 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=33 ppm=906 temp_mc=22955 rh_milli=36426 age_ms=137 error=0
+ACK seq=33 REMOVED
+ITEM seq=34 ppm=907 temp_mc=22821 rh_milli=36803 time_ms=225219
+COMMIT seq=34 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=34 ppm=907 temp_mc=22821 rh_milli=36803 age_ms=265 error=0
+ACK seq=34 REMOVED
+ITEM seq=35 ppm=905 temp_mc=22661 rh_milli=37092 time_ms=230135
+COMMIT seq=35 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=35 ppm=905 temp_mc=22661 rh_milli=37092 age_ms=265 error=0
+ACK seq=35 REMOVED
+ITEM seq=36 ppm=901 temp_mc=22530 rh_milli=37386 time_ms=234779
+COMMIT seq=36 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=36 ppm=901 temp_mc=22530 rh_milli=37386 age_ms=78 error=0
+ACK seq=36 REMOVED
+ITEM seq=37 ppm=902 temp_mc=22386 rh_milli=37681 time_ms=239404
+COMMIT seq=37 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=37 ppm=902 temp_mc=22386 rh_milli=37681 age_ms=181 error=0
+ACK seq=37 REMOVED
+ITEM seq=38 ppm=902 temp_mc=22271 rh_milli=37876 time_ms=244304
+COMMIT seq=38 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=38 ppm=902 temp_mc=22271 rh_milli=37876 age_ms=216 error=0
+ACK seq=38 REMOVED
+ITEM seq=39 ppm=902 temp_mc=22145 rh_milli=38125 time_ms=248934
+COMMIT seq=39 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=39 ppm=902 temp_mc=22145 rh_milli=38125 age_ms=53 error=0
+ACK seq=39 REMOVED
+ITEM seq=40 ppm=902 temp_mc=22057 rh_milli=38315 time_ms=253834
+COMMIT seq=40 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=40 ppm=902 temp_mc=22057 rh_milli=38315 age_ms=197 error=0
+ACK seq=40 REMOVED
+ITEM seq=41 ppm=901 temp_mc=22007 rh_milli=38567 time_ms=258464
+COMMIT seq=41 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=41 ppm=901 temp_mc=22007 rh_milli=38567 age_ms=344 error=0
+ACK seq=41 REMOVED
+ITEM seq=42 ppm=902 temp_mc=21921 rh_milli=38735 time_ms=263094
+COMMIT seq=42 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=42 ppm=902 temp_mc=21921 rh_milli=38735 age_ms=219 error=0
+ACK seq=42 REMOVED
+ITEM seq=43 ppm=903 temp_mc=21870 rh_milli=38868 time_ms=267994
+COMMIT seq=43 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=43 ppm=903 temp_mc=21870 rh_milli=38868 age_ms=25 error=0
+ACK seq=43 REMOVED
+ITEM seq=44 ppm=903 temp_mc=21828 rh_milli=39075 time_ms=272644
+COMMIT seq=44 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=44 ppm=903 temp_mc=21828 rh_milli=39075 age_ms=91 error=0
+ACK seq=44 REMOVED
+ITEM seq=45 ppm=903 temp_mc=21790 rh_milli=39152 time_ms=277544
+COMMIT seq=45 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=45 ppm=903 temp_mc=21790 rh_milli=39152 age_ms=205 error=0
+ACK seq=45 REMOVED
+ITEM seq=46 ppm=903 temp_mc=21729 rh_milli=39297 time_ms=282174
+COMMIT seq=46 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=46 ppm=903 temp_mc=21729 rh_milli=39297 age_ms=95 error=0
+ACK seq=46 REMOVED
+ITEM seq=47 ppm=902 temp_mc=21718 rh_milli=39443 time_ms=286804
+COMMIT seq=47 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=47 ppm=902 temp_mc=21718 rh_milli=39443 age_ms=215 error=0
+ACK seq=47 REMOVED
+ITEM seq=48 ppm=902 temp_mc=21673 rh_milli=39547 time_ms=291704
+COMMIT seq=48 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=48 ppm=902 temp_mc=21673 rh_milli=39547 age_ms=240 error=0
+ACK seq=48 REMOVED
+ITEM seq=49 ppm=902 temp_mc=21665 rh_milli=39605 time_ms=296334
+COMMIT seq=49 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=49 ppm=902 temp_mc=21665 rh_milli=39605 age_ms=61 error=0
+ACK seq=49 REMOVED
+ITEM seq=50 ppm=902 temp_mc=21635 rh_milli=39687 time_ms=301244
+COMMIT seq=50 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=50 ppm=902 temp_mc=21635 rh_milli=39687 age_ms=173 error=0
+ACK seq=50 REMOVED
+ITEM seq=51 ppm=902 temp_mc=21606 rh_milli=39768 time_ms=305874
+COMMIT seq=51 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=51 ppm=902 temp_mc=21606 rh_milli=39768 age_ms=253 error=0
+ACK seq=51 REMOVED
+ITEM seq=52 ppm=903 temp_mc=21595 rh_milli=39802 time_ms=310504
+COMMIT seq=52 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=52 ppm=903 temp_mc=21595 rh_milli=39802 age_ms=161 error=0
+ACK seq=52 REMOVED
+ITEM seq=53 ppm=902 temp_mc=21582 rh_milli=39808 time_ms=315404
+COMMIT seq=53 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=53 ppm=902 temp_mc=21582 rh_milli=39808 age_ms=251 error=0
+ACK seq=53 REMOVED
+ITEM seq=54 ppm=902 temp_mc=21561 rh_milli=39916 time_ms=320044
+COMMIT seq=54 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=54 ppm=902 temp_mc=21561 rh_milli=39916 age_ms=228 error=0
+ACK seq=54 REMOVED
+ITEM seq=55 ppm=903 temp_mc=21550 rh_milli=39980 time_ms=324944
+COMMIT seq=55 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=55 ppm=903 temp_mc=21550 rh_milli=39980 age_ms=45 error=0
+ACK seq=55 REMOVED
+ITEM seq=56 ppm=903 temp_mc=21553 rh_milli=39995 time_ms=329574
+COMMIT seq=56 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=56 ppm=903 temp_mc=21553 rh_milli=39995 age_ms=119 error=0
+ACK seq=56 REMOVED
+ITEM seq=57 ppm=903 temp_mc=21537 rh_milli=40008 time_ms=334474
+COMMIT seq=57 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=57 ppm=903 temp_mc=21537 rh_milli=40008 age_ms=199 error=0
+ACK seq=57 REMOVED
+ITEM seq=58 ppm=903 temp_mc=21537 rh_milli=40060 time_ms=339104
+COMMIT seq=58 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=58 ppm=903 temp_mc=21537 rh_milli=40060 age_ms=62 error=0
+ACK seq=58 REMOVED
+ITEM seq=59 ppm=903 temp_mc=21550 rh_milli=40084 time_ms=343734
+COMMIT seq=59 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=59 ppm=903 temp_mc=21550 rh_milli=40084 age_ms=167 error=0
+ACK seq=59 REMOVED
+ITEM seq=60 ppm=902 temp_mc=21529 rh_milli=40098 time_ms=348634
+COMMIT seq=60 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=60 ppm=902 temp_mc=21529 rh_milli=40098 age_ms=175 error=0
+ACK seq=60 REMOVED
+ITEM seq=61 ppm=903 temp_mc=21542 rh_milli=40111 time_ms=353264
+COMMIT seq=61 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=61 ppm=903 temp_mc=21542 rh_milli=40111 age_ms=43 error=0
+ACK seq=61 REMOVED
+ITEM seq=62 ppm=903 temp_mc=21550 rh_milli=40125 time_ms=358166
+COMMIT seq=62 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=62 ppm=903 temp_mc=21550 rh_milli=40125 age_ms=116 error=0
+ACK seq=62 REMOVED
+ITEM seq=63 ppm=903 temp_mc=21523 rh_milli=40110 time_ms=362794
+COMMIT seq=63 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=63 ppm=903 temp_mc=21523 rh_milli=40110 age_ms=99 error=0
+ACK seq=63 REMOVED
+ITEM seq=64 ppm=904 temp_mc=21555 rh_milli=40093 time_ms=367424
+COMMIT seq=64 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=64 ppm=904 temp_mc=21555 rh_milli=40093 age_ms=196 error=0
+ACK seq=64 REMOVED
+ITEM seq=65 ppm=904 temp_mc=21561 rh_milli=40124 time_ms=372332
+COMMIT seq=65 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=65 ppm=904 temp_mc=21561 rh_milli=40124 age_ms=267 error=0
+ACK seq=65 REMOVED
+ITEM seq=66 ppm=904 temp_mc=21555 rh_milli=40125 time_ms=376954
+COMMIT seq=66 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=66 ppm=904 temp_mc=21555 rh_milli=40125 age_ms=98 error=0
+ACK seq=66 REMOVED
+ITEM seq=67 ppm=904 temp_mc=21577 rh_milli=40069 time_ms=381854
+COMMIT seq=67 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=67 ppm=904 temp_mc=21577 rh_milli=40069 age_ms=83 error=0
+ACK seq=67 REMOVED
+ITEM seq=68 ppm=904 temp_mc=21561 rh_milli=40093 time_ms=386484
+COMMIT seq=68 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=68 ppm=904 temp_mc=21561 rh_milli=40093 age_ms=163 error=0
+ACK seq=68 REMOVED
+ITEM seq=69 ppm=904 temp_mc=21558 rh_milli=40078 time_ms=391115
+COMMIT seq=69 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=69 ppm=904 temp_mc=21558 rh_milli=40078 age_ms=258 error=0
+ACK seq=69 REMOVED
+ITEM seq=70 ppm=903 temp_mc=21571 rh_milli=40070 time_ms=396025
+COMMIT seq=70 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=70 ppm=903 temp_mc=21571 rh_milli=40070 age_ms=59 error=0
+ACK seq=70 REMOVED
+ITEM seq=71 ppm=904 temp_mc=21574 rh_milli=40053 time_ms=400654
+COMMIT seq=71 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=71 ppm=904 temp_mc=21574 rh_milli=40053 age_ms=139 error=0
+ACK seq=71 REMOVED
+ITEM seq=72 ppm=904 temp_mc=21542 rh_milli=40038 time_ms=405554
+COMMIT seq=72 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=72 ppm=904 temp_mc=21542 rh_milli=40038 age_ms=208 error=0
+ACK seq=72 REMOVED
+ITEM seq=73 ppm=904 temp_mc=21582 rh_milli=40047 time_ms=410193
+COMMIT seq=73 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=73 ppm=904 temp_mc=21582 rh_milli=40047 age_ms=263 error=0
+ACK seq=73 REMOVED
+ITEM seq=74 ppm=904 temp_mc=21566 rh_milli=40009 time_ms=414834
+COMMIT seq=74 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=74 ppm=904 temp_mc=21566 rh_milli=40009 age_ms=70 error=0
+ACK seq=74 REMOVED
+ITEM seq=75 ppm=904 temp_mc=21579 rh_milli=40012 time_ms=419734
+COMMIT seq=75 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=75 ppm=904 temp_mc=21579 rh_milli=40012 age_ms=180 error=0
+ACK seq=75 REMOVED
+ITEM seq=76 ppm=904 temp_mc=21598 rh_milli=40024 time_ms=424373
+COMMIT seq=76 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=76 ppm=904 temp_mc=21598 rh_milli=40024 age_ms=273 error=0
+ACK seq=76 REMOVED
+ITEM seq=77 ppm=904 temp_mc=21598 rh_milli=39940 time_ms=429024
+COMMIT seq=77 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=77 ppm=904 temp_mc=21598 rh_milli=39940 age_ms=143 error=0
+ACK seq=77 REMOVED
+ITEM seq=78 ppm=904 temp_mc=21582 rh_milli=39954 time_ms=433924
+COMMIT seq=78 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=78 ppm=904 temp_mc=21582 rh_milli=39954 age_ms=223 error=0
+ACK seq=78 REMOVED
+ITEM seq=79 ppm=904 temp_mc=21617 rh_milli=39944 time_ms=438555
+COMMIT seq=79 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=79 ppm=904 temp_mc=21617 rh_milli=39944 age_ms=133 error=0
+ACK seq=79 REMOVED
+ITEM seq=80 ppm=904 temp_mc=21619 rh_milli=39928 time_ms=443454
+COMMIT seq=80 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=80 ppm=904 temp_mc=21619 rh_milli=39928 age_ms=193 error=0
+ACK seq=80 REMOVED
+ITEM seq=81 ppm=904 temp_mc=21622 rh_milli=39870 time_ms=448084
+COMMIT seq=81 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=81 ppm=904 temp_mc=21622 rh_milli=39870 age_ms=25 error=0
+ACK seq=81 REMOVED
+ITEM seq=82 ppm=904 temp_mc=21601 rh_milli=39873 time_ms=452984
+COMMIT seq=82 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=82 ppm=904 temp_mc=21601 rh_milli=39873 age_ms=111 error=0
+ACK seq=82 REMOVED
+ITEM seq=83 ppm=904 temp_mc=21633 rh_milli=39889 time_ms=457614
+COMMIT seq=83 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=83 ppm=904 temp_mc=21633 rh_milli=39889 age_ms=191 error=0
+ACK seq=83 REMOVED
+ITEM seq=84 ppm=904 temp_mc=21622 rh_milli=39838 time_ms=462244
+COMMIT seq=84 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=84 ppm=904 temp_mc=21622 rh_milli=39838 age_ms=47 error=0
+ACK seq=84 REMOVED
+ITEM seq=85 ppm=904 temp_mc=21649 rh_milli=39825 time_ms=467144
+COMMIT seq=85 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=85 ppm=904 temp_mc=21649 rh_milli=39825 age_ms=144 error=0
+ACK seq=85 REMOVED
+ITEM seq=86 ppm=904 temp_mc=21654 rh_milli=39792 time_ms=471774
+COMMIT seq=86 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=86 ppm=904 temp_mc=21654 rh_milli=39792 age_ms=204 error=0
+ACK seq=86 REMOVED
+ITEM seq=87 ppm=903 temp_mc=21667 rh_milli=39744 time_ms=476676
+COMMIT seq=87 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=87 ppm=903 temp_mc=21667 rh_milli=39744 age_ms=263 error=0
+ACK seq=87 REMOVED
+ITEM seq=88 ppm=903 temp_mc=21686 rh_milli=39727 time_ms=481304
+COMMIT seq=88 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=88 ppm=903 temp_mc=21686 rh_milli=39727 age_ms=129 error=0
+ACK seq=88 REMOVED
+PROGRESS first=29 requested=60 offered=60 pending=0 dropped=0 running=0 error=0
+SAMPLE boot=45dfc61203306bfb seq=88 ppm=903 temp_mc=21686 rh_milli=39727 age_ms=594 error=0
+INFO boot=45dfc61203306bfb source=scd4x generation=9 heap=306444 min_heap=291500 largest=286720 http_stack=4156 sample_stack=4960 monitor_stack=2688 fifo_bytes=272 capacity=6
+SQLITE boot=45dfc61203306bfb first=29 stored=60 missing=[] sha256=a990637b79f7a1e7959b4197b8203d38da69178debc5aa65ec1541f4625b34f8
+PASS

@@ -1,0 +1,230 @@
+--- a/Examples/AirBle/main/central.cpp
++++ b/Examples/AirBle/main/central.cpp
+@@ -602,10 +602,7 @@
+     ESP_ERROR_CHECK(try_start_role(address_type) ? ESP_OK : ESP_ERR_NO_MEM);
+ }
+ 
+-namespace {
+-enum class Admission { queued, invalid, busy };
+-
+-Admission enqueue(std::string_view line, TickType_t wait) {
++void command(std::string_view line) {
+     Event e{Kind::hello};
+     if (line == "STOP") {
+         e.kind = Kind::stop;
+@@ -614,21 +611,11 @@
+         e.kind = Kind::watch;
+         std::copy_n(line.data() + 6, e.name.size(), e.name.begin());
+     } else if (line != "HELLO") {
+-        return Admission::invalid;
+-    }
+-    return events && xQueueSend(events, &e, wait) == pdPASS ? Admission::queued : Admission::busy;
+-}
+-}  // namespace
+-
+-bool try_command(std::string_view line) {
+-    return enqueue(line, 0) == Admission::queued;
+-}
+-
+-void command(std::string_view line) {
+-    switch (enqueue(line, pdMS_TO_TICKS(100))) {
+-        case Admission::queued: break;
+-        case Admission::invalid: std::puts("COMMANDS HELLO, WATCH <publisher-id> or STOP"); break;
+-        case Admission::busy: std::puts("COMMAND rejected=busy"); break;
++        std::puts("COMMANDS HELLO, WATCH <publisher-id> or STOP");
++        return;
++    }
++    if (xQueueSend(events, &e, pdMS_TO_TICKS(100)) != pdPASS) {
++        std::puts("COMMAND rejected=busy");
+     }
+ }
+ }  // namespace bench
+--- a/Examples/Preview/SubscriberTest/check.sh
++++ b/Examples/Preview/SubscriberTest/check.sh
+@@ -15,6 +15,5 @@
+     observe.cpp "$air/CentralTest/check.cpp" "$air/main/central.cpp" -o "$out/observe"
+ "$out/observe" > "$out/worker.log"
+ grep -Fxq 'CENTRAL simulation passed' "$out/worker.log"
+-grep -Fxq 'Observed full queue and retry' "$out/worker.log"
+ grep -Fxq 'Observed notification, resync and stop' "$out/worker.log"
+-echo 'Subscriber startup, sync lifetime, queue overflow, retry and AirBle counters passed.'
++echo 'Subscriber startup, sync lifetime, commands and AirBle counters passed.'
+--- a/Examples/Preview/SubscriberTest/observe.cpp
++++ b/Examples/Preview/SubscriberTest/observe.cpp
+@@ -1,32 +1,10 @@
+ #include "air_ble_observer.hpp"
+-#include <cassert>
+ #include <cstdio>
+-
+-namespace {
+-// Called after the initial WATCH, before the simulated worker can drain
+-// another event. HELLO leaves the connection state unchanged.
+-void fill_queue() {
+-    assert(!bench::try_command("WATCH 0123abcz"));
+-    for (unsigned i = 0; i < 12; ++i) {
+-        assert(bench::try_command("HELLO"));
+-    }
+-    assert(!bench::try_command("STOP"));
+-    assert(!bench::try_command("WATCH 0123abcd"));
+-}
+-}  // namespace
+ 
+ // Linked into AirBle's existing central simulation. The sequence advances
+ // on a successful read even if a notification went missing.
+ void bench::observe(unsigned subscriptions, unsigned notifications, unsigned sequence,
+                     unsigned drops, unsigned) {
+-    static unsigned calls{};
+-    if (++calls == 1) {
+-        fill_queue();
+-    } else if (calls == 2) {
+-        assert(try_command("HELLO"));  // One slot available again.
+-        assert(!try_command("STOP"));
+-        std::puts("Observed full queue and retry");
+-    }
+     static bool received{};
+     static bool recovered{};
+     if (sequence == 11 && notifications > 0) received = true;
+--- a/Examples/Preview/SubscriberTest/start.cpp
++++ b/Examples/Preview/SubscriberTest/start.cpp
+@@ -8,7 +8,6 @@
+ namespace {
+ std::string_view trial;
+ unsigned commands{};
+-bool full{};
+ }
+ 
+ bool bench::try_initialize_role() { return trial != "queue"; }
+@@ -22,16 +21,14 @@
+     return ESP_OK;
+ }
+ 
+-bool bench::try_command(std::string_view line) {
+-    assert(line == (commands % 2 ? "STOP" : "WATCH 0123abcd"));
++void bench::command(std::string_view line) {
++    assert(line == (commands ? "STOP" : "WATCH 0123abcd"));
+     ++commands;
+-    return !full;
+ }
+ 
+ int main(int argc, char** argv) {
+     assert(argc == 2);
+     trial = argv[1];
+-    assert(!subscriber::watch("0123abcd") && !subscriber::stop());
+     const auto status = subscriber::start();
+     assert(subscriber::start() == ESP_ERR_INVALID_STATE);
+     if (trial == "timeout") {
+@@ -43,16 +40,12 @@
+     } else {
+         assert(status == ESP_ERR_NO_MEM);
+     }
+-    assert(!subscriber::watch("123"));
+-    assert(!subscriber::watch("0123abcz"));
++    subscriber::watch("123");
++    subscriber::watch("0123abcz");
+     assert(!commands);
+-    full = true;
+-    assert(!subscriber::watch("0123abcd"));
+-    assert(!subscriber::stop());
+-    full = false;
+-    assert(subscriber::watch("0123abcd") == (trial == "ready"));
+-    assert(subscriber::stop() == (trial == "ready"));
+-    assert(commands == (trial == "ready" ? 4u : 0u));
++    subscriber::watch("0123abcd");
++    subscriber::stop();
++    assert(commands == (trial == "ready" ? 2u : 0u));
+ 
+     const auto before = subscriber::stats();
+     assert(!before.notifications && !before.sequence);
+--- a/Examples/Preview/main/air_ble_observer.hpp
++++ b/Examples/Preview/main/air_ble_observer.hpp
+@@ -1,12 +1,11 @@
+ #pragma once
+ 
+ #include <cstdint>
+-#include <string_view>
+ 
+ namespace bench {
+ [[nodiscard]] bool try_initialize_role();
+ [[nodiscard]] bool try_start_role(std::uint8_t address_type);
+-[[nodiscard]] bool try_command(std::string_view line);
++
+ 
+ // Called by the AirBle worker. The queue can still receive events while
+ // this snapshot is being copied, so drops is a sampled counter.
+--- a/Examples/Preview/main/main.cpp
++++ b/Examples/Preview/main/main.cpp
+@@ -52,22 +52,17 @@
+     const std::string_view path{request->uri};
+     if (path == "/fail") {
+         preview::fail_next_allocation();
++    } else if (path == "/stop") {
++        subscriber::stop();
+     } else {
+-        constexpr std::string_view watch = "/watch?";
+-        const auto tag = path.starts_with(watch) ? path.substr(watch.size()) : std::string_view{};
+-        const bool stop = path == "/stop";
+-        if (!stop && (tag.size() != 8 || tag.find_first_not_of("0123456789abcdef") != std::string_view::npos)) {
+-            return httpd_resp_send_err(request, HTTPD_400_BAD_REQUEST, "expected /watch? followed by 8 hex digits");
++        const auto tag = path.substr(path.find('?') + 1);
++        if (ble_status != ESP_OK || tag.size() != 8 ||
++            tag.find_first_not_of("0123456789abcdef") != std::string_view::npos) {
++            return httpd_resp_send_err(request, HTTPD_400_BAD_REQUEST, "expected 8 lowercase hex digits");
+         }
+-        const bool queued = stop ? subscriber::stop() : subscriber::watch(tag);
+-        if (!queued) {
+-            if (const auto result = httpd_resp_set_status(request, "503 Service Unavailable"); result != ESP_OK) {
+-                return result;
+-            }
+-            return httpd_resp_sendstr(request, ble_status == ESP_OK ? "BUSY" : "BLE_UNAVAILABLE");
+-        }
++        subscriber::watch(tag);
+     }
+-    // The command is queued. Observe its effect separately through /status.
++    // The subsequent status query is how the caller observes completion.
+     return httpd_resp_sendstr(request, "REQUESTED");
+ }
+ 
+--- a/Examples/Preview/main/subscriber.cpp
++++ b/Examples/Preview/main/subscriber.cpp
+@@ -72,17 +72,19 @@
+     return ESP_OK;
+ }
+ 
+-bool watch(std::string_view boot) {
++void watch(std::string_view boot) {
+     if (!started || boot.size() != 8 || boot.find_first_not_of("0123456789abcdef") != std::string_view::npos) {
+-        return false;
++        return;
+     }
+     std::array<char, 14> line{'W', 'A', 'T', 'C', 'H', ' '};
+     std::copy(boot.begin(), boot.end(), line.begin() + 6);
+-    return bench::try_command({line.data(), line.size()});
++    bench::command({line.data(), line.size()});
+ }
+ 
+-bool stop() {
+-    return started && bench::try_command("STOP");
++void stop() {
++    if (started) {
++        bench::command("STOP");
++    }
+ }
+ 
+ Stats stats() {
+--- a/Examples/Preview/main/subscriber.hpp
++++ b/Examples/Preview/main/subscriber.hpp
+@@ -15,11 +15,9 @@
+ };
+ 
+ // Start once after the app has initialized NVS and Wi-Fi. The host and
+-// subscriber live until reset.
++// subscriber live until reset. Watch and stop only enqueue commands.
+ [[nodiscard]] esp_err_t start();
+-// A true result means the worker accepted the command into its queue.
+-// The connection change happens later and can still fail.
+-[[nodiscard]] bool watch(std::string_view boot);
+-[[nodiscard]] bool stop();
++void watch(std::string_view boot);
++void stop();
+ [[nodiscard]] Stats stats();
+ }  // namespace subscriber

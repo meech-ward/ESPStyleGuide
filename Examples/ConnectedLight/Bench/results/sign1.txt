@@ -1,0 +1,58 @@
+# C6 FLASH verified elf=1a231f3300fafb53d83084f38f0170e04f3129424a52f071308959a369f52684
+# S3 FLASH verified elf=d027c2fedb1f9e9c59e08622828b4ad805c0f70b6b7ed62f4e43eba2b71d8b98
+963 RELAY READY
+1951 PI USB C6 SOURCE
+1982 C6 WIFI source=ok
+1982 RELAY OK
+2136 C6 W (12008) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:<id>, TALO:<id>, (ssn:1, win:64, cur_ssn:1), CONF:0xc0000005
+2149 C6 WS connected session=1
+2230 PI WS SESSION 1
+2326 PI WS STATUS idle 0 0 0 0
+2347 PI START {"peer":"7ff892fb","owner":"idle","session":0,"current":0,"percent":0,"on":0,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":242772,"http_stack":4936}
+2347 PI USB S3 LINK 7ff892fb
+2815 C6 LIGHT BLE connected session=1
+2978 S3 CONNECTED scan_link_us=405941 discovery_us=179440
+2979 S3 END PASS
+2979 RELAY OK
+3042 PI WS STATUS idle 0 0 0 0
+3146 PI COMMAND SET 1 1 -1 RANGE
+3263 PI COMMAND SET 1 1 0 APPLIED
+3291 PI ZERO {"peer":"7ff892fb","owner":"web","session":1,"current":1,"percent":0,"on":0,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":240524,"http_stack":4424}
+3291 PI USB S3 WRITE 1 60 131
+3347 S3 WRITE seq=1 percent=60 bytes=5 att=131 roundtrip_us=22845
+3347 S3 END PASS
+3347 RELAY OK
+3382 PI WS STATUS web 1 1 0 0
+3453 PI COMMAND SET 1 2 40 APPLIED
+3454 PI USB S3 READ 40
+3660 S3 READ percent=40 on=1 disconnects=0 cutoffs=0 expiries=0 last_age_ms=0
+3661 S3 END PASS
+3661 RELAY OK
+3679 PI RENEWED {"peer":"7ff892fb","owner":"web","session":1,"current":1,"percent":40,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":240524,"http_stack":4424}
+3693 PI COMMAND SET 1 2 90 ORDER
+4283 PI FREE {"peer":"7ff892fb","owner":"idle","session":0,"current":0,"percent":0,"on":0,"expiries":1,"last_ms":504,"drops":0,"cutoffs":0,"minimum":240524,"http_stack":4424}
+4283 PI USB S3 WRITE 1 60 0
+4421 S3 WRITE seq=1 percent=60 bytes=5 att=0 roundtrip_us=64567
+4421 S3 END PASS
+4421 RELAY OK
+4590 PI WS STATUS ble 1 1 60 1
+5014 PI COMMAND SET 1 3 30 BUSY
+5104 PI TAKEN {"peer":"7ff892fb","owner":"idle","session":0,"current":0,"percent":0,"on":0,"expiries":2,"last_ms":503,"drops":0,"cutoffs":0,"minimum":240524,"http_stack":4424}
+5108 C6 E (14978) transport_ws: Error read data(-1)
+5109 C6 WS end attempt=1 session=1 reason=read replies=10 delay_ms=250 heap=246264 minimum=239864 largest=229376 stack=4704
+5130 PIERR Traceback (most recent call last):
+5137 PIERR   File "<bench>/ConnectedLight/Bench/experiment.py", line 308, in <module>
+5137 PIERR     {"cut": cut, "hold": hold, "sign": sign, "sustain": sustain}[args.trial](listener, str(args.host))
+5137 PIERR     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+5137 PIERR   File "<bench>/ConnectedLight/Bench/experiment.py", line 161, in sign
+5137 PIERR     b = state(host, "TAKEN", "ble", 60)
+5137 PIERR   File "<bench>/ConnectedLight/Bench/experiment.py", line 24, in state
+5137 PIERR     require(s["owner"] == owner and s["current"] == int(value is not None)
+5137 PIERR     ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+5138 PIERR             and s["percent"] == (value or 0), s)
+5138 PIERR             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+5139 PIERR   File "<bench>/SocketClient/peer.py", line 18, in require
+5143 PIERR     raise ValueError(detail)
+5143 PIERR ValueError: {'peer': '7ff892fb', 'owner': 'idle', 'session': 0, 'current': 0, 'percent': 0, 'on': 0, 'expiries': 2, 'last_ms': 503, 'drops': 0, 'cutoffs': 0, 'minimum': 240524, 'http_stack': 4424}
+5260 C6 WIFI source=ok
+5260 RELAY CLOSED

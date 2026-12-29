@@ -1,0 +1,126 @@
+BEFORE seq=2
+COMMAND CONNECT
+READ boot=e6be03933efa307f revision=1 limit=1000 default=0 ppm=553 fault=0 warning=normal latest=none storage_fault=0 uncertain=0 armed=0 roundtrip_us=75184
+CONNECTED target=RoomAir
+END PASS
+AFTER seq=2
+BEFORE seq=2
+COMMAND READ
+READ boot=e6be03933efa307f revision=1 limit=1000 default=0 ppm=553 fault=0 warning=normal latest=none storage_fault=0 uncertain=0 armed=1 roundtrip_us=38326
+END PASS
+AFTER seq=2
+BEFORE seq=9
+COMMAND READ
+READ boot=e6be03933efa307f revision=1 limit=1000 default=0 ppm=530 fault=0 warning=normal latest=none storage_fault=0 uncertain=0 armed=1 roundtrip_us=31179
+END PASS
+AFTER seq=9
+BEFORE seq=9
+COMMAND SET 900
+SET ppm=900 att=0 roundtrip_us=29709
+END PASS
+AFTER seq=9
+BEFORE seq=9
+COMMAND READ
+READ boot=e6be03933efa307f revision=2 limit=900 default=0 ppm=530 fault=0 warning=awaiting latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=30928
+END PASS
+AFTER seq=9
+BEFORE seq=17
+COMMAND READ
+READ boot=e6be03933efa307f revision=2 limit=900 default=0 ppm=529 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=24781
+END PASS
+AFTER seq=17
+BEFORE seq=36
+COMMAND READ
+READ boot=e6be03933efa307f revision=2 limit=900 default=0 ppm=527 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=18172
+END PASS
+AFTER seq=36
+BEFORE seq=55
+COMMAND READ
+READ boot=e6be03933efa307f revision=2 limit=900 default=0 ppm=527 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=23936
+END PASS
+AFTER seq=55
+BEFORE seq=63
+COMMAND READ
+READ boot=e6be03933efa307f revision=2 limit=900 default=0 ppm=527 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=31659
+END PASS
+AFTER seq=63
+BEFORE seq=64
+COMMAND READ
+READ boot=e6be03933efa307f revision=2 limit=900 default=0 ppm=526 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=19924
+END PASS
+AFTER seq=64
+BEFORE seq=81
+COMMAND READ
+READ boot=e6be03933efa307f revision=2 limit=900 default=0 ppm=526 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=19022
+END PASS
+AFTER seq=81
+BEFORE seq=96
+COMMAND READ
+READ boot=e6be03933efa307f revision=2 limit=900 default=0 ppm=525 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=28906
+END PASS
+AFTER seq=96
+BEFORE seq=119
+COMMAND READ
+READ boot=e6be03933efa307f revision=2 limit=900 default=0 ppm=525 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=22806
+END PASS
+AFTER seq=119
+BEFORE seq=128
+COMMAND READ
+READ boot=e6be03933efa307f revision=2 limit=900 default=0 ppm=526 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=19028
+END PASS
+AFTER seq=128
+BEFORE seq=132
+COMMAND READ
+READ boot=e6be03933efa307f revision=2 limit=900 default=0 ppm=527 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=24657
+END PASS
+AFTER seq=132
+BEFORE seq=134
+COMMAND READ
+READ boot=e6be03933efa307f revision=2 limit=900 default=0 ppm=528 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=18473
+END PASS
+AFTER seq=134
+BEFORE seq=136
+COMMAND READ
+READ boot=e6be03933efa307f revision=2 limit=900 default=0 ppm=528 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=21270
+END PASS
+AFTER seq=136
+BEFORE seq=138
+COMMAND READ
+READ boot=e6be03933efa307f revision=2 limit=900 default=0 ppm=528 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=17803
+END PASS
+AFTER seq=138
+BEFORE seq=140
+COMMAND READ
+READ boot=e6be03933efa307f revision=2 limit=900 default=0 ppm=527 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=48216
+END PASS
+AFTER seq=140
+BEFORE seq=142
+COMMAND READ
+READ boot=e6be03933efa307f revision=2 limit=900 default=0 ppm=528 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=44663
+END PASS
+AFTER seq=142
+BEFORE seq=142
+COMMAND SET 1000
+SET ppm=1000 att=0 roundtrip_us=18434
+END PASS
+AFTER seq=142
+BEFORE seq=142
+COMMAND READ
+READ boot=e6be03933efa307f revision=3 limit=1000 default=0 ppm=528 fault=0 warning=awaiting latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=26727
+END PASS
+AFTER seq=142
+BEFORE seq=161
+COMMAND READ
+READ boot=e6be03933efa307f revision=3 limit=1000 default=0 ppm=531 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=20217
+END PASS
+AFTER seq=161
+BEFORE seq=161
+COMMAND DISCONNECT
+DOWN reason=534
+END PASS
+AFTER seq=161
+BEFORE seq=161
+COMMAND ID
+ID profile=sense elf_sha256=8168109e112d2b7b2cb1b69c8f4c1b8310d87734d884803c8eaa4da02bc16672 reset=11 target=RoomAir linked=0 sdk=v6.1.1
+END PASS
+AFTER seq=161

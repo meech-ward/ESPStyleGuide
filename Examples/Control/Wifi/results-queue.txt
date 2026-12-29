@@ -1,0 +1,51 @@
+PROFILE slots=6 boot=797bbd590f1baa35
+SQLITE first=1 count=24 checked=19 missing=[7, 8, 9, 10, 11]
+SQLITE first=25 count=24 checked=18 missing=[31, 32, 33, 34, 35, 36]
+SQLITE first=49 count=24 checked=19 missing=[55, 56, 57, 58, 59]
+BEGIN {'boot': '797bbd590f1baa35', 'source': 'generated', 'generation': '1', 'heap': '268772', 'min_heap': '261984', 'largest': '225280', 'http_stack': '3940', 'sample_stack': '4248', 'monitor_stack': '2288', 'fifo_bytes': '272'}
+EMPTY error=0 {'first': '0', 'requested': '0', 'offered': '0', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+HISTORY first=1 count=24 stored=19 gaps=5 first_gaps=[7, 8, 9, 10, 11]
+TIMING pause_ms=1000 max_read_ms=16.32 max_save_ms=29.00 max_ack_ms=13.94 max_ack_interval_ms=1148.18
+SAMPLE boot=797bbd590f1baa35 seq=24 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=149 error=0
+PASS
+BEGIN {'boot': '797bbd590f1baa35', 'source': 'generated', 'generation': '2', 'heap': '268760', 'min_heap': '258016', 'largest': '225280', 'http_stack': '3684', 'sample_stack': '4248', 'monitor_stack': '2288', 'fifo_bytes': '272'}
+SAMPLE boot=797bbd590f1baa35 seq=24 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=1508 error=0 {'first': '1', 'requested': '24', 'offered': '24', 'pending': '0', 'dropped': '5', 'running': '0', 'error': '0'}
+HISTORY first=25 count=24 stored=18 gaps=6 first_gaps=[31, 32, 33, 34, 35, 36]
+TIMING pause_ms=1000 max_read_ms=27.15 max_save_ms=17.66 max_ack_ms=30.64 max_ack_interval_ms=1251.56
+SAMPLE boot=797bbd590f1baa35 seq=48 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=132 error=0
+PASS
+BEGIN {'boot': '797bbd590f1baa35', 'source': 'generated', 'generation': '3', 'heap': '268764', 'min_heap': '258016', 'largest': '221184', 'http_stack': '3684', 'sample_stack': '4248', 'monitor_stack': '2288', 'fifo_bytes': '272'}
+SAMPLE boot=797bbd590f1baa35 seq=48 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=1427 error=0 {'first': '25', 'requested': '24', 'offered': '24', 'pending': '0', 'dropped': '6', 'running': '0', 'error': '0'}
+HISTORY first=49 count=24 stored=19 gaps=5 first_gaps=[55, 56, 57, 58, 59]
+TIMING pause_ms=1000 max_read_ms=26.26 max_save_ms=17.61 max_ack_ms=15.11 max_ack_interval_ms=1136.68
+SAMPLE boot=797bbd590f1baa35 seq=72 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=171 error=0
+PASS
+PROFILE slots=16 boot=72859b266fd62bcd
+SQLITE first=1 count=24 checked=24 missing=[]
+SQLITE first=25 count=24 checked=24 missing=[]
+SQLITE first=49 count=24 checked=24 missing=[]
+SQLITE first=73 count=1800 checked=1800 missing=[]
+BEGIN {'boot': '72859b266fd62bcd', 'source': 'generated', 'generation': '1', 'heap': '264956', 'min_heap': '261124', 'largest': '221184', 'http_stack': '3940', 'sample_stack': '4248', 'monitor_stack': '2496', 'fifo_bytes': '592', 'capacity': '16'}
+EMPTY error=0 {'first': '0', 'requested': '0', 'offered': '0', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+HISTORY first=1 count=24 stored=24 gaps=0 first_gaps=[]
+TIMING pause_ms=1000 max_read_ms=18.56 max_save_ms=26.93 max_ack_ms=41.19 max_ack_interval_ms=1159.49
+SAMPLE boot=72859b266fd62bcd seq=24 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=105 error=0
+PASS
+BEGIN {'boot': '72859b266fd62bcd', 'source': 'generated', 'generation': '2', 'heap': '268464', 'min_heap': '255740', 'largest': '221184', 'http_stack': '3684', 'sample_stack': '4248', 'monitor_stack': '2288', 'fifo_bytes': '592', 'capacity': '16'}
+SAMPLE boot=72859b266fd62bcd seq=24 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=1141 error=0 {'first': '1', 'requested': '24', 'offered': '24', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+HISTORY first=25 count=24 stored=24 gaps=0 first_gaps=[]
+TIMING pause_ms=1000 max_read_ms=82.43 max_save_ms=18.67 max_ack_ms=30.47 max_ack_interval_ms=1234.85
+SAMPLE boot=72859b266fd62bcd seq=48 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=136 error=0
+PASS
+BEGIN {'boot': '72859b266fd62bcd', 'source': 'generated', 'generation': '3', 'heap': '268468', 'min_heap': '255740', 'largest': '221184', 'http_stack': '3684', 'sample_stack': '4248', 'monitor_stack': '2288', 'fifo_bytes': '592', 'capacity': '16'}
+SAMPLE boot=72859b266fd62bcd seq=48 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=1184 error=0 {'first': '25', 'requested': '24', 'offered': '24', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+HISTORY first=49 count=24 stored=24 gaps=0 first_gaps=[]
+TIMING pause_ms=1000 max_read_ms=17.55 max_save_ms=18.47 max_ack_ms=21.96 max_ack_interval_ms=1132.85
+SAMPLE boot=72859b266fd62bcd seq=72 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=127 error=0
+PASS
+BEGIN {'boot': '72859b266fd62bcd', 'source': 'generated', 'generation': '4', 'heap': '268468', 'min_heap': '255740', 'largest': '221184', 'http_stack': '3684', 'sample_stack': '4248', 'monitor_stack': '2288', 'fifo_bytes': '592', 'capacity': '16'}
+SAMPLE boot=72859b266fd62bcd seq=72 ppm=501 temp_mc=25000 rh_milli=42000 age_ms=1200 error=0 {'first': '49', 'requested': '24', 'offered': '24', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+HISTORY first=73 count=1800 stored=1800 gaps=0 first_gaps=[]
+TIMING pause_ms=0 max_read_ms=518.83 max_save_ms=86.87 max_ack_ms=230.78 max_ack_interval_ms=655.53
+SAMPLE boot=72859b266fd62bcd seq=1872 ppm=509 temp_mc=25000 rh_milli=42000 age_ms=248 error=0
+PASS

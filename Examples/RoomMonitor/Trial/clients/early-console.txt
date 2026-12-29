@@ -1,0 +1,19 @@
+COMMAND ID
+ID profile=sense elf_sha256=8168109e112d2b7b2cb1b69c8f4c1b8310d87734d884803c8eaa4da02bc16672 reset=11 target=RoomAir linked=0 sdk=v6.1.1
+END PASS
+COMMAND CONNECT
+READ boot=38d7e48b7d338f9a revision=1 limit=1000 default=0 ppm=609 fault=0 warning=normal latest=none storage_fault=0 uncertain=0 armed=0 roundtrip_us=30203
+CONNECTED target=RoomAir
+END PASS
+COMMAND READ
+READ boot=38d7e48b7d338f9a revision=1 limit=1000 default=0 ppm=609 fault=0 warning=normal latest=none storage_fault=0 uncertain=0 armed=1 roundtrip_us=19800
+END PASS
+COMMAND SET 900
+SET ppm=900 att=0 roundtrip_us=26084
+END PASS
+COMMAND READ
+READ boot=38d7e48b7d338f9a revision=2 limit=900 default=0 ppm=609 fault=0 warning=awaiting latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=21289
+END PASS
+COMMAND READ
+READ boot=38d7e48b7d338f9a revision=2 limit=900 default=0 ppm=607 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=27721
+END PASS

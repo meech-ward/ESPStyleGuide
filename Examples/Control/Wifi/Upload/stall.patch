@@ -1,0 +1,16 @@
+--- a/Examples/Control/Wifi/Upload/main/upload.cpp
++++ b/Examples/Control/Wifi/Upload/main/upload.cpp
+@@ -73,8 +73,13 @@
+ 
+ void run(void*) {
+     Job job;
++    bool stalled = false;
+     for (;;) {
+         if (xQueueReceive(pending, &job, portMAX_DELAY) == pdPASS) {
++            if (!stalled && job.reading.sequence == 1) {
++                stalled = true;
++                vTaskDelay(pdMS_TO_TICKS(17'500));  // Bench only. Leave the sampler running.
++            }
+             deliver(job);
+         }
+     }

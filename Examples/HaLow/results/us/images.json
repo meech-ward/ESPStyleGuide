@@ -1,0 +1,47 @@
+{
+  "sense": {
+    "role": "station",
+    "flash_mb": 8,
+    "elf": "7d624aed79227f86906ab312ad6c36e011f1210d9432a60a4d9bebba764d0f5e",
+    "app_bytes": 1150176,
+    "app_sha256": "1b0f687e12700e2173636a87b07f1ed5916920dc774cae7e7dd2c8e599ad6028",
+    "bootloader_sha256": "cdee770c45e71f52b1e17e51ea8d77b391de04acec362001277315ec19681a96",
+    "partitions_sha256": "5e71c3c890e04714daa03b21a0d23953a2dadf9fdf15eec02b886f7b6e9f8c81",
+    "diram": {
+      ".text": 43319,
+      ".bss": 16448,
+      ".data": 13280,
+      ".noinit": 140
+    }
+  },
+  "plus": {
+    "role": "ap",
+    "flash_mb": 16,
+    "elf": "a80db79389bd35b2139e966e627bfe7c11dbbd62547603e782a2d69a1fb58d52",
+    "app_bytes": 1346384,
+    "app_sha256": "a3e5dcaa04810ba13f45542e557f558be2f10a609903ebaa68e6ade061519f26",
+    "bootloader_sha256": "bcc7647a31587c56f369eeb8f4030ec0fd5f6bdbe4685fcaa647d8b83b50a512",
+    "partitions_sha256": "5e71c3c890e04714daa03b21a0d23953a2dadf9fdf15eec02b886f7b6e9f8c81",
+    "diram": {
+      ".text": 43319,
+      ".bss": 16912,
+      ".data": 13056,
+      ".noinit": 140
+    }
+  },
+  "radio": {
+    "firmware_sha256": "acdbdf4baaa6795cd333093c5da769b688a45402117f4f4a66f393060518dbb1",
+    "bcf_source_sha256": "55089af7d08597a16ddd4002ca4b23f24729aa5bd0f1b75b6e04bc5270d23ba6",
+    "bcf_mbin_sha256": "9553cadb5b79d3606a6df40b20d66af2bb9f5896af34510f248c1d798f54f765",
+    "regions": [
+      "AU",
+      "EU",
+      "IN",
+      "JP",
+      "KR",
+      "NZ",
+      "SG",
+      "US"
+    ]
+  }
+}

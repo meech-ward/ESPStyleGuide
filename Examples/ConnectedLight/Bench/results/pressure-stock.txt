@@ -1,0 +1,664 @@
+# C6 FLASH verified elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+# S3 FLASH verified elf=d027c2fedb1f9e9c59e08622828b4ad805c0f70b6b7ed62f4e43eba2b71d8b98
+441 RELAY READY
+1471 PI USB C6 SOURCE
+1512 C6 WIFI source=ok
+1512 RELAY OK
+1664 C6 W (11268) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:<id>, TALO:<id>, (ssn:1, win:64, cur_ssn:1), CONF:0xc0000005
+1672 C6 WS connected session=1
+1756 PI WS STATUS web 1 0 0 0
+1790 PI START {"peer":"5351356a","owner":"web","session":1,"current":0,"percent":0,"on":0,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":242800,"http_stack":4932}
+1790 PI USB S3 HOLD 5351356a
+1805 RELAY OK
+1872 PI POLL {"peer":"5351356a","owner":"web","session":1,"current":0,"percent":0,"on":0,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":242420,"http_stack":4420}
+1953 C6 LIGHT BLE connected session=1
+1976 PI POLL {"peer":"5351356a","owner":"ble","session":1,"current":0,"percent":0,"on":0,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":241336,"http_stack":4420}
+2077 PI POLL {"peer":"5351356a","owner":"ble","session":1,"current":0,"percent":0,"on":0,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":240252,"http_stack":4420}
+2131 S3 CONNECTED scan_link_us=128927 discovery_us=194384
+2161 S3 READ percent=0 on=0 disconnects=0 cutoffs=0 expiries=0 last_age_ms=0
+2198 PI POLL {"peer":"5351356a","owner":"ble","session":1,"current":0,"percent":0,"on":0,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":240252,"http_stack":4420}
+2220 S3 WRITE seq=1 percent=60 bytes=5 att=0 roundtrip_us=57801
+2283 PI POLL {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":240032,"http_stack":4420}
+2328 S3 WRITE seq=2 percent=60 bytes=5 att=0 roundtrip_us=49158
+2416 S3 WRITE seq=3 percent=60 bytes=5 att=0 roundtrip_us=54153
+2535 S3 WRITE seq=4 percent=60 bytes=5 att=0 roundtrip_us=74136
+2610 S3 WRITE seq=5 percent=60 bytes=5 att=0 roundtrip_us=49161
+2727 S3 WRITE seq=6 percent=60 bytes=5 att=0 roundtrip_us=54147
+2826 S3 WRITE seq=7 percent=60 bytes=5 att=0 roundtrip_us=59164
+2880 S3 WRITE seq=8 percent=60 bytes=5 att=0 roundtrip_us=19144
+3015 S3 WRITE seq=9 percent=60 bytes=5 att=0 roundtrip_us=54146
+3121 S3 WRITE seq=10 percent=60 bytes=5 att=0 roundtrip_us=59642
+3181 S3 WRITE seq=11 percent=60 bytes=5 att=0 roundtrip_us=19164
+3285 S3 WRITE seq=12 percent=60 bytes=5 att=0 roundtrip_us=24118
+3390 S3 WRITE seq=13 percent=60 bytes=5 att=0 roundtrip_us=29126
+3401 PI REFUSED 1 133 1118220
+3401 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":239068,"http_stack":4420}
+3480 S3 WRITE seq=14 percent=60 bytes=5 att=0 roundtrip_us=19129
+3539 PI REFUSED 2 1118848 137916
+3539 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+3585 S3 WRITE seq=15 percent=60 bytes=5 att=0 roundtrip_us=24135
+3642 PI REFUSED 3 1257237 102276
+3690 S3 WRITE seq=16 percent=60 bytes=5 att=0 roundtrip_us=29122
+3783 S3 WRITE seq=17 percent=60 bytes=5 att=0 roundtrip_us=19138
+3803 PI REFUSED 4 1359741 160290
+3885 S3 WRITE seq=18 percent=60 bytes=5 att=0 roundtrip_us=24117
+3907 PI REFUSED 5 1520226 104274
+3907 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+3991 S3 WRITE seq=19 percent=60 bytes=5 att=0 roundtrip_us=29144
+4011 PI REFUSED 6 1624953 103655
+4080 S3 WRITE seq=20 percent=60 bytes=5 att=0 roundtrip_us=19129
+4112 PI REFUSED 7 1728807 100572
+4185 S3 WRITE seq=21 percent=60 bytes=5 att=0 roundtrip_us=24149
+4216 PI REFUSED 8 1829568 102788
+4216 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+4291 S3 WRITE seq=22 percent=60 bytes=5 att=0 roundtrip_us=29124
+4317 PI REFUSED 9 1932810 101363
+4396 S3 WRITE seq=23 percent=60 bytes=5 att=0 roundtrip_us=34146
+4420 PI REFUSED 10 2034375 102241
+4502 S3 WRITE seq=24 percent=60 bytes=5 att=0 roundtrip_us=39120
+4522 PI REFUSED 11 2136812 102569
+4522 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+4591 S3 WRITE seq=25 percent=60 bytes=5 att=0 roundtrip_us=29144
+4624 PI REFUSED 12 2239839 101626
+4695 S3 WRITE seq=26 percent=60 bytes=5 att=0 roundtrip_us=33679
+4726 PI REFUSED 13 2341660 101956
+4786 S3 WRITE seq=27 percent=60 bytes=5 att=0 roundtrip_us=24138
+4829 PI REFUSED 14 2443812 103005
+4830 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+4905 S3 WRITE seq=28 percent=60 bytes=5 att=0 roundtrip_us=44130
+4931 PI REFUSED 15 2547271 101257
+4995 S3 WRITE seq=29 percent=60 bytes=5 att=0 roundtrip_us=34146
+5036 PI REFUSED 16 2648727 102118
+5085 S3 WRITE seq=30 percent=60 bytes=5 att=0 roundtrip_us=24122
+5136 PI REFUSED 17 2751041 102435
+5137 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+5190 S3 WRITE seq=31 percent=60 bytes=5 att=0 roundtrip_us=29138
+5248 PI REFUSED 18 2853925 111730
+5297 S3 WRITE seq=32 percent=60 bytes=5 att=0 roundtrip_us=34116
+5341 PI REFUSED 19 2965854 92259
+5400 S3 WRITE seq=33 percent=60 bytes=5 att=0 roundtrip_us=39128
+5486 PI REFUSED 20 3058314 145198
+5486 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+5505 S3 WRITE seq=34 percent=60 bytes=5 att=0 roundtrip_us=44126
+5586 PI REFUSED 21 3204027 99631
+5610 S3 WRITE seq=35 percent=60 bytes=5 att=0 roundtrip_us=49103
+5690 PI REFUSED 22 3303852 103797
+5715 S3 WRITE seq=36 percent=60 bytes=5 att=0 roundtrip_us=53666
+5805 S3 WRITE seq=37 percent=60 bytes=5 att=0 roundtrip_us=44157
+5851 PI REFUSED 23 3407841 160451
+5851 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+5910 S3 WRITE seq=38 percent=60 bytes=5 att=0 roundtrip_us=49117
+5956 PI REFUSED 24 3568914 104200
+6015 S3 WRITE seq=39 percent=60 bytes=5 att=0 roundtrip_us=54120
+6061 PI REFUSED 25 3673412 104761
+6061 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+6121 S3 WRITE seq=40 percent=60 bytes=5 att=0 roundtrip_us=59584
+6161 PI REFUSED 26 3778858 99228
+6225 S3 WRITE seq=41 percent=60 bytes=5 att=0 roundtrip_us=64149
+6263 PI REFUSED 27 3878372 101634
+6334 S3 WRITE seq=42 percent=60 bytes=5 att=0 roundtrip_us=54132
+6365 PI REFUSED 28 3980288 102059
+6366 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+6421 S3 WRITE seq=43 percent=60 bytes=5 att=0 roundtrip_us=59130
+6468 PI REFUSED 29 4083042 102102
+6510 S3 WRITE seq=44 percent=60 bytes=5 att=0 roundtrip_us=49130
+6570 PI REFUSED 30 4185474 102029
+6630 S3 WRITE seq=45 percent=60 bytes=5 att=0 roundtrip_us=69135
+6673 PI REFUSED 31 4287786 101824
+6673 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+6736 S3 WRITE seq=46 percent=60 bytes=5 att=0 roundtrip_us=74124
+6775 PI REFUSED 32 4390299 101759
+6818 S3 WRITE seq=47 percent=60 bytes=5 att=0 roundtrip_us=49150
+6877 PI REFUSED 33 4492346 102037
+6920 S3 WRITE seq=48 percent=60 bytes=5 att=0 roundtrip_us=54132
+6979 PI REFUSED 34 4594670 102130
+6982 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+7022 S3 WRITE seq=49 percent=60 bytes=5 att=0 roundtrip_us=59146
+7080 S3 WRITE seq=50 percent=60 bytes=5 att=0 roundtrip_us=19106
+7090 PI REFUSED 35 4697727 102400
+7187 PI REFUSED 36 4800432 104227
+7215 S3 WRITE seq=51 percent=60 bytes=5 att=0 roundtrip_us=54149
+7287 PI REFUSED 37 4904943 98645
+7287 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+7361 S3 WRITE seq=52 percent=60 bytes=5 att=0 roundtrip_us=89118
+7380 S3 WRITE seq=53 percent=60 bytes=5 att=0 roundtrip_us=19153
+7396 PI REFUSED 38 5004399 109089
+7485 S3 WRITE seq=54 percent=60 bytes=5 att=0 roundtrip_us=24122
+7492 PI REFUSED 39 5113778 95159
+7590 S3 WRITE seq=55 percent=60 bytes=5 att=0 roundtrip_us=29141
+7601 PI REFUSED 40 5209230 108807
+7601 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+7680 S3 WRITE seq=56 percent=60 bytes=5 att=0 roundtrip_us=19138
+7707 PI REFUSED 41 5318776 105933
+7789 S3 WRITE seq=57 percent=60 bytes=5 att=0 roundtrip_us=24149
+7802 PI REFUSED 42 5425017 94047
+7891 S3 WRITE seq=58 percent=60 bytes=5 att=0 roundtrip_us=29126
+7904 PI REFUSED 43 5519359 102233
+7905 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+7980 S3 WRITE seq=59 percent=60 bytes=5 att=0 roundtrip_us=19150
+8004 PI REFUSED 44 5622281 98749
+8085 S3 WRITE seq=60 percent=60 bytes=5 att=0 roundtrip_us=24133
+8110 PI REFUSED 45 5721324 105419
+8190 S3 WRITE seq=61 percent=60 bytes=5 att=0 roundtrip_us=29153
+8209 PI REFUSED 46 5827033 98837
+8209 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+8280 S3 WRITE seq=62 percent=60 bytes=5 att=0 roundtrip_us=19144
+8311 PI REFUSED 47 5926493 102122
+8385 S3 WRITE seq=63 percent=60 bytes=5 att=0 roundtrip_us=24145
+8416 PI REFUSED 48 6028910 104699
+8490 S3 WRITE seq=64 percent=60 bytes=5 att=0 roundtrip_us=29120
+8516 PI REFUSED 49 6133902 99599
+8516 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+8595 S3 WRITE seq=65 percent=60 bytes=5 att=0 roundtrip_us=34142
+8625 PI REFUSED 50 6234184 108595
+8686 S3 WRITE seq=66 percent=60 bytes=5 att=0 roundtrip_us=24139
+8720 PI REFUSED 51 6343066 94693
+8790 S3 WRITE seq=67 percent=60 bytes=5 att=0 roundtrip_us=29158
+8824 PI REFUSED 52 6438041 103683
+8824 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+8881 S3 WRITE seq=68 percent=60 bytes=5 att=0 roundtrip_us=19146
+8926 PI REFUSED 53 6542415 100494
+9000 S3 WRITE seq=69 percent=60 bytes=5 att=0 roundtrip_us=39146
+9031 PI REFUSED 54 6643205 104757
+9105 S3 WRITE seq=70 percent=60 bytes=5 att=0 roundtrip_us=44137
+9130 PI REFUSED 55 6748260 99285
+9131 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+9196 S3 WRITE seq=71 percent=60 bytes=5 att=0 roundtrip_us=34181
+9233 PI REFUSED 56 6848221 101507
+9285 S3 WRITE seq=72 percent=60 bytes=5 att=0 roundtrip_us=24128
+9335 PI REFUSED 57 6950013 102112
+9412 S3 WRITE seq=73 percent=60 bytes=5 att=0 roundtrip_us=44144
+9495 S3 WRITE seq=74 percent=60 bytes=5 att=0 roundtrip_us=34129
+9543 PI REFUSED 58 7052407 204755
+9544 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+9600 S3 WRITE seq=75 percent=60 bytes=5 att=0 roundtrip_us=39128
+9642 PI REFUSED 59 7257940 101236
+9725 S3 WRITE seq=76 percent=60 bytes=5 att=0 roundtrip_us=59144
+9744 PI REFUSED 60 7359466 102259
+9745 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+9811 S3 WRITE seq=77 percent=60 bytes=5 att=0 roundtrip_us=49134
+9847 PI REFUSED 61 7462412 101671
+9904 S3 WRITE seq=78 percent=60 bytes=5 att=0 roundtrip_us=39138
+9949 PI REFUSED 62 7564374 102156
+10005 S3 WRITE seq=79 percent=60 bytes=5 att=0 roundtrip_us=44161
+10052 PI REFUSED 63 7666811 102063
+10052 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+10110 S3 WRITE seq=80 percent=60 bytes=5 att=0 roundtrip_us=49106
+10155 PI REFUSED 64 7769637 102374
+10215 S3 WRITE seq=81 percent=60 bytes=5 att=0 roundtrip_us=54165
+10259 PI REFUSED 65 7872304 104515
+10325 S3 WRITE seq=82 percent=60 bytes=5 att=0 roundtrip_us=59138
+10359 PI REFUSED 66 7977105 98869
+10359 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+10410 S3 WRITE seq=83 percent=60 bytes=5 att=0 roundtrip_us=49149
+10464 PI REFUSED 67 8076666 104880
+10515 S3 WRITE seq=84 percent=60 bytes=5 att=0 roundtrip_us=54141
+10563 PI REFUSED 68 8181836 99058
+10621 S3 WRITE seq=85 percent=60 bytes=5 att=0 roundtrip_us=59154
+10669 PI REFUSED 69 8281172 105193
+10669 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+10710 S3 WRITE seq=86 percent=60 bytes=5 att=0 roundtrip_us=49143
+10769 PI REFUSED 70 8387057 99611
+10831 S3 WRITE seq=87 percent=60 bytes=5 att=0 roundtrip_us=69138
+10871 PI REFUSED 71 8486957 101071
+10935 S3 WRITE seq=88 percent=60 bytes=5 att=0 roundtrip_us=74148
+10973 PI REFUSED 72 8588316 102329
+10973 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+11016 S3 WRITE seq=89 percent=60 bytes=5 att=0 roundtrip_us=49158
+11076 PI REFUSED 73 8691331 101591
+11118 S3 WRITE seq=90 percent=60 bytes=5 att=0 roundtrip_us=54126
+11178 PI REFUSED 74 8793208 102585
+11222 S3 WRITE seq=91 percent=60 bytes=5 att=0 roundtrip_us=59143
+11281 PI REFUSED 75 8896079 102421
+11281 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+11310 S3 WRITE seq=92 percent=60 bytes=5 att=0 roundtrip_us=49138
+11393 PI REFUSED 76 8999185 111202
+11415 S3 WRITE seq=93 percent=60 bytes=5 att=0 roundtrip_us=54143
+11485 PI REFUSED 77 9110671 91900
+11528 S3 WRITE seq=94 percent=60 bytes=5 att=0 roundtrip_us=59129
+11580 S3 WRITE seq=95 percent=60 bytes=5 att=0 roundtrip_us=19139
+11588 PI REFUSED 78 9202851 102147
+11588 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+11689 S3 WRITE seq=96 percent=60 bytes=5 att=0 roundtrip_us=24140
+11693 PI REFUSED 79 9305751 104618
+11790 S3 WRITE seq=97 percent=60 bytes=5 att=0 roundtrip_us=29161
+11793 PI REFUSED 80 9410666 99551
+11880 S3 WRITE seq=98 percent=60 bytes=5 att=0 roundtrip_us=19137
+11896 PI REFUSED 81 9510504 102383
+11896 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+11997 PI REFUSED 82 9613631 101007
+12030 S3 WRITE seq=99 percent=60 bytes=5 att=0 roundtrip_us=68692
+12090 S3 WRITE seq=100 percent=60 bytes=5 att=0 roundtrip_us=29136
+12100 PI REFUSED 83 9714923 102157
+12180 S3 WRITE seq=101 percent=60 bytes=5 att=0 roundtrip_us=19176
+12202 PI REFUSED 84 9817484 102051
+12202 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+12285 S3 WRITE seq=102 percent=60 bytes=5 att=0 roundtrip_us=24141
+12304 PI REFUSED 85 9920306 101642
+12390 S3 WRITE seq=103 percent=60 bytes=5 att=0 roundtrip_us=29142
+12407 PI REFUSED 86 10022237 102059
+12494 S3 WRITE seq=104 percent=60 bytes=5 att=0 roundtrip_us=33681
+12515 PI REFUSED 87 10124574 108086
+12515 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+12585 S3 WRITE seq=105 percent=60 bytes=5 att=0 roundtrip_us=24148
+12611 PI REFUSED 88 10233408 95693
+12690 S3 WRITE seq=106 percent=60 bytes=5 att=0 roundtrip_us=29132
+12714 PI REFUSED 89 10329400 102293
+12795 S3 WRITE seq=107 percent=60 bytes=5 att=0 roundtrip_us=34159
+12824 PI REFUSED 90 10431985 109594
+12830 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+12885 S3 WRITE seq=108 percent=60 bytes=5 att=0 roundtrip_us=24149
+12990 S3 WRITE seq=109 percent=60 bytes=5 att=0 roundtrip_us=29154
+13021 PI REFUSED 91 10542277 196341
+13080 S3 WRITE seq=110 percent=60 bytes=5 att=0 roundtrip_us=19127
+13124 PI REFUSED 92 10738902 102963
+13124 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+13200 S3 WRITE seq=111 percent=60 bytes=5 att=0 roundtrip_us=39155
+13226 PI REFUSED 93 10842558 101114
+13305 S3 WRITE seq=112 percent=60 bytes=5 att=0 roundtrip_us=44132
+13328 PI REFUSED 94 10943972 102123
+13380 S3 WRITE seq=113 percent=60 bytes=5 att=0 roundtrip_us=19149
+13431 PI REFUSED 95 11046380 101749
+13431 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+13485 S3 WRITE seq=114 percent=60 bytes=5 att=0 roundtrip_us=24126
+13533 PI REFUSED 96 11148834 101645
+13590 S3 WRITE seq=115 percent=60 bytes=5 att=0 roundtrip_us=29141
+13636 PI REFUSED 97 11250756 102352
+13695 S3 WRITE seq=116 percent=60 bytes=5 att=0 roundtrip_us=34137
+13741 PI REFUSED 98 11353434 105064
+13741 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+13803 S3 WRITE seq=117 percent=60 bytes=5 att=0 roundtrip_us=39136
+13843 PI REFUSED 99 11459195 101754
+13905 S3 WRITE seq=118 percent=60 bytes=5 att=0 roundtrip_us=44118
+13943 PI REFUSED 100 11561245 98922
+13995 S3 WRITE seq=119 percent=60 bytes=5 att=0 roundtrip_us=34153
+14045 PI REFUSED 101 11660465 102046
+14045 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+14100 S3 WRITE seq=120 percent=60 bytes=5 att=0 roundtrip_us=39145
+14148 PI REFUSED 102 11763204 102086
+14205 S3 WRITE seq=121 percent=60 bytes=5 att=0 roundtrip_us=44153
+14250 PI REFUSED 103 11865643 102030
+14310 S3 WRITE seq=122 percent=60 bytes=5 att=0 roundtrip_us=49129
+14352 PI REFUSED 104 11967966 101691
+14352 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+14415 S3 WRITE seq=123 percent=60 bytes=5 att=0 roundtrip_us=54156
+14520 S3 WRITE seq=124 percent=60 bytes=5 att=0 roundtrip_us=59116
+14685 S3 WRITE seq=125 percent=60 bytes=5 att=0 roundtrip_us=124133
+14745 S3 WRITE seq=126 percent=60 bytes=5 att=0 roundtrip_us=58342
+14820 S3 WRITE seq=127 percent=60 bytes=5 att=0 roundtrip_us=39145
+14959 S3 WRITE seq=128 percent=60 bytes=5 att=0 roundtrip_us=74116
+15031 S3 WRITE seq=129 percent=60 bytes=5 att=0 roundtrip_us=49136
+15135 S3 WRITE seq=130 percent=60 bytes=5 att=0 roundtrip_us=54117
+15225 S3 WRITE seq=131 percent=60 bytes=5 att=0 roundtrip_us=44145
+15331 S3 WRITE seq=132 percent=60 bytes=5 att=0 roundtrip_us=49117
+15435 S3 WRITE seq=133 percent=60 bytes=5 att=0 roundtrip_us=54135
+15540 S3 WRITE seq=134 percent=60 bytes=5 att=0 roundtrip_us=59117
+15645 S3 WRITE seq=135 percent=60 bytes=5 att=0 roundtrip_us=64127
+15687 PI REFUSED 105 12070349 1333921
+15736 S3 WRITE seq=136 percent=60 bytes=5 att=0 roundtrip_us=54119
+15786 PI REFUSED 106 13404594 98484
+15786 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+15840 S3 WRITE seq=137 percent=60 bytes=5 att=0 roundtrip_us=59131
+15889 PI REFUSED 107 13503901 102016
+15936 S3 WRITE seq=138 percent=60 bytes=5 att=0 roundtrip_us=49140
+16000 PI REFUSED 108 13606207 110719
+16035 S3 WRITE seq=139 percent=60 bytes=5 att=0 roundtrip_us=54134
+16097 PI REFUSED 109 13717241 96520
+16097 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+16155 S3 WRITE seq=140 percent=60 bytes=5 att=0 roundtrip_us=74103
+16213 PI REFUSED 110 13814505 116262
+16230 S3 WRITE seq=141 percent=60 bytes=5 att=0 roundtrip_us=49155
+16299 PI REFUSED 111 13931064 84602
+16343 S3 WRITE seq=142 percent=60 bytes=5 att=0 roundtrip_us=54130
+16401 PI REFUSED 112 14015951 101956
+16401 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+16445 S3 WRITE seq=143 percent=60 bytes=5 att=0 roundtrip_us=59122
+16501 S3 WRITE seq=144 percent=60 bytes=5 att=0 roundtrip_us=19144
+16503 PI REFUSED 113 14118605 101782
+16606 PI REFUSED 114 14220682 102946
+16636 S3 WRITE seq=145 percent=60 bytes=5 att=0 roundtrip_us=54130
+16711 PI REFUSED 115 14323910 104331
+16711 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+16740 S3 WRITE seq=146 percent=60 bytes=5 att=0 roundtrip_us=59103
+16800 S3 WRITE seq=147 percent=60 bytes=5 att=0 roundtrip_us=19146
+16811 PI REFUSED 116 14428984 98708
+16906 S3 WRITE seq=148 percent=60 bytes=5 att=0 roundtrip_us=24129
+16912 PI REFUSED 117 14527987 102046
+17011 S3 WRITE seq=149 percent=60 bytes=5 att=0 roundtrip_us=29133
+17015 PI REFUSED 118 14630312 102086
+17018 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+17100 S3 WRITE seq=150 percent=60 bytes=5 att=0 roundtrip_us=19145
+17117 PI REFUSED 119 14733094 101660
+17205 S3 WRITE seq=151 percent=60 bytes=5 att=0 roundtrip_us=24146
+17224 PI REFUSED 120 14835046 105952
+17312 S3 WRITE seq=152 percent=60 bytes=5 att=0 roundtrip_us=29103
+17322 PI REFUSED 121 14941301 98372
+17322 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+17400 S3 WRITE seq=153 percent=60 bytes=5 att=0 roundtrip_us=19148
+17425 PI REFUSED 122 15040370 101629
+17505 S3 WRITE seq=154 percent=60 bytes=5 att=0 roundtrip_us=24118
+17534 PI REFUSED 123 15142334 108510
+17610 S3 WRITE seq=155 percent=60 bytes=5 att=0 roundtrip_us=29128
+17630 PI REFUSED 124 15251127 95684
+17630 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+17700 S3 WRITE seq=156 percent=60 bytes=5 att=0 roundtrip_us=19153
+17774 PI REFUSED 125 15347498 144234
+17805 S3 WRITE seq=157 percent=60 bytes=5 att=0 roundtrip_us=24145
+17911 S3 WRITE seq=158 percent=60 bytes=5 att=0 roundtrip_us=29111
+17935 PI REFUSED 126 15492034 159970
+18016 S3 WRITE seq=159 percent=60 bytes=5 att=0 roundtrip_us=34146
+18039 PI REFUSED 127 15652300 104205
+18039 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+18120 S3 WRITE seq=160 percent=60 bytes=5 att=0 roundtrip_us=39131
+18142 PI REFUSED 128 15757211 101665
+18210 S3 WRITE seq=161 percent=60 bytes=5 att=0 roundtrip_us=29156
+18244 PI REFUSED 129 15859178 102287
+18300 S3 WRITE seq=162 percent=60 bytes=5 att=0 roundtrip_us=19131
+18347 PI REFUSED 130 15961748 101839
+18347 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+18405 S3 WRITE seq=163 percent=60 bytes=5 att=0 roundtrip_us=24131
+18453 PI REFUSED 131 16064281 105528
+18525 S3 WRITE seq=164 percent=60 bytes=5 att=0 roundtrip_us=44109
+18551 PI REFUSED 132 16170166 98326
+18615 S3 WRITE seq=165 percent=60 bytes=5 att=0 roundtrip_us=34162
+18654 PI REFUSED 133 16268775 101964
+18654 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+18705 S3 WRITE seq=166 percent=60 bytes=5 att=0 roundtrip_us=24112
+18757 PI REFUSED 134 16371493 102408
+18811 S3 WRITE seq=167 percent=60 bytes=5 att=0 roundtrip_us=29115
+18858 PI REFUSED 135 16474190 101524
+18915 S3 WRITE seq=168 percent=60 bytes=5 att=0 roundtrip_us=34133
+18961 PI REFUSED 136 16576005 102195
+18961 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+19020 S3 WRITE seq=169 percent=60 bytes=5 att=0 roundtrip_us=39139
+19067 PI REFUSED 137 16678892 105670
+19125 S3 WRITE seq=170 percent=60 bytes=5 att=0 roundtrip_us=44110
+19166 PI REFUSED 138 16784849 98156
+19231 S3 WRITE seq=171 percent=60 bytes=5 att=0 roundtrip_us=49144
+19268 PI REFUSED 139 16883306 101826
+19269 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+19321 S3 WRITE seq=172 percent=60 bytes=5 att=0 roundtrip_us=39120
+19401 PI REFUSED 140 16985840 131470
+19446 S3 WRITE seq=173 percent=60 bytes=5 att=0 roundtrip_us=44126
+19473 PI REFUSED 141 17117696 72265
+19530 S3 WRITE seq=174 percent=60 bytes=5 att=0 roundtrip_us=49101
+19576 PI REFUSED 142 17190254 102545
+19576 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+19635 S3 WRITE seq=175 percent=60 bytes=5 att=0 roundtrip_us=54141
+19678 PI REFUSED 143 17293582 101139
+19740 S3 WRITE seq=176 percent=60 bytes=5 att=0 roundtrip_us=59111
+19780 PI REFUSED 144 17395096 102041
+19845 S3 WRITE seq=177 percent=60 bytes=5 att=0 roundtrip_us=64138
+19882 PI REFUSED 145 17497469 102209
+19882 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+19935 S3 WRITE seq=178 percent=60 bytes=5 att=0 roundtrip_us=54099
+19985 PI REFUSED 146 17600373 101623
+20040 S3 WRITE seq=179 percent=60 bytes=5 att=0 roundtrip_us=59138
+20088 PI REFUSED 147 17702287 102628
+20132 S3 WRITE seq=180 percent=60 bytes=5 att=0 roundtrip_us=49133
+20189 PI REFUSED 148 17805202 101509
+20189 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+20250 S3 WRITE seq=181 percent=60 bytes=5 att=0 roundtrip_us=69147
+20293 PI REFUSED 149 17907420 101789
+20390 S3 WRITE seq=182 percent=60 bytes=5 att=0 roundtrip_us=74115
+20397 PI REFUSED 150 18009550 104186
+20441 S3 WRITE seq=183 percent=60 bytes=5 att=0 roundtrip_us=49162
+20497 PI REFUSED 151 18114031 99935
+20497 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+20541 S3 WRITE seq=184 percent=60 bytes=5 att=0 roundtrip_us=54116
+20599 PI REFUSED 152 18214672 101875
+20641 S3 WRITE seq=185 percent=60 bytes=5 att=0 roundtrip_us=59135
+20705 PI REFUSED 153 18316833 105229
+20747 S3 WRITE seq=186 percent=60 bytes=5 att=0 roundtrip_us=64138
+20807 PI REFUSED 154 18422343 102081
+20808 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+20837 S3 WRITE seq=187 percent=60 bytes=5 att=0 roundtrip_us=54154
+20907 PI REFUSED 155 18525106 98600
+20952 S3 WRITE seq=188 percent=60 bytes=5 att=0 roundtrip_us=59125
+21009 PI REFUSED 156 18623989 102211
+21034 S3 WRITE seq=189 percent=60 bytes=5 att=0 roundtrip_us=49161
+21105 S3 WRITE seq=190 percent=60 bytes=5 att=0 roundtrip_us=24125
+21111 PI REFUSED 157 18726483 101970
+21112 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+21211 S3 WRITE seq=191 percent=60 bytes=5 att=0 roundtrip_us=29143
+21216 PI REFUSED 158 18829223 104062
+21300 S3 WRITE seq=192 percent=60 bytes=5 att=0 roundtrip_us=19126
+21317 PI REFUSED 159 18933614 99816
+21422 PI REFUSED 160 19033720 105190
+21422 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+21450 S3 WRITE seq=193 percent=60 bytes=5 att=0 roundtrip_us=69135
+21511 S3 WRITE seq=194 percent=60 bytes=5 att=0 roundtrip_us=29112
+21522 PI REFUSED 161 19139653 98517
+21600 S3 WRITE seq=195 percent=60 bytes=5 att=0 roundtrip_us=19144
+21623 PI REFUSED 162 19238450 102048
+21705 S3 WRITE seq=196 percent=60 bytes=5 att=0 roundtrip_us=24130
+21726 PI REFUSED 163 19340785 102138
+21727 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+21813 S3 WRITE seq=197 percent=60 bytes=5 att=0 roundtrip_us=29116
+21828 PI REFUSED 164 19443619 101807
+21900 S3 WRITE seq=198 percent=60 bytes=5 att=0 roundtrip_us=19139
+21935 PI REFUSED 165 19545711 106162
+22006 S3 WRITE seq=199 percent=60 bytes=5 att=0 roundtrip_us=24149
+22036 PI REFUSED 166 19652172 101038
+22036 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+22110 S3 WRITE seq=200 percent=60 bytes=5 att=0 roundtrip_us=29108
+22136 PI REFUSED 167 19753970 98756
+22215 S3 WRITE seq=201 percent=60 bytes=5 att=0 roundtrip_us=34155
+22238 PI REFUSED 168 19853017 102017
+22306 S3 WRITE seq=202 percent=60 bytes=5 att=0 roundtrip_us=24112
+22340 PI REFUSED 169 19955358 102097
+22340 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+22412 S3 WRITE seq=203 percent=60 bytes=5 att=0 roundtrip_us=29145
+22443 PI REFUSED 170 20058133 101702
+22515 S3 WRITE seq=204 percent=60 bytes=5 att=0 roundtrip_us=34114
+22546 PI REFUSED 171 20160122 102588
+22620 S3 WRITE seq=205 percent=60 bytes=5 att=0 roundtrip_us=39139
+22648 PI REFUSED 172 20263003 101537
+22648 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+22725 S3 WRITE seq=206 percent=60 bytes=5 att=0 roundtrip_us=44116
+22750 PI REFUSED 173 20365226 101855
+22815 S3 WRITE seq=207 percent=60 bytes=5 att=0 roundtrip_us=34153
+22853 PI REFUSED 174 20467365 102197
+22909 S3 WRITE seq=208 percent=60 bytes=5 att=0 roundtrip_us=24128
+22955 PI REFUSED 175 20569845 101914
+22955 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+23035 S3 WRITE seq=209 percent=60 bytes=5 att=0 roundtrip_us=29131
+23057 PI REFUSED 176 20672455 101637
+23115 S3 WRITE seq=210 percent=60 bytes=5 att=0 roundtrip_us=34129
+23160 PI REFUSED 177 20774385 102523
+23220 S3 WRITE seq=211 percent=60 bytes=5 att=0 roundtrip_us=39148
+23262 PI REFUSED 178 20877215 101641
+23265 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+23326 S3 WRITE seq=212 percent=60 bytes=5 att=0 roundtrip_us=44116
+23375 PI REFUSED 179 20979549 111702
+23430 S3 WRITE seq=213 percent=60 bytes=5 att=0 roundtrip_us=49159
+23467 PI REFUSED 180 21091532 92174
+23520 S3 WRITE seq=214 percent=60 bytes=5 att=0 roundtrip_us=39122
+23569 PI REFUSED 181 21183997 102236
+23569 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+23625 S3 WRITE seq=215 percent=60 bytes=5 att=0 roundtrip_us=44114
+23674 PI REFUSED 182 21286927 104120
+23733 S3 WRITE seq=216 percent=60 bytes=5 att=0 roundtrip_us=49135
+23775 PI REFUSED 183 21391344 100439
+23835 S3 WRITE seq=217 percent=60 bytes=5 att=0 roundtrip_us=54148
+23877 PI REFUSED 184 21492070 101332
+23877 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+23940 S3 WRITE seq=218 percent=60 bytes=5 att=0 roundtrip_us=59115
+23983 PI REFUSED 185 21594097 104792
+24031 S3 WRITE seq=219 percent=60 bytes=5 att=0 roundtrip_us=49149
+24081 PI REFUSED 186 21699174 98911
+24135 S3 WRITE seq=220 percent=60 bytes=5 att=0 roundtrip_us=54114
+24184 PI REFUSED 187 21798384 102115
+24184 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+24241 S3 WRITE seq=221 percent=60 bytes=5 att=0 roundtrip_us=59149
+24289 PI REFUSED 188 21901191 105015
+24330 S3 WRITE seq=222 percent=60 bytes=5 att=0 roundtrip_us=49066
+24389 PI REFUSED 189 22006495 99812
+24466 S3 WRITE seq=223 percent=60 bytes=5 att=0 roundtrip_us=84144
+24491 PI REFUSED 190 22106596 101179
+24491 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+24555 S3 WRITE seq=224 percent=60 bytes=5 att=0 roundtrip_us=74124
+24593 PI REFUSED 191 22208505 101794
+24638 S3 WRITE seq=225 percent=60 bytes=5 att=0 roundtrip_us=49134
+24695 PI REFUSED 192 22310590 101731
+24751 S3 WRITE seq=226 percent=60 bytes=5 att=0 roundtrip_us=69148
+24798 PI REFUSED 193 22412614 102765
+24798 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+24843 S3 WRITE seq=227 percent=60 bytes=5 att=0 roundtrip_us=59145
+24903 PI REFUSED 194 22516065 104603
+24931 S3 WRITE seq=228 percent=60 bytes=5 att=0 roundtrip_us=49610
+25006 PI REFUSED 195 22620962 102030
+25050 S3 WRITE seq=229 percent=60 bytes=5 att=0 roundtrip_us=69132
+25105 PI REFUSED 196 22723320 98977
+25105 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+25148 S3 WRITE seq=230 percent=60 bytes=5 att=0 roundtrip_us=59147
+25200 S3 WRITE seq=231 percent=60 bytes=5 att=0 roundtrip_us=19169
+25207 PI REFUSED 197 22822991 101675
+25311 PI REFUSED 198 22924957 102892
+25355 S3 WRITE seq=232 percent=60 bytes=5 att=0 roundtrip_us=68662
+25410 S3 WRITE seq=233 percent=60 bytes=5 att=0 roundtrip_us=29135
+25420 PI REFUSED 199 23028135 108899
+25420 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+25501 S3 WRITE seq=234 percent=60 bytes=5 att=0 roundtrip_us=19126
+25515 PI REFUSED 200 23137842 94580
+25607 S3 WRITE seq=235 percent=60 bytes=5 att=0 roundtrip_us=24137
+25617 PI REFUSED 201 23232717 101447
+25711 S3 WRITE seq=236 percent=60 bytes=5 att=0 roundtrip_us=29126
+25722 PI REFUSED 202 23334449 104776
+25722 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+25801 S3 WRITE seq=237 percent=60 bytes=5 att=0 roundtrip_us=19152
+25822 PI REFUSED 203 23439908 99230
+25905 S3 WRITE seq=238 percent=60 bytes=5 att=0 roundtrip_us=24126
+25935 PI REFUSED 204 23539421 112290
+26010 S3 WRITE seq=239 percent=60 bytes=5 att=0 roundtrip_us=29123
+26027 PI REFUSED 205 23652002 91916
+26027 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+26100 S3 WRITE seq=240 percent=60 bytes=5 att=0 roundtrip_us=19140
+26130 PI REFUSED 206 23744601 102376
+26205 S3 WRITE seq=241 percent=60 bytes=5 att=0 roundtrip_us=24146
+26232 PI REFUSED 207 23847264 101611
+26311 S3 WRITE seq=242 percent=60 bytes=5 att=0 roundtrip_us=29143
+26335 PI REFUSED 208 23949179 102074
+26335 PI SAMPLE {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+26336 PI DURATION_US 24052639
+26360 PI DRAIN {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+26400 S3 WRITE seq=243 percent=60 bytes=5 att=0 roundtrip_us=19144
+26440 PI COMMAND SET 1 0 STALE
+26520 S3 WRITE seq=244 percent=60 bytes=5 att=0 roundtrip_us=39130
+26610 S3 WRITE seq=245 percent=60 bytes=5 att=0 roundtrip_us=29151
+26700 S3 WRITE seq=246 percent=60 bytes=5 att=0 roundtrip_us=19144
+26758 PI DRAIN {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+26775 PI COMMAND SET 1 0 STALE
+26820 S3 WRITE seq=247 percent=60 bytes=5 att=0 roundtrip_us=39146
+26926 S3 WRITE seq=248 percent=60 bytes=5 att=0 roundtrip_us=44147
+27001 S3 WRITE seq=249 percent=60 bytes=5 att=0 roundtrip_us=19146
+27066 PI DRAIN {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+27088 PI COMMAND SET 1 0 STALE
+27105 S3 WRITE seq=250 percent=60 bytes=5 att=0 roundtrip_us=24148
+27210 S3 WRITE seq=251 percent=60 bytes=5 att=0 roundtrip_us=29156
+27315 S3 WRITE seq=252 percent=60 bytes=5 att=0 roundtrip_us=34134
+27380 PI DRAIN {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+27396 PI COMMAND SET 1 0 STALE
+27421 S3 WRITE seq=253 percent=60 bytes=5 att=0 roundtrip_us=39126
+27526 S3 WRITE seq=254 percent=60 bytes=5 att=0 roundtrip_us=44125
+27616 S3 WRITE seq=255 percent=60 bytes=5 att=0 roundtrip_us=34140
+27679 PI DRAIN {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+27694 PI COMMAND SET 1 0 STALE
+27720 S3 WRITE seq=256 percent=60 bytes=5 att=0 roundtrip_us=39133
+27751 S3 WRITE seq=255 percent=0 bytes=5 att=128 roundtrip_us=28425
+27810 S3 WRITE seq=1 percent=0 bytes=5 att=128 roundtrip_us=58336
+27841 S3 READ percent=60 on=1 disconnects=0 cutoffs=0 expiries=0 last_age_ms=0
+27901 S3 WRITE seq=257 percent=60 bytes=5 att=0 roundtrip_us=58136
+27962 S3 WRITE seq=258 percent=60 bytes=5 att=0 roundtrip_us=19151
+27987 PI DRAIN {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+28001 PI COMMAND SET 1 0 STALE
+28065 S3 WRITE seq=259 percent=60 bytes=5 att=0 roundtrip_us=24147
+28170 S3 WRITE seq=260 percent=60 bytes=5 att=0 roundtrip_us=29232
+28260 S3 WRITE seq=261 percent=60 bytes=5 att=0 roundtrip_us=19132
+28306 PI DRAIN {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+28321 PI COMMAND SET 1 0 STALE
+28366 S3 WRITE seq=262 percent=60 bytes=5 att=0 roundtrip_us=24136
+28471 S3 WRITE seq=263 percent=60 bytes=5 att=0 roundtrip_us=29148
+28560 S3 WRITE seq=264 percent=60 bytes=5 att=0 roundtrip_us=19161
+28600 PI DRAIN {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+28616 PI COMMAND SET 1 0 STALE
+28665 S3 WRITE seq=265 percent=60 bytes=5 att=0 roundtrip_us=24148
+28786 S3 WRITE seq=266 percent=60 bytes=5 att=0 roundtrip_us=44129
+28861 S3 WRITE seq=267 percent=60 bytes=5 att=0 roundtrip_us=19153
+28922 PI DRAIN {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+28935 PI COMMAND SET 1 0 STALE
+28966 S3 WRITE seq=268 percent=60 bytes=5 att=0 roundtrip_us=24164
+29072 S3 WRITE seq=269 percent=60 bytes=5 att=0 roundtrip_us=29141
+29176 S3 WRITE seq=270 percent=60 bytes=5 att=0 roundtrip_us=34205
+29217 PI DRAIN {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+29235 PI COMMAND SET 1 0 STALE
+29282 S3 WRITE seq=271 percent=60 bytes=5 att=0 roundtrip_us=39144
+29370 S3 WRITE seq=272 percent=60 bytes=5 att=0 roundtrip_us=29128
+29486 S3 WRITE seq=273 percent=60 bytes=5 att=0 roundtrip_us=19155
+29534 PI DRAIN {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+29548 PI COMMAND SET 1 0 STALE
+29573 S3 WRITE seq=274 percent=60 bytes=5 att=0 roundtrip_us=24148
+29670 S3 WRITE seq=275 percent=60 bytes=5 att=0 roundtrip_us=29141
+29778 S3 WRITE seq=276 percent=60 bytes=5 att=0 roundtrip_us=34150
+29831 PI DRAIN {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+29845 PI COMMAND SET 1 0 STALE
+29881 S3 WRITE seq=277 percent=60 bytes=5 att=0 roundtrip_us=39142
+29970 S3 WRITE seq=278 percent=60 bytes=5 att=0 roundtrip_us=29158
+30076 S3 WRITE seq=279 percent=60 bytes=5 att=0 roundtrip_us=34129
+30136 PI DRAIN {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+30151 PI COMMAND SET 1 0 STALE
+30201 S3 WRITE seq=280 percent=60 bytes=5 att=0 roundtrip_us=39169
+30300 S3 WRITE seq=281 percent=60 bytes=5 att=0 roundtrip_us=59152
+30390 S3 WRITE seq=282 percent=60 bytes=5 att=0 roundtrip_us=49155
+30462 PI DRAIN {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+30473 PI COMMAND SET 1 0 STALE
+30495 S3 WRITE seq=283 percent=60 bytes=5 att=0 roundtrip_us=54139
+30585 S3 WRITE seq=284 percent=60 bytes=5 att=0 roundtrip_us=44141
+30691 S3 WRITE seq=285 percent=60 bytes=5 att=0 roundtrip_us=49144
+30752 PI DRAIN {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+30766 PI COMMAND SET 1 0 STALE
+30795 S3 WRITE seq=286 percent=60 bytes=5 att=0 roundtrip_us=54148
+30900 S3 WRITE seq=287 percent=60 bytes=5 att=0 roundtrip_us=59143
+31005 S3 WRITE seq=288 percent=60 bytes=5 att=0 roundtrip_us=64149
+31058 PI DRAIN {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+31074 PI COMMAND SET 1 0 STALE
+31110 S3 WRITE seq=289 percent=60 bytes=5 att=0 roundtrip_us=69146
+31200 S3 WRITE seq=290 percent=60 bytes=5 att=0 roundtrip_us=59163
+31294 S3 WRITE seq=291 percent=60 bytes=5 att=0 roundtrip_us=49140
+31385 PI DRAIN {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+31396 S3 WRITE seq=292 percent=60 bytes=5 att=0 roundtrip_us=54136
+31454 PI COMMAND SET 1 0 STALE
+31515 S3 WRITE seq=293 percent=60 bytes=5 att=0 roundtrip_us=74132
+31599 S3 WRITE seq=294 percent=60 bytes=5 att=0 roundtrip_us=49158
+31703 S3 WRITE seq=295 percent=60 bytes=5 att=0 roundtrip_us=54140
+31776 PI DRAIN {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+31792 PI COMMAND SET 1 0 STALE
+31826 S3 WRITE seq=296 percent=60 bytes=5 att=0 roundtrip_us=59126
+31873 S3 WRITE seq=297 percent=60 bytes=5 att=0 roundtrip_us=19121
+32013 S3 WRITE seq=298 percent=60 bytes=5 att=0 roundtrip_us=68687
+32083 PI DRAIN {"peer":"5351356a","owner":"ble","session":1,"current":1,"percent":60,"on":1,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":234904,"http_stack":4420}
+32098 PI COMMAND SET 1 0 STALE
+32102 S3 WRITE seq=299 percent=60 bytes=5 att=0 roundtrip_us=59144
+32163 S3 WRITE seq=300 percent=60 bytes=5 att=0 roundtrip_us=19459
+32237 S3 READ percent=60 on=1 disconnects=0 cutoffs=0 expiries=0 last_age_ms=0
+32265 S3 WRITE seq=301 percent=0 bytes=5 att=0 roundtrip_us=28061
+32325 S3 READ percent=0 on=0 disconnects=0 cutoffs=0 expiries=0 last_age_ms=0
+32343 S3 BLE role=central id=sense sdk=v6.1.1 elf=d027c2fedb1f9e9c59e08622828b4ad805c0f70b6b7ed62f4e43eba2b71d8b98 free=285648 min=285616 largest=245760 app_stack_left=4512 host_stack_left=3088
+32343 S3 END PASS
+32354 C6 LIGHT BLE left session=1
+32386 PI DRAIN {"peer":"5351356a","owner":"idle","session":0,"current":0,"percent":0,"on":0,"expiries":0,"last_ms":0,"drops":1,"cutoffs":0,"minimum":234904,"http_stack":4420}
+32386 PI USB S3 WAIT
+32427 RELAY OK
+32489 PI WINDOW {"tick_gap_us":119838,"ble_gap_us":149772,"last_on_us":30043379,"longest_on_us":30043379,"edges":2,"expired_on":0,"expired_zero":0,"web_cutoffs":0,"ble_writes":301,"lit_tick_us":7228,"gap_at":125}
+32502 PI COMMAND SET 1 0 STALE
+32522 C6 WS end attempt=1 session=1 reason=close replies=229 delay_ms=250 heap=246320 minimum=234904 largest=225280 stack=4720
+32794 C6 WS connected session=2
+32887 PI WS STATUS web 2 0 0 0
+32989 PI COMMAND SET 1 0 APPLIED
+33006 PI RETURN {"peer":"5351356a","owner":"web","session":2,"current":1,"percent":0,"on":0,"expiries":0,"last_ms":0,"drops":1,"cutoffs":0,"minimum":234904,"http_stack":4244}
+33019 C6 WS end attempt=2 session=2 reason=close replies=2 delay_ms=250 heap=245600 minimum=234904 largest=225280 stack=4720
+33019 PI USB C6 PAUSE
+33025 C6 WIFI source=ok
+33025 RELAY OK
+33027 PI PASS pressure
+33241 RELAY CLOSED

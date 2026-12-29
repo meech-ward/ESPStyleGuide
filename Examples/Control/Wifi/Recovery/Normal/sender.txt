@@ -1,0 +1,16 @@
+FLASH verified elf=ed72641f3b24013a549b07d9d2f79ffe7c10cfdda2310aa936e9a0fa6b6e6eed
+BLE connected session=1
+BLE subscribe session=1 enabled=1
+I (18818) NimBLE: GATT procedure initiated: notify;
+I (18818) NimBLE: att_handle=16
+I (23708) NimBLE: GATT procedure initiated: notify;
+I (23708) NimBLE: att_handle=16
+I (30218) NimBLE: GATT procedure initiated: notify;
+I (30218) NimBLE: att_handle=16
+I (35128) NimBLE: GATT procedure initiated: notify;
+I (35128) NimBLE: att_handle=16
+I (39798) NimBLE: GATT procedure initiated: notify;
+I (39798) NimBLE: att_handle=16
+BLE subscribe session=1 enabled=0
+BLE disconnected session=1 reason=531 updates=5 reads=2 queued=5 skipped=0 superseded=0 failed=0 stack=3612
+BLE advertise name=da82eaac status=0

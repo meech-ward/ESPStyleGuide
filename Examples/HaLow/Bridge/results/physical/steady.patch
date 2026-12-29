@@ -1,0 +1,197 @@
+--- bridge.cpp
++++ bridge.cpp
+@@ -37,7 +37,7 @@
+ }
+ 
+ int usage() {
+-    std::fputs("Usage: bridge udp|tcp listen|send ethernet|ethernet-long\n"
++    std::fputs("Usage: bridge udp|tcp listen|send ethernet\n"
+                "       bridge udp|tcp listen|send loopback PORT\n", stderr);
+     return 2;
+ }
+@@ -52,9 +52,8 @@
+     const bool tcp = protocol == "tcp";
+     const bool listen = role == "listen";
+     const bool local = network == "loopback";
+-    const bool extended = network == "ethernet-long";
+     if ((!tcp && protocol != "udp") || (!listen && role != "send") ||
+-        (local ? argc != 5 : (!extended && network != "ethernet") || argc != 4)) {
++        (local ? argc != 5 : network != "ethernet" || argc != 4)) {
+         return usage();
+     }
+     std::uint16_t port = tcp ? 42223 : 42222;
+@@ -75,18 +74,18 @@
+     }
+ 
+     if (tcp) {
+-        const auto bytes = extended ? 4U * 1024 * 1024 : 256U * 1024;
++        constexpr auto bytes = 256U * 1024;
+         const auto budget = local ? 2000U : 30000U;
+         const auto result = listen ? stream::receive(receiver, bytes, budget, port)
+                                    : stream::send(receiver, std::random_device{}(), bytes, budget, port);
+         return result.error || result.bytes != bytes;
+     }
+     if (listen) {
+-        const int error = probe::serve(port, receiver, local ? 1500 : (extended ? 75000 : 45000));
++        const int error = probe::serve(port, receiver, local ? 1500 : 45000);
+         std::printf("UDP STOP error=%d\n", error);
+         return error != 0;
+     }
+-    const auto count = local ? 5U : (extended ? 60U : 20U);
++    const auto count = local ? 5U : 20U;
+     const auto result = probe::measure(receiver, std::random_device{}(), count,
+                                        local ? 150 : 750, local ? 20 : 100, port);
+     return result.errors || result.matched != count;
+--- tagged.sh
++++ tagged.sh
+@@ -2,16 +2,14 @@
+ # Run on a verified trunk. The parent stays up and keeps its existing settings.
+ set -euo pipefail
+ cd "$(dirname "$0")"
+-case ${4:-} in
+-    isolated|pair|udp-long|tcp-long) [[ $# == 4 ]] || exit 2 ;;
+-    audio|video|resume|media) ;;
+-    *) echo "Usage: $0 INTERFACE AP_VID STA_VID isolated|pair|udp-long|tcp-long|audio|video|resume|media [options]" >&2
+-       exit 2 ;;
+-esac
++if [[ $# != 4 || ( $4 != isolated && $4 != pair ) ]]; then
++    echo "Usage: $0 INTERFACE AP_VID STA_VID isolated|pair" >&2
++    exit 2
++fi
+ parent=$1
+ [[ $parent =~ ^[[:alnum:]_][[:alnum:]_.-]{0,14}$ && $parent != lo && $2 != "$3" ]] || exit 2
+ for vid in "$2" "$3"; do
+     [[ $vid =~ ^[1-9][0-9]{0,3}$ ]] && (( vid >= 2 && vid < 4095 )) || exit 2
+ done
+-[[ $4 != pair && $4 != *-long || -x .build/bridge ]] || { echo 'Run ./check.sh first.' >&2; exit 1; }
++[[ -x .build/bridge ]] || { echo 'Run ./check.sh first.' >&2; exit 1; }
+ ip link show dev "$parent" >/dev/null
+@@ -93,15 +91,9 @@
+ }
+ attach "$left" "$2" 1
+ attach "$right" "$3" 2
+-case $4 in
+-    isolated)
+-        check_isolation "$left" 192.0.2.1 "$right" 192.0.2.2
+-        check_isolation "$right" 192.0.2.2 "$left" 192.0.2.1
+-        ;;
+-    pair) python3 -B run_pair.py "$left" "$right" ;;
+-    udp-long|tcp-long) python3 -B run_pair.py "$left" "$right" --protocol "${4%-long}" --long ;;
+-    media) python3 -B Media/run.py "$left" "$right" "${@:5}" ;;
+-    audio) python3 -B Audio/run.py "$left" "$right" "${@:5}" ;;
+-    video) python3 -B Video/run.py "$left" "$right" "${@:5}" ;;
+-    resume) python3 -B Resume/run.py "$left" "$right" "${@:5}" ;;
+-esac
++if [[ $4 == isolated ]]; then
++    check_isolation "$left" 192.0.2.1 "$right" 192.0.2.2
++    check_isolation "$right" 192.0.2.2 "$left" 192.0.2.1
++else
++    python3 -B run_pair.py "$left" "$right"
++fi
+--- run_pair.py
++++ run_pair.py
+@@ -15,10 +15,10 @@
+         raise ValueError(reason)
+ 
+ 
+-def check_udp(receiver, sender, count=20):
++def check_udp(receiver, sender):
+     rows = sender.splitlines()
+-    require(len(rows) == count + 2 and sender.endswith("\n"), "Incomplete or extra UDP sender records")
+-    start = re.fullmatch(rf"UDP START run=([0-9]+) count={count} timeout_ms=750 gap_ms=100", rows[0])
++    require(len(rows) == 22 and sender.endswith("\n"), "Incomplete or extra UDP sender records")
++    start = re.fullmatch(r"UDP START run=([0-9]+) count=20 timeout_ms=750 gap_ms=100", rows[0])
+     require(start and int(start[1]) < 2**32, "Bad UDP start")
+     run = start[1]
+     echoes = ["UDP READY\n"]
+@@ -26,15 +26,15 @@
+         reply = re.fullmatch(rf"UDP REPLY run={run} seq={seq} state=ok elapsed_us=([0-9]+) ignored=0 error=0", line)
+         require(reply and int(reply[1]) < 750_000, f"Invalid UDP reply {seq}")
+         echoes.append(f"UDP ECHO run={run} seq={seq}\n")
+-    require(rows[-1] == f"UDP END run={run} sent={count} matched={count} lost=0 ignored=0 errors=0 error=0",
++    require(rows[-1] == f"UDP END run={run} sent=20 matched=20 lost=0 ignored=0 errors=0 error=0",
+             "Bad UDP totals")
+-    require(receiver == "".join(echoes), "Receiver must echo the same run and sequences in order")
++    require(receiver == "".join(echoes), "Receiver must echo the same run and sequences 1 through 20")
+ 
+ 
+-def check_tcp(receiver, sender, size=262144):
++def check_tcp(receiver, sender):
+     runs = []
+     for role, output in (("ap", receiver), ("station", sender)):
+-        end = re.fullmatch(rf"TCP END role={role} run=([0-9]+) bytes={size} expected={size} "
++        end = re.fullmatch(rf"TCP END role={role} run=([0-9]+) bytes=262144 expected=262144 "
+                            r"elapsed_us=([0-9]+) error=0\n", output)
+         require(end and int(end[1]) < 2**32 and int(end[2]) < 30_000_000, f"Bad TCP result on {role}")
+         runs.append(end[1])
+@@ -50,7 +50,7 @@
+     raise ValueError(reason)
+ 
+ 
+-def exchange(ap, station, binary, protocol, extended=False):
++def exchange(ap, station, binary, protocol):
+     def listening():
+         # TCP accepts exactly one connection. A readiness connection would consume it.
+         result = subprocess.run(ap + ["ss", "-Hltn", "sport = :42223"], check=True,
+@@ -58,27 +58,23 @@
+         return "192.0.2.1:42223" in result.stdout.split()
+ 
+     udp = protocol == "udp"
+-    profile = "ethernet-long" if extended else "ethernet"
+-    count = 60 if extended else 20
+-    # The client deadline includes each 750 ms receive and each 100 ms gap.
+-    budget = count * .85 + 5 if udp else 33
+     with tempfile.TemporaryFile() as trace:
+         def output():
+             # Reading with pread leaves the listener's write offset alone.
+             return os.pread(trace.fileno(), 8192, 0).decode("ascii")
+ 
+-        listener = ap + [binary, protocol, "listen", profile]
++        listener = ap + [binary, protocol, "listen", "ethernet"]
+         server = subprocess.Popen(listener, stdout=trace)
+         try:
+             ready = (lambda: output().startswith("UDP READY\n")) if udp else listening
+             wait_for(server, ready, f"{protocol} listener failed to start")
+-            client = subprocess.run(station + [binary, protocol, "send", profile],
+-                                    text=True, stdout=subprocess.PIPE, timeout=budget)
++            client = subprocess.run(station + [binary, protocol, "send", "ethernet"],
++                                    text=True, stdout=subprocess.PIPE, timeout=22 if udp else 33)
+             print(client.stdout, end="", flush=True)
+             require(client.returncode == 0, f"{protocol} sender failed")
+             if udp:
+-                # serve() prints each row after sendto and stays open for other clients.
+-                wait_for(server, lambda: output().count("\n") >= count + 1, "Missing UDP echoes")
++                # serve() prints each row after sendto and normally stays open for 45 s.
++                wait_for(server, lambda: output().count("\n") >= 21, "Missing UDP echoes")
+                 server.terminate()
+                 require(server.wait(timeout=2) == -signal.SIGTERM, "UDP listener stopped unexpectedly")
+             else:
+@@ -90,9 +86,9 @@
+             receiver = output()
+             print(receiver, end="", flush=True)
+         if udp:
+-            check_udp(receiver, client.stdout, count)
++            check_udp(receiver, client.stdout)
+         else:
+-            check_tcp(receiver, client.stdout, 4194304 if extended else 262144)
++            check_tcp(receiver, client.stdout)
+ 
+ 
+ def main():
+@@ -101,7 +97,6 @@
+     parser.add_argument("station", type=int, help="PID in the 192.0.2.2 namespace")
+     parser.add_argument("--binary", type=Path, default=Path(__file__).parent / ".build/bridge")
+     parser.add_argument("--protocol", choices=("udp", "tcp", "both"), default="both")
+-    parser.add_argument("--long", action="store_true", help="60 UDP requests or a 4 MiB TCP transfer")
+     args = parser.parse_args()
+     try:
+         require(args.ap > 0 and args.station > 0, "Expected positive PIDs")
+@@ -110,7 +105,7 @@
+         ap = ["nsenter", "-t", str(args.ap), "--net"]
+         station = ["nsenter", "-t", str(args.station), "--net"]
+         for protocol in (("udp", "tcp") if args.protocol == "both" else (args.protocol,)):
+-            exchange(ap, station, str(args.binary.resolve()), protocol, args.long)
++            exchange(ap, station, str(args.binary.resolve()), protocol)
+     except (OSError, ValueError, subprocess.SubprocessError) as exc:
+         parser.exit(1, f"Bridge trial failed: {exc}\n")
+ 

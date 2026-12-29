@@ -1,0 +1,14 @@
+IRQ begin chip=esp32s3 carrier=b2b elf=89f622ec3cf30bdcd9f526e934874892a42eefe13b7443d5769e6749cdb11a05
+IRQ step=1 route=on rx_ms=150 cause=gpio elapsed_us=155450 dio=1 irq=0200 clear=0
+IRQ step=2 route=off rx_ms=150 cause=timer elapsed_us=499934 dio=0 irq=0200 clear=0
+IRQ step=3 route=on rx_ms=300 cause=gpio elapsed_us=304899 dio=1 irq=0200 clear=0
+IRQ step=4 route=on rx_ms=150 cause=pending elapsed_us=0 dio=1 irq=0200 clear=0
+IRQ step=5 route=on rx_ms=150 cause=gpio elapsed_us=155193 dio=1 irq=0200 clear=0
+IRQ step=6 route=off rx_ms=150 cause=timer elapsed_us=500024 dio=0 irq=0200 clear=0
+IRQ step=7 route=on rx_ms=300 cause=gpio elapsed_us=304720 dio=1 irq=0200 clear=0
+IRQ step=8 route=on rx_ms=150 cause=pending elapsed_us=0 dio=1 irq=0200 clear=0
+IRQ step=9 route=on rx_ms=150 cause=gpio elapsed_us=155268 dio=1 irq=0200 clear=0
+IRQ step=10 route=off rx_ms=150 cause=timer elapsed_us=500014 dio=0 irq=0200 clear=0
+IRQ step=11 route=on rx_ms=300 cause=gpio elapsed_us=304836 dio=1 irq=0200 clear=0
+IRQ step=12 route=on rx_ms=150 cause=pending elapsed_us=0 dio=1 irq=0200 clear=0
+IRQ end standby=rc stack=2932

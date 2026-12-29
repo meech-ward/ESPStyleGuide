@@ -1,0 +1,191 @@
+{
+  "seed": "7751bd6f598f7754",
+  "synthetic": 3969,
+  "preload": {
+    "boot": "7751bd6f598f7754",
+    "elf": "8a767cf52b9b8e6b1aa8888e9efe85b6fd43d23ebcd152efb7b38c88f5ee8a66",
+    "destination": "36a6723beabb1c08",
+    "us": 7275498
+  },
+  "delivery": {
+    "capture_sha256": "43132186e168edf86da0f5fb615cd2f0b95885e929efb954bf7dfcab268477ad",
+    "readings": 4691,
+    "released": 4691,
+    "max_depth": 3969,
+    "sends": 4692,
+    "retries": 1,
+    "receiver": {
+      "stored": 4691,
+      "effects": {
+        "stored": 4691,
+        "repeat": 1
+      },
+      "needs_interrupted_send": []
+    },
+    "boots": [
+      {
+        "boot": "e0151e8673b10e24",
+        "elf": "b6711f26ac61c52af1e133084f7dcc1caa70c8cf2dcbb221733f1ce87514cc3f",
+        "capacity": 3969,
+        "recovered": 3969,
+        "saved": 722,
+        "released": 4691,
+        "depth": 0,
+        "max_depth": 3969,
+        "sends": {
+          "transport": 1,
+          "ack": 4691
+        },
+        "longest_interval_ms": 4939
+      }
+    ]
+  },
+  "live_conversions": 734,
+  "live_rejected": 12,
+  "rejected_before_ack": 12,
+  "first_live_saved": 13,
+  "empty_releases": 7,
+  "release_ms": {
+    "first": [
+      57776,
+      62416
+    ],
+    "last_seed": [
+      2935627,
+      2940256
+    ],
+    "first_empty": [
+      3452345,
+      3457245
+    ],
+    "last": [
+      3480936,
+      null
+    ],
+    "first_to_last_seed": [
+      2873211,
+      2882480
+    ],
+    "first_to_empty": [
+      3389929,
+      3399469
+    ]
+  },
+  "span_ms": 3475441,
+  "gap_ms": {
+    "n": 733,
+    "min": 4625,
+    "median": 4639,
+    "p95": 4904,
+    "max": 4939
+  },
+  "longest_gap_ending_at": 173,
+  "stale_gap_ending_at": [],
+  "minimum_stack_bytes": {
+    "sampler": 4004,
+    "storage": 2812,
+    "upload": 4068,
+    "station": 3040
+  },
+  "running_minimum_internal_heap_bytes": {
+    "first": 237152,
+    "last": 182480
+  },
+  "latency_us": {
+    "saved": {
+      "n": 722,
+      "min": 423,
+      "median": 684.0,
+      "p95": 1631,
+      "max": 77152,
+      "total": 1244332
+    },
+    "released": {
+      "n": 4691,
+      "min": 564,
+      "median": 6217,
+      "p95": 10601,
+      "max": 19210,
+      "total": 28585559
+    },
+    "send": {
+      "n": 4692,
+      "min": 620028,
+      "median": 706565.0,
+      "p95": 809184,
+      "max": 2139324,
+      "total": 3356876877
+    }
+  },
+  "display": {
+    "sha256": "d2a9161a6703d5178529bc44fdf5d6505dd0cbb3c860ccf6a1803e3f2eb53947",
+    "views": {
+      "all_rows_by_state": {
+        "LIVE": 2791,
+        "OFFLINE": 13
+      },
+      "same_poll_redraws": 33,
+      "poll_counter_restarts": 0,
+      "skipped_poll_numbers": 0,
+      "other_boot_rows": 0,
+      "panel_ids_before": [],
+      "panel_ids_after": [],
+      "monitor_count_before": 0,
+      "monitor_count_after": 0,
+      "first_matched": 1,
+      "last_matched": 734,
+      "matched_rows_by_state": {
+        "LIVE": 2791,
+        "OFFLINE": 13
+      },
+      "distinct_matched": 734,
+      "distinct_live": 734,
+      "matched_never_live": [],
+      "unseen_inside": []
+    },
+    "timing": {
+      "compared": 2768,
+      "extra_polls": 3,
+      "1200": {
+        "success_ms": {
+          "n": 1380,
+          "min": 56,
+          "median": 245.0,
+          "p95": 311,
+          "max": 756
+        },
+        "failures": {
+          "OFFLINE": 4
+        },
+        "success_over_1200_ms": 0
+      },
+      "2000": {
+        "success_ms": {
+          "n": 1383,
+          "min": 83,
+          "median": 245,
+          "p95": 312,
+          "max": 1999
+        },
+        "failures": {
+          "OFFLINE": 1
+        },
+        "success_over_1200_ms": 2
+      }
+    },
+    "live_despite_rejection": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  }
+}

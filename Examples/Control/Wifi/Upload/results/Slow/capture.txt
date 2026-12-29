@@ -1,0 +1,78 @@
+FLASH verified elf=84baa436c72851813a410c1f9ed4d623e5f43947d8cff10180f5f1bd08b20b8a
+TIME OK
+WIFI ip=<IPv4>
+449 RELAY READY
+1398 PI USB C6 SOURCE
+1409 C6 WIFI source=ok
+1409 RELAY OK
+1487 PI INFO boot=cf17ad498fff260a source=scd4x generation=2 heap=233924 min_heap=228784 largest=217088 http_stack=4100 sample_stack=5240 monitor_stack=2700 fifo_bytes=272 capacity=6
+1513 PI STARTED count=12
+6718 C6 I (16402) NimBLE: GATT procedure initiated: notify; 
+6718 C6 I (16402) NimBLE: att_handle=16
+6724 PI PROGRESS first=1 requested=12 offered=1 pending=1 dropped=0 running=1 error=0
+6739 PI SAMPLE boot=cf17ad498fff260a seq=1 ppm=1027 temp_mc=22041 rh_milli=35482 age_ms=73 error=0
+6747 PI ITEM seq=1 ppm=1027 temp_mc=22041 rh_milli=35482 time_ms=15995
+6747 PI COMMITTED seq=1 ack=WITHHELD
+7346 C6 HTTPS seq=1 ppm=1027 attempt=1 result=ack status=200 length=6 header_error=0 tls=0 flags=0 retry=0 us=674881 minimum=192456 stack=4196
+11540 C6 I (21252) NimBLE: GATT procedure initiated: notify; 
+11540 C6 I (21252) NimBLE: att_handle=16
+11559 PI PROGRESS first=1 requested=12 offered=2 pending=2 dropped=0 running=1 error=0
+11631 PI SAMPLE boot=cf17ad498fff260a seq=2 ppm=1055 temp_mc=22057 rh_milli=36052 age_ms=105 error=0
+12157 C6 HTTPS seq=2 ppm=1055 attempt=1 result=ack status=200 length=6 header_error=0 tls=0 flags=0 retry=0 us=627702 minimum=192456 stack=4196
+16355 PI PROGRESS first=1 requested=12 offered=3 pending=3 dropped=0 running=1 error=0
+16363 C6 I (26082) NimBLE: GATT procedure initiated: notify; 
+16363 C6 I (26082) NimBLE: att_handle=16
+16374 PI SAMPLE boot=cf17ad498fff260a seq=3 ppm=1055 temp_mc=22028 rh_milli=36503 age_ms=47 error=0
+17003 C6 HTTPS seq=3 ppm=1055 attempt=1 result=ack status=200 length=6 header_error=0 tls=0 flags=0 retry=0 us=679400 minimum=184788 stack=4196
+20941 C6 I (30662) NimBLE: GATT procedure initiated: notify; 
+20942 C6 I (30662) NimBLE: att_handle=16
+21152 PI PROGRESS first=1 requested=12 offered=4 pending=4 dropped=0 running=1 error=0
+21170 PI SAMPLE boot=cf17ad498fff260a seq=4 ppm=1052 temp_mc=21948 rh_milli=36886 age_ms=271 error=0
+21603 C6 HTTPS seq=4 ppm=1052 attempt=1 result=ack status=200 length=6 header_error=0 tls=0 flags=0 retry=0 us=674909 minimum=184788 stack=4196
+25785 C6 I (35502) NimBLE: GATT procedure initiated: notify; 
+25785 C6 I (35502) NimBLE: att_handle=16
+25958 PI PROGRESS first=1 requested=12 offered=5 pending=5 dropped=0 running=1 error=0
+25971 PI SAMPLE boot=cf17ad498fff260a seq=5 ppm=1050 temp_mc=21900 rh_milli=37162 age_ms=206 error=0
+26484 C6 HTTPS seq=5 ppm=1050 attempt=1 result=ack status=200 length=6 header_error=0 tls=0 flags=0 retry=0 us=720614 minimum=184788 stack=4196
+30341 C6 I (40062) NimBLE: GATT procedure initiated: notify; 
+30342 C6 I (40062) NimBLE: att_handle=16
+30366 PI PROGRESS first=1 requested=12 offered=6 pending=6 dropped=0 running=1 error=0
+30381 PI SAMPLE boot=cf17ad498fff260a seq=6 ppm=1048 temp_mc=21830 rh_milli=37499 age_ms=63 error=0
+31018 C6 HTTPS seq=6 ppm=1048 attempt=1 result=ack status=200 length=6 header_error=0 tls=0 flags=0 retry=0 us=677727 minimum=184788 stack=4196
+35204 C6 I (44922) NimBLE: GATT procedure initiated: notify; 
+35204 C6 I (44922) NimBLE: att_handle=16
+35303 PI PROGRESS first=1 requested=12 offered=7 pending=6 dropped=1 running=1 error=0
+35316 PI SAMPLE boot=cf17ad498fff260a seq=7 ppm=1047 temp_mc=21780 rh_milli=37804 age_ms=138 error=0
+35807 C6 HTTPS seq=7 ppm=1047 attempt=1 result=ack status=200 length=6 header_error=0 tls=0 flags=0 retry=0 us=628003 minimum=184788 stack=4196
+40011 C6 I (49732) NimBLE: GATT procedure initiated: notify; 
+40099 C6 I (49732) NimBLE: att_handle=16
+40111 PI PROGRESS first=1 requested=12 offered=8 pending=6 dropped=2 running=1 error=0
+40126 PI SAMPLE boot=cf17ad498fff260a seq=8 ppm=1047 temp_mc=21724 rh_milli=38048 age_ms=148 error=0
+40189 PI DISCONNECT pending=6 dropped=2 head=1
+40199 C6 W (49912) httpd_ws: httpd_ws_get_frame_type: Failed to read header byte (socket FD invalid), closing socket now
+40222 PI INFO boot=cf17ad498fff260a source=scd4x generation=3 heap=200944 min_heap=183984 largest=176128 http_stack=4100 sample_stack=5240 monitor_stack=2652 fifo_bytes=272 capacity=6
+40294 PI RESUMED first=1 pending=6
+40830 C6 HTTPS seq=8 ppm=1047 attempt=1 result=ack status=200 length=6 header_error=0 tls=0 flags=0 retry=0 us=856142 minimum=183984 stack=4196
+44661 C6 I (54382) NimBLE: GATT procedure initiated: notify; 
+44662 C6 I (54382) NimBLE: att_handle=16
+45442 C6 HTTPS seq=9 ppm=1048 attempt=1 result=ack status=200 length=6 header_error=0 tls=0 flags=0 retry=0 us=796197 minimum=183984 stack=4196
+49311 C6 I (59032) NimBLE: GATT procedure initiated: notify; 
+49311 C6 I (59032) NimBLE: att_handle=16
+50056 C6 HTTPS seq=10 ppm=1048 attempt=1 result=ack status=200 length=7 header_error=0 tls=0 flags=0 retry=0 us=750947 minimum=183984 stack=4196
+54191 C6 I (63912) NimBLE: GATT procedure initiated: notify; 
+54191 C6 I (63912) NimBLE: att_handle=16
+54973 C6 HTTPS seq=11 ppm=1049 attempt=1 result=ack status=200 length=7 header_error=0 tls=0 flags=0 retry=0 us=817936 minimum=183984 stack=4196
+58854 C6 I (68572) NimBLE: GATT procedure initiated: notify; 
+58854 C6 I (68572) NimBLE: att_handle=16
+59353 PI HISTORY first=1 count=12 stored=10 gaps=2 first_gaps=[7, 8]
+59567 C6 HTTPS seq=12 ppm=1048 attempt=1 result=ack status=200 length=7 header_error=0 tls=0 flags=0 retry=0 us=757543 minimum=183984 stack=4196
+59671 PI UPLOAD accepted=12 full=0 skipped=0 sent=12 failed=0 stale=0 retries=0
+59674 PI PROGRESS first=1 requested=12 offered=12 pending=0 dropped=2 running=0 error=0
+59678 PI INFO boot=cf17ad498fff260a source=scd4x generation=3 heap=233112 min_heap=183984 largest=176128 http_stack=4100 sample_stack=5240 monitor_stack=2652 fifo_bytes=272 capacity=6
+59790 PI SAMPLE boot=cf17ad498fff260a seq=12 ppm=1048 temp_mc=21601 rh_milli=38927 age_ms=970 error=0
+59791 PI USB C6 PAUSE
+59880 C6 WIFI source=ok
+59880 RELAY OK
+59882 PI PASS committed=10 confirmed=12 missing=7,8
+59912 C6 W (69602) httpd_ws: httpd_ws_get_frame_type: Failed to read header byte (socket FD invalid), closing socket now
+60098 RELAY CLOSED

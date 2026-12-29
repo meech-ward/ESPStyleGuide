@@ -1,0 +1,4 @@
+RCP ready chip=esp32s3 elf=ee4648be9da7450117169556682b98a92eb72b7266e60460199ed1ece3941558
+RCP begin TX INSPECT ac09660d
+RCP state first=9 used=0
+RCP end stack=2564

@@ -1,0 +1,35 @@
+2026-12-14T20:34:07Z
+SENSE sdk=v6.1.1 chip=esp32s3 flash=8388608 psram=8388608 elf=e546c42dad7c6dd57563d3cf257f3a5edd17db03f285276cefafe19e88a780d6
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=83755 largest=7811 elapsed_us=474558
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1460 max=1781 ac_rms=60.6 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+
+2026-12-14T20:34:24Z
+RUN 1 SENSE sdk=v6.1.1 chip=esp32s3 flash=8388608 psram=8388608 elf=e546c42dad7c6dd57563d3cf257f3a5edd17db03f285276cefafe19e88a780d6
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=65906 largest=6654 elapsed_us=474410
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1373 max=1767 ac_rms=47.9 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+RUN 2 SENSE sdk=v6.1.1 chip=esp32s3 flash=8388608 psram=8388608 elf=e546c42dad7c6dd57563d3cf257f3a5edd17db03f285276cefafe19e88a780d6
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=52250 largest=5029 elapsed_us=474137
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1225 max=1762 ac_rms=54.9 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS
+RUN 3 SENSE sdk=v6.1.1 chip=esp32s3 flash=8388608 psram=8388608 elf=e546c42dad7c6dd57563d3cf257f3a5edd17db03f285276cefafe19e88a780d6
+CAMERA model=OV2640 pid=0x0026 width=320 height=240 buffers=1
+CAMERA acquired=12 returned=12 invalid=0 bytes=48130 largest=4247 elapsed_us=474229
+CAMERA status=ESP_OK
+MIC rate_hz=16000 samples=16000 elapsed_us=1000068 min=1164 max=1916 ac_rms=62.9 clips=0 timeouts=0
+MIC status=ESP_OK
+MEM internal_free=372007 internal_min=317448 stack_left=6496
+END PASS

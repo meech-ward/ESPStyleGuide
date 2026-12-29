@@ -1,0 +1,6 @@
+SLOT begin margin_us=0 elf=4c759829865353cb4e102ef534b5590adcb7cc212e7e184706dc895dd96824c4
+SLOT step=1 target_ms=100 delay_ticks=0 first_us=99986 delta_us=-8346 retry_us=8346 retry_delta_us=-65 result=early
+SLOT step=2 target_ms=500 delay_ticks=0 first_us=499999 delta_us=41 retry_us=0 retry_delta_us=0 result=ready
+SLOT step=3 target_ms=1000 delay_ticks=0 first_us=999998 delta_us=38 retry_us=0 retry_delta_us=0 result=ready
+SLOT step=4 target_ms=100 delay_ticks=2 first_us=99998 delta_us=15449 retry_us=0 retry_delta_us=0 result=late
+SLOT end stack=2996

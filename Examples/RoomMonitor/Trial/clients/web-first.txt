@@ -1,0 +1,4 @@
+READY boot=a01e75654b613bda rev=1 limit=900 mode=fresh
+SEND SET a01e75654b613bda 1 1100
+REPLY result=saved rev=2 limit=1100 round_trip_us=102221
+PASS boot=a01e75654b613bda rev=2 limit=1100 latest=saved

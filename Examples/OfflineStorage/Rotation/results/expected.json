@@ -1,0 +1,286 @@
+{
+  "boot": "e0151e8673b10e24",
+  "sha256": "cf2801f4d9463092943b868c2da803fe64d954e39ab7ade78ebc5cede9963596",
+  "slack_ppm": 1000,
+  "rotations": [
+    46,
+    109,
+    172,
+    235,
+    298,
+    361,
+    424,
+    487,
+    550,
+    613,
+    676
+  ],
+  "append_us": {
+    "ordinary": {
+      "n": 711,
+      "min": 423,
+      "median": 684,
+      "p95": 1461,
+      "max": 12774
+    },
+    "rotation": {
+      "n": 11,
+      "min": 52697,
+      "median": 57980,
+      "p95": 77152,
+      "max": 77152
+    }
+  },
+  "timing": {
+    "GET": {
+      "rotation": {
+        "pairs": 10,
+        "windows_with_calls": 10,
+        "rtt_us": {
+          "n": 96,
+          "min": 61378,
+          "median": 101235.0,
+          "p95": 126291,
+          "max": 484803
+        },
+        "peak_per_window_us": {
+          "n": 10,
+          "min": 102692,
+          "median": 108024.0,
+          "p95": 484803,
+          "max": 484803
+        },
+        "overlap_counts": {
+          "outside": 79,
+          "overlap": 13,
+          "uncertain": 4
+        },
+        "overlapping_rtt_us": {
+          "n": 13,
+          "min": 61378,
+          "median": 99562,
+          "p95": 484803,
+          "max": 484803
+        },
+        "edit_service_us": null,
+        "boundary_uncertainty_us": {
+          "n": 10,
+          "min": 10929,
+          "median": 11845.0,
+          "p95": 14542,
+          "max": 14542
+        }
+      },
+      "control": {
+        "pairs": 10,
+        "windows_with_calls": 10,
+        "rtt_us": {
+          "n": 92,
+          "min": 83075,
+          "median": 101287.5,
+          "p95": 136280,
+          "max": 405869
+        },
+        "peak_per_window_us": {
+          "n": 10,
+          "min": 103187,
+          "median": 119026.5,
+          "p95": 405869,
+          "max": 405869
+        },
+        "overlap_counts": {
+          "outside": 81,
+          "overlap": 10,
+          "uncertain": 1
+        },
+        "overlapping_rtt_us": {
+          "n": 10,
+          "min": 99442,
+          "median": 102042.5,
+          "p95": 174469,
+          "max": 174469
+        },
+        "edit_service_us": null,
+        "boundary_uncertainty_us": {
+          "n": 10,
+          "min": 10264,
+          "median": 10994.0,
+          "p95": 12120,
+          "max": 12120
+        }
+      }
+    },
+    "READ": {
+      "rotation": {
+        "pairs": 10,
+        "windows_with_calls": 10,
+        "rtt_us": {
+          "n": 100,
+          "min": 28343,
+          "median": 43635.0,
+          "p95": 73676,
+          "max": 103696
+        },
+        "peak_per_window_us": {
+          "n": 10,
+          "min": 28696,
+          "median": 73400.0,
+          "p95": 103696,
+          "max": 103696
+        },
+        "overlap_counts": {
+          "outside": 91,
+          "overlap": 9
+        },
+        "overlapping_rtt_us": {
+          "n": 9,
+          "min": 28574,
+          "median": 58663,
+          "p95": 103696,
+          "max": 103696
+        },
+        "edit_service_us": null,
+        "boundary_uncertainty_us": {
+          "n": 10,
+          "min": 759,
+          "median": 992.0,
+          "p95": 1208,
+          "max": 1208
+        }
+      },
+      "control": {
+        "pairs": 10,
+        "windows_with_calls": 10,
+        "rtt_us": {
+          "n": 105,
+          "min": 28184,
+          "median": 43662,
+          "p95": 73639,
+          "max": 73683
+        },
+        "peak_per_window_us": {
+          "n": 10,
+          "min": 58647,
+          "median": 65942.5,
+          "p95": 73683,
+          "max": 73683
+        },
+        "overlap_counts": {
+          "outside": 100,
+          "overlap": 4,
+          "uncertain": 1
+        },
+        "overlapping_rtt_us": {
+          "n": 4,
+          "min": 28655,
+          "median": 36147.5,
+          "p95": 58597,
+          "max": 58597
+        },
+        "edit_service_us": null,
+        "boundary_uncertainty_us": {
+          "n": 10,
+          "min": 725,
+          "median": 840.0,
+          "p95": 1131,
+          "max": 1131
+        }
+      }
+    },
+    "SET": {
+      "rotation": {
+        "pairs": 10,
+        "windows_with_calls": 10,
+        "rtt_us": {
+          "n": 103,
+          "min": 25908,
+          "median": 56066,
+          "p95": 71163,
+          "max": 101096
+        },
+        "peak_per_window_us": {
+          "n": 10,
+          "min": 56170,
+          "median": 71148.5,
+          "p95": 101096,
+          "max": 101096
+        },
+        "overlap_counts": {
+          "outside": 94,
+          "overlap": 9
+        },
+        "overlapping_rtt_us": {
+          "n": 9,
+          "min": 26077,
+          "median": 71115,
+          "p95": 101096,
+          "max": 101096
+        },
+        "edit_service_us": {
+          "n": 103,
+          "min": 661,
+          "median": 794,
+          "p95": 819,
+          "max": 2588
+        },
+        "boundary_uncertainty_us": {
+          "n": 10,
+          "min": 759,
+          "median": 992.0,
+          "p95": 1208,
+          "max": 1208
+        }
+      },
+      "control": {
+        "pairs": 10,
+        "windows_with_calls": 10,
+        "rtt_us": {
+          "n": 105,
+          "min": 26017,
+          "median": 41124,
+          "p95": 71078,
+          "max": 71148
+        },
+        "peak_per_window_us": {
+          "n": 10,
+          "min": 56090,
+          "median": 56186.5,
+          "p95": 71148,
+          "max": 71148
+        },
+        "overlap_counts": {
+          "outside": 99,
+          "overlap": 6
+        },
+        "overlapping_rtt_us": {
+          "n": 6,
+          "min": 26604,
+          "median": 56083.0,
+          "p95": 56152,
+          "max": 56152
+        },
+        "edit_service_us": {
+          "n": 105,
+          "min": 663,
+          "median": 793,
+          "p95": 826,
+          "max": 2866
+        },
+        "boundary_uncertainty_us": {
+          "n": 10,
+          "min": 725,
+          "median": 840.0,
+          "p95": 1131,
+          "max": 1131
+        }
+      }
+    }
+  },
+  "successful_calls": {
+    "GET": 3768,
+    "READ": 405,
+    "SET": 405
+  },
+  "failed_http": 0,
+  "failed_console": 0
+}

@@ -1,0 +1,15 @@
+FLASH verified elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f
+WATCH name=eab122a7
+SCAN attempt=3
+CONNECTED attempt=3
+SUBSCRIBED attempt=3
+AIR attempt=3 transport=read state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+AIR attempt=3 transport=notify state=LIVE boot=eab122a7 seq=1 ppm=1059 temp_mc=21921 rh_milli=35782 age_ms=29 error=0
+AIR attempt=3 transport=notify state=LIVE boot=eab122a7 seq=2 ppm=1067 temp_mc=21999 rh_milli=36323 age_ms=9 error=0
+AIR attempt=3 transport=notify state=LIVE boot=eab122a7 seq=3 ppm=1060 temp_mc=21924 rh_milli=36738 age_ms=49 error=0
+AIR attempt=3 transport=notify state=LIVE boot=eab122a7 seq=4 ppm=1063 temp_mc=21886 rh_milli=37125 age_ms=10 error=0
+AIR attempt=3 transport=notify state=LIVE boot=eab122a7 seq=5 ppm=1064 temp_mc=21817 rh_milli=37494 age_ms=49 error=0
+AIR attempt=3 transport=timer state=STALE boot=eab122a7 seq=5 ppm=1064 temp_mc=21817 rh_milli=37494 age_ms=12049 error=0
+AIR attempt=3 transport=read state=STALE boot=eab122a7 seq=5 ppm=1064 temp_mc=21817 rh_milli=37494 age_ms=12106 error=0
+DISCONNECTED attempt=3 reason=534
+STOPPED phase=idle attempts=3 links=3 subscriptions=3 reads=6 notifications=15 drops=0 ignored=0 stack=3472

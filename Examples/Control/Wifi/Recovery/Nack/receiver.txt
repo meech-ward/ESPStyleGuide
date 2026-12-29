@@ -1,0 +1,20 @@
+START boot=a8fcb6d0b87a886e normal=0
+BEGIN {'boot': 'a8fcb6d0b87a886e', 'source': 'scd4x', 'generation': '2', 'heap': '243868', 'min_heap': '233296', 'largest': '225280', 'http_stack': '4152', 'sample_stack': '4928', 'monitor_stack': '2712', 'fifo_bytes': '272', 'capacity': '6'}
+EMPTY error=0 {'first': '0', 'requested': '0', 'offered': '0', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '0'}
+HISTORY first=1 count=2 stored=2 gaps=0 first_gaps=[]
+Sensor error 264 after 2 of 4 readings. Stored 2, dropped 0, unproduced 2.
+RETAINED 2 264 2365
+BEGIN {'boot': 'a8fcb6d0b87a886e', 'source': 'scd4x', 'generation': '3', 'heap': '242532', 'min_heap': '231624', 'largest': '221184', 'http_stack': '4152', 'sample_stack': '4928', 'monitor_stack': '2696', 'fifo_bytes': '272', 'capacity': '6'}
+SAMPLE boot=a8fcb6d0b87a886e seq=2 ppm=1044 temp_mc=22244 rh_milli=35785 age_ms=2898 error=264 {'first': '1', 'requested': '4', 'offered': '2', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '264'}
+HISTORY first=3 count=3 stored=3 gaps=0 first_gaps=[]
+TIMING pause_ms=0 max_read_ms=122.76 max_save_ms=4.14 max_ack_ms=8.41 max_ack_interval_ms=5720.35
+SAMPLE boot=a8fcb6d0b87a886e seq=5 ppm=1055 temp_mc=22482 rh_milli=35973 age_ms=603 error=0
+PASS
+ATTEMPT 1 4 2 2 0 264
+ATTEMPT 3 3 3 3 0 0
+SAVED 1 1047 22207 35227 15125
+SAVED 2 1044 22244 35785 20045
+SAVED 3 1078 22733 35138 28645
+SAVED 4 1059 22586 35575 33555
+SAVED 5 1055 22482 35973 38205
+PASS same boot, two batches, five readings

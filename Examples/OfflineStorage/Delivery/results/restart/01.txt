@@ -1,0 +1,32 @@
+ROOM boot=925066a9d0d3a785 storage=0 station=0 elf=724018758726c8c985a112aea725ec5cd92a44d494522a6e13cfe521e27a2a51
+STORE ready depth=0 capacity=3969
+TIME OK
+ROOM seq=1 ms=5505 ppm=590 temp_mc=27470 rh_milli=25414 rev=1 limit=1000 streak=0 archive=queued stack=4100 minimum=237200
+STORE saved boot=925066a9d0d3a785 seq=1 depth=1 us=762 stack=3136
+WIFI lease
+ROOM HTTP status=0 port=80
+WIFI source=ok
+SEND boot=925066a9d0d3a785 seq=1 result=ack us=684630 stack=4196
+STORE released boot=925066a9d0d3a785 seq=1 depth=0 us=4103 stack=2976
+ROOM seq=2 ms=10415 ppm=581 temp_mc=27045 rh_milli=25896 rev=1 limit=1000 streak=0 archive=queued stack=4084 minimum=195816
+STORE saved boot=925066a9d0d3a785 seq=2 depth=1 us=685 stack=2976
+SEND boot=925066a9d0d3a785 seq=2 result=ack us=709505 stack=4196
+STORE released boot=925066a9d0d3a785 seq=2 depth=0 us=2661 stack=2976
+ROOM seq=3 ms=15046 ppm=582 temp_mc=26794 rh_milli=26331 rev=1 limit=1000 streak=0 archive=queued stack=4084 minimum=195764
+STORE saved boot=925066a9d0d3a785 seq=3 depth=1 us=692 stack=2976
+SEND boot=925066a9d0d3a785 seq=3 result=ack us=1093000 stack=4180
+STORE released boot=925066a9d0d3a785 seq=3 depth=0 us=9192 stack=2976
+WIFI disconnected reason=8 rssi=-69
+WIFI drop=ESP_OK
+ROOM seq=4 ms=19675 ppm=582 temp_mc=26554 rh_milli=26691 rev=1 limit=1000 streak=0 archive=queued stack=4084 minimum=192896
+STORE saved boot=925066a9d0d3a785 seq=4 depth=1 us=676 stack=2976
+ROOM seq=5 ms=24575 ppm=578 temp_mc=26319 rh_milli=27063 rev=1 limit=1000 streak=0 archive=queued stack=4084 minimum=192896
+STORE saved boot=925066a9d0d3a785 seq=5 depth=2 us=539 stack=2976
+ROOM seq=6 ms=29205 ppm=575 temp_mc=26098 rh_milli=27430 rev=1 limit=1000 streak=0 archive=queued stack=4084 minimum=192896
+STORE saved boot=925066a9d0d3a785 seq=6 depth=3 us=541 stack=2976
+ROOM seq=7 ms=34105 ppm=575 temp_mc=25916 rh_milli=27779 rev=1 limit=1000 streak=0 archive=queued stack=4084 minimum=192896
+STORE saved boot=925066a9d0d3a785 seq=7 depth=4 us=530 stack=2976
+ROOM seq=8 ms=38735 ppm=573 temp_mc=25750 rh_milli=28032 rev=1 limit=1000 streak=0 archive=queued stack=4084 minimum=192896
+STORE saved boot=925066a9d0d3a785 seq=8 depth=5 us=548 stack=2976
+ROOM seq=9 ms=43635 ppm=574 temp_mc=25563 rh_milli=28270 rev=1 limit=1000 streak=0 archive=queued stack=4084 minimum=192896
+STORE saved boot=925066a9d0d3a785 seq=9 depth=6 us=541 stack=2976

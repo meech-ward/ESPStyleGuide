@@ -1,0 +1,29 @@
+START boot=e825906d62837409 requested=4
+COMMIT seq=1 disconnect_before_ack
+FAILED Progress(first=1, requested=4, offered=2, pending=2, dropped=0, running=0, error=263)
+BLOCKED until drained
+BEGIN {'boot': 'e825906d62837409', 'source': 'scd4x', 'generation': '3', 'heap': '243832', 'min_heap': '233548', 'largest': '221184', 'http_stack': '4148', 'sample_stack': '4928', 'monitor_stack': '2740', 'fifo_bytes': '272', 'capacity': '6'}
+SAMPLE boot=e825906d62837409 seq=2 ppm=1024 temp_mc=21673 rh_milli=36213 age_ms=3476 error=263 {'first': '1', 'requested': '4', 'offered': '2', 'pending': '2', 'dropped': '0', 'running': '0', 'error': '263'}
+HISTORY first=1 count=2 stored=2 gaps=0 first_gaps=[]
+Sensor error 263 after 2 of 4 readings. Stored 2, dropped 0, unproduced 2.
+RETAINED 2 263 3747
+BEGIN {'boot': 'e825906d62837409', 'source': 'scd4x', 'generation': '4', 'heap': '241552', 'min_heap': '233548', 'largest': '221184', 'http_stack': '4148', 'sample_stack': '4928', 'monitor_stack': '2740', 'fifo_bytes': '272', 'capacity': '6'}
+SAMPLE boot=e825906d62837409 seq=2 ppm=1024 temp_mc=21673 rh_milli=36213 age_ms=4287 error=263 {'first': '1', 'requested': '4', 'offered': '2', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '263'}
+HISTORY first=3 count=0 stored=0 gaps=0 first_gaps=[]
+Sensor error 263 after 0 of 2 readings. Stored 0, dropped 0, unproduced 2.
+RETAINED 2 263 7771
+BEGIN {'boot': 'e825906d62837409', 'source': 'scd4x', 'generation': '5', 'heap': '243832', 'min_heap': '229788', 'largest': '221184', 'http_stack': '4148', 'sample_stack': '4928', 'monitor_stack': '2740', 'fifo_bytes': '272', 'capacity': '6'}
+SAMPLE boot=e825906d62837409 seq=2 ppm=1024 temp_mc=21673 rh_milli=36213 age_ms=8392 error=263 {'first': '3', 'requested': '2', 'offered': '0', 'pending': '0', 'dropped': '0', 'running': '0', 'error': '263'}
+HISTORY first=3 count=3 stored=3 gaps=0 first_gaps=[]
+TIMING pause_ms=0 max_read_ms=306.03 max_save_ms=4.15 max_ack_ms=5.67 max_ack_interval_ms=5226.37
+SAMPLE boot=e825906d62837409 seq=5 ppm=1026 temp_mc=22004 rh_milli=36364 age_ms=601 error=0
+PASS
+ATTEMPT 1 4 2 2 0 263
+ATTEMPT 3 2 0 0 0 263
+ATTEMPT 3 3 3 3 0 0
+SAVED 1 1017 21609 35650 16746
+SAVED 2 1024 21673 36213 21645
+SAVED 3 1019 22111 35418 35305
+SAVED 4 1028 22079 35952 40205
+SAVED 5 1026 22004 36364 44875
+PASS same boot, two failures, five readings, four unproduced

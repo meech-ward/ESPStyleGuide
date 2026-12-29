@@ -1,0 +1,11 @@
+--- radio.c
++++ radio.c
+@@ -156,6 +156,8 @@
+     esp_netif_action_connected(netif, NULL, 0, NULL);
+     return 0;
+ #else
++    // Test the upper limit before the SDK applies jitter.
++    args.scan_interval_limit_s = 8;
+     return (int)mmwlan_sta_enable(&args, NULL);
+ #endif
+ }

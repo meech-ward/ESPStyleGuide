@@ -1,0 +1,106 @@
+# C6 FLASH verified elf=cd6c547c92be267fe1ce9409776d7b9508f5f88fdd084ea68a082e4c314c7484
+# S3 FLASH verified elf=d027c2fedb1f9e9c59e08622828b4ad805c0f70b6b7ed62f4e43eba2b71d8b98
+5777 RELAY READY
+7871 PI USB C6 SOURCE
+7890 C6 WIFI source=ok
+7890 RELAY OK
+7959 C6 WS connected session=1
+8135 PI WS STATUS web 1 0 0 0
+8173 PI START {"peer":"6f98d3da","owner":"web","session":1,"current":0,"percent":0,"on":0,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":242808,"http_stack":4932}
+8352 PI COMMAND SET 1 0 APPLIED
+8755 PI ZERO {"tick_gap_us":123316,"ble_gap_us":0,"last_on_us":0,"longest_on_us":0,"edges":0,"expired_on":0,"expired_zero":1,"web_cutoffs":0,"ble_writes":0}
+9178 PI DELAYED SET 2 85 320 EXPIRED
+9264 PI COMMAND SET 2 85 APPLIED
+9265 PI USB C6 DROP
+9372 C6 WIFI disconnected reason=8 rssi=-66
+9374 C6 WIFI drop=ESP_OK
+9374 RELAY OK
+9374 C6 E (25369) transport_base: tcp_read error, errno=Software caused connection abort
+9374 C6 E (25369) transport_ws: Error read data(-2)
+9374 C6 WS end attempt=1 session=1 reason=read replies=4 delay_ms=250 heap=250596 minimum=240176 largest=229376 stack=4784
+9595 C6 E (25619) esp-tls: [sock=57] connect() error: Host is unreachable
+9595 C6 E (25619) transport_base: Failed to open a new connection: 32772
+9595 C6 E (25619) transport_ws: Error connecting to host <IPv4>:8123
+9595 C6 WS end attempt=2 session=1 reason=connect replies=0 delay_ms=500 heap=250624 minimum=240176 largest=229376 stack=4784
+10099 C6 E (26119) esp-tls: [sock=57] connect() error: Host is unreachable
+10099 C6 E (26119) transport_base: Failed to open a new connection: 32772
+10099 C6 E (26119) transport_ws: Error connecting to host <IPv4>:8123
+10100 C6 WS end attempt=3 session=1 reason=connect replies=0 delay_ms=1000 heap=250624 minimum=240176 largest=229376 stack=4784
+10453 C6 W (26489) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+11067 C6 E (27119) esp-tls: [sock=57] connect() error: Host is unreachable
+11072 C6 E (27119) transport_base: Failed to open a new connection: 32772
+11078 C6 E (27119) transport_ws: Error connecting to host <IPv4>:8123
+11078 C6 WS end attempt=4 session=1 reason=connect replies=0 delay_ms=2000 heap=249728 minimum=240176 largest=229376 stack=4784
+12113 C6 WIFI ip=<IPv4>
+13106 C6 W (29129) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:<id>, TALO:<id>, (ssn:1, win:64, cur_ssn:1), CONF:0xc0000005
+13140 C6 WS connected session=2
+13237 PI WS STATUS web 2 0 0 0
+14477 PI WIFI_BACK {"peer":"6f98d3da","owner":"web","session":2,"current":0,"percent":0,"on":0,"expiries":1,"last_ms":250,"drops":0,"cutoffs":0,"minimum":240176,"http_stack":4340}
+15527 PI AFTER_DROP {"tick_gap_us":123316,"ble_gap_us":0,"last_on_us":143553,"longest_on_us":143553,"edges":2,"expired_on":0,"expired_zero":1,"web_cutoffs":1,"ble_writes":0}
+15528 PI USB S3 CUT 6f98d3da
+16034 C6 LIGHT BLE connected session=1
+16193 S3 CONNECTED scan_link_us=227832 discovery_us=179353
+16266 S3 WRITE seq=1 percent=75 bytes=5 att=0 roundtrip_us=58621
+16268 S3 CUT write_to_local_disconnect_us=89076
+16269 S3 END PASS
+16269 RELAY OK
+16299 C6 LIGHT BLE left session=1
+16461 PI CUT {"peer":"6f98d3da","owner":"idle","session":0,"current":0,"percent":0,"on":0,"expiries":1,"last_ms":250,"drops":1,"cutoffs":1,"minimum":238096,"http_stack":4340}
+16543 PI COMMAND SET 1 70 STALE
+16559 C6 WS end attempt=5 session=2 reason=close replies=2 delay_ms=250 heap=248740 minimum=238096 largest=229376 stack=4784
+16875 C6 WS connected session=3
+16959 PI WS STATUS web 3 0 0 0
+16959 PI USB S3 LINK 6f98d3da
+17602 C6 LIGHT BLE connected session=2
+17890 S3 CONNECTED scan_link_us=277790 discovery_us=164378
+17890 S3 END PASS
+17891 RELAY OK
+17994 PI WS STATUS ble 2 0 0 0
+17994 PI ATTACHED {"peer":"6f98d3da","owner":"ble","session":2,"current":0,"percent":0,"on":0,"expiries":1,"last_ms":250,"drops":1,"cutoffs":1,"minimum":238096,"http_stack":4340}
+17994 PI USB S3 WRITE 77 73 0
+18043 S3 WRITE seq=77 percent=73 bytes=5 att=0 roundtrip_us=19614
+18048 S3 END PASS
+18049 RELAY OK
+18082 PI USB S3 GONE
+18140 C6 TEST scheduling NimBLE host reset
+18140 C6 LIGHT BLE left session=2
+18140 C6 LIGHT BLE reset reason=12
+18141 C6 LIGHT BLE sync
+20141 S3 GONE reason=520
+20141 S3 END PASS
+20141 RELAY OK
+20216 PI RESET {"peer":"6f98d3da","owner":"idle","session":0,"current":0,"percent":0,"on":0,"expiries":1,"last_ms":250,"drops":2,"cutoffs":2,"minimum":238096,"http_stack":4340}
+20235 PI COMMAND SET 1 70 STALE
+20235 PI USB S3 LINK 6f98d3da
+20562 C6 LIGHT BLE connected session=3
+20739 S3 CONNECTED scan_link_us=175764 discovery_us=164383
+20739 S3 END PASS
+20751 RELAY OK
+20821 PI WS STATUS ble 3 0 0 0
+20821 PI USB S3 WRITE 1 50 0
+20926 S3 WRITE seq=1 percent=50 bytes=5 att=0 roundtrip_us=23409
+20926 S3 END PASS
+20977 RELAY OK
+20982 PI USB S3 READ 50
+21049 S3 READ percent=50 on=1 disconnects=2 cutoffs=2 expiries=1 last_age_ms=250
+21049 S3 END PASS
+21049 RELAY OK
+21054 PI USB S3 LEAVE
+21078 S3 LEFT
+21078 S3 END PASS
+21078 RELAY OK
+21095 C6 LIGHT BLE left session=3
+21136 PI RELINKED {"peer":"6f98d3da","owner":"idle","session":0,"current":0,"percent":0,"on":0,"expiries":1,"last_ms":250,"drops":3,"cutoffs":3,"minimum":238096,"http_stack":4340}
+21150 C6 WS end attempt=6 session=3 reason=close replies=4 delay_ms=250 heap=245476 minimum=238096 largest=225280 stack=4784
+21437 C6 WS connected session=4
+21546 PI WS STATUS web 4 0 0 0
+21642 PI COMMAND SET 1 40 APPLIED
+21657 PI RECOVERED {"peer":"6f98d3da","owner":"web","session":4,"current":1,"percent":40,"on":1,"expiries":1,"last_ms":250,"drops":3,"cutoffs":3,"minimum":238096,"http_stack":4340}
+22085 PI EXPIRED {"peer":"6f98d3da","owner":"web","session":4,"current":0,"percent":0,"on":0,"expiries":2,"last_ms":250,"drops":3,"cutoffs":3,"minimum":238096,"http_stack":4340}
+22113 PI TIMING {"tick_gap_us":123316,"ble_gap_us":0,"last_on_us":248382,"longest_on_us":248382,"edges":10,"expired_on":1,"expired_zero":1,"web_cutoffs":1,"ble_writes":3}
+22113 C6 WS end attempt=7 session=4 reason=close replies=2 delay_ms=250 heap=245264 minimum=238096 largest=225280 stack=4784
+22157 PI USB C6 PAUSE
+22212 C6 WIFI source=ok
+22212 RELAY OK
+22230 PI PASS cut
+22579 RELAY CLOSED

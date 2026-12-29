@@ -1,0 +1,203 @@
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT primed serial=64 depth=63 repair_bytes=4
+HOST turn=1 serial=64 delay_ms=0 elapsed_us=20
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=64 state=before depth=63 verified=63 repair_bytes=0 open_us=148870
+CUT armed serial=65 depth=63
+HOST turn=2 serial=65 delay_ms=1 elapsed_us=1112
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=65 state=before depth=63 verified=63 repair_bytes=0 open_us=148850
+CUT armed serial=66 depth=63
+HOST turn=3 serial=66 delay_ms=2 elapsed_us=2090
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=66 state=before depth=63 verified=63 repair_bytes=0 open_us=148856
+CUT armed serial=67 depth=63
+HOST turn=4 serial=67 delay_ms=4 elapsed_us=4091
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=67 state=before depth=63 verified=63 repair_bytes=0 open_us=148850
+CUT armed serial=68 depth=63
+HOST turn=5 serial=68 delay_ms=10 elapsed_us=10109
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=68 state=erased depth=63 verified=63 repair_bytes=0 open_us=146597
+CUT armed serial=69 depth=63
+HOST turn=6 serial=69 delay_ms=20 elapsed_us=20097
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=69 state=erased depth=63 verified=63 repair_bytes=0 open_us=146591
+CUT armed serial=70 depth=63
+HOST turn=7 serial=70 delay_ms=30 elapsed_us=30095
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=70 state=erased depth=63 verified=63 repair_bytes=0 open_us=146598
+CUT armed serial=71 depth=63
+HOST turn=8 serial=71 delay_ms=40 elapsed_us=40107
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=71 state=erased depth=63 verified=63 repair_bytes=0 open_us=146597
+CUT armed serial=72 depth=63
+HOST turn=9 serial=72 delay_ms=45 elapsed_us=45100
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=72 state=erased depth=63 verified=63 repair_bytes=0 open_us=146598
+CUT armed serial=73 depth=63
+HOST turn=10 serial=73 delay_ms=48 elapsed_us=48098
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=73 state=erased depth=63 verified=63 repair_bytes=0 open_us=146593
+CUT armed serial=74 depth=63
+HOST turn=11 serial=74 delay_ms=49 elapsed_us=49121
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=74 state=erased depth=63 verified=63 repair_bytes=0 open_us=146593
+CUT armed serial=75 depth=63
+HOST turn=12 serial=75 delay_ms=50 elapsed_us=50120
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=75 state=erased depth=63 verified=63 repair_bytes=0 open_us=146594
+CUT armed serial=76 depth=63
+HOST turn=13 serial=76 delay_ms=51 elapsed_us=51106
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=76 state=erased depth=63 verified=63 repair_bytes=0 open_us=146598
+CUT armed serial=77 depth=63
+HOST turn=14 serial=77 delay_ms=52 elapsed_us=52149
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=77 state=erased depth=63 verified=63 repair_bytes=0 open_us=146592
+CUT armed serial=78 depth=63
+HOST turn=15 serial=78 delay_ms=53 elapsed_us=53136
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=78 state=erased depth=63 verified=63 repair_bytes=0 open_us=146599
+CUT armed serial=79 depth=63
+HOST turn=16 serial=79 delay_ms=54 elapsed_us=54096
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=79 state=erased depth=63 verified=63 repair_bytes=0 open_us=146595
+CUT armed serial=80 depth=63
+HOST turn=17 serial=80 delay_ms=55 elapsed_us=55093
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=80 state=erased depth=63 verified=63 repair_bytes=0 open_us=146598
+CUT armed serial=81 depth=63
+HOST turn=18 serial=81 delay_ms=60 elapsed_us=60159
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=81 state=finished depth=64 verified=64 repair_bytes=0 open_us=149031
+CUT armed serial=83 depth=63
+HOST turn=19 serial=83 delay_ms=80 elapsed_us=80159
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=83 state=finished depth=64 verified=64 repair_bytes=0 open_us=149031
+CUT armed serial=85 depth=63
+HOST turn=20 serial=85 delay_ms=110 elapsed_us=110181
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=85 state=finished depth=64 verified=64 repair_bytes=0 open_us=149032
+CUT armed serial=87 depth=63
+HOST turn=21 serial=87 delay_ms=110 elapsed_us=110161
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=87 state=finished depth=64 verified=64 repair_bytes=0 open_us=149032
+CUT armed serial=89 depth=63
+HOST turn=22 serial=89 delay_ms=80 elapsed_us=80148
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=89 state=finished depth=64 verified=64 repair_bytes=0 open_us=149032
+CUT armed serial=91 depth=63
+HOST turn=23 serial=91 delay_ms=60 elapsed_us=60143
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=91 state=finished depth=64 verified=64 repair_bytes=0 open_us=149034
+CUT armed serial=93 depth=63
+HOST turn=24 serial=93 delay_ms=55 elapsed_us=55158
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=93 state=finished depth=64 verified=64 repair_bytes=0 open_us=149026
+CUT armed serial=95 depth=63
+HOST turn=25 serial=95 delay_ms=54 elapsed_us=54111
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=95 state=erased depth=63 verified=63 repair_bytes=0 open_us=146599
+CUT armed serial=96 depth=63
+HOST turn=26 serial=96 delay_ms=53 elapsed_us=53172
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=96 state=finished depth=64 verified=64 repair_bytes=0 open_us=149026
+CUT armed serial=98 depth=63
+HOST turn=27 serial=98 delay_ms=52 elapsed_us=52101
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=98 state=erased depth=63 verified=63 repair_bytes=0 open_us=146601
+CUT armed serial=99 depth=63
+HOST turn=28 serial=99 delay_ms=51 elapsed_us=51120
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=99 state=erased depth=63 verified=63 repair_bytes=0 open_us=146598
+CUT armed serial=100 depth=63
+HOST turn=29 serial=100 delay_ms=50 elapsed_us=50096
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=100 state=erased depth=63 verified=63 repair_bytes=0 open_us=146598
+CUT armed serial=101 depth=63
+HOST turn=30 serial=101 delay_ms=49 elapsed_us=49105
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=101 state=erased depth=63 verified=63 repair_bytes=0 open_us=146596
+CUT armed serial=102 depth=63
+HOST turn=31 serial=102 delay_ms=48 elapsed_us=48102
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=102 state=erased depth=63 verified=63 repair_bytes=0 open_us=146601
+CUT armed serial=103 depth=63
+HOST turn=32 serial=103 delay_ms=45 elapsed_us=45105
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=103 state=erased depth=63 verified=63 repair_bytes=0 open_us=146598
+CUT armed serial=104 depth=63
+HOST turn=33 serial=104 delay_ms=40 elapsed_us=40099
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=104 state=erased depth=63 verified=63 repair_bytes=0 open_us=146598
+CUT armed serial=105 depth=63
+HOST turn=34 serial=105 delay_ms=30 elapsed_us=30092
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=105 state=erased depth=63 verified=63 repair_bytes=0 open_us=146595
+CUT armed serial=106 depth=63
+HOST turn=35 serial=106 delay_ms=20 elapsed_us=20093
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=106 state=erased depth=63 verified=63 repair_bytes=0 open_us=146599
+CUT armed serial=107 depth=63
+HOST turn=36 serial=107 delay_ms=10 elapsed_us=10091
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=107 state=erased depth=63 verified=63 repair_bytes=0 open_us=146599
+CUT armed serial=108 depth=63
+HOST turn=37 serial=108 delay_ms=4 elapsed_us=4074
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=108 state=before depth=63 verified=63 repair_bytes=0 open_us=148851
+CUT armed serial=109 depth=63
+HOST turn=38 serial=109 delay_ms=2 elapsed_us=2086
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=109 state=before depth=63 verified=63 repair_bytes=0 open_us=148857
+CUT armed serial=110 depth=63
+HOST turn=39 serial=110 delay_ms=1 elapsed_us=1091
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=110 state=before depth=63 verified=63 repair_bytes=0 open_us=148857
+CUT armed serial=111 depth=63
+HOST turn=40 serial=111 delay_ms=0 elapsed_us=12
+USB reset=USB_UART_HPSYS
+CUT ready elf=3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612
+CUT checked serial=111 state=before depth=63 verified=63 repair_bytes=0 open_us=148852
+CUT done depth=0

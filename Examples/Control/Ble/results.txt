@@ -1,0 +1,248 @@
+BLE role=peripheral id=<boot-name> sdk=v6.1.1 elf=a969a2d0567b050268854993007dfae4e0d34a0e39a088dc6cede5417752c312 free=392020 min=392020 largest=376832 app_stack_left=4864 host_stack_left=4120
+LED percent=0 on=0 disconnects=0 cutoffs=0 expiries=0 last_age_ms=0
+BLE role=central id=plus sdk=v6.1.1 elf=48fa1e81a258b8115720f6aac7c601861dd4b6980c88f42e87b108b609019f79 free=286608 min=286608 largest=245760 app_stack_left=4440 host_stack_left=3352
+CONNECTED scan_link_us=145946 discovery_us=119115
+READ percent=0 on=0 disconnects=0 cutoffs=0 expiries=0 last_age_ms=0
+WRITE seq=1 percent=80 bytes=1 att=13 roundtrip_us=28152
+WRITE seq=2 percent=60 bytes=2 att=0 roundtrip_us=28312
+READ percent=60 on=1 disconnects=0 cutoffs=0 expiries=0 last_age_ms=0
+WRITE seq=2 percent=0 bytes=2 att=128 roundtrip_us=28174
+WRITE seq=1 percent=0 bytes=2 att=128 roundtrip_us=28410
+WRITE seq=3 percent=101 bytes=2 att=129 roundtrip_us=28446
+READ percent=60 on=1 disconnects=0 cutoffs=0 expiries=0 last_age_ms=0
+WRITE seq=3 percent=0 bytes=2 att=0 roundtrip_us=28104
+READ percent=0 on=0 disconnects=0 cutoffs=0 expiries=0 last_age_ms=0
+WRITE seq=4 percent=-25 bytes=2 att=0 roundtrip_us=28113
+READ percent=-25 on=1 disconnects=0 cutoffs=0 expiries=0 last_age_ms=0
+WRITE seq=4 percent=80 bytes=2 att=128 roundtrip_us=27139
+READ percent=0 on=0 disconnects=0 cutoffs=0 expiries=1 last_age_ms=250
+WRITE seq=5 percent=70 bytes=2 att=0 roundtrip_us=28070
+CONNECTED scan_link_us=120584 discovery_us=119309
+READ percent=0 on=0 disconnects=1 cutoffs=1 expiries=1 last_age_ms=250
+WRITE seq=1 percent=10 bytes=2 att=0 roundtrip_us=28104
+READ percent=10 on=1 disconnects=1 cutoffs=1 expiries=1 last_age_ms=250
+WRITE seq=2 percent=0 bytes=2 att=0 roundtrip_us=28012
+READ percent=0 on=0 disconnects=1 cutoffs=1 expiries=1 last_age_ms=250
+BLE role=central id=plus sdk=v6.1.1 elf=48fa1e81a258b8115720f6aac7c601861dd4b6980c88f42e87b108b609019f79 free=286304 min=286272 largest=245760 app_stack_left=4440 host_stack_left=3096
+END PASS
+CONNECTED scan_link_us=143720 discovery_us=119343
+READ percent=0 on=0 disconnects=2 cutoffs=1 expiries=1 last_age_ms=250
+WRITE seq=1 percent=80 bytes=1 att=13 roundtrip_us=28183
+WRITE seq=2 percent=60 bytes=2 att=0 roundtrip_us=28373
+READ percent=60 on=1 disconnects=2 cutoffs=1 expiries=1 last_age_ms=250
+WRITE seq=2 percent=0 bytes=2 att=128 roundtrip_us=28120
+WRITE seq=1 percent=0 bytes=2 att=128 roundtrip_us=28420
+WRITE seq=3 percent=101 bytes=2 att=129 roundtrip_us=28455
+READ percent=60 on=1 disconnects=2 cutoffs=1 expiries=1 last_age_ms=250
+WRITE seq=3 percent=0 bytes=2 att=0 roundtrip_us=28031
+READ percent=0 on=0 disconnects=2 cutoffs=1 expiries=1 last_age_ms=250
+WRITE seq=4 percent=-25 bytes=2 att=0 roundtrip_us=28049
+READ percent=-25 on=1 disconnects=2 cutoffs=1 expiries=1 last_age_ms=250
+WRITE seq=4 percent=80 bytes=2 att=128 roundtrip_us=22157
+READ percent=0 on=0 disconnects=2 cutoffs=1 expiries=2 last_age_ms=250
+WRITE seq=5 percent=70 bytes=2 att=0 roundtrip_us=27759
+CONNECTED scan_link_us=120507 discovery_us=119375
+READ percent=0 on=0 disconnects=3 cutoffs=2 expiries=2 last_age_ms=250
+WRITE seq=1 percent=10 bytes=2 att=0 roundtrip_us=28058
+READ percent=10 on=1 disconnects=3 cutoffs=2 expiries=2 last_age_ms=250
+WRITE seq=2 percent=0 bytes=2 att=0 roundtrip_us=28047
+READ percent=0 on=0 disconnects=3 cutoffs=2 expiries=2 last_age_ms=250
+BLE role=central id=plus sdk=v6.1.1 elf=48fa1e81a258b8115720f6aac7c601861dd4b6980c88f42e87b108b609019f79 free=286304 min=286272 largest=245760 app_stack_left=4440 host_stack_left=3096
+END PASS
+CONNECTED scan_link_us=116723 discovery_us=119331
+READ percent=0 on=0 disconnects=4 cutoffs=2 expiries=2 last_age_ms=250
+WRITE seq=1 percent=80 bytes=1 att=13 roundtrip_us=28144
+WRITE seq=2 percent=60 bytes=2 att=0 roundtrip_us=28318
+READ percent=60 on=1 disconnects=4 cutoffs=2 expiries=2 last_age_ms=250
+WRITE seq=2 percent=0 bytes=2 att=128 roundtrip_us=28048
+WRITE seq=1 percent=0 bytes=2 att=128 roundtrip_us=28418
+WRITE seq=3 percent=101 bytes=2 att=129 roundtrip_us=28451
+READ percent=60 on=1 disconnects=4 cutoffs=2 expiries=2 last_age_ms=250
+WRITE seq=3 percent=0 bytes=2 att=0 roundtrip_us=28008
+READ percent=0 on=0 disconnects=4 cutoffs=2 expiries=2 last_age_ms=250
+WRITE seq=4 percent=-25 bytes=2 att=0 roundtrip_us=28036
+READ percent=-25 on=1 disconnects=4 cutoffs=2 expiries=2 last_age_ms=250
+WRITE seq=4 percent=80 bytes=2 att=128 roundtrip_us=42139
+READ percent=0 on=0 disconnects=4 cutoffs=2 expiries=3 last_age_ms=250
+WRITE seq=5 percent=70 bytes=2 att=0 roundtrip_us=27979
+CONNECTED scan_link_us=180569 discovery_us=134297
+READ percent=0 on=0 disconnects=5 cutoffs=3 expiries=3 last_age_ms=250
+WRITE seq=1 percent=10 bytes=2 att=0 roundtrip_us=28090
+READ percent=10 on=1 disconnects=5 cutoffs=3 expiries=3 last_age_ms=250
+WRITE seq=2 percent=0 bytes=2 att=0 roundtrip_us=28010
+READ percent=0 on=0 disconnects=5 cutoffs=3 expiries=3 last_age_ms=250
+BLE role=central id=plus sdk=v6.1.1 elf=48fa1e81a258b8115720f6aac7c601861dd4b6980c88f42e87b108b609019f79 free=286304 min=286272 largest=245760 app_stack_left=4440 host_stack_left=3096
+END PASS
+CONNECTED scan_link_us=116714 discovery_us=119343
+READ percent=0 on=0 disconnects=6 cutoffs=3 expiries=3 last_age_ms=250
+WRITE seq=1 percent=80 bytes=1 att=13 roundtrip_us=28123
+WRITE seq=2 percent=60 bytes=2 att=0 roundtrip_us=28338
+READ percent=60 on=1 disconnects=6 cutoffs=3 expiries=3 last_age_ms=250
+WRITE seq=2 percent=0 bytes=2 att=128 roundtrip_us=28130
+WRITE seq=1 percent=0 bytes=2 att=128 roundtrip_us=28430
+WRITE seq=3 percent=101 bytes=2 att=129 roundtrip_us=28492
+READ percent=60 on=1 disconnects=6 cutoffs=3 expiries=3 last_age_ms=250
+WRITE seq=3 percent=0 bytes=2 att=0 roundtrip_us=28019
+READ percent=0 on=0 disconnects=6 cutoffs=3 expiries=3 last_age_ms=250
+WRITE seq=4 percent=-25 bytes=2 att=0 roundtrip_us=28065
+READ percent=-25 on=1 disconnects=6 cutoffs=3 expiries=3 last_age_ms=250
+WRITE seq=4 percent=80 bytes=2 att=128 roundtrip_us=27166
+READ percent=0 on=0 disconnects=6 cutoffs=3 expiries=4 last_age_ms=250
+WRITE seq=5 percent=70 bytes=2 att=0 roundtrip_us=28067
+CONNECTED scan_link_us=105517 discovery_us=119379
+READ percent=0 on=0 disconnects=7 cutoffs=4 expiries=4 last_age_ms=250
+WRITE seq=1 percent=10 bytes=2 att=0 roundtrip_us=28053
+READ percent=10 on=1 disconnects=7 cutoffs=4 expiries=4 last_age_ms=250
+WRITE seq=2 percent=0 bytes=2 att=0 roundtrip_us=28028
+READ percent=0 on=0 disconnects=7 cutoffs=4 expiries=4 last_age_ms=250
+BLE role=central id=plus sdk=v6.1.1 elf=48fa1e81a258b8115720f6aac7c601861dd4b6980c88f42e87b108b609019f79 free=286304 min=286272 largest=245760 app_stack_left=4440 host_stack_left=3096
+END PASS
+CONNECTED scan_link_us=147730 discovery_us=119341
+READ percent=0 on=0 disconnects=8 cutoffs=4 expiries=4 last_age_ms=250
+WRITE seq=1 percent=80 bytes=1 att=13 roundtrip_us=28141
+WRITE seq=2 percent=60 bytes=2 att=0 roundtrip_us=43298
+READ percent=60 on=1 disconnects=8 cutoffs=4 expiries=4 last_age_ms=250
+WRITE seq=2 percent=0 bytes=2 att=128 roundtrip_us=28137
+WRITE seq=1 percent=0 bytes=2 att=128 roundtrip_us=28367
+WRITE seq=3 percent=101 bytes=2 att=129 roundtrip_us=28521
+READ percent=60 on=1 disconnects=8 cutoffs=4 expiries=4 last_age_ms=250
+WRITE seq=3 percent=0 bytes=2 att=0 roundtrip_us=28023
+READ percent=0 on=0 disconnects=8 cutoffs=4 expiries=4 last_age_ms=250
+WRITE seq=4 percent=-25 bytes=2 att=0 roundtrip_us=28029
+READ percent=-25 on=1 disconnects=8 cutoffs=4 expiries=4 last_age_ms=250
+WRITE seq=4 percent=80 bytes=2 att=128 roundtrip_us=22146
+READ percent=0 on=0 disconnects=8 cutoffs=4 expiries=5 last_age_ms=250
+WRITE seq=5 percent=70 bytes=2 att=0 roundtrip_us=28040
+CONNECTED scan_link_us=105485 discovery_us=119390
+READ percent=0 on=0 disconnects=9 cutoffs=5 expiries=5 last_age_ms=250
+WRITE seq=1 percent=10 bytes=2 att=0 roundtrip_us=28097
+READ percent=10 on=1 disconnects=9 cutoffs=5 expiries=5 last_age_ms=250
+WRITE seq=2 percent=0 bytes=2 att=0 roundtrip_us=28048
+READ percent=0 on=0 disconnects=9 cutoffs=5 expiries=5 last_age_ms=250
+BLE role=central id=plus sdk=v6.1.1 elf=48fa1e81a258b8115720f6aac7c601861dd4b6980c88f42e87b108b609019f79 free=286304 min=286272 largest=245760 app_stack_left=4440 host_stack_left=3096
+END PASS
+CONNECTED scan_link_us=202958 discovery_us=119302
+READ percent=0 on=0 disconnects=10 cutoffs=5 expiries=5 last_age_ms=250
+WRITE seq=1 percent=80 bytes=1 att=13 roundtrip_us=28114
+WRITE seq=2 percent=60 bytes=2 att=0 roundtrip_us=28325
+READ percent=60 on=1 disconnects=10 cutoffs=5 expiries=5 last_age_ms=250
+WRITE seq=2 percent=0 bytes=2 att=128 roundtrip_us=28087
+WRITE seq=1 percent=0 bytes=2 att=128 roundtrip_us=28416
+WRITE seq=3 percent=101 bytes=2 att=129 roundtrip_us=28458
+READ percent=60 on=1 disconnects=10 cutoffs=5 expiries=5 last_age_ms=250
+WRITE seq=3 percent=0 bytes=2 att=0 roundtrip_us=27995
+READ percent=0 on=0 disconnects=10 cutoffs=5 expiries=5 last_age_ms=250
+WRITE seq=4 percent=-25 bytes=2 att=0 roundtrip_us=28029
+READ percent=-25 on=1 disconnects=10 cutoffs=5 expiries=5 last_age_ms=250
+WRITE seq=4 percent=80 bytes=2 att=128 roundtrip_us=22125
+READ percent=0 on=0 disconnects=10 cutoffs=5 expiries=6 last_age_ms=250
+WRITE seq=5 percent=70 bytes=2 att=0 roundtrip_us=28075
+CONNECTED scan_link_us=120535 discovery_us=119382
+READ percent=0 on=0 disconnects=11 cutoffs=6 expiries=6 last_age_ms=250
+WRITE seq=1 percent=10 bytes=2 att=0 roundtrip_us=28038
+READ percent=10 on=1 disconnects=11 cutoffs=6 expiries=6 last_age_ms=250
+WRITE seq=2 percent=0 bytes=2 att=0 roundtrip_us=27980
+READ percent=0 on=0 disconnects=11 cutoffs=6 expiries=6 last_age_ms=250
+BLE role=central id=plus sdk=v6.1.1 elf=48fa1e81a258b8115720f6aac7c601861dd4b6980c88f42e87b108b609019f79 free=286304 min=286272 largest=245760 app_stack_left=4440 host_stack_left=3096
+END PASS
+CONNECTED scan_link_us=93737 discovery_us=119359
+READ percent=0 on=0 disconnects=12 cutoffs=6 expiries=6 last_age_ms=250
+WRITE seq=1 percent=80 bytes=1 att=13 roundtrip_us=28143
+WRITE seq=2 percent=60 bytes=2 att=0 roundtrip_us=28305
+READ percent=60 on=1 disconnects=12 cutoffs=6 expiries=6 last_age_ms=250
+WRITE seq=2 percent=0 bytes=2 att=128 roundtrip_us=28092
+WRITE seq=1 percent=0 bytes=2 att=128 roundtrip_us=28398
+WRITE seq=3 percent=101 bytes=2 att=129 roundtrip_us=28425
+READ percent=60 on=1 disconnects=12 cutoffs=6 expiries=6 last_age_ms=250
+WRITE seq=3 percent=0 bytes=2 att=0 roundtrip_us=27982
+READ percent=0 on=0 disconnects=12 cutoffs=6 expiries=6 last_age_ms=250
+WRITE seq=4 percent=-25 bytes=2 att=0 roundtrip_us=28018
+READ percent=-25 on=1 disconnects=12 cutoffs=6 expiries=6 last_age_ms=250
+WRITE seq=4 percent=80 bytes=2 att=128 roundtrip_us=22130
+READ percent=0 on=0 disconnects=12 cutoffs=6 expiries=7 last_age_ms=250
+WRITE seq=5 percent=70 bytes=2 att=0 roundtrip_us=28036
+CONNECTED scan_link_us=105514 discovery_us=119397
+READ percent=0 on=0 disconnects=13 cutoffs=7 expiries=7 last_age_ms=250
+WRITE seq=1 percent=10 bytes=2 att=0 roundtrip_us=28035
+READ percent=10 on=1 disconnects=13 cutoffs=7 expiries=7 last_age_ms=250
+WRITE seq=2 percent=0 bytes=2 att=0 roundtrip_us=28026
+READ percent=0 on=0 disconnects=13 cutoffs=7 expiries=7 last_age_ms=250
+BLE role=central id=plus sdk=v6.1.1 elf=48fa1e81a258b8115720f6aac7c601861dd4b6980c88f42e87b108b609019f79 free=286304 min=286272 largest=245760 app_stack_left=4440 host_stack_left=3096
+END PASS
+CONNECTED scan_link_us=108312 discovery_us=119325
+READ percent=0 on=0 disconnects=14 cutoffs=7 expiries=7 last_age_ms=250
+WRITE seq=1 percent=80 bytes=1 att=13 roundtrip_us=28125
+WRITE seq=2 percent=60 bytes=2 att=0 roundtrip_us=28329
+READ percent=60 on=1 disconnects=14 cutoffs=7 expiries=7 last_age_ms=250
+WRITE seq=2 percent=0 bytes=2 att=128 roundtrip_us=28084
+WRITE seq=1 percent=0 bytes=2 att=128 roundtrip_us=28444
+WRITE seq=3 percent=101 bytes=2 att=129 roundtrip_us=28393
+READ percent=60 on=1 disconnects=14 cutoffs=7 expiries=7 last_age_ms=250
+WRITE seq=3 percent=0 bytes=2 att=0 roundtrip_us=28028
+READ percent=0 on=0 disconnects=14 cutoffs=7 expiries=7 last_age_ms=250
+WRITE seq=4 percent=-25 bytes=2 att=0 roundtrip_us=28014
+READ percent=-25 on=1 disconnects=14 cutoffs=7 expiries=7 last_age_ms=250
+WRITE seq=4 percent=80 bytes=2 att=128 roundtrip_us=22131
+READ percent=0 on=0 disconnects=14 cutoffs=7 expiries=8 last_age_ms=250
+WRITE seq=5 percent=70 bytes=2 att=0 roundtrip_us=28009
+CONNECTED scan_link_us=120500 discovery_us=119396
+READ percent=0 on=0 disconnects=15 cutoffs=8 expiries=8 last_age_ms=250
+WRITE seq=1 percent=10 bytes=2 att=0 roundtrip_us=28050
+READ percent=10 on=1 disconnects=15 cutoffs=8 expiries=8 last_age_ms=250
+WRITE seq=2 percent=0 bytes=2 att=0 roundtrip_us=28006
+READ percent=0 on=0 disconnects=15 cutoffs=8 expiries=8 last_age_ms=250
+BLE role=central id=plus sdk=v6.1.1 elf=48fa1e81a258b8115720f6aac7c601861dd4b6980c88f42e87b108b609019f79 free=286304 min=286272 largest=245760 app_stack_left=4440 host_stack_left=3096
+END PASS
+CONNECTED scan_link_us=132777 discovery_us=119350
+READ percent=0 on=0 disconnects=16 cutoffs=8 expiries=8 last_age_ms=250
+WRITE seq=1 percent=80 bytes=1 att=13 roundtrip_us=28099
+WRITE seq=2 percent=60 bytes=2 att=0 roundtrip_us=28318
+READ percent=60 on=1 disconnects=16 cutoffs=8 expiries=8 last_age_ms=250
+WRITE seq=2 percent=0 bytes=2 att=128 roundtrip_us=28122
+WRITE seq=1 percent=0 bytes=2 att=128 roundtrip_us=28406
+WRITE seq=3 percent=101 bytes=2 att=129 roundtrip_us=28435
+READ percent=60 on=1 disconnects=16 cutoffs=8 expiries=8 last_age_ms=250
+WRITE seq=3 percent=0 bytes=2 att=0 roundtrip_us=28010
+READ percent=0 on=0 disconnects=16 cutoffs=8 expiries=8 last_age_ms=250
+WRITE seq=4 percent=-25 bytes=2 att=0 roundtrip_us=28056
+READ percent=-25 on=1 disconnects=16 cutoffs=8 expiries=8 last_age_ms=250
+WRITE seq=4 percent=80 bytes=2 att=128 roundtrip_us=27129
+READ percent=0 on=0 disconnects=16 cutoffs=8 expiries=9 last_age_ms=250
+WRITE seq=5 percent=70 bytes=2 att=0 roundtrip_us=28055
+CONNECTED scan_link_us=105578 discovery_us=119304
+READ percent=0 on=0 disconnects=17 cutoffs=9 expiries=9 last_age_ms=250
+WRITE seq=1 percent=10 bytes=2 att=0 roundtrip_us=28062
+READ percent=10 on=1 disconnects=17 cutoffs=9 expiries=9 last_age_ms=250
+WRITE seq=2 percent=0 bytes=2 att=0 roundtrip_us=27978
+READ percent=0 on=0 disconnects=17 cutoffs=9 expiries=9 last_age_ms=250
+BLE role=central id=plus sdk=v6.1.1 elf=48fa1e81a258b8115720f6aac7c601861dd4b6980c88f42e87b108b609019f79 free=286304 min=286272 largest=245760 app_stack_left=4440 host_stack_left=3096
+END PASS
+CONNECTED scan_link_us=99004 discovery_us=119337
+READ percent=0 on=0 disconnects=18 cutoffs=9 expiries=9 last_age_ms=250
+WRITE seq=1 percent=80 bytes=1 att=13 roundtrip_us=27838
+WRITE seq=2 percent=60 bytes=2 att=0 roundtrip_us=28097
+READ percent=60 on=1 disconnects=18 cutoffs=9 expiries=9 last_age_ms=250
+WRITE seq=2 percent=0 bytes=2 att=128 roundtrip_us=27767
+WRITE seq=1 percent=0 bytes=2 att=128 roundtrip_us=28217
+WRITE seq=3 percent=101 bytes=2 att=129 roundtrip_us=28208
+READ percent=60 on=1 disconnects=18 cutoffs=9 expiries=9 last_age_ms=250
+WRITE seq=3 percent=0 bytes=2 att=0 roundtrip_us=27724
+READ percent=0 on=0 disconnects=18 cutoffs=9 expiries=9 last_age_ms=250
+WRITE seq=4 percent=-25 bytes=2 att=0 roundtrip_us=27736
+READ percent=-25 on=1 disconnects=18 cutoffs=9 expiries=9 last_age_ms=250
+WRITE seq=4 percent=80 bytes=2 att=128 roundtrip_us=27118
+READ percent=0 on=0 disconnects=18 cutoffs=9 expiries=10 last_age_ms=250
+WRITE seq=5 percent=70 bytes=2 att=0 roundtrip_us=27651
+CONNECTED scan_link_us=105516 discovery_us=119356
+READ percent=0 on=0 disconnects=19 cutoffs=10 expiries=10 last_age_ms=250
+WRITE seq=1 percent=10 bytes=2 att=0 roundtrip_us=27708
+READ percent=10 on=1 disconnects=19 cutoffs=10 expiries=10 last_age_ms=250
+WRITE seq=2 percent=0 bytes=2 att=0 roundtrip_us=27660
+READ percent=0 on=0 disconnects=19 cutoffs=10 expiries=10 last_age_ms=250
+BLE role=central id=plus sdk=v6.1.1 elf=48fa1e81a258b8115720f6aac7c601861dd4b6980c88f42e87b108b609019f79 free=286304 min=286272 largest=245760 app_stack_left=4440 host_stack_left=3096
+END PASS
+BLE role=peripheral id=<boot-name> sdk=v6.1.1 elf=a969a2d0567b050268854993007dfae4e0d34a0e39a088dc6cede5417752c312 free=391992 min=388680 largest=376832 app_stack_left=4864 host_stack_left=4104
+LED percent=0 on=0 disconnects=20 cutoffs=10 expiries=10 last_age_ms=250
+Checks 10, connections 20, accepted 60, rejected 50
+Accepted ATT response (us) min 27651, median 28037, max 43298
+Expiry (ms) min 250, max 250

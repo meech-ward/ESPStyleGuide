@@ -1,0 +1,47 @@
+TRIAL 1
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Detected flash size: 8MB
+WIFI scan_channel=1 rssi=-64
+WIFI disconnected reason=2 rssi=-64
+WIFI disconnected reason=2 rssi=-65
+WIFI disconnected reason=2 rssi=-64
+Console deadline expired
+DEFAULT no lease by 16 seconds
+WIFI lowpower=ESP_OK
+WIFI disconnected reason=2 rssi=-64
+WIFI ip=<lease>
+WIFI status=ESP_OK rssi=-65 heap=8420743 stack=2620
+WIFI drop=ESP_OK
+WIFI disconnected reason=8 rssi=-64
+WIFI ip=<lease>
+TRIAL 2
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Detected flash size: 8MB
+WIFI scan_channel=1 rssi=-65
+WIFI disconnected reason=2 rssi=-65
+WIFI disconnected reason=2 rssi=-64
+WIFI disconnected reason=2 rssi=-64
+Console deadline expired
+DEFAULT no lease by 16 seconds
+WIFI lowpower=ESP_OK
+WIFI ip=<lease>
+WIFI status=ESP_OK rssi=-64 heap=8420763 stack=2612
+WIFI drop=ESP_OK
+WIFI disconnected reason=8 rssi=-64
+WIFI ip=<lease>
+TRIAL 3
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Detected flash size: 8MB
+WIFI scan_channel=1 rssi=-64
+WIFI disconnected reason=2 rssi=-65
+WIFI disconnected reason=2 rssi=-65
+WIFI disconnected reason=2 rssi=-64
+Console deadline expired
+DEFAULT no lease by 16 seconds
+WIFI lowpower=ESP_OK
+WIFI disconnected reason=2 rssi=-64
+WIFI ip=<lease>
+WIFI status=ESP_OK rssi=-64 heap=8420775 stack=2612
+WIFI drop=ESP_OK
+WIFI disconnected reason=8 rssi=-64
+WIFI ip=<lease>

@@ -1,0 +1,9 @@
+BENCH store=littlefs object=1040 sample=40 elf=21a7e00c58be134413084efd1254ef2418ab8a0ad07661205c43770132d9ee3c
+OPEN capacity=3840 depth=0 us=173099 bytes=160 erases=2
+PHASE steady depth=0 writes=512 sum_us=28957407 max_us=260362 acks=512 ack_us=5261959 ack_max=192584 wall_us=36839968 task_us=31881453 bytes=992400 erases=486 stack=6484 heap=468328
+PHASE full depth=3840 writes=3841 sum_us=266574764 max_us=1192667 acks=1 ack_us=15932 ack_max=15932 wall_us=267903400 task_us=240040055 bytes=7622736 erases=3647 stack=6484 heap=468328
+END PASS
+BENCH store=littlefs object=1040 sample=40 elf=21a7e00c58be134413084efd1254ef2418ab8a0ad07661205c43770132d9ee3c
+OPEN capacity=3840 depth=3840 us=1290500 bytes=0 erases=0
+PHASE drain depth=0 writes=0 sum_us=0 max_us=0 acks=3840 ack_us=77788303 ack_max=1400622 wall_us=102970198 task_us=87833831 bytes=150624 erases=37 stack=6468 heap=468328
+END PASS

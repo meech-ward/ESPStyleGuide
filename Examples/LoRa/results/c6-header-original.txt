@@ -1,0 +1,6 @@
+WIO begin chip=esp32c6 carrier=header reset=2 busy=21 cs=22 elf=0a6384f84ce1d42fff1fbafdf2f58b24e80f885d6663c05eb01fa7c361b9f3c5
+WIO step=reset-status rx=aa2a00 result=command
+WIO begin chip=esp32c6 carrier=header reset=2 busy=21 cs=22 elf=0a6384f84ce1d42fff1fbafdf2f58b24e80f885d6663c05eb01fa7c361b9f3c5
+WIO step=reset-status rx=aa2a00 result=command
+WIO begin chip=esp32c6 carrier=header reset=2 busy=21 cs=22 elf=0a6384f84ce1d42fff1fbafdf2f58b24e80f885d6663c05eb01fa7c361b9f3c5
+WIO step=reset-status rx=aa2a00 result=command

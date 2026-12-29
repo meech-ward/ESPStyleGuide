@@ -1,0 +1,38 @@
+FLASH verified elf=1386fafdb68b73ef3bc985f2c5a1904afa400326f52485286c041b07b171680a
+TRIAL count=6 outage=0
+INFO boot=45dfc61203306bfb source=scd4x generation=6 heap=307256 min_heap=293632 largest=286720 http_stack=4156 sample_stack=4960 monitor_stack=2688 fifo_bytes=272 capacity=6
+PROGRESS first=13 requested=10 offered=10 pending=0 dropped=4 running=0 error=0
+SAMPLE boot=45dfc61203306bfb seq=22 ppm=897 temp_mc=21852 rh_milli=38741 age_ms=1898 error=0
+START first=23 count=6 boot=45dfc61203306bfb
+ITEM seq=23 ppm=959 temp_mc=23943 rh_milli=34853 time_ms=155424
+COMMIT seq=23 result=inserted
+INFO boot=45dfc61203306bfb source=scd4x generation=7 heap=306056 min_heap=293632 largest=286720 http_stack=4156 sample_stack=4960 monitor_stack=2688 fifo_bytes=272 capacity=6
+ITEM seq=23 ppm=959 temp_mc=23943 rh_milli=34853 time_ms=155424
+COMMIT seq=23 result=duplicate
+SAMPLE boot=45dfc61203306bfb seq=23 ppm=959 temp_mc=23943 rh_milli=34853 age_ms=98 error=0
+ACK seq=23 REMOVED
+ITEM seq=24 ppm=935 temp_mc=23601 rh_milli=35384 time_ms=160324
+COMMIT seq=24 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=24 ppm=935 temp_mc=23601 rh_milli=35384 age_ms=234 error=0
+ACK seq=24 REMOVED
+ITEM seq=25 ppm=927 temp_mc=23403 rh_milli=35825 time_ms=164954
+COMMIT seq=25 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=25 ppm=927 temp_mc=23403 rh_milli=35825 age_ms=95 error=0
+ACK seq=25 REMOVED
+ITEM seq=26 ppm=923 temp_mc=23222 rh_milli=36269 time_ms=169854
+COMMIT seq=26 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=26 ppm=923 temp_mc=23222 rh_milli=36269 age_ms=205 error=0
+ACK seq=26 REMOVED
+ITEM seq=27 ppm=919 temp_mc=23029 rh_milli=36660 time_ms=174484
+COMMIT seq=27 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=27 ppm=919 temp_mc=23029 rh_milli=36660 age_ms=36 error=0
+ACK seq=27 REMOVED
+ITEM seq=28 ppm=916 temp_mc=22856 rh_milli=36970 time_ms=179114
+COMMIT seq=28 result=inserted
+SAMPLE boot=45dfc61203306bfb seq=28 ppm=916 temp_mc=22856 rh_milli=36970 age_ms=135 error=0
+ACK seq=28 REMOVED
+PROGRESS first=23 requested=6 offered=6 pending=0 dropped=0 running=0 error=0
+SAMPLE boot=45dfc61203306bfb seq=28 ppm=916 temp_mc=22856 rh_milli=36970 age_ms=584 error=0
+INFO boot=45dfc61203306bfb source=scd4x generation=7 heap=307264 min_heap=291500 largest=286720 http_stack=4156 sample_stack=4960 monitor_stack=2688 fifo_bytes=272 capacity=6
+SQLITE boot=45dfc61203306bfb first=23 stored=6 missing=[] sha256=2ba06ebaf8d722de0abb6ee7aefd66ea8e45f16e91016e28763a00091b8cf9c4
+PASS

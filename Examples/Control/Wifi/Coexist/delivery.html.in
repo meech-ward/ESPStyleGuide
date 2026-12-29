@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>AirStation · Reading delivery</title>
+<style>
+:root {
+  font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-variant-numeric:tabular-nums;
+  --ink:#173538; --dim:#526b6b; --edge:#d8e3df; --teal:#087368;
+  --rust:#9e4313; --blue:#3556ae; --wash:#eef5f2;
+  color:var(--ink); background:#f3f6f4;
+}
+* {box-sizing:border-box}
+body,h1,h2,p,dl,dd {margin:0}
+.wrap {max-width:1130px; margin:auto; padding-inline:28px}
+header {background:white; border-bottom:1px solid var(--edge)}
+.flex {display:flex; flex-wrap:wrap; align-items:center; gap:10px}
+.split {justify-content:space-between}
+header .wrap {min-height:66px}
+.brand {font-size:19px; font-weight:680; letter-spacing:-.04em}
+.brand svg {background:var(--teal); border-radius:9px}
+.note,dt,small {color:var(--dim); font-size:13px}
+h1,h2 {font-weight:670; letter-spacing:-.036em; line-height:1.2}
+h1 {font-size:clamp(30px,4vw,40px); margin:30px 0 8px}
+h2 {font-size:20px}
+button,summary {font:inherit; color:inherit; cursor:pointer; font-weight:600}
+button {min-height:40px; font-size:14px; padding:7px 14px; border:1px solid var(--edge);
+        border-radius:9px; background:white; overflow-wrap:anywhere}
+button:hover:not(:disabled) {border-color:var(--teal); background:var(--wash)}
+button:disabled {cursor:default; opacity:.38}
+:focus-visible {outline:3px solid var(--blue); outline-offset:3px}
+#stages {margin:24px 0 13px; gap:7px}
+#stages button[aria-pressed=true] {color:white; background:var(--ink); border-color:var(--ink)}
+.panel {border:1px solid var(--edge); border-radius:16px; background:white; box-shadow:0 2px 4px #28473905}
+.main {padding:23px 26px 0}
+#overlap {font-size:14px; color:var(--dim)}
+#overlap strong {color:var(--teal)}
+#plot {margin:20px 0 10px; border-radius:5px; touch-action:pan-y; user-select:none}
+.line {display:grid; grid-template-columns:200px minmax(0,1fr); align-items:center; gap:16px}
+.line+.line {margin-top:15px}
+#lanes+.line {margin-top:8px}
+.label {font-size:14px; font-weight:620; line-height:1.2}
+.label small {display:block; margin-top:4px; font-weight:400}
+.count {font-size:17px; font-weight:650; letter-spacing:-.03em}
+.count span {font-size:13px; color:var(--dim); font-weight:450}
+.track {display:flex; height:36px; position:relative; cursor:crosshair}
+.cell {flex:1; min-width:0; background:#138478; position:relative;
+       margin-inline:.5px; border-radius:2px}
+.gap {background:repeating-linear-gradient(120deg,#fff0da 0 3px,#b9581c 3px 5px); box-shadow:inset 0 0 0 1px #b9581c}
+.read {background:var(--blue); border-radius:18px}
+.stale::after,.diamond {display:inline-block; width:8px; height:8px;
+       transform:rotate(45deg); background:var(--ink); box-shadow:0 0 0 1.5px white}
+.stale::after {content:""; position:absolute; top:calc(50% - 4px); left:calc(50% - 4px); z-index:1}
+.cell.selected {outline:2px solid var(--ink); outline-offset:1px; box-shadow:0 0 0 1px white; z-index:2}
+#ticks {height:19px; position:relative; font-size:12px; color:var(--dim)}
+#ticks span {position:absolute; transform:translateX(-50%)}
+.legend {gap:9px 22px; margin:16px 0 22px}
+.legend span {display:inline-flex; align-items:center; gap:7px}
+.legend i:not(.diamond) {width:14px; height:12px; border-radius:3px}
+.legend .read {border-radius:10px!important}
+.solid {background:#138478}
+.inspect {margin-inline:-26px; padding:20px 26px; background:#f6faf8;
+          border-radius:0 0 16px 16px; border-top:1px solid var(--edge)}
+.nav {gap:6px}
+.nav button {font-size:20px; line-height:1; padding:5px; width:40px}
+#number {font-size:20px; font-weight:650; min-width:62px; text-align:center; letter-spacing:-.04em}
+#stage {font-size:14px; color:var(--dim); margin-left:6px; overflow-wrap:anywhere}
+.reference {gap:9px 20px; font-weight:610}
+.reference span {white-space:nowrap}
+.reference small {font-weight:450}
+dl {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); margin-top:18px; gap:10px}
+dl div+div {border-left:1px solid var(--edge); padding-left:22px}
+dd {font-size:16px; font-weight:640; color:var(--teal); margin-top:3px}
+.absent {color:var(--rust)}
+#jumps {gap:8px; margin-top:14px}
+#jumps button {display:flex; gap:7px; align-items:center; flex-wrap:wrap; font-size:13px; min-height:38px}
+#jumps button[aria-current=true] {border-color:var(--ink); box-shadow:inset 0 0 0 1px var(--ink)}
+.events {padding:24px 3px}
+.events p {max-width:90ch; margin-top:12px}
+details {margin-bottom:34px}
+summary {padding:15px 22px}
+.scroll {max-height:370px; overflow:auto; border-radius:0 0 15px 15px}
+table {border-spacing:0; width:100%; text-align:left; white-space:nowrap; font-size:13px}
+th,td {padding:9px 13px; border-top:1px solid var(--edge)}
+thead th {position:sticky; top:0; background:var(--wash)}
+tbody tr:hover {background:#f5faf8}
+@media(max-width:760px){
+  .wrap {padding-inline:16px}
+  header .wrap {min-height:56px}
+  .main {padding:18px 16px 0}
+  .inspect {margin-inline:-16px; padding:15px 16px}
+  #stages {gap:5px; margin-top:17px}
+  #stages button {padding:7px 10px; font-size:13px}
+  .line {grid-template-columns:minmax(0,1fr); gap:7px}
+  .label small {display:inline; margin-left:7px}
+  .line+.line {margin-top:15px}
+  .track {height:30px}
+  .line:last-child .note {display:none}
+  .legend {gap:8px 15px; margin:12px 0 16px}
+  .reference {width:100%; gap:6px 12px; font-size:14px}
+  .reference>small {width:100%}
+  .cell {margin:0; border-radius:0; box-shadow:inset 0 0 0 .3px #ffffff78}
+  .cell.gap {background:repeating-linear-gradient(120deg,#fce0ba 0 3px,#b45118 3px 6px)}
+  .cell.gap::before,.cell.read::before {content:""; position:absolute; width:7px; height:5px;
+       left:calc(50% - 3.5px); top:-4px; background:var(--rust); border-radius:1px; z-index:3}
+  .cell.read::before {top:auto; bottom:-4px; background:var(--blue); border-radius:6px}
+  .cell.read {border-radius:6px}
+  .cell.selected {outline-offset:0}
+  .stale::after {width:6px; height:6px; top:calc(50% - 3px); left:calc(50% - 3px)}
+  dl div+div {padding-left:10px}
+  dt {font-size:12px}
+  dd {font-size:14px}
+}
+@media(max-width:490px){
+  #stages {display:grid; grid-template-columns:repeat(3,minmax(0,1fr))}
+  #stages button {padding:5px; line-height:1.2}
+  h1 {margin-top:21px}
+  dl {display:block; margin-top:10px}
+  dl div,dl div+div {display:flex; align-items:baseline; justify-content:space-between;
+      gap:14px; border:0; border-top:1px solid var(--edge); padding:4px 0}
+  dd {text-align:right}
+  .brand {font-size:17px}
+}
+@media(forced-colors:active){
+  .cell,.legend i {border:1px solid CanvasText}
+  .cell.selected {outline-color:Highlight}
+  #stages button[aria-pressed=true] {outline:2px solid Highlight}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap flex split">
+    <div class="brand flex">
+      <svg width="33" height="33" viewBox="0 0 33 33" aria-hidden="true">
+        <path d="M6 17h5l3-8 5 15 3-8h5" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </svg>AirStation
+    </div>
+    <span class="note">SCD40 · Offline replay</span>
+  </div>
+</header>
+<main class="wrap">
+  <h1>Reading delivery</h1>
+  <p id="intro"></p>
+  <noscript>Enable JavaScript to explore these local readings.</noscript>
+  <div id="stages" class="flex" role="group" aria-label="Zoom to a test stage"></div>
+  <section class="panel main" aria-label="Delivery comparison">
+    <div class="flex split"><h2 id="interval"></h2><p id="overlap"></p></div>
+    <div id="plot" role="slider" tabindex="0" aria-label="Inspect reference sequence" aria-describedby="help counts">
+      <div id="lanes"></div>
+      <div class="line"><span class="note">Sequence</span><div id="ticks"></div></div>
+    </div>
+    <span id="counts" hidden></span>
+    <div class="legend flex note">
+      <span><i class="solid"></i>Delivered</span><span><i class="gap"></i>Gap</span>
+      <span><i class="read"></i>BLE read</span><span><i class="diamond"></i>Marked stale</span>
+      <span id="help">Select a column or use the arrow keys.</span>
+    </div>
+    <div class="inspect">
+      <div class="flex split">
+        <div class="flex nav">
+          <button id="back" aria-label="Previous reading">←</button>
+          <span id="number"></span>
+          <button id="forward" aria-label="Next reading">→</button>
+          <span id="stage"></span>
+        </div>
+        <div class="reference flex"><small>Reference reading</small>
+          <span id="co2"></span><span id="temp"></span><span id="rh"></span>
+        </div>
+      </div>
+      <dl id="status"></dl>
+      <span id="announce" aria-live="polite" style="position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden"></span>
+    </div>
+  </section>
+  <section class="events">
+    <h2>Gaps and changes</h2>
+    <p id="finding" hidden></p>
+    <div id="jumps" class="flex"></div>
+    <p class="note">A gap means the destination’s records do not contain that sequence. The HTTP display polls for the latest reading and can skip an intermediate value. A stale marker means the device reported that reading as stale. It still counts as delivered.</p>
+  </section>
+  <details class="panel">
+    <summary id="summary">Reference readings</summary>
+    <div class="scroll" role="region" tabindex="0" aria-label="Scrollable readings">
+      <table aria-label="Reference readings and delivery by destination">
+        <thead><tr><th>Seq.</th><th>Stage</th><th>CO₂ (ppm)</th><th>°C</th><th>RH (%)</th><th>SQLite</th><th>BLE</th><th>Display</th></tr></thead>
+        <tbody id="records"></tbody>
+      </table>
+    </div>
+  </details>
+</main>
+<script type="application/json" id="data">__READINGS__</script>
+<script>
+"use strict";
+const byId = id => document.getElementById(id);
+const all = JSON.parse(byId("data").textContent);
+const plot = byId("plot");
+const channels = [
+  ["stored", "SQLite", "WebSocket", "Stored"],
+  ["ble", "BLE", "Subscriber", "Notification"],
+  ["display", "Display", "HTTP", "Observed"]
+];
+let rows = all, selected, stageButton;
+const complete = row => row.stored && row.ble && row.display;
+const decimal = milli => (milli / 1000).toFixed(3);
+const interval = (first,last) => "#" + first + (first === last ? "" : "–" + last);
+
+function add(parent, tag, text = "", style = "") {
+  const node = document.createElement(tag);
+  node.className = style;
+  node.textContent = text;
+  parent.append(node);
+  return node;
+}
+
+function status(row, [key, name, source, ok]) {
+  if (!row[key]) return key === "stored" ? "Missing" : "Not observed";
+  const value = row[key] === "read" ? "Read" : ok;
+  return value + (row[key + "_stale"] ? " · Marked stale" : "");
+}
+
+function inspect(index) {
+  selected = Math.max(0, Math.min(rows.length - 1, index));
+  const row = rows[selected];
+  for (const track of plot.querySelectorAll(".track")) {
+    track.querySelector(".selected")?.classList.remove("selected");
+    track.children[selected].classList.add("selected");
+  }
+  byId("back").disabled = selected === 0;
+  byId("forward").disabled = selected === rows.length - 1;
+  byId("number").textContent = "#" + row.seq;
+  byId("stage").textContent = row.stage;
+  byId("co2").textContent = row.ppm + " ppm CO₂";
+  byId("temp").textContent = decimal(row.temp_mc) + " °C";
+  byId("rh").textContent = decimal(row.rh_milli) + "% RH";
+  const description = ["Sequence " + row.seq, row.stage, "Reference", byId("co2").textContent,
+                       byId("temp").textContent, byId("rh").textContent];
+  channels.forEach((channel, i) => {
+    const value = status(row, channel);
+    const field = byId("status").children[i].querySelector("dd");
+    field.textContent = value;
+    field.classList.toggle("absent", !row[channel[0]]);
+    description.push(channel[1] + " " + value);
+  });
+  for (const button of byId("jumps").children) {
+    const inside = selected >= button.dataset.first && selected <= button.dataset.last;
+    button.setAttribute("aria-current", String(inside));
+  }
+  plot.setAttribute("aria-valuenow", row.seq);
+  plot.setAttribute("aria-valuetext", description.join(", "));
+  if (document.activeElement !== plot) byId("announce").textContent = description.join(", ");
+}
+
+function ticks() {
+  const axis = byId("ticks");
+  axis.replaceChildren();
+  const labels = Math.min(rows.length, Math.max(2, Math.floor(axis.clientWidth / 48)));
+  for (let tick = 0; tick < labels; tick++) {
+    const i = Math.round(tick * (rows.length - 1) / Math.max(1, labels - 1));
+    const label = add(axis, "span", rows[i].seq);
+    label.style.left = ((i + .5) * 100 / rows.length) + "%";
+  }
+}
+
+function drawLane([key, name, source]) {
+  const line = add(byId("lanes"), "div", "", "line");
+  const label = add(line, "div", "", "flex split");
+  add(add(label, "span", name, "label"), "small", source);
+  add(add(label, "span", rows.filter(row => row[key]).length, "count"), "span", " / " + rows.length);
+  const track = add(line, "div", "", "track");
+  for (const row of rows) {
+    const kind = !row[key] ? "gap" : row[key] === "read" ? "read" : "";
+    add(track, "span", "", "cell " + kind + (row[key + "_stale"] ? " stale" : ""));
+  }
+}
+
+function drawJumps() {
+  const jumps = byId("jumps");
+  jumps.replaceChildren();
+  const absent = rows.filter(row => !row.stored);
+  const alsoSeen = absent.filter(row => row.ble && row.display).length;
+  const finding = byId("finding");
+  finding.hidden = absent.length === 0;
+  finding.textContent = absent.length === 1
+    ? "One reading is missing from SQLite."
+    : "The BLE subscriber and HTTP display both saw " + alsoSeen + " of " +
+      absent.length + " readings missing from SQLite.";
+  const events = [];
+  function collect(label, matches, style) {
+    for (let i = 0; i < rows.length; i++) {
+      if (!matches(rows[i])) continue;
+      const first = i;
+      while (i + 1 < rows.length && matches(rows[i + 1])) i++;
+      events.push({first, last:i, label, style});
+    }
+  }
+  for (const [key, name] of channels) collect(name + " gap", row => !row[key], "absent");
+  collect("BLE read", row => row.ble === "read", "");
+  collect("BLE stale", row => row.ble_stale, "");
+  collect("Display stale", row => row.display_stale, "");
+  for (const {first, last, label, style} of events.sort((a,b) => a.first - b.first)) {
+    const button = add(jumps, "button", interval(rows[first].seq, rows[last].seq));
+    add(button, "span", label, style);
+    button.dataset.first = first;
+    button.dataset.last = last;
+    button.onclick = () => inspect(first);
+  }
+  if (!events.length) jumps.textContent = "All three destinations received every sequence in this view.";
+}
+
+function drawTable() {
+  const body = byId("records");
+  body.replaceChildren();
+  byId("summary").textContent = "Reference readings in view (" + rows.length + ")";
+  for (const row of rows) {
+    const tr = add(body, "tr");
+    add(tr, "th", row.seq).scope = "row";
+    for (const value of [row.stage, row.ppm, decimal(row.temp_mc), decimal(row.rh_milli)]) add(tr, "td", value);
+    for (const channel of channels) add(tr, "td", status(row, channel), row[channel[0]] ? "" : "absent");
+  }
+}
+
+function show(button, slice) {
+  const previous = rows[selected]?.seq;
+  rows = slice;
+  stageButton?.setAttribute("aria-pressed", "false");
+  stageButton = button;
+  stageButton.setAttribute("aria-pressed", "true");
+  const start = rows[0].seq, end = rows.at(-1).seq;
+  plot.setAttribute("aria-valuemin", start);
+  plot.setAttribute("aria-valuemax", end);
+  byId("interval").textContent = "Sequence " + interval(start, end);
+  byId("overlap").replaceChildren();
+  add(byId("overlap"), "strong", rows.filter(complete).length + " of " + rows.length);
+  byId("overlap").append(" reached all three");
+  byId("lanes").replaceChildren();
+  channels.forEach(drawLane);
+  byId("counts").textContent = channels.map(([key, name]) =>
+    name + " received " + rows.filter(row => row[key]).length + " of " + rows.length).join(". ");
+  ticks();
+  drawJumps();
+  drawTable();
+  const retained = rows.findIndex(row => row.seq === previous);
+  inspect(retained >= 0 ? retained : rows.findIndex(row => !complete(row)));
+}
+
+byId("back").onclick = () => inspect(selected - 1);
+byId("forward").onclick = () => inspect(selected + 1);
+plot.onkeydown = event => {
+  const keys = {ArrowLeft:-1, ArrowDown:-1, ArrowRight:1, ArrowUp:1,
+                PageUp:10, PageDown:-10, Home:-rows.length, End:rows.length};
+  if (!Object.hasOwn(keys, event.key)) return;
+  event.preventDefault();
+  inspect(selected + keys[event.key]);
+};
+function point(event) {
+  const box = plot.querySelector(".track").getBoundingClientRect();
+  inspect(Math.floor((event.clientX - box.left) * rows.length / box.width));
+}
+plot.onpointerdown = event => {
+  if (!event.isPrimary || event.button !== 0 || !event.target.closest(".track")) return;
+  plot.focus({preventScroll:true});
+  plot.setPointerCapture(event.pointerId);
+  point(event);
+};
+plot.onpointermove = event => {
+  if (plot.hasPointerCapture(event.pointerId)) point(event);
+};
+new ResizeObserver(ticks).observe(byId("ticks"));
+
+byId("intro").textContent = "Compare " + all.length +
+  (all.length === 1 ? " reference reading" : " reference readings") +
+  " by sequence. Each column follows one reading across logs, independent of device clocks.";
+for (const [key, name, source] of channels) {
+  const pair = add(byId("status"), "div");
+  add(pair, "dt", name + " · " + source);
+  add(pair, "dd");
+}
+function stage(label, slice) {
+  const button = add(byId("stages"), "button", label);
+  button.setAttribute("aria-pressed", "false");
+  button.onclick = () => show(button, slice);
+  return button;
+}
+const unfiltered = stage("Full run", all);
+for (let i = 0; i < all.length; i++) {
+  const first = i;
+  while (all[i + 1]?.stage === all[first].stage) i++;
+  stage(all[first].stage, all.slice(first, i + 1));
+}
+show(unfiltered, all);
+</script>
+</body>
+</html>

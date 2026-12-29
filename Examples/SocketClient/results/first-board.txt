@@ -1,0 +1,64 @@
+FLASH verified elf=0624d1149a47ce7d0af6a546c24064409f7f4f5f27e415b8205ec77e15608df5
+# USB start
+WIFI source=ok
+WS connected session=1
+E (11574) transport_ws: Error read data(-1)
+WS end attempt=1 session=1 reason=read replies=7 delay_ms=250 heap=320856 minimum=313872 largest=303104 stack=4848
+E (11834) transport_ws: Sec-WebSocket-Accept not found
+WS end attempt=2 session=1 reason=connect replies=0 delay_ms=500 heap=320272 minimum=313872 largest=303104 stack=4848
+E (12354) transport_ws: Sec-WebSocket-Accept not found
+WS end attempt=3 session=1 reason=connect replies=0 delay_ms=1000 heap=320272 minimum=311632 largest=303104 stack=4848
+E (13364) transport_ws: Sec-WebSocket-Accept not found
+WS end attempt=4 session=1 reason=connect replies=0 delay_ms=2000 heap=320848 minimum=311632 largest=303104 stack=4848
+E (15374) transport_ws: Sec-WebSocket-Accept not found
+WS end attempt=5 session=1 reason=connect replies=0 delay_ms=4000 heap=320272 minimum=311632 largest=303104 stack=4848
+E (19404) transport_ws: Sec-WebSocket-Accept not found
+WS end attempt=6 session=1 reason=connect replies=0 delay_ms=4000 heap=320520 minimum=311620 largest=303104 stack=4848
+E (23404) transport_ws: Sec-WebSocket-Accept not found
+WS end attempt=7 session=1 reason=connect replies=0 delay_ms=4000 heap=320848 minimum=311620 largest=303104 stack=4848
+WS connected session=2
+WS end attempt=8 session=2 reason=close replies=3 delay_ms=250 heap=317524 minimum=311620 largest=303104 stack=4848
+WS connected session=3
+WS end attempt=9 session=3 reason=size replies=1 delay_ms=250 heap=320396 minimum=311620 largest=303104 stack=4848
+WS connected session=4
+WS end attempt=10 session=4 reason=size replies=1 delay_ms=250 heap=320068 minimum=311620 largest=303104 stack=4848
+WS connected session=5
+WS end attempt=11 session=5 reason=kind replies=1 delay_ms=250 heap=320104 minimum=311620 largest=303104 stack=4848
+WS connected session=6
+WS end attempt=12 session=6 reason=order replies=1 delay_ms=250 heap=319892 minimum=311620 largest=303104 stack=4848
+WS connected session=7
+WS end attempt=13 session=7 reason=alphabet replies=1 delay_ms=250 heap=319680 minimum=311620 largest=303104 stack=4848
+WS connected session=8
+WS end attempt=14 session=8 reason=empty replies=1 delay_ms=250 heap=319468 minimum=311620 largest=294912 stack=4848
+WS connected session=9
+WS end attempt=15 session=9 reason=incomplete replies=1 delay_ms=250 heap=319008 minimum=311620 largest=294912 stack=4848
+# USB drop
+WIFI disconnected reason=8 rssi=-64
+WIFI drop=ESP_OK
+E (44774) transport_base: tcp_read error, errno=Software caused connection abort
+E (44774) transport_ws: Error read data(-2)
+WS end attempt=18 session=12 reason=read replies=1 delay_ms=250 heap=319800 minimum=311616 largest=294912 stack=4848
+E (45024) esp-tls: [sock=54] connect() error: Host is unreachable
+E (45024) transport_base: Failed to open a new connection: 32772
+E (45024) transport_ws: Error connecting to host <IPv4>:8123
+WS end attempt=19 session=12 reason=connect replies=0 delay_ms=500 heap=319800 minimum=311616 largest=294912 stack=4848
+E (45524) esp-tls: [sock=54] connect() error: Host is unreachable
+E (45524) transport_base: Failed to open a new connection: 32772
+E (45524) transport_ws: Error connecting to host <IPv4>:8123
+WS end attempt=20 session=12 reason=connect replies=0 delay_ms=1000 heap=319800 minimum=311616 largest=294912 stack=4848
+E (46524) esp-tls: [sock=54] connect() error: Host is unreachable
+E (46524) transport_base: Failed to open a new connection: 32772
+E (46524) transport_ws: Error connecting to host <IPv4>:8123
+WS end attempt=21 session=12 reason=connect replies=0 delay_ms=2000 heap=318824 minimum=311616 largest=294912 stack=4848
+WIFI ip=<IPv4>
+E (50544) transport_ws: Error read response for Upgrade header
+WS end attempt=22 session=12 reason=connect replies=0 delay_ms=4000 heap=318232 minimum=311616 largest=294912 stack=4848
+E (56554) transport_ws: Error read response for Upgrade header
+WS end attempt=23 session=12 reason=connect replies=0 delay_ms=4000 heap=318020 minimum=311616 largest=294912 stack=4848
+E (62564) esp-tls: [sock=54] select() timeout
+E (62564) transport_base: Failed to open a new connection: 32774
+E (62564) transport_ws: Error connecting to host <IPv4>:8123
+WS end attempt=24 session=12 reason=connect replies=0 delay_ms=4000 heap=318384 minimum=311616 largest=294912 stack=4848
+E (68574) esp-tls: [sock=54] select() timeout
+# USB stop
+WIFI source=ok

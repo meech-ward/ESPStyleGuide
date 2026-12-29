@@ -1,0 +1,12 @@
+WAKE image chip=esp32c6 elf=9d8873b75d769000bde2e980fdcda08765d81045cba3c1520875013b94d7f85a
+WAKE idle
+WAKE armed REVERSE 775f134c
+WAKE image chip=esp32c6 elf=9d8873b75d769000bde2e980fdcda08765d81045cba3c1520875013b94d7f85a
+WAKE recovered run=775f134c reset=deep timer_bit=16
+WAKE light step=1 request_us=1000000 elapsed_us=999399 uptime_us=2491937 causes=16
+WAKE light step=2 request_us=500000 elapsed_us=499515 uptime_us=2991475 causes=16
+WAKE light step=3 request_us=100000 elapsed_us=99597 uptime_us=3091076 causes=16
+WAKE deep step=1 request_us=500000 elapsed_us=575801 uptime_us=2883 causes=16
+WAKE deep step=2 request_us=1500000 elapsed_us=1575797 uptime_us=2884 causes=16
+WAKE deep step=3 request_us=3000000 elapsed_us=3075892 uptime_us=2888 causes=16
+WAKE end stack=3680

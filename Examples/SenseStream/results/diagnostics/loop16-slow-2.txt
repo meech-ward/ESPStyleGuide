@@ -1,0 +1,4 @@
+LOOP transport=ws case=SLOW
+END camera=0 acquired=40 returned=40 replaced=32 video=8 camera_us=1599917 hold_us=1234 mic=0 blocks=0 dropped=0 dma=0 audio=0 mic_us=0 send_us=1754576 credit_us=7188 free=312799 min=250464 largest=237568 psram=8123960 slots=3 stack=4636 camera_stack=4540 mic_stack=0
+SINK video=8 audio=0 jpeg_bytes=43151 pcm_bytes=0 video_age=473553 audio_age=0 recovery_us=0 elapsed_us=2372011 stack=5548
+LOOP END PASS

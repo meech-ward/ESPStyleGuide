@@ -1,0 +1,377 @@
+0 C6 77
+0 C6 LIGHT local peer=d005ca02
+0 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+0 >S3 HELLO
+1 C6 LIGHT local peer=d005ca02
+1 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+1 C6 LIGHT local peer=d005ca02
+6 S3 BLE role=central id=sense sdk=v6.1.1 elf=d027c2fedb1f9e9c59e08622828b4ad805c0f70b6b7ed62f4e43eba2b71d8b98 free=285648 min=285616 largest=245760 app_stack_left=4512 host_stack_left=3088
+6 >S3 HOLD d005ca02
+115 C6 WIFLIGHT BLE connected session=1
+219 S3 CONNECTED scan_link_us=92358 discovery_us=119383
+249 S3 READ percent=0 on=0 disconnects=0 cutoffs=0 expiries=0 last_age_ms=0
+279 S3 WRITE seq=1 percent=60 bytes=5 att=0 roundtrip_us=28229
+369 S3 WRITE seq=2 percent=60 bytes=5 att=0 roundtrip_us=19146
+474 S3 WRITE seq=3 percent=60 bytes=5 att=0 roundtrip_us=24136
+574 C6 LIGHT local peer=d005ca02
+576 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+579 S3 WRITE seq=4 percent=60 bytes=5 att=0 roundtrip_us=29154
+669 S3 WRITE seq=5 percent=60 bytes=5 att=0 roundtrip_us=19146
+774 S3 WRITE seq=6 percent=60 bytes=5 att=0 roundtrip_us=24132
+879 S3 WRITE seq=7 percent=60 bytes=5 att=0 roundtrip_us=29128
+969 S3 WRITE seq=8 percent=60 bytes=5 att=0 roundtrip_us=19230
+1074 S3 WRITE seq=9 percent=60 bytes=5 att=0 roundtrip_us=24168
+1179 S3 WRITE seq=10 percent=60 bytes=5 att=0 roundtrip_us=29148
+1269 S3 WRITE seq=11 percent=60 bytes=5 att=0 roundtrip_us=19165
+1374 S3 WRITE seq=12 percent=60 bytes=5 att=0 roundtrip_us=24144
+1479 S3 WRITE seq=13 percent=60 bytes=5 att=0 roundtrip_us=29154
+1569 S3 WRITE seq=14 percent=60 bytes=5 att=0 roundtrip_us=19143
+1674 C6 LIGHT local peer=d005ca02
+1674 S3 WRITE seq=15 percent=60 bytes=5 att=0 roundtrip_us=24155
+1676 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+1779 S3 WRITE seq=16 percent=60 bytes=5 att=0 roundtrip_us=29161
+1869 S3 WRITE seq=17 percent=60 bytes=5 att=0 roundtrip_us=19160
+1974 S3 WRITE seq=18 percent=60 bytes=5 att=0 roundtrip_us=24188
+2079 S3 WRITE seq=19 percent=60 bytes=5 att=0 roundtrip_us=29163
+2169 S3 WRITE seq=20 percent=60 bytes=5 att=0 roundtrip_us=19164
+2274 S3 WRITE seq=21 percent=60 bytes=5 att=0 roundtrip_us=24160
+2379 S3 WRITE seq=22 percent=60 bytes=5 att=0 roundtrip_us=29154
+2469 S3 WRITE seq=23 percent=60 bytes=5 att=0 roundtrip_us=19173
+2574 S3 WRITE seq=24 percent=60 bytes=5 att=0 roundtrip_us=24159
+2679 S3 WRITE seq=25 percent=60 bytes=5 att=0 roundtrip_us=29173
+2769 S3 WRITE seq=26 percent=60 bytes=5 att=0 roundtrip_us=19158
+2774 C6 LIGHT local peer=d005ca02
+2776 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+2874 S3 WRITE seq=27 percent=60 bytes=5 att=0 roundtrip_us=24153
+2979 S3 WRITE seq=28 percent=60 bytes=5 att=0 roundtrip_us=29179
+3069 S3 WRITE seq=29 percent=60 bytes=5 att=0 roundtrip_us=19183
+3174 S3 WRITE seq=30 percent=60 bytes=5 att=0 roundtrip_us=24141
+3279 S3 WRITE seq=31 percent=60 bytes=5 att=0 roundtrip_us=29148
+3369 S3 WRITE seq=32 percent=60 bytes=5 att=0 roundtrip_us=19145
+3474 S3 WRITE seq=33 percent=60 bytes=5 att=0 roundtrip_us=24146
+3579 S3 WRITE seq=34 percent=60 bytes=5 att=0 roundtrip_us=29128
+3669 S3 WRITE seq=35 percent=60 bytes=5 att=0 roundtrip_us=19148
+3774 S3 WRITE seq=36 percent=60 bytes=5 att=0 roundtrip_us=24150
+3874 C6 LIGHT local peer=d005ca02
+3876 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+3879 S3 WRITE seq=37 percent=60 bytes=5 att=0 roundtrip_us=29154
+3969 S3 WRITE seq=38 percent=60 bytes=5 att=0 roundtrip_us=19212
+4074 S3 WRITE seq=39 percent=60 bytes=5 att=0 roundtrip_us=24161
+4179 S3 WRITE seq=40 percent=60 bytes=5 att=0 roundtrip_us=29136
+4269 S3 WRITE seq=41 percent=60 bytes=5 att=0 roundtrip_us=19163
+4374 S3 WRITE seq=42 percent=60 bytes=5 att=0 roundtrip_us=24145
+4479 S3 WRITE seq=43 percent=60 bytes=5 att=0 roundtrip_us=29163
+4569 S3 WRITE seq=44 percent=60 bytes=5 att=0 roundtrip_us=19150
+4689 S3 WRITE seq=45 percent=60 bytes=5 att=0 roundtrip_us=39140
+4779 S3 WRITE seq=46 percent=60 bytes=5 att=0 roundtrip_us=29145
+4869 S3 WRITE seq=47 percent=60 bytes=5 att=0 roundtrip_us=19158
+4974 C6 LIGHT local peer=d005ca02
+4974 S3 WRITE seq=48 percent=60 bytes=5 att=0 roundtrip_us=24208
+4975 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+5079 S3 WRITE seq=49 percent=60 bytes=5 att=0 roundtrip_us=29162
+5169 S3 WRITE seq=50 percent=60 bytes=5 att=0 roundtrip_us=19142
+5274 S3 WRITE seq=51 percent=60 bytes=5 att=0 roundtrip_us=24132
+5379 S3 WRITE seq=52 percent=60 bytes=5 att=0 roundtrip_us=29129
+5469 S3 WRITE seq=53 percent=60 bytes=5 att=0 roundtrip_us=19164
+5574 S3 WRITE seq=54 percent=60 bytes=5 att=0 roundtrip_us=24114
+5679 S3 WRITE seq=55 percent=60 bytes=5 att=0 roundtrip_us=29139
+5769 S3 WRITE seq=56 percent=60 bytes=5 att=0 roundtrip_us=19150
+5874 S3 WRITE seq=57 percent=60 bytes=5 att=0 roundtrip_us=24129
+5979 S3 WRITE seq=58 percent=60 bytes=5 att=0 roundtrip_us=29171
+6069 S3 WRITE seq=59 percent=60 bytes=5 att=0 roundtrip_us=19163
+6074 C6 LIGHT local peer=d005ca02
+6075 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+6174 S3 WRITE seq=60 percent=60 bytes=5 att=0 roundtrip_us=24117
+6279 S3 WRITE seq=61 percent=60 bytes=5 att=0 roundtrip_us=29157
+6369 S3 WRITE seq=62 percent=60 bytes=5 att=0 roundtrip_us=19146
+6474 S3 WRITE seq=63 percent=60 bytes=5 att=0 roundtrip_us=24144
+6579 S3 WRITE seq=64 percent=60 bytes=5 att=0 roundtrip_us=29135
+6669 S3 WRITE seq=65 percent=60 bytes=5 att=0 roundtrip_us=19159
+6774 S3 WRITE seq=66 percent=60 bytes=5 att=0 roundtrip_us=24126
+6879 S3 WRITE seq=67 percent=60 bytes=5 att=0 roundtrip_us=29138
+6969 S3 WRITE seq=68 percent=60 bytes=5 att=0 roundtrip_us=19204
+7074 S3 WRITE seq=69 percent=60 bytes=5 att=0 roundtrip_us=24154
+7174 C6 LIGHT local peer=d005ca02
+7175 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+7179 S3 WRITE seq=70 percent=60 bytes=5 att=0 roundtrip_us=29130
+7269 S3 WRITE seq=71 percent=60 bytes=5 att=0 roundtrip_us=19139
+7374 S3 WRITE seq=72 percent=60 bytes=5 att=0 roundtrip_us=24128
+7479 S3 WRITE seq=73 percent=60 bytes=5 att=0 roundtrip_us=29160
+7569 S3 WRITE seq=74 percent=60 bytes=5 att=0 roundtrip_us=19125
+7674 S3 WRITE seq=75 percent=60 bytes=5 att=0 roundtrip_us=24126
+7779 S3 WRITE seq=76 percent=60 bytes=5 att=0 roundtrip_us=29140
+7869 S3 WRITE seq=77 percent=60 bytes=5 att=0 roundtrip_us=19147
+7974 S3 WRITE seq=78 percent=60 bytes=5 att=0 roundtrip_us=24197
+8079 S3 WRITE seq=79 percent=60 bytes=5 att=0 roundtrip_us=29169
+8169 S3 WRITE seq=80 percent=60 bytes=5 att=0 roundtrip_us=19150
+8274 S3 WRITE seq=81 percent=60 bytes=5 att=0 roundtrip_us=24155
+8274 C6 LIGHT local peer=d005ca02
+8275 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+8379 S3 WRITE seq=82 percent=60 bytes=5 att=0 roundtrip_us=29135
+8469 S3 WRITE seq=83 percent=60 bytes=5 att=0 roundtrip_us=19162
+8574 S3 WRITE seq=84 percent=60 bytes=5 att=0 roundtrip_us=24158
+8679 S3 WRITE seq=85 percent=60 bytes=5 att=0 roundtrip_us=29169
+8769 S3 WRITE seq=86 percent=60 bytes=5 att=0 roundtrip_us=19152
+8874 S3 WRITE seq=87 percent=60 bytes=5 att=0 roundtrip_us=24157
+8979 S3 WRITE seq=88 percent=60 bytes=5 att=0 roundtrip_us=29170
+9069 S3 WRITE seq=89 percent=60 bytes=5 att=0 roundtrip_us=19168
+9174 S3 WRITE seq=90 percent=60 bytes=5 att=0 roundtrip_us=24144
+9279 S3 WRITE seq=91 percent=60 bytes=5 att=0 roundtrip_us=29144
+9374 C6 LIGHT local peer=d005ca02
+9376 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+9384 S3 WRITE seq=92 percent=60 bytes=5 att=0 roundtrip_us=34137
+9474 S3 WRITE seq=93 percent=60 bytes=5 att=0 roundtrip_us=24159
+9579 S3 WRITE seq=94 percent=60 bytes=5 att=0 roundtrip_us=29116
+9669 S3 WRITE seq=95 percent=60 bytes=5 att=0 roundtrip_us=19141
+9774 S3 WRITE seq=96 percent=60 bytes=5 att=0 roundtrip_us=24153
+9879 S3 WRITE seq=97 percent=60 bytes=5 att=0 roundtrip_us=29139
+9969 S3 WRITE seq=98 percent=60 bytes=5 att=0 roundtrip_us=19225
+10074 S3 WRITE seq=99 percent=60 bytes=5 att=0 roundtrip_us=24146
+10179 S3 WRITE seq=100 percent=60 bytes=5 att=0 roundtrip_us=29127
+10269 S3 WRITE seq=101 percent=60 bytes=5 att=0 roundtrip_us=19156
+10374 S3 WRITE seq=102 percent=60 bytes=5 att=0 roundtrip_us=24144
+10474 C6 LIGHT local peer=d005ca02
+10476 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+10479 S3 WRITE seq=103 percent=60 bytes=5 att=0 roundtrip_us=29167
+10569 S3 WRITE seq=104 percent=60 bytes=5 att=0 roundtrip_us=19133
+10674 S3 WRITE seq=105 percent=60 bytes=5 att=0 roundtrip_us=24137
+10779 S3 WRITE seq=106 percent=60 bytes=5 att=0 roundtrip_us=29149
+10869 S3 WRITE seq=107 percent=60 bytes=5 att=0 roundtrip_us=19152
+10974 S3 WRITE seq=108 percent=60 bytes=5 att=0 roundtrip_us=24211
+11079 S3 WRITE seq=109 percent=60 bytes=5 att=0 roundtrip_us=29167
+11169 S3 WRITE seq=110 percent=60 bytes=5 att=0 roundtrip_us=19131
+11274 S3 WRITE seq=111 percent=60 bytes=5 att=0 roundtrip_us=24137
+11379 S3 WRITE seq=112 percent=60 bytes=5 att=0 roundtrip_us=29133
+11469 S3 WRITE seq=113 percent=60 bytes=5 att=0 roundtrip_us=19166
+11574 S3 WRITE seq=114 percent=60 bytes=5 att=0 roundtrip_us=24130
+11574 C6 LIGHT local peer=d005ca02
+11575 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+11679 S3 WRITE seq=115 percent=60 bytes=5 att=0 roundtrip_us=29137
+11769 S3 WRITE seq=116 percent=60 bytes=5 att=0 roundtrip_us=19139
+11874 S3 WRITE seq=117 percent=60 bytes=5 att=0 roundtrip_us=24163
+11979 S3 WRITE seq=118 percent=60 bytes=5 att=0 roundtrip_us=29158
+12069 S3 WRITE seq=119 percent=60 bytes=5 att=0 roundtrip_us=19163
+12174 S3 WRITE seq=120 percent=60 bytes=5 att=0 roundtrip_us=24135
+12279 S3 WRITE seq=121 percent=60 bytes=5 att=0 roundtrip_us=29133
+12369 S3 WRITE seq=122 percent=60 bytes=5 att=0 roundtrip_us=19134
+12474 S3 WRITE seq=123 percent=60 bytes=5 att=0 roundtrip_us=24142
+12579 S3 WRITE seq=124 percent=60 bytes=5 att=0 roundtrip_us=29116
+12669 S3 WRITE seq=125 percent=60 bytes=5 att=0 roundtrip_us=19136
+12674 C6 LIGHT local peer=d005ca02
+12676 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+12774 S3 WRITE seq=126 percent=60 bytes=5 att=0 roundtrip_us=24140
+12879 S3 WRITE seq=127 percent=60 bytes=5 att=0 roundtrip_us=29128
+12969 S3 WRITE seq=128 percent=60 bytes=5 att=0 roundtrip_us=19224
+13074 S3 WRITE seq=129 percent=60 bytes=5 att=0 roundtrip_us=24155
+13179 S3 WRITE seq=130 percent=60 bytes=5 att=0 roundtrip_us=29115
+13269 S3 WRITE seq=131 percent=60 bytes=5 att=0 roundtrip_us=19140
+13374 S3 WRITE seq=132 percent=60 bytes=5 att=0 roundtrip_us=24131
+13479 S3 WRITE seq=133 percent=60 bytes=5 att=0 roundtrip_us=29141
+13569 S3 WRITE seq=134 percent=60 bytes=5 att=0 roundtrip_us=19125
+13674 S3 WRITE seq=135 percent=60 bytes=5 att=0 roundtrip_us=24146
+13774 C6 LIGHT local peer=d005ca02
+13776 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+13779 S3 WRITE seq=136 percent=60 bytes=5 att=0 roundtrip_us=29136
+13870 S3 WRITE seq=137 percent=60 bytes=5 att=0 roundtrip_us=19143
+13974 S3 WRITE seq=138 percent=60 bytes=5 att=0 roundtrip_us=24213
+14094 S3 WRITE seq=139 percent=60 bytes=5 att=0 roundtrip_us=43684
+14169 S3 WRITE seq=140 percent=60 bytes=5 att=0 roundtrip_us=19127
+14274 S3 WRITE seq=141 percent=60 bytes=5 att=0 roundtrip_us=24149
+14379 S3 WRITE seq=142 percent=60 bytes=5 att=0 roundtrip_us=29131
+14469 S3 WRITE seq=143 percent=60 bytes=5 att=0 roundtrip_us=19156
+14574 S3 WRITE seq=144 percent=60 bytes=5 att=0 roundtrip_us=24137
+14679 S3 WRITE seq=145 percent=60 bytes=5 att=0 roundtrip_us=29148
+14769 S3 WRITE seq=146 percent=60 bytes=5 att=0 roundtrip_us=19146
+14874 S3 WRITE seq=147 percent=60 bytes=5 att=0 roundtrip_us=24152
+14874 C6 LIGHT local peer=d005ca02
+14876 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+14979 S3 WRITE seq=148 percent=60 bytes=5 att=0 roundtrip_us=29157
+15069 S3 WRITE seq=149 percent=60 bytes=5 att=0 roundtrip_us=19164
+15174 S3 WRITE seq=150 percent=60 bytes=5 att=0 roundtrip_us=24136
+15279 S3 WRITE seq=151 percent=60 bytes=5 att=0 roundtrip_us=29135
+15369 S3 WRITE seq=152 percent=60 bytes=5 att=0 roundtrip_us=19133
+15474 S3 WRITE seq=153 percent=60 bytes=5 att=0 roundtrip_us=24153
+15579 S3 WRITE seq=154 percent=60 bytes=5 att=0 roundtrip_us=29104
+15669 S3 WRITE seq=155 percent=60 bytes=5 att=0 roundtrip_us=19133
+15774 S3 WRITE seq=156 percent=60 bytes=5 att=0 roundtrip_us=24145
+15879 S3 WRITE seq=157 percent=60 bytes=5 att=0 roundtrip_us=29135
+15969 S3 WRITE seq=158 percent=60 bytes=5 att=0 roundtrip_us=19209
+15974 C6 LIGHT local peer=d005ca02
+15976 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+16074 S3 WRITE seq=159 percent=60 bytes=5 att=0 roundtrip_us=24161
+16179 S3 WRITE seq=160 percent=60 bytes=5 att=0 roundtrip_us=29140
+16269 S3 WRITE seq=161 percent=60 bytes=5 att=0 roundtrip_us=19158
+16374 S3 WRITE seq=162 percent=60 bytes=5 att=0 roundtrip_us=24145
+16479 S3 WRITE seq=163 percent=60 bytes=5 att=0 roundtrip_us=29155
+16569 S3 WRITE seq=164 percent=60 bytes=5 att=0 roundtrip_us=19152
+16674 S3 WRITE seq=165 percent=60 bytes=5 att=0 roundtrip_us=24159
+16779 S3 WRITE seq=166 percent=60 bytes=5 att=0 roundtrip_us=29134
+16869 S3 WRITE seq=167 percent=60 bytes=5 att=0 roundtrip_us=19139
+16974 S3 WRITE seq=168 percent=60 bytes=5 att=0 roundtrip_us=24208
+17074 C6 LIGHT local peer=d005ca02
+17076 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+17079 S3 WRITE seq=169 percent=60 bytes=5 att=0 roundtrip_us=29155
+17169 S3 WRITE seq=170 percent=60 bytes=5 att=0 roundtrip_us=19134
+17274 S3 WRITE seq=171 percent=60 bytes=5 att=0 roundtrip_us=24140
+17379 S3 WRITE seq=172 percent=60 bytes=5 att=0 roundtrip_us=29121
+17469 S3 WRITE seq=173 percent=60 bytes=5 att=0 roundtrip_us=19152
+17574 S3 WRITE seq=174 percent=60 bytes=5 att=0 roundtrip_us=24129
+17679 S3 WRITE seq=175 percent=60 bytes=5 att=0 roundtrip_us=29133
+17769 S3 WRITE seq=176 percent=60 bytes=5 att=0 roundtrip_us=19146
+17874 S3 WRITE seq=177 percent=60 bytes=5 att=0 roundtrip_us=24141
+17979 S3 WRITE seq=178 percent=60 bytes=5 att=0 roundtrip_us=29163
+18069 S3 WRITE seq=179 percent=60 bytes=5 att=0 roundtrip_us=19170
+18174 S3 WRITE seq=180 percent=60 bytes=5 att=0 roundtrip_us=24129
+18174 C6 LIGHT local peer=d005ca02
+18176 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+18279 S3 WRITE seq=181 percent=60 bytes=5 att=0 roundtrip_us=29133
+18369 S3 WRITE seq=182 percent=60 bytes=5 att=0 roundtrip_us=19142
+18474 S3 WRITE seq=183 percent=60 bytes=5 att=0 roundtrip_us=24149
+18579 S3 WRITE seq=184 percent=60 bytes=5 att=0 roundtrip_us=29115
+18669 S3 WRITE seq=185 percent=60 bytes=5 att=0 roundtrip_us=19148
+18774 S3 WRITE seq=186 percent=60 bytes=5 att=0 roundtrip_us=24150
+18879 S3 WRITE seq=187 percent=60 bytes=5 att=0 roundtrip_us=29148
+18969 S3 WRITE seq=188 percent=60 bytes=5 att=0 roundtrip_us=19200
+19074 S3 WRITE seq=189 percent=60 bytes=5 att=0 roundtrip_us=24159
+19179 S3 WRITE seq=190 percent=60 bytes=5 att=0 roundtrip_us=29115
+19274 C6 LIGHT local peer=d005ca02
+19276 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+19284 S3 WRITE seq=191 percent=60 bytes=5 att=0 roundtrip_us=34136
+19374 S3 WRITE seq=192 percent=60 bytes=5 att=0 roundtrip_us=24131
+19479 S3 WRITE seq=193 percent=60 bytes=5 att=0 roundtrip_us=29149
+19569 S3 WRITE seq=194 percent=60 bytes=5 att=0 roundtrip_us=19125
+19674 S3 WRITE seq=195 percent=60 bytes=5 att=0 roundtrip_us=24142
+19779 S3 WRITE seq=196 percent=60 bytes=5 att=0 roundtrip_us=29136
+19869 S3 WRITE seq=197 percent=60 bytes=5 att=0 roundtrip_us=19147
+19974 S3 WRITE seq=198 percent=60 bytes=5 att=0 roundtrip_us=24209
+20079 S3 WRITE seq=199 percent=60 bytes=5 att=0 roundtrip_us=29159
+20169 S3 WRITE seq=200 percent=60 bytes=5 att=0 roundtrip_us=19147
+20274 S3 WRITE seq=201 percent=60 bytes=5 att=0 roundtrip_us=24155
+20374 C6 LIGHT local peer=d005ca02
+20376 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+20379 S3 WRITE seq=202 percent=60 bytes=5 att=0 roundtrip_us=29135
+20469 S3 WRITE seq=203 percent=60 bytes=5 att=0 roundtrip_us=19162
+20574 S3 WRITE seq=204 percent=60 bytes=5 att=0 roundtrip_us=24150
+20679 S3 WRITE seq=205 percent=60 bytes=5 att=0 roundtrip_us=29157
+20769 S3 WRITE seq=206 percent=60 bytes=5 att=0 roundtrip_us=19152
+20874 S3 WRITE seq=207 percent=60 bytes=5 att=0 roundtrip_us=24158
+20979 S3 WRITE seq=208 percent=60 bytes=5 att=0 roundtrip_us=29166
+21069 S3 WRITE seq=209 percent=60 bytes=5 att=0 roundtrip_us=19160
+21174 S3 WRITE seq=210 percent=60 bytes=5 att=0 roundtrip_us=24136
+21279 S3 WRITE seq=211 percent=60 bytes=5 att=0 roundtrip_us=29140
+21369 S3 WRITE seq=212 percent=60 bytes=5 att=0 roundtrip_us=19133
+21474 S3 WRITE seq=213 percent=60 bytes=5 att=0 roundtrip_us=24149
+21474 C6 LIGHT local peer=d005ca02
+21476 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+21579 S3 WRITE seq=214 percent=60 bytes=5 att=0 roundtrip_us=29104
+21669 S3 WRITE seq=215 percent=60 bytes=5 att=0 roundtrip_us=19137
+21774 S3 WRITE seq=216 percent=60 bytes=5 att=0 roundtrip_us=24145
+21879 S3 WRITE seq=217 percent=60 bytes=5 att=0 roundtrip_us=29131
+21969 S3 WRITE seq=218 percent=60 bytes=5 att=0 roundtrip_us=19217
+22074 S3 WRITE seq=219 percent=60 bytes=5 att=0 roundtrip_us=24153
+22179 S3 WRITE seq=220 percent=60 bytes=5 att=0 roundtrip_us=29115
+22269 S3 WRITE seq=221 percent=60 bytes=5 att=0 roundtrip_us=19152
+22374 S3 WRITE seq=222 percent=60 bytes=5 att=0 roundtrip_us=24140
+22479 S3 WRITE seq=223 percent=60 bytes=5 att=0 roundtrip_us=29147
+22569 S3 WRITE seq=224 percent=60 bytes=5 att=0 roundtrip_us=19140
+22574 C6 LIGHT local peer=d005ca02
+22576 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+22674 S3 WRITE seq=225 percent=60 bytes=5 att=0 roundtrip_us=24153
+22779 S3 WRITE seq=226 percent=60 bytes=5 att=0 roundtrip_us=29130
+22869 S3 WRITE seq=227 percent=60 bytes=5 att=0 roundtrip_us=19133
+22974 S3 WRITE seq=228 percent=60 bytes=5 att=0 roundtrip_us=24200
+23079 S3 WRITE seq=229 percent=60 bytes=5 att=0 roundtrip_us=29156
+23169 S3 WRITE seq=230 percent=60 bytes=5 att=0 roundtrip_us=19134
+23274 S3 WRITE seq=231 percent=60 bytes=5 att=0 roundtrip_us=24136
+23379 S3 WRITE seq=232 percent=60 bytes=5 att=0 roundtrip_us=29121
+23469 S3 WRITE seq=233 percent=60 bytes=5 att=0 roundtrip_us=19155
+23574 S3 WRITE seq=234 percent=60 bytes=5 att=0 roundtrip_us=24129
+23674 C6 LIGHT local peer=d005ca02
+23676 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+23679 S3 WRITE seq=235 percent=60 bytes=5 att=0 roundtrip_us=29128
+23769 S3 WRITE seq=236 percent=60 bytes=5 att=0 roundtrip_us=19146
+23874 S3 WRITE seq=237 percent=60 bytes=5 att=0 roundtrip_us=24144
+23979 S3 WRITE seq=238 percent=60 bytes=5 att=0 roundtrip_us=29158
+24069 S3 WRITE seq=239 percent=60 bytes=5 att=0 roundtrip_us=19170
+24174 S3 WRITE seq=240 percent=60 bytes=5 att=0 roundtrip_us=24124
+24279 S3 WRITE seq=241 percent=60 bytes=5 att=0 roundtrip_us=29125
+24369 S3 WRITE seq=242 percent=60 bytes=5 att=0 roundtrip_us=19134
+24474 S3 WRITE seq=243 percent=60 bytes=5 att=0 roundtrip_us=24138
+24579 S3 WRITE seq=244 percent=60 bytes=5 att=0 roundtrip_us=29120
+24669 S3 WRITE seq=245 percent=60 bytes=5 att=0 roundtrip_us=19147
+24774 S3 WRITE seq=246 percent=60 bytes=5 att=0 roundtrip_us=24140
+24774 C6 LIGHT local peer=d005ca02
+24776 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+24879 S3 WRITE seq=247 percent=60 bytes=5 att=0 roundtrip_us=29125
+24969 S3 WRITE seq=248 percent=60 bytes=5 att=0 roundtrip_us=19216
+25074 S3 WRITE seq=249 percent=60 bytes=5 att=0 roundtrip_us=24159
+25179 S3 WRITE seq=250 percent=60 bytes=5 att=0 roundtrip_us=29123
+25269 S3 WRITE seq=251 percent=60 bytes=5 att=0 roundtrip_us=19147
+25374 S3 WRITE seq=252 percent=60 bytes=5 att=0 roundtrip_us=24128
+25479 S3 WRITE seq=253 percent=60 bytes=5 att=0 roundtrip_us=29134
+25569 S3 WRITE seq=254 percent=60 bytes=5 att=0 roundtrip_us=19129
+25674 S3 WRITE seq=255 percent=60 bytes=5 att=0 roundtrip_us=24150
+25779 S3 WRITE seq=256 percent=60 bytes=5 att=0 roundtrip_us=29133
+25823 S3 WRITE seq=255 percent=0 bytes=5 att=128 roundtrip_us=43178
+25854 S3 WRITE seq=1 percent=0 bytes=5 att=128 roundtrip_us=29085
+25874 C6 LIGHT local peer=d005ca02
+25876 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+25884 S3 READ percent=60 on=1 disconnects=0 cutoffs=0 expiries=0 last_age_ms=0
+25914 S3 WRITE seq=257 percent=60 bytes=5 att=0 roundtrip_us=28289
+26004 S3 WRITE seq=258 percent=60 bytes=5 att=0 roundtrip_us=24136
+26109 S3 WRITE seq=259 percent=60 bytes=5 att=0 roundtrip_us=29117
+26199 S3 WRITE seq=260 percent=60 bytes=5 att=0 roundtrip_us=19162
+26304 S3 WRITE seq=261 percent=60 bytes=5 att=0 roundtrip_us=24113
+26409 S3 WRITE seq=262 percent=60 bytes=5 att=0 roundtrip_us=29134
+26499 S3 WRITE seq=263 percent=60 bytes=5 att=0 roundtrip_us=19139
+26604 S3 WRITE seq=264 percent=60 bytes=5 att=0 roundtrip_us=24140
+26709 S3 WRITE seq=265 percent=60 bytes=5 att=0 roundtrip_us=29125
+26799 S3 WRITE seq=266 percent=60 bytes=5 att=0 roundtrip_us=19149
+26904 S3 WRITE seq=267 percent=60 bytes=5 att=0 roundtrip_us=24119
+26974 C6 LIGHT local peer=d005ca02
+26976 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+27009 S3 WRITE seq=268 percent=60 bytes=5 att=0 roundtrip_us=29150
+27099 S3 WRITE seq=269 percent=60 bytes=5 att=0 roundtrip_us=19135
+27204 S3 WRITE seq=270 percent=60 bytes=5 att=0 roundtrip_us=24118
+27309 S3 WRITE seq=271 percent=60 bytes=5 att=0 roundtrip_us=29142
+27399 S3 WRITE seq=272 percent=60 bytes=5 att=0 roundtrip_us=19127
+27504 S3 WRITE seq=273 percent=60 bytes=5 att=0 roundtrip_us=24127
+27609 S3 WRITE seq=274 percent=60 bytes=5 att=0 roundtrip_us=29144
+27713 S3 WRITE seq=275 percent=60 bytes=5 att=0 roundtrip_us=33677
+27804 S3 WRITE seq=276 percent=60 bytes=5 att=0 roundtrip_us=24141
+27909 S3 WRITE seq=277 percent=60 bytes=5 att=0 roundtrip_us=29121
+28014 S3 WRITE seq=278 percent=60 bytes=5 att=0 roundtrip_us=34142
+28074 C6 LIGHT local peer=d005ca02
+28076 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+28104 S3 WRITE seq=279 percent=60 bytes=5 att=0 roundtrip_us=24138
+28209 S3 WRITE seq=280 percent=60 bytes=5 att=0 roundtrip_us=29129
+28299 S3 WRITE seq=281 percent=60 bytes=5 att=0 roundtrip_us=19130
+28404 S3 WRITE seq=282 percent=60 bytes=5 att=0 roundtrip_us=24127
+28509 S3 WRITE seq=283 percent=60 bytes=5 att=0 roundtrip_us=29124
+28599 S3 WRITE seq=284 percent=60 bytes=5 att=0 roundtrip_us=19143
+28704 S3 WRITE seq=285 percent=60 bytes=5 att=0 roundtrip_us=24133
+28809 S3 WRITE seq=286 percent=60 bytes=5 att=0 roundtrip_us=29149
+28899 S3 WRITE seq=287 percent=60 bytes=5 att=0 roundtrip_us=19124
+29004 S3 WRITE seq=288 percent=60 bytes=5 att=0 roundtrip_us=24143
+29109 S3 WRITE seq=289 percent=60 bytes=5 att=0 roundtrip_us=29118
+29174 C6 LIGHT local peer=d005ca02
+29176 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+29199 S3 WRITE seq=290 percent=60 bytes=5 att=0 roundtrip_us=19162
+29304 S3 WRITE seq=291 percent=60 bytes=5 att=0 roundtrip_us=24115
+29409 S3 WRITE seq=292 percent=60 bytes=5 att=0 roundtrip_us=29135
+29499 S3 WRITE seq=293 percent=60 bytes=5 att=0 roundtrip_us=19144
+29604 S3 WRITE seq=294 percent=60 bytes=5 att=0 roundtrip_us=24124
+29709 S3 WRITE seq=295 percent=60 bytes=5 att=0 roundtrip_us=29132
+29799 S3 WRITE seq=296 percent=60 bytes=5 att=0 roundtrip_us=19140
+29904 S3 WRITE seq=297 percent=60 bytes=5 att=0 roundtrip_us=24125
+30009 S3 WRITE seq=298 percent=60 bytes=5 att=0 roundtrip_us=29172
+30099 S3 WRITE seq=299 percent=60 bytes=5 att=0 roundtrip_us=19123
+30204 S3 WRITE seq=300 percent=60 bytes=5 att=0 roundtrip_us=24106
+30234 S3 READ percent=60 on=1 disconnects=0 cutoffs=0 expiries=0 last_age_ms=0
+30264 S3 WRITE seq=301 percent=0 bytes=5 att=0 roundtrip_us=28396
+30274 C6 LIGHT local peer=d005ca02
+30276 C6 WIFI READY target=esp32c6 app=connected_light elf=e7e612372bd7fea7616e23774b867100e22d6ffe23c249fc8f61f1338a346877
+30294 S3 READ percent=0 on=0 disconnects=0 cutoffs=0 expiries=0 last_age_ms=0
+30312 S3 BLE role=central id=sense sdk=v6.1.1 elf=d027c2fedb1f9e9c59e08622828b4ad805c0f70b6b7ed62f4e43eba2b71d8b98 free=285648 min=285616 largest=245760 app_stack_left=4512 host_stack_left=3088
+30312 S3 END PASS
+30323 C6 LIGHT BLE left session=1

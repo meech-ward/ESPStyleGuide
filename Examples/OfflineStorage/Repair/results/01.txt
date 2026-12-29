@@ -1,0 +1,16 @@
+ROOM boot=3fb83c020972eb27 storage=0 station=0 elf=8f1fe7eeae6b1ecbef1fd8edd4b557c749bebcc00f028e6e2dbf2340f81f63b6
+STORE ready depth=0 capacity=3969
+TIME OK
+ROOM seq=1 ms=5395 ppm=462 temp_mc=24992 rh_milli=23021 rev=1 limit=1000 streak=0 archive=queued stack=4100 minimum=237152
+STORE saved boot=3fb83c020972eb27 seq=1 depth=1 us=1246 stack=3136
+WIFI lease
+ROOM HTTP status=0 port=80
+WIFI source=ok
+ARCHIVE open tls=9984 flags=0
+SEND boot=3fb83c020972eb27 seq=1 result=certificate us=154550 stack=5424
+ROOM seq=2 ms=10295 ppm=447 temp_mc=24557 rh_milli=23403 rev=1 limit=1000 streak=0 archive=queued stack=4084 minimum=196232
+STORE saved boot=3fb83c020972eb27 seq=2 depth=2 us=671 stack=3136
+ROOM seq=3 ms=14926 ppm=451 temp_mc=24306 rh_milli=23713 rev=1 limit=1000 streak=0 archive=queued stack=4084 minimum=196232
+STORE saved boot=3fb83c020972eb27 seq=3 depth=3 us=678 stack=3136
+ROOM seq=4 ms=19826 ppm=439 temp_mc=24047 rh_milli=24109 rev=1 limit=1000 streak=0 archive=queued stack=4084 minimum=196232
+STORE saved boot=3fb83c020972eb27 seq=4 depth=4 us=668 stack=3136

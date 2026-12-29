@@ -1,0 +1,385 @@
+DOWN reason=520
+READ boot=a01e75654b613bda revision=1 limit=900 default=0 ppm=-1 fault=0 warning=unavailable latest=none storage_fault=0 uncertain=0 armed=0 roundtrip_us=30211
+CONNECTED target=RoomAir
+COMMAND ID
+ID profile=sense elf_sha256=8168109e112d2b7b2cb1b69c8f4c1b8310d87734d884803c8eaa4da02bc16672 reset=11 target=RoomAir linked=1 sdk=v6.1.1
+END PASS
+COMMAND SET 899
+SET needs=READ
+END FAIL
+COMMAND READ
+READ boot=a01e75654b613bda revision=1 limit=900 default=0 ppm=603 fault=0 warning=normal latest=none storage_fault=0 uncertain=0 armed=1 roundtrip_us=48849
+END PASS
+COMMAND SET 1150
+SET ppm=1150 att=129 roundtrip_us=61013
+END FAIL
+COMMAND READ
+READ boot=a01e75654b613bda revision=2 limit=1100 default=0 ppm=602 fault=0 warning=awaiting latest=conflict storage_fault=0 uncertain=0 armed=1 roundtrip_us=41831
+END PASS
+COMMAND SET 399
+SET ppm=399 att=128 roundtrip_us=36808
+END FAIL
+COMMAND SET 400
+SET needs=READ
+END FAIL
+COMMAND READ
+READ boot=a01e75654b613bda revision=2 limit=1100 default=0 ppm=602 fault=0 warning=awaiting latest=rejected storage_fault=0 uncertain=0 armed=1 roundtrip_us=22756
+END PASS
+COMMAND SET 400
+SET ppm=400 att=0 roundtrip_us=23207
+END PASS
+COMMAND READ
+READ boot=a01e75654b613bda revision=3 limit=400 default=0 ppm=602 fault=0 warning=awaiting latest=conflict storage_fault=0 uncertain=0 armed=1 roundtrip_us=21658
+END PASS
+COMMAND READ
+READ boot=a01e75654b613bda revision=3 limit=400 default=0 ppm=603 fault=0 warning=pending latest=conflict storage_fault=0 uncertain=0 armed=1 roundtrip_us=51528
+END PASS
+COMMAND READ
+READ boot=a01e75654b613bda revision=3 limit=400 default=0 ppm=604 fault=0 warning=active latest=conflict storage_fault=0 uncertain=0 armed=1 roundtrip_us=22628
+END PASS
+COMMAND SET 0
+SET ppm=0 att=0 roundtrip_us=54982
+END PASS
+COMMAND READ
+READ boot=a01e75654b613bda revision=4 limit=0 default=0 ppm=604 fault=0 warning=disabled latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=48353
+END PASS
+COMMAND SET 1000
+SET ppm=1000 att=0 roundtrip_us=52046
+END PASS
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=604 fault=0 warning=awaiting latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=46320
+END PASS
+BEFORE seq=17
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=601 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=76755
+END PASS
+AFTER seq=17
+BEFORE seq=18
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=600 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=50796
+END PASS
+AFTER seq=18
+BEFORE seq=19
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=599 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=21815
+END PASS
+AFTER seq=19
+BEFORE seq=20
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=599 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=60627
+END PASS
+AFTER seq=20
+BEFORE seq=21
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=598 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=26282
+END PASS
+AFTER seq=21
+BEFORE seq=22
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=597 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=19411
+END PASS
+AFTER seq=22
+BEFORE seq=23
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=597 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=19256
+END PASS
+AFTER seq=23
+BEFORE seq=24
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=597 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=22290
+END PASS
+AFTER seq=24
+BEFORE seq=25
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=598 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=66183
+END PASS
+AFTER seq=25
+BEFORE seq=26
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=598 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=25052
+END PASS
+AFTER seq=26
+BEFORE seq=27
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=599 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=18862
+END PASS
+AFTER seq=27
+BEFORE seq=28
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=599 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=30969
+END PASS
+AFTER seq=28
+BEFORE seq=29
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=600 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=17759
+END PASS
+AFTER seq=29
+BEFORE seq=30
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=601 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=30349
+END PASS
+AFTER seq=30
+BEFORE seq=31
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=604 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=20011
+END PASS
+AFTER seq=31
+BEFORE seq=32
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=606 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=72303
+END PASS
+AFTER seq=32
+BEFORE seq=33
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=609 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=61736
+END PASS
+AFTER seq=33
+BEFORE seq=34
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=609 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=62106
+END PASS
+AFTER seq=34
+BEFORE seq=35
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=609 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=52289
+END PASS
+AFTER seq=35
+BEFORE seq=36
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=609 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=51202
+END PASS
+AFTER seq=36
+BEFORE seq=37
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=609 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=31945
+END PASS
+AFTER seq=37
+BEFORE seq=38
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=608 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=48620
+END PASS
+AFTER seq=38
+BEFORE seq=39
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=608 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=42903
+END PASS
+AFTER seq=39
+BEFORE seq=40
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=607 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=28740
+END PASS
+AFTER seq=40
+BEFORE seq=41
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=608 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=18706
+END PASS
+AFTER seq=41
+BEFORE seq=42
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=610 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=25133
+END PASS
+AFTER seq=42
+BEFORE seq=43
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=611 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=21025
+END PASS
+AFTER seq=43
+BEFORE seq=44
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=611 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=31279
+END PASS
+AFTER seq=44
+BEFORE seq=45
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=611 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=49601
+END PASS
+AFTER seq=45
+BEFORE seq=46
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=614 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=58146
+END PASS
+AFTER seq=46
+BEFORE seq=47
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=615 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=34664
+END PASS
+AFTER seq=47
+BEFORE seq=48
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=615 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=37842
+END PASS
+AFTER seq=48
+BEFORE seq=49
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=615 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=33960
+END PASS
+AFTER seq=49
+BEFORE seq=50
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=616 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=72044
+END PASS
+AFTER seq=50
+BEFORE seq=51
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=617 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=21401
+END PASS
+AFTER seq=51
+BEFORE seq=52
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=618 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=26476
+END PASS
+AFTER seq=52
+BEFORE seq=53
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=618 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=28473
+END PASS
+AFTER seq=53
+BEFORE seq=54
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=618 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=59470
+END PASS
+AFTER seq=54
+BEFORE seq=55
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=617 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=44621
+END PASS
+AFTER seq=55
+BEFORE seq=56
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=617 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=72273
+END PASS
+AFTER seq=56
+BEFORE seq=57
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=617 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=21172
+END PASS
+AFTER seq=57
+BEFORE seq=58
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=617 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=61589
+END PASS
+AFTER seq=58
+BEFORE seq=59
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=617 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=34027
+END PASS
+AFTER seq=59
+BEFORE seq=60
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=616 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=18952
+END PASS
+AFTER seq=60
+BEFORE seq=61
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=617 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=24480
+END PASS
+AFTER seq=61
+BEFORE seq=62
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=617 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=59713
+END PASS
+AFTER seq=62
+BEFORE seq=63
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=617 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=32583
+END PASS
+AFTER seq=63
+BEFORE seq=64
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=618 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=21307
+END PASS
+AFTER seq=64
+BEFORE seq=65
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=618 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=34470
+END PASS
+AFTER seq=65
+BEFORE seq=66
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=619 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=56658
+END PASS
+AFTER seq=66
+BEFORE seq=67
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=619 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=31269
+END PASS
+AFTER seq=67
+BEFORE seq=68
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=619 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=24196
+END PASS
+AFTER seq=68
+BEFORE seq=69
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=619 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=21733
+END PASS
+AFTER seq=69
+BEFORE seq=70
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=619 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=27925
+END PASS
+AFTER seq=70
+BEFORE seq=71
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=620 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=44179
+END PASS
+AFTER seq=71
+BEFORE seq=72
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=619 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=69518
+END PASS
+AFTER seq=72
+BEFORE seq=73
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=619 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=67709
+END PASS
+AFTER seq=73
+BEFORE seq=74
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=618 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=24560
+END PASS
+AFTER seq=74
+BEFORE seq=75
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=618 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=60503
+END PASS
+AFTER seq=75
+BEFORE seq=76
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=618 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=28700
+END PASS
+AFTER seq=76
+BEFORE seq=77
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=618 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=56096
+END PASS
+AFTER seq=77
+BEFORE seq=77
+COMMAND DISCONNECT
+DOWN reason=534
+END PASS
+AFTER seq=77
+BEFORE seq=77
+COMMAND ID
+ID profile=sense elf_sha256=8168109e112d2b7b2cb1b69c8f4c1b8310d87734d884803c8eaa4da02bc16672 reset=11 target=RoomAir linked=0 sdk=v6.1.1
+END PASS
+AFTER seq=77
+COMMAND SET 1500
+FAIL stage=offline status=7
+END FAIL
+COMMAND CONNECT
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=618 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=0 roundtrip_us=30180
+CONNECTED target=RoomAir
+END PASS
+COMMAND SET 1500
+SET needs=READ
+END FAIL
+COMMAND READ
+READ boot=a01e75654b613bda revision=5 limit=1000 default=0 ppm=618 fault=0 warning=normal latest=saved storage_fault=0 uncertain=0 armed=1 roundtrip_us=38860
+END PASS
+COMMAND DISCONNECT
+DOWN reason=534
+END PASS
+COMMAND ID
+ID profile=sense elf_sha256=8168109e112d2b7b2cb1b69c8f4c1b8310d87734d884803c8eaa4da02bc16672 reset=11 target=RoomAir linked=0 sdk=v6.1.1
+END PASS

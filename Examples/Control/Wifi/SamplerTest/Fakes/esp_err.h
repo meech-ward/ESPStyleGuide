@@ -1,0 +1,5 @@
+#pragma once
+#include "../../../../AirStation/DriverTest/Fakes/esp_err.h"
+#define ESP_FAIL (-1)
+#define ESP_ERR_NO_MEM 0x101
+#define ESP_ERR_NOT_FOUND 0x105

@@ -1,0 +1,22 @@
+FLASH verified elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f
+WATCH name=8fff260a
+SCAN attempt=5
+CONNECTED attempt=5
+SUBSCRIBED attempt=5
+AIR attempt=5 transport=read state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+AIR attempt=5 transport=notify state=LIVE boot=8fff260a seq=1 ppm=1027 temp_mc=22041 rh_milli=35482 age_ms=19 error=0
+AIR attempt=5 transport=notify state=LIVE boot=8fff260a seq=2 ppm=1055 temp_mc=22057 rh_milli=36052 age_ms=10 error=0
+AIR attempt=5 transport=notify state=LIVE boot=8fff260a seq=3 ppm=1055 temp_mc=22028 rh_milli=36503 age_ms=41 error=0
+AIR attempt=5 transport=notify state=LIVE boot=8fff260a seq=4 ppm=1052 temp_mc=21948 rh_milli=36886 age_ms=47 error=0
+AIR attempt=5 transport=notify state=LIVE boot=8fff260a seq=5 ppm=1050 temp_mc=21900 rh_milli=37162 age_ms=20 error=0
+AIR attempt=5 transport=notify state=LIVE boot=8fff260a seq=6 ppm=1048 temp_mc=21830 rh_milli=37499 age_ms=28 error=0
+AIR attempt=5 transport=notify state=LIVE boot=8fff260a seq=7 ppm=1047 temp_mc=21780 rh_milli=37804 age_ms=28 error=0
+AIR attempt=5 transport=notify state=LIVE boot=8fff260a seq=8 ppm=1047 temp_mc=21724 rh_milli=38048 age_ms=39 error=0
+AIR attempt=5 transport=notify state=LIVE boot=8fff260a seq=9 ppm=1048 temp_mc=21699 rh_milli=38323 age_ms=19 error=0
+AIR attempt=5 transport=notify state=LIVE boot=8fff260a seq=10 ppm=1048 temp_mc=21649 rh_milli=38529 age_ms=9 error=0
+AIR attempt=5 transport=notify state=LIVE boot=8fff260a seq=11 ppm=1049 temp_mc=21646 rh_milli=38752 age_ms=39 error=0
+AIR attempt=5 transport=notify state=LIVE boot=8fff260a seq=12 ppm=1048 temp_mc=21601 rh_milli=38927 age_ms=49 error=0
+AIR attempt=5 transport=timer state=STALE boot=8fff260a seq=12 ppm=1048 temp_mc=21601 rh_milli=38927 age_ms=12044 error=0
+AIR attempt=5 transport=read state=STALE boot=8fff260a seq=12 ppm=1048 temp_mc=21601 rh_milli=38927 age_ms=12086 error=0
+DISCONNECTED attempt=5 reason=534
+STOPPED phase=idle attempts=5 links=5 subscriptions=5 reads=10 notifications=32 drops=0 ignored=0 stack=3472

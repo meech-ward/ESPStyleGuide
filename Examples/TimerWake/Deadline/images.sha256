@@ -1,0 +1,5 @@
+4c759829865353cb4e102ef534b5590adcb7cc212e7e184706dc895dd96824c4  .build/sense/esp32s3/wake_deadline.elf
+eb6406a6ec2464bcdb087d05e9b73e768a92d8abda3795143444ba41860ff148  .build/sense/esp32s3/wake_deadline.bin
+cdee770c45e71f52b1e17e51ea8d77b391de04acec362001277315ec19681a96  .build/sense/esp32s3/bootloader/bootloader.bin
+7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820  .build/sense/esp32s3/partition_table/partition-table.bin
+9049194eba7515c19341c96018b1eb0edb85717bbee784b84224b76346cb38a4  .build/sense/esp32s3/flash_args

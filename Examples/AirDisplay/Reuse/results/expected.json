@@ -1,0 +1,226 @@
+{
+  "capture_sha256": "d8de3f54a639eb115cbb63491caf3d2fd6bd319b1c959420972e41c9c5c4b14f",
+  "boot": "f4c70c3d73731e4e",
+  "cycles": 20,
+  "polls": 960,
+  "timeout_ms": 1200,
+  "redraws": 21,
+  "paired_reuse_minus_fresh": {
+    "offline": {
+      "n": 20,
+      "min": -2,
+      "median": 0.0,
+      "p95": 0,
+      "max": 1
+    },
+    "median_success_us": {
+      "n": 20,
+      "min": -9855.0,
+      "median": 803.25,
+      "p95": 10644.0,
+      "max": 17599
+    },
+    "p95_success_us": {
+      "n": 20,
+      "min": -226275,
+      "median": -2362.0,
+      "p95": 11878,
+      "max": 183185
+    }
+  },
+  "failed_runs": [
+    {
+      "first": 27,
+      "last": 27,
+      "polls": 1,
+      "by_mode": {
+        "reuse": 1
+      },
+      "request_us": 1211095
+    },
+    {
+      "first": 50,
+      "last": 50,
+      "polls": 1,
+      "by_mode": {
+        "fresh": 1
+      },
+      "request_us": 1212931
+    },
+    {
+      "first": 288,
+      "last": 288,
+      "polls": 1,
+      "by_mode": {
+        "fresh": 1
+      },
+      "request_us": 1212968
+    },
+    {
+      "first": 504,
+      "last": 504,
+      "polls": 1,
+      "by_mode": {
+        "reuse": 1
+      },
+      "request_us": 1211042
+    },
+    {
+      "first": 526,
+      "last": 526,
+      "polls": 1,
+      "by_mode": {
+        "fresh": 1
+      },
+      "request_us": 1212823
+    },
+    {
+      "first": 574,
+      "last": 574,
+      "polls": 1,
+      "by_mode": {
+        "fresh": 1
+      },
+      "request_us": 1241046
+    },
+    {
+      "first": 760,
+      "last": 760,
+      "polls": 1,
+      "by_mode": {
+        "fresh": 1
+      },
+      "request_us": 1213049
+    },
+    {
+      "first": 763,
+      "last": 763,
+      "polls": 1,
+      "by_mode": {
+        "fresh": 1
+      },
+      "request_us": 1213007
+    },
+    {
+      "first": 786,
+      "last": 786,
+      "polls": 1,
+      "by_mode": {
+        "reuse": 1
+      },
+      "request_us": 1210895
+    },
+    {
+      "first": 809,
+      "last": 809,
+      "polls": 1,
+      "by_mode": {
+        "fresh": 1
+      },
+      "request_us": 1241137
+    }
+  ],
+  "fresh": {
+    "polls": 480,
+    "connects": 475,
+    "carried": 0,
+    "reuse_success": 0,
+    "failed_carried": 0,
+    "offline": 7,
+    "offline_stage": {
+      "open": 5,
+      "headers": 2
+    },
+    "offline_us": {
+      "n": 7,
+      "min": 1212823,
+      "median": 1213007,
+      "p95": 1241137,
+      "max": 1241137
+    },
+    "invalid": 0,
+    "success_us": {
+      "n": 473,
+      "min": 35139,
+      "median": 244555,
+      "p95": 316011,
+      "max": 720223
+    },
+    "open_us": {
+      "n": 473,
+      "min": 6892,
+      "median": 24716,
+      "p95": 45553,
+      "max": 341594
+    },
+    "headers_us": {
+      "n": 473,
+      "min": 13272,
+      "median": 215223,
+      "p95": 301804,
+      "max": 713059
+    },
+    "body_us": {
+      "n": 473,
+      "min": 39,
+      "median": 40,
+      "p95": 40,
+      "max": 102
+    },
+    "first_views": {
+      "LIVE": 473,
+      "OFFLINE": 7
+    }
+  },
+  "reuse": {
+    "polls": 480,
+    "connects": 42,
+    "carried": 438,
+    "reuse_success": 435,
+    "failed_carried": 3,
+    "offline": 3,
+    "offline_stage": {
+      "headers": 3
+    },
+    "offline_us": {
+      "n": 3,
+      "min": 1210895,
+      "median": 1211042,
+      "p95": 1211095,
+      "max": 1211095
+    },
+    "invalid": 0,
+    "success_us": {
+      "n": 477,
+      "min": 154489,
+      "median": 244780,
+      "p95": 310367,
+      "max": 543940
+    },
+    "open_us": {
+      "n": 477,
+      "min": 1642,
+      "median": 1935,
+      "p95": 25386,
+      "max": 186070
+    },
+    "headers_us": {
+      "n": 477,
+      "min": 152591,
+      "median": 238934,
+      "p95": 307749,
+      "max": 542109
+    },
+    "body_us": {
+      "n": 477,
+      "min": 36,
+      "median": 39,
+      "p95": 40,
+      "max": 149
+    },
+    "first_views": {
+      "LIVE": 477,
+      "OFFLINE": 3
+    }
+  }
+}

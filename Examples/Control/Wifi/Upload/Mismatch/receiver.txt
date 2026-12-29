@@ -1,0 +1,8 @@
+INFO boot=8d2b8863e99fb250 source=scd4x generation=3 heap=233092 min_heap=197012 largest=180224 http_stack=4100 sample_stack=5240 monitor_stack=2668 fifo_bytes=272 capacity=6
+UPLOAD accepted=1 full=0 skipped=4 sent=0 failed=0 stale=1 retries=0
+PROGRESS first=1 requested=5 offered=5 pending=3 dropped=0 running=0 error=0
+BEGIN {'boot': '8d2b8863e99fb250', 'source': 'scd4x', 'generation': '4', 'heap': '235040', 'min_heap': '197012', 'largest': '180224', 'http_stack': '4100', 'sample_stack': '5240', 'monitor_stack': '2652', 'fifo_bytes': '272', 'capacity': '6'}
+SAMPLE boot=8d2b8863e99fb250 seq=5 ppm=1064 temp_mc=21857 rh_milli=37725 age_ms=23167 error=0 {'first': '1', 'requested': '5', 'offered': '5', 'pending': '3', 'dropped': '0', 'running': '0', 'error': '0'}
+HISTORY first=1 count=5 stored=5 gaps=0 first_gaps=[]
+SAMPLE boot=8d2b8863e99fb250 seq=5 ppm=1064 temp_mc=21857 rh_milli=37725 age_ms=23370 error=0
+PASS

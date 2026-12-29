@@ -1,0 +1,17 @@
+FLASH verified elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f
+WATCH name=a17c0001
+SCAN attempt=1
+CONNECTED attempt=1
+SUBSCRIBED attempt=1
+AIR attempt=1 transport=read state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+AIR attempt=1 transport=notify state=LIVE boot=f482682f seq=1 ppm=1058 temp_mc=21702 rh_milli=35775 age_ms=49 error=0
+AIR attempt=1 transport=notify state=LIVE boot=f482682f seq=2 ppm=1064 temp_mc=21742 rh_milli=36300 age_ms=109 error=0
+AIR attempt=1 transport=notify state=SENSOR boot=f482682f seq=2 ppm=1064 temp_mc=21742 rh_milli=36300 age_ms=2869 error=263
+AIR attempt=1 transport=notify state=SENSOR boot=f482682f seq=2 ppm=1064 temp_mc=21742 rh_milli=36300 age_ms=7684 error=263
+AIR attempt=1 transport=notify state=LIVE boot=f482682f seq=3 ppm=1047 temp_mc=22183 rh_milli=35512 age_ms=19 error=0
+AIR attempt=1 transport=notify state=LIVE boot=f482682f seq=4 ppm=1062 temp_mc=22151 rh_milli=36034 age_ms=19 error=0
+AIR attempt=1 transport=notify state=LIVE boot=f482682f seq=5 ppm=1048 temp_mc=22081 rh_milli=36454 age_ms=29 error=0
+AIR attempt=1 transport=timer state=STALE boot=f482682f seq=5 ppm=1048 temp_mc=22081 rh_milli=36454 age_ms=12024 error=0
+AIR attempt=1 transport=read state=STALE boot=f482682f seq=5 ppm=1048 temp_mc=22081 rh_milli=36454 age_ms=12074 error=0
+DISCONNECTED attempt=1 reason=534
+STOPPED phase=idle attempts=1 links=1 subscriptions=1 reads=2 notifications=7 drops=0 ignored=0 stack=3472

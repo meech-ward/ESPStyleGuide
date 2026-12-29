@@ -1,0 +1,30 @@
+rst:0x15 (USB_UART_HPSYS),boot:0x1e (SPI_FAST_FLASH_BOOT)
+ROOM boot=c851a08fc811f6f6 storage=0 station=0 elf=24cea9eab4e546abaa7b674197331ad31ac569d17427803ee565706f4afa616e
+TIME READY
+TIME READY
+TIME READY
+TIME READY
+TIME READY
+ROOM seq=1 ms=5205 ppm=314 temp_mc=22696 rh_milli=36735 rev=1 limit=1000 streak=0 archive=no_source stack=4096 minimum=248724
+TIME READY
+TIME READY
+TIME READY
+TIME READY
+TIME READY
+ROOM seq=2 ms=10105 ppm=385 temp_mc=22690 rh_milli=37246 rev=1 limit=1000 streak=0 archive=no_source stack=4080 minimum=248724
+TIME READY
+TIME READY
+TIME READY
+TIME READY
+ROOM seq=3 ms=14735 ppm=462 temp_mc=22629 rh_milli=37642 rev=1 limit=1000 streak=0 archive=no_source stack=4080 minimum=248724
+TIME READY
+TIME READY
+TIME READY
+TIME READY
+ROOM seq=4 ms=19635 ppm=504 temp_mc=22586 rh_milli=38007 rev=1 limit=1000 streak=0 archive=no_source stack=4080 minimum=248724
+TIME READY
+TIME READY
+TIME READY
+TIME READY
+ROOM seq=5 ms=24265 ppm=521 temp_mc=22551 rh_milli=38299 rev=1 limit=1000 streak=0 archive=no_source stack=4080 minimum=248724
+TIME READY

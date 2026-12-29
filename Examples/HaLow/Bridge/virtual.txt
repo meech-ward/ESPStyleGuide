@@ -1,0 +1,5 @@
+Virtual link down, no reply.
+UDP END run=2977074947 sent=20 matched=20 lost=0 ignored=0 errors=0 error=0
+TCP END role=ap run=3062252478 bytes=262144 expected=262144 elapsed_us=17310 error=0
+TCP END role=station run=3062252478 bytes=262144 expected=262144 elapsed_us=17443 error=0
+Virtual link down, no reply.

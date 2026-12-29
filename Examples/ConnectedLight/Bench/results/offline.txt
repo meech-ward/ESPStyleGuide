@@ -1,0 +1,43 @@
+# C6 FLASH verified elf=1a231f3300fafb53d83084f38f0170e04f3129424a52f071308959a369f52684
+# S3 FLASH verified elf=d027c2fedb1f9e9c59e08622828b4ad805c0f70b6b7ed62f4e43eba2b71d8b98
+# S3 HELLO
+BLE role=central id=sense sdk=v6.1.1 elf=d027c2fedb1f9e9c59e08622828b4ad805c0f70b6b7ed62f4e43eba2b71d8b98 free=285952 min=285952 largest=245760 app_stack_left=4512 host_stack_left=3344
+# C6 before
+LIGHT local peer=d7e212db
+WIFI READY target=esp32c6 app=connected_light elf=1a231f3300fafb53d83084f38f0170e04f3129424a52f071308959a369f52684
+LIGHT local peer=d7e212db
+WIFI READY target=esp32c6 app=connected_light elf=1a231f3300fafb53d83084f38f0170e04f3129424a52f071308959a369f52684
+LIGHT local peer=d7e212db
+WIFI READY target=esp32c6 app=connected_light elf=1a231f3300fafb53d83084f38f0170e04f3129424a52f071308959a369f52684
+LIGHT local peer=d7e212db
+# S3 commands
+USB S3 LINK d7e212db
+CONNECTED scan_link_us=143674 discovery_us=119369
+END PASS
+USB S3 WRITE 1 60 0
+WRITE seq=1 percent=60 bytes=5 att=0 roundtrip_us=24751
+END PASS
+USB S3 READ 0
+READ percent=0 on=0 disconnects=0 cutoffs=0 expiries=1 last_age_ms=502
+END PASS
+USB S3 LEAVE
+LEFT
+END PASS
+# C6 after
+0170e04f3129424a52f071308959a369f52684
+LIGHT local peer=d7e212db
+WIFI READY target=esp32c6 app=connected_light elf=1a231f3300fafb53d83084f38f0170e04f3129424a52f071308959a369f52684
+LIGHT BLE connected session=1
+LIGHT local peer=d7e212db
+WIFI READY target=esp32c6 app=connected_light elf=1a231f3300fafb53d83084f38f0170e04f3129424a52f071308959a369f52684
+LIGHT local peer=d7e212db
+WIFI READY target=esp32c6 app=connected_light elf=1a231f3300fafb53d83084f38f0170e04f3129424a52f071308959a369f52684
+LIGHT local peer=d7e212db
+WIFI READY target=esp32c6 app=connected_light elf=1a231f3300fafb53d83084f38f0170e04f3129424a52f071308959a369f52684
+LIGHT BLE left session=1
+LIGHT local peer=d7e212db
+WIFI READY target=esp32c6 app=connected_light elf=1a231f3300fafb53d83084f38f0170e04f3129424a52f071308959a369f52684
+LIGHT local peer=d7e212db
+WIFI READY target=esp32c6 app=connected_light elf=1a231f3300fafb53d83084f38f0170e04f3129424a52f071308959a369f52684
+LIGHT local peer=d7e212db
+WIFI READY target=esp32c6 app=connected_light elf=1a231f3300fafb53d83084f38f0170e04f3129424a52f071308959a369f52684

@@ -1,0 +1,8 @@
+esp32c6 GCC 15.2.0 -std=gnu++26
+command_result_bytes 12
+panel_bytes 120
+sign_bytes 64
+esp32s3 GCC 15.2.0 -std=gnu++26
+command_result_bytes 12
+panel_bytes 120
+sign_bytes 64

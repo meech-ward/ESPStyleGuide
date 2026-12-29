@@ -1,0 +1,17 @@
+Chromium 161.0.8219.4
+boot=1239c5c97bd752c1 revision=4 In use · 1000 ppm
+boot=1239c5c97bd752c1 revision=4 In use · 1000 ppm
+original=1000 target=925
+sent SET 1239c5c97bd752c1 4 925
+draft=785 save=disabled
+boot=1239c5c97bd752c1 revision=5 In use · 925 ppm
+boot=1239c5c97bd752c1 revision=5 In use · 925 ppm
+READY restart and reprovision the monitor at the same address
+boot=2b9f6ea3ec74379a revision=1 In use · 925 ppm
+boot=2b9f6ea3ec74379a revision=1 In use · 925 ppm
+draft=790 save=disabled
+draft=800 save=disabled
+sent SET 2b9f6ea3ec74379a 1 1000
+boot=2b9f6ea3ec74379a revision=2 In use · 1000 ppm
+boot=2b9f6ea3ec74379a revision=2 In use · 1000 ppm
+PASS  Two saves, three stale drafts, restored limit=1000

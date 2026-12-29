@@ -1,0 +1,3 @@
+WAKE image chip=esp32c6 elf=679e1637f61b36e8f628bb69ea28498c81e65ebaf43f8e735ad21702891ffea9
+WAKE idle
+WAKE armed RUN eb408414

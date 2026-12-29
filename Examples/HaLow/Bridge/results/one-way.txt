@@ -1,0 +1,2 @@
+Caught one-way path 192.0.2.2 -> 192.0.2.1 despite unresolved ARP and no ping reply.
+Caught one-way path 192.0.2.1 -> 192.0.2.2 despite unresolved ARP and no ping reply.

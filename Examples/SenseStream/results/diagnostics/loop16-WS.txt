@@ -1,0 +1,40 @@
+LOOP transport=ws case=AUDIO
+MIC local_min=1261 local_max=2259 samples=32000
+END camera=0 acquired=0 returned=0 replaced=0 video=0 camera_us=0 hold_us=0 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000063 send_us=6569 credit_us=6754 free=319215 min=250196 largest=245760 psram=8123960 slots=3 stack=4636 camera_stack=0 mic_stack=3432
+SINK video=0 audio=100 jpeg_bytes=0 pcm_bytes=64000 video_age=0 audio_age=2389 recovery_us=0 elapsed_us=2114485 stack=5548
+LOOP transport=ws case=VIDEO
+END camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1600720 hold_us=1238 mic=0 blocks=0 dropped=0 dma=0 audio=0 mic_us=0 send_us=7274 credit_us=8021 free=321487 min=250196 largest=245760 psram=8123960 slots=3 stack=4636 camera_stack=4540 mic_stack=0
+SINK video=40 audio=0 jpeg_bytes=216000 pcm_bytes=0 video_age=28463 audio_age=0 recovery_us=0 elapsed_us=1927548 stack=5548
+LOOP transport=ws case=FOUR
+END camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1600688 hold_us=1240 mic=0 blocks=0 dropped=0 dma=0 audio=0 mic_us=0 send_us=7306 credit_us=7978 free=321275 min=250196 largest=245760 psram=8123960 slots=3 stack=4636 camera_stack=4540 mic_stack=0
+SINK video=40 audio=0 jpeg_bytes=215323 pcm_bytes=0 video_age=27654 audio_age=0 recovery_us=0 elapsed_us=1927557 stack=5548
+LOOP transport=ws case=BRIEF
+MIC local_min=1150 local_max=2245 samples=32000
+END camera=0 acquired=40 returned=40 replaced=2 video=38 camera_us=1600664 hold_us=2192 mic=0 blocks=100 dropped=1 dma=0 audio=99 mic_us=2000060 send_us=10662 credit_us=97386 free=318667 min=249980 largest=245760 psram=8123960 slots=3 stack=4636 camera_stack=4540 mic_stack=3432
+SINK video=38 audio=99 jpeg_bytes=204738 pcm_bytes=63360 video_age=30365 audio_age=96847 recovery_us=19535 elapsed_us=2119349 stack=5548
+LOOP transport=ws case=PAUSE
+MIC local_min=1089 local_max=2230 samples=32000
+END camera=0 acquired=40 returned=40 replaced=14 video=26 camera_us=1600557 hold_us=3465 mic=0 blocks=100 dropped=26 dma=0 audio=74 mic_us=2000044 send_us=10334 credit_us=497616 free=320843 min=249576 largest=245760 psram=8123960 slots=3 stack=4636 camera_stack=4540 mic_stack=3432
+SINK video=26 audio=74 jpeg_bytes=139974 pcm_bytes=47360 video_age=62248 audio_age=589441 recovery_us=21107 elapsed_us=2123651 stack=5548
+LOOP transport=ws case=LONG
+MIC local_min=1056 local_max=2245 samples=64000
+END camera=0 acquired=80 returned=80 replaced=70 video=10 camera_us=3199279 hold_us=3014 mic=0 blocks=200 dropped=152 dma=0 audio=48 mic_us=4000015 send_us=10762 credit_us=1997429 free=318251 min=249556 largest=245760 psram=8123960 slots=3 stack=4636 camera_stack=4540 mic_stack=3432
+SINK video=10 audio=48 jpeg_bytes=53840 pcm_bytes=30720 video_age=365649 audio_age=1998197 recovery_us=21173 elapsed_us=4118296 stack=5548
+LOOP transport=ws case=TAIL
+MIC local_min=1049 local_max=2246 samples=32000
+END camera=0 acquired=0 returned=0 replaced=0 video=0 camera_us=0 hold_us=0 mic=0 blocks=100 dropped=96 dma=0 audio=4 mic_us=2000013 send_us=7362 credit_us=2653990 free=320415 min=249556 largest=245760 psram=8123960 slots=3 stack=4636 camera_stack=0 mic_stack=3432
+SINK video=0 audio=4 jpeg_bytes=0 pcm_bytes=2560 video_age=0 audio_age=2530144 recovery_us=0 elapsed_us=2930413 stack=5548
+LOOP transport=ws case=SLOW
+W (36526) httpd_ws: httpd_ws_send_frame_async: Failed to send WS payload
+STREAM cancelled acquired=40 returned=40 blocks=0
+LOOP failed at data index=6
+LOOP failed case=SLOW
+LOOP transport=ws case=CANCEL
+W (37336) httpd_ws: httpd_ws_get_frame_type: Failed to read header byte (socket FD invalid), closing socket now
+MIC local_min=1092 local_max=2241 samples=7040
+STREAM cancelled acquired=6 returned=6 blocks=22
+LOOP transport=ws case=BOTH
+MIC local_min=1051 local_max=2236 samples=32000
+END camera=0 acquired=40 returned=40 replaced=0 video=40 camera_us=1600593 hold_us=1238 mic=0 blocks=100 dropped=0 dma=0 audio=100 mic_us=2000050 send_us=10896 credit_us=7221 free=317271 min=248488 largest=241664 psram=8123960 slots=3 stack=4636 camera_stack=4540 mic_stack=3432
+SINK video=40 audio=100 jpeg_bytes=215480 pcm_bytes=64000 video_age=27316 audio_age=14341 recovery_us=0 elapsed_us=2118279 stack=5548
+LOOP END FAIL

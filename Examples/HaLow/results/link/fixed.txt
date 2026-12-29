@@ -1,0 +1,77 @@
+15632 ap RESET
+197493 station RESET
+415143 ap LINK boot role=ap elf=7adcbb11be864d90d71485d3ff641ffd9780b901fc001f36a94654bb51b963bb
+428112 ap LINK country=US channels=48
+546021 station LINK boot role=station elf=7d624aed79227f86906ab312ad6c36e011f1210d9432a60a4d9bebba764d0f5e
+574366 station LINK country=US channels=48
+1085194 ap LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+1157725 ap LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+1160773 ap WIFI READY role=ap elf=7adcbb11be864d90d71485d3ff641ffd9780b901fc001f36a94654bb51b963bb
+1263283 station LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+1335647 station LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+1338710 station WIFI READY role=station elf=7d624aed79227f86906ab312ad6c36e011f1210d9432a60a4d9bebba764d0f5e
+1338752 ap TEST join
+2297044 ap LINK up=1 ms=1886
+2297530 ap WIFI ip=192.0.2.1
+2297570 station TEST join
+2299263 ap UDP READY
+5012603 station LINK up=1 ms=4471
+5013033 station WIFI ip=192.0.2.2
+5014328 station UDP START run=2620159739 count=20 timeout_ms=750 gap_ms=100
+5160352 ap UDP ECHO run=2620159739 seq=1
+5170428 station UDP REPLY run=2620159739 seq=1 state=ok elapsed_us=152831 ignored=0 error=0
+5287898 ap UDP ECHO run=2620159739 seq=2
+5296293 station UDP REPLY run=2620159739 seq=2 state=ok elapsed_us=23418 ignored=0 error=0
+5413911 ap UDP ECHO run=2620159739 seq=3
+5422831 station UDP REPLY run=2620159739 seq=3 state=ok elapsed_us=23998 ignored=0 error=0
+5540924 ap UDP ECHO run=2620159739 seq=4
+5548724 station UDP REPLY run=2620159739 seq=4 state=ok elapsed_us=22896 ignored=0 error=0
+5667463 ap UDP ECHO run=2620159739 seq=5
+5674619 station UDP REPLY run=2620159739 seq=5 state=ok elapsed_us=22747 ignored=0 error=0
+5791849 ap UDP ECHO run=2620159739 seq=6
+5801369 station UDP REPLY run=2620159739 seq=6 state=ok elapsed_us=24478 ignored=0 error=0
+5918359 ap UDP ECHO run=2620159739 seq=7
+5926444 station UDP REPLY run=2620159739 seq=7 state=ok elapsed_us=22541 ignored=0 error=0
+6043398 ap UDP ECHO run=2620159739 seq=8
+6051248 station UDP REPLY run=2620159739 seq=8 state=ok elapsed_us=22317 ignored=0 error=0
+6167652 ap UDP ECHO run=2620159739 seq=9
+6185834 station UDP REPLY run=2620159739 seq=9 state=ok elapsed_us=31285 ignored=0 error=0
+6303611 ap UDP ECHO run=2620159739 seq=10
+6311221 station UDP REPLY run=2620159739 seq=10 state=ok elapsed_us=22272 ignored=0 error=0
+6427860 ap UDP ECHO run=2620159739 seq=11
+6434609 station UDP REPLY run=2620159739 seq=11 state=ok elapsed_us=20692 ignored=0 error=0
+6553789 ap UDP ECHO run=2620159739 seq=12
+6563721 station UDP REPLY run=2620159739 seq=12 state=ok elapsed_us=26802 ignored=0 error=0
+6683469 ap UDP ECHO run=2620159739 seq=13
+6697390 station UDP REPLY run=2620159739 seq=13 state=ok elapsed_us=29691 ignored=0 error=0
+6812917 ap UDP ECHO run=2620159739 seq=14
+6822453 station UDP REPLY run=2620159739 seq=14 state=ok elapsed_us=22280 ignored=0 error=0
+6938624 ap UDP ECHO run=2620159739 seq=15
+6945617 station UDP REPLY run=2620159739 seq=15 state=ok elapsed_us=20756 ignored=0 error=0
+7061614 ap UDP ECHO run=2620159739 seq=16
+7068654 station UDP REPLY run=2620159739 seq=16 state=ok elapsed_us=20599 ignored=0 error=0
+7185024 ap UDP ECHO run=2620159739 seq=17
+7192021 station UDP REPLY run=2620159739 seq=17 state=ok elapsed_us=21125 ignored=0 error=0
+7318192 ap UDP ECHO run=2620159739 seq=18
+7327662 station UDP REPLY run=2620159739 seq=18 state=ok elapsed_us=32795 ignored=0 error=0
+7445660 ap UDP ECHO run=2620159739 seq=19
+7452400 station UDP REPLY run=2620159739 seq=19 state=ok elapsed_us=21471 ignored=0 error=0
+7569007 ap UDP ECHO run=2620159739 seq=20
+7576138 station UDP REPLY run=2620159739 seq=20 state=ok elapsed_us=21288 ignored=0 error=0
+7577691 station UDP END run=2620159739 sent=20 matched=20 lost=0 ignored=0 errors=0 error=0
+7579628 station LINK matched=20 stack=6768 free=316636
+7579657 test complete
+7579680 station RESET
+7761641 ap RESET
+7943774 station LINK boot role=station elf=7d624aed79227f86906ab312ad6c36e011f1210d9432a60a4d9bebba764d0f5e
+7956512 station LINK country=US channels=48
+8161170 ap LINK boot role=ap elf=7adcbb11be864d90d71485d3ff641ffd9780b901fc001f36a94654bb51b963bb
+8174106 ap LINK country=US channels=48
+8625462 station LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+8696770 station LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+8699885 station WIFI READY role=station elf=7d624aed79227f86906ab312ad6c36e011f1210d9432a60a4d9bebba764d0f5e
+8841159 ap LINK chip=0x00000306 fw=2.1.1 lib=2.14.3
+8913655 ap LINK initialized country=US channels=25,27,26 max_dbm=5 provisioned=0
+8916762 ap WIFI READY role=ap elf=7adcbb11be864d90d71485d3ff641ffd9780b901fc001f36a94654bb51b963bb
+8916798 test idle
+8919970 test done

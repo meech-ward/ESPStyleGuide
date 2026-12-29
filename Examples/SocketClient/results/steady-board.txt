@@ -1,0 +1,140 @@
+FLASH verified elf=0624d1149a47ce7d0af6a546c24064409f7f4f5f27e415b8205ec77e15608df5
+# USB start
+WIFI source=ok
+WS connected session=1
+E (14274) transport_ws: Error read data(-1)
+WS end attempt=1 session=1 reason=read replies=7 delay_ms=250 heap=320528 minimum=313524 largest=303104 stack=4848
+E (14534) transport_ws: Sec-WebSocket-Accept not found
+WS end attempt=2 session=1 reason=connect replies=0 delay_ms=500 heap=320848 minimum=313524 largest=303104 stack=4848
+E (15044) transport_ws: Sec-WebSocket-Accept not found
+WS end attempt=3 session=1 reason=connect replies=0 delay_ms=1000 heap=320848 minimum=313524 largest=303104 stack=4848
+E (16054) transport_ws: Sec-WebSocket-Accept not found
+WS end attempt=4 session=1 reason=connect replies=0 delay_ms=2000 heap=320272 minimum=313524 largest=303104 stack=4848
+E (18074) transport_ws: Sec-WebSocket-Accept not found
+WS end attempt=5 session=1 reason=connect replies=0 delay_ms=4000 heap=320272 minimum=313524 largest=303104 stack=4848
+E (22094) transport_ws: Sec-WebSocket-Accept not found
+WS end attempt=6 session=1 reason=connect replies=0 delay_ms=4000 heap=320272 minimum=311620 largest=303104 stack=4848
+E (26114) transport_ws: Sec-WebSocket-Accept not found
+WS end attempt=7 session=1 reason=connect replies=0 delay_ms=4000 heap=320520 minimum=311620 largest=303104 stack=4848
+WS connected session=2
+WS end attempt=8 session=2 reason=close replies=3 delay_ms=250 heap=317524 minimum=311620 largest=303104 stack=4848
+WS connected session=3
+WS end attempt=9 session=3 reason=size replies=1 delay_ms=250 heap=320644 minimum=311620 largest=303104 stack=4848
+WS connected session=4
+WS end attempt=10 session=4 reason=size replies=1 delay_ms=250 heap=320068 minimum=311620 largest=303104 stack=4848
+WS connected session=5
+WS end attempt=11 session=5 reason=kind replies=1 delay_ms=250 heap=319856 minimum=311620 largest=303104 stack=4848
+WS connected session=6
+WS end attempt=12 session=6 reason=order replies=1 delay_ms=250 heap=319644 minimum=311620 largest=303104 stack=4848
+WS connected session=7
+WS end attempt=13 session=7 reason=alphabet replies=1 delay_ms=250 heap=319680 minimum=311620 largest=303104 stack=4848
+WS connected session=8
+WS end attempt=14 session=8 reason=empty replies=1 delay_ms=250 heap=319468 minimum=311620 largest=294912 stack=4848
+WS connected session=9
+WS end attempt=15 session=9 reason=incomplete replies=1 delay_ms=250 heap=319256 minimum=311620 largest=294912 stack=4848
+WS connected session=10
+WS end attempt=16 session=10 reason=stall replies=1 delay_ms=250 heap=319044 minimum=311620 largest=294912 stack=4848
+WS connected session=11
+WS end attempt=17 session=11 reason=silence replies=1 delay_ms=250 heap=318832 minimum=311620 largest=294912 stack=4848
+WS connected session=12
+WS end attempt=18 session=12 reason=close replies=21 delay_ms=250 heap=315120 minimum=311376 largest=294912 stack=4848
+WS connected session=13
+WS end attempt=19 session=13 reason=close replies=21 delay_ms=250 heap=315408 minimum=309900 largest=294912 stack=4848
+WS connected session=14
+WS end attempt=20 session=14 reason=close replies=21 delay_ms=250 heap=315196 minimum=309688 largest=294912 stack=4848
+WS connected session=15
+WS end attempt=21 session=15 reason=close replies=21 delay_ms=250 heap=314984 minimum=309476 largest=294912 stack=4848
+WS connected session=16
+WS end attempt=22 session=16 reason=close replies=21 delay_ms=250 heap=314772 minimum=309264 largest=294912 stack=4848
+WS connected session=17
+WS end attempt=23 session=17 reason=close replies=21 delay_ms=250 heap=314060 minimum=309052 largest=294912 stack=4848
+WS connected session=18
+WS end attempt=24 session=18 reason=close replies=21 delay_ms=250 heap=314348 minimum=308596 largest=294912 stack=4848
+WS connected session=19
+WS end attempt=25 session=19 reason=close replies=21 delay_ms=250 heap=313848 minimum=308596 largest=294912 stack=4848
+WS connected session=20
+WS end attempt=26 session=20 reason=close replies=21 delay_ms=250 heap=313848 minimum=308492 largest=294912 stack=4848
+WS connected session=21
+WS end attempt=27 session=21 reason=close replies=21 delay_ms=250 heap=313848 minimum=308492 largest=294912 stack=4848
+WS connected session=22
+WS end attempt=28 session=22 reason=close replies=21 delay_ms=250 heap=314348 minimum=308492 largest=294912 stack=4848
+WS connected session=23
+WS end attempt=29 session=23 reason=close replies=21 delay_ms=250 heap=313848 minimum=308492 largest=294912 stack=4848
+WS connected session=24
+WS end attempt=30 session=24 reason=close replies=21 delay_ms=250 heap=314348 minimum=308492 largest=294912 stack=4848
+WS connected session=25
+WS end attempt=31 session=25 reason=close replies=21 delay_ms=250 heap=314348 minimum=308492 largest=294912 stack=4848
+WS connected session=26
+WS end attempt=32 session=26 reason=close replies=21 delay_ms=250 heap=314348 minimum=308492 largest=294912 stack=4848
+WS connected session=27
+WS end attempt=33 session=27 reason=close replies=21 delay_ms=250 heap=314348 minimum=308492 largest=294912 stack=4848
+WS connected session=28
+WS end attempt=34 session=28 reason=close replies=21 delay_ms=250 heap=313848 minimum=308492 largest=294912 stack=4848
+WS connected session=29
+WS end attempt=35 session=29 reason=close replies=21 delay_ms=250 heap=314348 minimum=308492 largest=294912 stack=4848
+WS connected session=30
+WS end attempt=36 session=30 reason=close replies=21 delay_ms=250 heap=314100 minimum=308492 largest=294912 stack=4848
+WS connected session=31
+WS end attempt=37 session=31 reason=close replies=21 delay_ms=250 heap=314348 minimum=308492 largest=294912 stack=4848
+WS connected session=32
+WS end attempt=38 session=32 reason=close replies=21 delay_ms=250 heap=314348 minimum=308492 largest=294912 stack=4848
+WS connected session=33
+WS end attempt=39 session=33 reason=close replies=21 delay_ms=250 heap=314348 minimum=308492 largest=294912 stack=4848
+WS connected session=34
+WS end attempt=40 session=34 reason=close replies=21 delay_ms=250 heap=314348 minimum=308492 largest=294912 stack=4848
+WS connected session=35
+WS end attempt=41 session=35 reason=close replies=21 delay_ms=250 heap=314348 minimum=308492 largest=294912 stack=4848
+WS connected session=36
+WS end attempt=42 session=36 reason=close replies=21 delay_ms=250 heap=314100 minimum=306836 largest=294912 stack=4848
+WS connected session=37
+WS end attempt=43 session=37 reason=close replies=21 delay_ms=250 heap=314348 minimum=306836 largest=294912 stack=4848
+WS connected session=38
+WS end attempt=44 session=38 reason=close replies=21 delay_ms=250 heap=314348 minimum=306836 largest=294912 stack=4848
+WS connected session=39
+WS end attempt=45 session=39 reason=close replies=21 delay_ms=250 heap=314348 minimum=306836 largest=294912 stack=4848
+WS connected session=40
+WS end attempt=46 session=40 reason=close replies=21 delay_ms=250 heap=314100 minimum=306836 largest=294912 stack=4848
+WS connected session=41
+WS end attempt=47 session=41 reason=close replies=21 delay_ms=250 heap=314348 minimum=306836 largest=294912 stack=4848
+WS connected session=42
+WS end attempt=48 session=42 reason=close replies=21 delay_ms=250 heap=314348 minimum=306836 largest=294912 stack=4848
+WS connected session=43
+WS end attempt=49 session=43 reason=close replies=21 delay_ms=250 heap=314348 minimum=306836 largest=294912 stack=4848
+WS connected session=44
+WS end attempt=50 session=44 reason=close replies=21 delay_ms=250 heap=314348 minimum=306836 largest=294912 stack=4848
+WS connected session=45
+WS end attempt=51 session=45 reason=close replies=21 delay_ms=250 heap=314348 minimum=306836 largest=294912 stack=4848
+WS connected session=46
+WS end attempt=52 session=46 reason=close replies=21 delay_ms=250 heap=314348 minimum=306836 largest=294912 stack=4848
+WS connected session=47
+WS end attempt=53 session=47 reason=close replies=21 delay_ms=250 heap=314348 minimum=306836 largest=294912 stack=4848
+WS connected session=48
+WS end attempt=54 session=48 reason=close replies=21 delay_ms=250 heap=314348 minimum=306836 largest=294912 stack=4848
+WS connected session=49
+WS end attempt=55 session=49 reason=close replies=21 delay_ms=250 heap=314348 minimum=306836 largest=294912 stack=4848
+WS connected session=50
+WS end attempt=56 session=50 reason=close replies=21 delay_ms=250 heap=314100 minimum=306836 largest=294912 stack=4848
+WS connected session=51
+WS end attempt=57 session=51 reason=close replies=21 delay_ms=250 heap=314100 minimum=306836 largest=294912 stack=4848
+E (101384) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (101384) transport_base: Failed to open a new connection: 32772
+E (101384) transport_ws: Error connecting to host <IPv4>:8123
+WS end attempt=58 session=51 reason=connect replies=0 delay_ms=500 heap=317676 minimum=306836 largest=294912 stack=4848
+E (101894) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (101894) transport_base: Failed to open a new connection: 32772
+E (101894) transport_ws: Error connecting to host <IPv4>:8123
+WS end attempt=59 session=51 reason=connect replies=0 delay_ms=1000 heap=317676 minimum=306836 largest=294912 stack=4848
+E (102894) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (102894) transport_base: Failed to open a new connection: 32772
+E (102894) transport_ws: Error connecting to host <IPv4>:8123
+WS end attempt=60 session=51 reason=connect replies=0 delay_ms=2000 heap=317676 minimum=306836 largest=294912 stack=4848
+E (104894) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (104894) transport_base: Failed to open a new connection: 32772
+E (104904) transport_ws: Error connecting to host <IPv4>:8123
+WS end attempt=61 session=51 reason=connect replies=0 delay_ms=4000 heap=317676 minimum=306836 largest=294912 stack=4848
+E (108904) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (108904) transport_base: Failed to open a new connection: 32772
+E (108904) transport_ws: Error connecting to host <IPv4>:8123
+WS end attempt=62 session=51 reason=connect replies=0 delay_ms=4000 heap=317676 minimum=306836 largest=294912 stack=4848
+# USB stop
+WIFI source=ok

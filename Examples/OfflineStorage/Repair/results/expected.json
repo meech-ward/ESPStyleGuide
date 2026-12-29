@@ -1,0 +1,50 @@
+{
+  "waited_us": 59997498,
+  "saved_while_held": 13,
+  "delivery": {
+    "capture_sha256": "6cc0588d78b966c5cfe9f354afbb0103bd326671a2d1626530b3a7e7f81fbe71",
+    "readings": 30,
+    "released": 30,
+    "max_depth": 18,
+    "sends": 32,
+    "retries": 2,
+    "receiver": {
+      "stored": 30,
+      "effects": {
+        "stored": 30
+      },
+      "needs_interrupted_send": []
+    },
+    "boots": [
+      {
+        "boot": "3fb83c020972eb27",
+        "elf": "8f1fe7eeae6b1ecbef1fd8edd4b557c749bebcc00f028e6e2dbf2340f81f63b6",
+        "capacity": 3969,
+        "recovered": 0,
+        "saved": 4,
+        "released": 0,
+        "depth": 4,
+        "max_depth": 4,
+        "sends": {
+          "certificate": 1
+        },
+        "longest_interval_ms": 4900
+      },
+      {
+        "boot": "ed57e893773e30c9",
+        "elf": "8f1fe7eeae6b1ecbef1fd8edd4b557c749bebcc00f028e6e2dbf2340f81f63b6",
+        "capacity": 3969,
+        "recovered": 4,
+        "saved": 26,
+        "released": 30,
+        "depth": 0,
+        "max_depth": 18,
+        "sends": {
+          "refused": 1,
+          "ack": 30
+        },
+        "longest_interval_ms": 4910
+      }
+    ]
+  }
+}

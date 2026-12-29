@@ -1,0 +1,31 @@
+LED 0
+Brightness 0 (saved)
+LED 255
+Brightness 255 (saved)
+LED 64
+Brightness 64 (saved)
+LED 64
+Brightness 64 (default)
+LED 64
+Brightness 64 (default)
+Restore failed (4353)
+LED 25
+Brightness read failed (4353)
+Restore failed (4355)
+LED 25
+Brightness read failed (4355)
+Restore failed (4355)
+LED 25
+Brightness read failed (4355)
+Restore failed (-1)
+LED 25
+Brightness read failed (-1)
+Restore failed (259)
+LED 25
+Brightness read failed (259)
+Restore failed (4359)
+LED 25
+Brightness read failed (4359)
+Restore failed (-1)
+LED 25
+Brightness read failed (-1)

@@ -1,0 +1,28 @@
+# Local tooling, downloaded SDK releases and scratch files.
+/work/
+
+# Host and ESP-IDF build outputs. Keep defaults, target locks and evidence.
+.build/
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.DS_Store
+
+# Machine-local configuration and credentials.
+.env
+.env.*
+!.env.example
+*.local
+*.key
+*.p12
+*.pfx
+*.pem
+*.der
+*.crt
+*.jks
+*.secrets

@@ -1,0 +1,3 @@
+config CONTROL_USE_SCD4X
+    bool
+    default y

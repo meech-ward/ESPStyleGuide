@@ -1,0 +1,125 @@
+--- probe.cpp
++++ probe.cpp
+@@ -28,7 +28,42 @@
+     ESP_ERROR_CHECK(delivery::open_store());
+ }
+ 
++std::uint32_t read_floor() {
++    nvs_handle_t raw{};
++    ESP_ERROR_CHECK(nvs_open_from_partition("delivery", "state", NVS_READONLY, &raw));
++    std::uint32_t value{};
++    const auto status = nvs_get_u32(raw, "floor", &value);
++    nvs_close(raw);
++    require(status == ESP_ERR_NVS_NOT_FOUND || (status == ESP_OK && value != 0));
++    return value;
++}
++
++void repair(std::string_view phase, unsigned cut) {
++    const bool first = phase == "repair_first";
++    if (!first) {
++        ESP_ERROR_CHECK(delivery::save(previous));
++    }
++    // The next record becomes visible at cut 36, before the floor write.
++    esp_partition_fail_after(36, ESP_PARTITION_FAIL_AFTER_MODE_WRITE);
++    require(delivery::save(next) != ESP_OK);
++    esp_partition_fail_after(SIZE_MAX, ESP_PARTITION_FAIL_AFTER_MODE_WRITE);
++    restart();
++    require(read_floor() == (first ? 0 : 1));
++
++    esp_partition_fail_after(cut, ESP_PARTITION_FAIL_AFTER_MODE_WRITE);
++    const auto recovered = delivery::load();
++    esp_partition_fail_after(SIZE_MAX, ESP_PARTITION_FAIL_AFTER_MODE_WRITE);
++    require(!recovered || recovered == next);
++    restart();
++    // Inspect the persisted marker before a second load can repair it.
++    require(!recovered || read_floor() == (first ? 1 : 2));
++    require(delivery::load() == next && read_floor() == (first ? 1 : 2));
++    std::printf("STORE %s cut=%u code=%d exposed=%d boot=next\n", phase.data(), cut,
++                recovered ? ESP_OK : recovered.error(), int(recovered.has_value()));
++}
++
+ void interrupted(std::string_view phase, unsigned cut) {
++    const unsigned target = phase == "seed" ? 1 : phase == "second" ? 2 : 3;
+     if (phase == "overwrite") {
+         ESP_ERROR_CHECK(delivery::save(Image{}));
+     }
+@@ -41,15 +76,17 @@
+     const auto status = delivery::save(next);
+     esp_partition_fail_after(SIZE_MAX, ESP_PARTITION_FAIL_AFTER_MODE_WRITE);
+     restart();
++    require(status != ESP_OK || read_floor() == target);
+     const auto restored = delivery::load();
+     restart();
++    require(!restored || read_floor() == (restored == next ? target : target - 1));
+     require(delivery::load() == restored);
+ 
+     const bool missing = !restored && restored.error() == ESP_ERR_NVS_NOT_FOUND;
+     const bool known = restored == previous && phase != "seed";
+-    const bool empty = missing && (phase == "seed" || phase == "single");
++    const bool empty = missing && phase == "seed";
+     require(restored == next || (status != ESP_OK && (known || empty)));
+-    if (known && phase != "single") {
++    if (known) {
+         ESP_ERROR_CHECK(delivery::save(next));
+         restart();
+         require(delivery::load() == next);
+@@ -99,18 +136,41 @@
+     restart();
+     require(delivery::load() == previous);
+ 
+-    // Remove an acknowledged revision entirely. The loader cannot tell
+-    // whether it ever existed. Recreate it for the malformed-record tests.
++    // Delete revision 3 while leaving the floor intact. Reject both recovery
++    // and reseeding, then restore the bytes to test the missing floor alone.
++    std::array<std::uint32_t, 15> saved{};
++    std::size_t length = sizeof(saved);
+     nvs_handle_t raw{};
+     ESP_ERROR_CHECK(nvs_open_from_partition("delivery", "state", NVS_READWRITE, &raw));
++    ESP_ERROR_CHECK(nvs_get_blob(raw, "odd", saved.data(), &length));
++    require(length == sizeof(saved) && saved[1] == 3 && read_floor() == 3);
+     ESP_ERROR_CHECK(nvs_erase_key(raw, "odd"));
+     ESP_ERROR_CHECK(nvs_commit(raw));
+     nvs_close(raw);
+     restart();
+-    require(delivery::load() == next);
+-    std::puts("STORE deleted_newest restored=older");
+-    ESP_ERROR_CHECK(delivery::save(previous));
++    rejected("deleted_newest", ESP_ERR_INVALID_STATE);
++    require(delivery::save(next) == ESP_ERR_INVALID_STATE);
+     restart();
++    ESP_ERROR_CHECK(nvs_open_from_partition("delivery", "state", NVS_READWRITE, &raw));
++    ESP_ERROR_CHECK(nvs_set_blob(raw, "odd", saved.data(), length));
++    ESP_ERROR_CHECK(nvs_erase_key(raw, "floor"));
++    ESP_ERROR_CHECK(nvs_commit(raw));
++    nvs_close(raw);
++    restart();
++    rejected("deleted_floor", ESP_ERR_INVALID_STATE);
++    for (const auto value : {0u, 1u}) {
++        ESP_ERROR_CHECK(nvs_open_from_partition("delivery", "state", NVS_READWRITE, &raw));
++        ESP_ERROR_CHECK(nvs_set_u32(raw, "floor", value));
++        ESP_ERROR_CHECK(nvs_commit(raw));
++        nvs_close(raw);
++        restart();
++        rejected(value ? "floor_gap" : "floor_zero", ESP_ERR_INVALID_STATE);
++    }
++    ESP_ERROR_CHECK(nvs_open_from_partition("delivery", "state", NVS_READWRITE, &raw));
++    ESP_ERROR_CHECK(nvs_set_u32(raw, "floor", 3));
++    ESP_ERROR_CHECK(nvs_commit(raw));
++    nvs_close(raw);
++    restart();
+     require(delivery::load() == previous);
+ 
+     // Give NVS valid blobs with broken application records. Damage the older
+@@ -167,7 +227,11 @@
+     } else {
+         const auto* cut = std::getenv("DELIVERY_CUT");
+         require(cut != nullptr);
+-        interrupted(phase, std::atoi(cut));
++        if (std::string_view{phase}.starts_with("repair_")) {
++            repair(phase, std::atoi(cut));
++        } else {
++            interrupted(phase, std::atoi(cut));
++        }
+     }
+     ESP_ERROR_CHECK(nvs_flash_deinit_partition("delivery"));
+     ESP_ERROR_CHECK(esp_partition_file_munmap());

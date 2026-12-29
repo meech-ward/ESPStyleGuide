@@ -1,0 +1,9 @@
+LINK boot role=station elf=6da0b332ad971854db2141bb08571df8ed95e0dda3539f404f6c0e26a2ce1915
+LINK country=CA channels=48
+E      464 ev morse_bcf_load_mbin[542] Possible malformed BCF file. Unable to find regdom section for 'CA'
+E      894 ev morse_bcf_load_mbin[542] Possible malformed BCF file. Unable to find regdom section for 'CA'
+E     1323 ev morse_bcf_load_mbin[542] Possible malformed BCF file. Unable to find regdom section for 'CA'
+E     1323 ev mmdrv_init[255] Firmware init failed
+E (1721) Morse Micro HaLow NetIF: mmwlan_boot failed - 1, transceiver is not usable
+LINK mmhalow_init=-1
+LINK stopped boot=-1 provisioned=0

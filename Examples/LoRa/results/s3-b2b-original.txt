@@ -1,0 +1,6 @@
+WIO begin chip=esp32s3 carrier=b2b reset=42 busy=40 cs=41 elf=4108147620f2b08d8a3d368022a77dffb0d75c9815fda503e754b2203d6077e6
+WIO step=reset-status rx=aa2a00 result=command
+WIO begin chip=esp32s3 carrier=b2b reset=42 busy=40 cs=41 elf=4108147620f2b08d8a3d368022a77dffb0d75c9815fda503e754b2203d6077e6
+WIO step=reset-status rx=aa2a00 result=command
+WIO begin chip=esp32s3 carrier=b2b reset=42 busy=40 cs=41 elf=4108147620f2b08d8a3d368022a77dffb0d75c9815fda503e754b2203d6077e6
+WIO step=reset-status rx=aa2a00 result=command

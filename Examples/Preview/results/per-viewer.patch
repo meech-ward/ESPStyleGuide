@@ -1,0 +1,197 @@
+--- a/main/viewers.hpp
++++ b/main/viewers.hpp
+@@ -1,6 +1,5 @@
+ #pragma once
+ 
+-#include <algorithm>
+ #include <array>
+ #include <cstdint>
+ #include <cstdlib>
+@@ -12,52 +11,62 @@
+ 
+ enum class Refusal { busy, no_memory };
+ 
+-// One HTTPD task sends one reply at a time. Borrow the scratch space only
+-// until that synchronous send returns. A later NEXT overwrites the bytes.
++// One HTTP server task owns the slots. A caller borrows a buffer only for
++// the duration of its synchronous reply. No queue of pending JPEGs.
+ class Viewers {
+ public:
+     static constexpr unsigned capacity = 2;
+     using Bytes = std::span<std::uint8_t>;
+ 
+-    explicit Viewers(std::size_t bytes) : bytes_{bytes} {}
+-
+-    [[nodiscard]] std::expected<Bytes, Refusal> acquire(int socket, auto allocate) {
+-        if (std::ranges::find(sockets_, socket) == sockets_.end()) {
+-            auto available = std::ranges::find(sockets_, -1);
+-            if (available == sockets_.end()) {
+-                return std::unexpected(Refusal::busy);
++    [[nodiscard]] std::expected<Bytes, Refusal> acquire(int socket, std::size_t size, auto allocate) {
++        Slot* available = nullptr;
++        for (auto& slot : slots_) {
++            if (!slot.buffer) {
++                available = &slot;
++            } else if (slot.socket == socket) {
++                return Bytes{slot.buffer.get(), slot.size};
+             }
+-            if (!scratch_) {
+-                scratch_.reset(allocate(bytes_));
+-                if (!scratch_) {
+-                    return std::unexpected(Refusal::no_memory);
+-                }
+-            }
+-            *available = socket;
+         }
+-        return Bytes{scratch_.get(), bytes_};
++        if (!available) {
++            return std::unexpected(Refusal::busy);
++        }
++        auto* buffer = allocate(size);
++        if (!buffer) {
++            return std::unexpected(Refusal::no_memory);
++        }
++        available->buffer.reset(buffer);
++        available->socket = socket;
++        available->size = size;
++        return Bytes{buffer, size};
+     }
+ 
+     void release(int socket) {
+-        if (auto slot = std::ranges::find(sockets_, socket); slot != sockets_.end()) {
+-            *slot = -1;
+-            if (active() == 0) {
+-                scratch_.reset();
++        for (auto& slot : slots_) {
++            if (slot.socket == socket) {
++                slot.buffer.reset();
++                slot.socket = -1;
+             }
+         }
+     }
+ 
+     [[nodiscard]] unsigned active() const {
+-        return capacity - std::ranges::count(sockets_, -1);
++        unsigned count{};
++        for (const auto& slot : slots_) {
++            count += slot.buffer != nullptr;
++        }
++        return count;
+     }
+ 
+ private:
+     struct Release {
+         void operator()(std::uint8_t* bytes) const { std::free(bytes); }
+     };
+-    const std::size_t bytes_;
+-    std::array<int, capacity> sockets_{-1, -1};
+-    std::unique_ptr<std::uint8_t, Release> scratch_;
++    struct Slot {
++        std::unique_ptr<std::uint8_t, Release> buffer{};
++        int socket{-1};
++        std::size_t size{};
++    };
++    std::array<Slot, capacity> slots_{};
+ };
+ 
+ }  // namespace preview
+--- a/main/preview.cpp
++++ b/main/preview.cpp
+@@ -30,7 +30,7 @@
+     std::int64_t last{};
+ };
+ std::array<Connection, Viewers::capacity + 1> links{};
+-Viewers viewers{header + camera::capacity};
++Viewers viewers;
+ httpd_handle_t server{};
+ Stats live{};
+ portMUX_TYPE guard = portMUX_INITIALIZER_UNLOCKED;
+@@ -96,7 +96,7 @@
+     for (auto& link : links) {
+         if (link.socket >= 0 && link.last && now - link.last >= idle_us) {
+             // HTTPD still owns the descriptor. Its close callback gives the
+-            // lease back. Only this server task accesses the session table.
++            // buffer back. Only this server task accesses the session table.
+             shutdown(link.socket, SHUT_RDWR);
+             link.last = 0;
+             ++live.expired;
+@@ -153,7 +153,7 @@
+     for (auto& link : links) {
+         if (link.socket == socket) link.last = esp_timer_get_time();
+     }
+-    const auto storage = viewers.acquire(socket, allocate);
++    const auto storage = viewers.acquire(socket, header + camera::capacity, allocate);
+     if (!storage) {
+         if (storage.error() == Refusal::busy) {
+             ++live.busy;
+--- a/slots.cpp
++++ b/slots.cpp
+@@ -16,8 +16,8 @@
+ 
+ int main() {
+     using preview::Refusal;
++    preview::Viewers viewers;
+     constexpr auto bytes = 65536u + 8;
+-    preview::Viewers viewers{bytes};
+     unsigned attempts{};
+     bool fail_next{};
+     const auto allocate = [&](std::size_t size) -> std::uint8_t* {
+@@ -27,34 +27,42 @@
+     };
+ 
+     CHECK(viewers.active() == 0);
+-    const auto first = viewers.acquire(10, allocate);
++    const auto first = viewers.acquire(10, bytes, allocate);
+     CHECK(first && first->size() == bytes);
+     first->back() = 17;
+ 
+-    // Another viewer can join even when we cannot allocate another buffer.
++    // A repeated NEXT must not consume the pending allocation failure.
+     fail_next = true;
+-    const auto again = viewers.acquire(10, allocate);
+-    CHECK(again && again->data() == first->data() && again->back() == 17);
+-    const auto second = viewers.acquire(11, allocate);
+-    CHECK(second && second->size() == bytes && second->data() == first->data());
+-    CHECK(viewers.acquire(12, allocate) == std::unexpected(Refusal::busy));
++    const auto again = viewers.acquire(10, bytes, allocate);
++    CHECK(again && again->data() == first->data() && attempts == 1);
++    CHECK(viewers.acquire(11, bytes, allocate) == std::unexpected(Refusal::no_memory));
++    CHECK(attempts == 2 && viewers.active() == 1 && first->back() == 17);
++    const auto second = viewers.acquire(11, bytes, allocate);
++    CHECK(second && second->size() == bytes && second->data() != first->data());
++    second->back() = 29;
++    CHECK(viewers.active() == 2 && attempts == 3);
++
++    // A full server refuses a new viewer before touching the heap.
++    fail_next = true;
++    CHECK(viewers.acquire(12, bytes, allocate) == std::unexpected(Refusal::busy));
+     viewers.release(12);
+-    CHECK(viewers.active() == 2 && attempts == 1 && fail_next);
++    CHECK(viewers.active() == 2 && attempts == 3 && fail_next);
++    CHECK(first->back() == 17 && second->back() == 29);
+ 
+     viewers.release(10);
+-    CHECK(viewers.acquire(12, allocate).has_value());
++    CHECK(viewers.acquire(12, bytes, allocate) == std::unexpected(Refusal::no_memory));
++    CHECK(viewers.active() == 1 && attempts == 4);
++    CHECK(viewers.acquire(12, bytes, allocate).has_value());
+     viewers.release(10);  // Closing the old owner again cannot release its replacement.
+-    CHECK(viewers.active() == 2 && attempts == 1);
++    CHECK(viewers.active() == 2 && attempts == 5 && second->back() == 29);
+     viewers.release(11);
+     viewers.release(12);
+     CHECK(viewers.active() == 0);
+ 
+-    // The last close freed the storage. Failure must leave the lease available.
+-    CHECK(viewers.acquire(10, allocate) == std::unexpected(Refusal::no_memory));
+-    CHECK(viewers.active() == 0 && attempts == 2);
+-    const auto reopened = viewers.acquire(10, allocate);
+-    CHECK(reopened && reopened->size() == bytes && attempts == 3);
++    // The OS can hand out the same descriptor for another connection.
++    const auto reopened = viewers.acquire(10, bytes, allocate);
++    CHECK(reopened && reopened->size() == bytes && attempts == 6);
+     viewers.release(10);
+     CHECK(viewers.active() == 0);
+-    std::puts("Viewer leases passed reuse, allocation failure, full capacity and reopen.");
++    std::puts("Viewer slots passed reuse, allocation failure, full capacity and reopen.");
+ }

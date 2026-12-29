@@ -1,0 +1,471 @@
+0 >C HELLO
+6 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279456 largest=237568 app_stack_left=4440 host_stack_left=3340
+8 C CENTRAL phase=idle attempts=1 links=1 subscriptions=1 reads=2 notifications=7 drops=0 ignored=0 stack=3472
+8 TEST TRY n=1
+8 >C WATCH a17c0001
+9 C WATCH name=a17c0001
+10 C SCAN attempt=2
+10 >C HELLO
+18 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279456 largest=237568 app_stack_left=4440 host_stack_left=3340
+21 C AIR attempt=2 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+23 C CENTRAL phase=scan attempts=2 links=1 subscriptions=1 reads=2 notifications=7 drops=0 ignored=0 stack=3472
+27 >C HELLO
+34 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279456 largest=237568 app_stack_left=4440 host_stack_left=3340
+37 C AIR attempt=2 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+40 C CENTRAL phase=scan attempts=2 links=1 subscriptions=1 reads=2 notifications=7 drops=0 ignored=0 stack=3472
+44 >C HELLO
+50 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279456 largest=237568 app_stack_left=4440 host_stack_left=3340
+52 C AIR attempt=2 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+55 C CENTRAL phase=scan attempts=2 links=1 subscriptions=1 reads=2 notifications=7 drops=0 ignored=0 stack=3472
+59 >C HELLO
+66 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279456 largest=237568 app_stack_left=4440 host_stack_left=3340
+69 C AIR attempt=2 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+71 C CENTRAL phase=scan attempts=2 links=1 subscriptions=1 reads=2 notifications=7 drops=0 ignored=0 stack=3472
+75 >C HELLO
+81 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279456 largest=237568 app_stack_left=4440 host_stack_left=3340
+84 C AIR attempt=2 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+87 C CENTRAL phase=link attempts=2 links=1 subscriptions=1 reads=2 notifications=7 drops=0 ignored=0 stack=3472
+87 >C STOP
+92 C STOPPED phase=idle attempts=2 links=1 subscriptions=1 reads=2 notifications=7 drops=0 ignored=0 stack=3472
+92 TEST STOP_CHECK phase=link hit=1 hits=1
+92 >C WATCH a17c0001
+93 C WATCH name=a17c0001
+93 C SCAN attempt=3
+310 C CONNECTED attempt=3
+549 C SUBSCRIBED attempt=3
+611 C AIR attempt=3 transport=read state=STALE boot=f482682f seq=5 ppm=1048 temp_mc=22081 rh_milli=36454 age_ms=43123 error=0
+611 >C STOP
+639 C DISCONNECTED attempt=3 reason=534
+641 C STOPPED phase=idle attempts=3 links=2 subscriptions=2 reads=3 notifications=7 drops=0 ignored=0 stack=3472
+641 TEST TRY n=2
+641 >C WATCH a17c0001
+642 C WATCH name=a17c0001
+642 C SCAN attempt=4
+642 >C HELLO
+651 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+653 C AIR attempt=4 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+657 C CENTRAL phase=scan attempts=4 links=2 subscriptions=2 reads=3 notifications=7 drops=0 ignored=0 stack=3472
+661 >C HELLO
+668 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+670 C AIR attempt=4 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+673 C CENTRAL phase=scan attempts=4 links=2 subscriptions=2 reads=3 notifications=7 drops=0 ignored=0 stack=3472
+677 >C HELLO
+683 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+686 C AIR attempt=4 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+689 C CENTRAL phase=link attempts=4 links=2 subscriptions=2 reads=3 notifications=7 drops=0 ignored=0 stack=3472
+689 >C STOP
+693 C STOPPED phase=idle attempts=4 links=2 subscriptions=2 reads=3 notifications=7 drops=0 ignored=0 stack=3472
+693 TEST STOP_CHECK phase=link hit=1 hits=2
+693 >C WATCH a17c0001
+694 C WATCH name=a17c0001
+694 C SCAN attempt=5
+925 C CONNECTED attempt=5
+1164 C SUBSCRIBED attempt=5
+1226 C AIR attempt=5 transport=read state=STALE boot=f482682f seq=5 ppm=1048 temp_mc=22081 rh_milli=36454 age_ms=43739 error=0
+1226 >C STOP
+1254 C DISCONNECTED attempt=5 reason=534
+1256 C STOPPED phase=idle attempts=5 links=3 subscriptions=3 reads=4 notifications=7 drops=0 ignored=0 stack=3472
+1256 TEST TRY n=3
+1256 >C WATCH a17c0001
+1257 C WATCH name=a17c0001
+1257 C SCAN attempt=6
+1257 >C HELLO
+1266 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+1268 C AIR attempt=6 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+1272 C CENTRAL phase=scan attempts=6 links=3 subscriptions=3 reads=4 notifications=7 drops=0 ignored=0 stack=3472
+1276 >C HELLO
+1284 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+1287 C AIR attempt=6 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+1290 C CENTRAL phase=scan attempts=6 links=3 subscriptions=3 reads=4 notifications=7 drops=0 ignored=0 stack=3472
+1294 >C HELLO
+1300 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+1303 C AIR attempt=6 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+1305 C CENTRAL phase=link attempts=6 links=3 subscriptions=3 reads=4 notifications=7 drops=0 ignored=0 stack=3472
+1305 >C STOP
+1310 C STOPPED phase=idle attempts=6 links=3 subscriptions=3 reads=4 notifications=7 drops=0 ignored=0 stack=3472
+1311 TEST STOP_CHECK phase=link hit=1 hits=3
+1311 >C WATCH a17c0001
+1311 C WATCH name=a17c0001
+1312 C SCAN attempt=7
+1540 C CONNECTED attempt=7
+1794 C SUBSCRIBED attempt=7
+1871 C AIR attempt=7 transport=read state=STALE boot=f482682f seq=5 ppm=1048 temp_mc=22081 rh_milli=36454 age_ms=44399 error=0
+1871 >C STOP
+1884 C DISCONNECTED attempt=7 reason=534
+1886 C STOPPED phase=idle attempts=7 links=4 subscriptions=4 reads=5 notifications=7 drops=0 ignored=0 stack=3472
+1886 TEST TRY n=4
+1886 >C WATCH a17c0001
+1887 C WATCH name=a17c0001
+1887 C SCAN attempt=8
+1887 >C HELLO
+1896 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+1898 C AIR attempt=8 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+1901 C CENTRAL phase=scan attempts=8 links=4 subscriptions=4 reads=5 notifications=7 drops=0 ignored=0 stack=3472
+1905 >C HELLO
+1911 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+1913 C AIR attempt=8 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+1916 C CENTRAL phase=scan attempts=8 links=4 subscriptions=4 reads=5 notifications=7 drops=0 ignored=0 stack=3472
+1920 >C HELLO
+1926 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+1928 C AIR attempt=8 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+1931 C CENTRAL phase=scan attempts=8 links=4 subscriptions=4 reads=5 notifications=7 drops=0 ignored=0 stack=3472
+1935 >C HELLO
+1942 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+1945 C AIR attempt=8 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+1948 C CENTRAL phase=scan attempts=8 links=4 subscriptions=4 reads=5 notifications=7 drops=0 ignored=0 stack=3472
+1952 >C HELLO
+1958 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+1960 C AIR attempt=8 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+1965 C CENTRAL phase=scan attempts=8 links=4 subscriptions=4 reads=5 notifications=7 drops=0 ignored=0 stack=3472
+1969 >C HELLO
+1975 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+1978 C AIR attempt=8 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+1981 C CENTRAL phase=scan attempts=8 links=4 subscriptions=4 reads=5 notifications=7 drops=0 ignored=0 stack=3472
+1985 >C HELLO
+1991 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+1994 C AIR attempt=8 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+1997 C CENTRAL phase=link attempts=8 links=4 subscriptions=4 reads=5 notifications=7 drops=0 ignored=0 stack=3472
+1997 >C STOP
+2002 C STOPPED phase=idle attempts=8 links=4 subscriptions=4 reads=5 notifications=7 drops=0 ignored=0 stack=3472
+2002 TEST STOP_CHECK phase=link hit=1 hits=4
+2002 >C WATCH a17c0001
+2003 C WATCH name=a17c0001
+2003 C SCAN attempt=9
+2200 C CONNECTED attempt=9
+2484 C SUBSCRIBED attempt=9
+2516 C AIR attempt=9 transport=read state=STALE boot=f482682f seq=5 ppm=1048 temp_mc=22081 rh_milli=36454 age_ms=45059 error=0
+2516 >C STOP
+2559 C DISCONNECTED attempt=9 reason=534
+2561 C STOPPED phase=idle attempts=9 links=5 subscriptions=5 reads=6 notifications=7 drops=0 ignored=0 stack=3472
+2561 TEST TRY n=5
+2561 >C WATCH a17c0001
+2562 C WATCH name=a17c0001
+2562 C SCAN attempt=10
+2562 >C HELLO
+2571 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+2573 C AIR attempt=10 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+2576 C CENTRAL phase=scan attempts=10 links=5 subscriptions=5 reads=6 notifications=7 drops=0 ignored=0 stack=3472
+2580 >C HELLO
+2587 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+2590 C AIR attempt=10 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+2593 C CENTRAL phase=scan attempts=10 links=5 subscriptions=5 reads=6 notifications=7 drops=0 ignored=0 stack=3472
+2597 >C HELLO
+2603 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+2605 C AIR attempt=10 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+2608 C CENTRAL phase=link attempts=10 links=5 subscriptions=5 reads=6 notifications=7 drops=0 ignored=0 stack=3472
+2608 >C STOP
+2612 C STOPPED phase=idle attempts=10 links=5 subscriptions=5 reads=6 notifications=7 drops=0 ignored=0 stack=3472
+2612 TEST STOP_CHECK phase=link hit=1 hits=5
+2612 >C WATCH a17c0001
+2613 C WATCH name=a17c0001
+2613 C SCAN attempt=11
+2801 C CONNECTED attempt=11
+3114 C SUBSCRIBED attempt=11
+3176 C AIR attempt=11 transport=read state=STALE boot=f482682f seq=5 ppm=1048 temp_mc=22081 rh_milli=36454 age_ms=45688 error=0
+3176 >C STOP
+3205 C DISCONNECTED attempt=11 reason=534
+3206 C STOPPED phase=idle attempts=11 links=6 subscriptions=6 reads=7 notifications=7 drops=0 ignored=0 stack=3472
+3206 TEST TRY n=6
+3206 >C WATCH a17c0001
+3207 C WATCH name=a17c0001
+3207 C SCAN attempt=12
+3207 >C HELLO
+3217 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+3220 C AIR attempt=12 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+3222 C CENTRAL phase=scan attempts=12 links=6 subscriptions=6 reads=7 notifications=7 drops=0 ignored=0 stack=3472
+3226 >C HELLO
+3232 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+3235 C AIR attempt=12 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+3237 C CENTRAL phase=scan attempts=12 links=6 subscriptions=6 reads=7 notifications=7 drops=0 ignored=0 stack=3472
+3241 >C HELLO
+3247 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+3249 C AIR attempt=12 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+3252 C CENTRAL phase=scan attempts=12 links=6 subscriptions=6 reads=7 notifications=7 drops=0 ignored=0 stack=3472
+3257 >C HELLO
+3262 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+3265 C AIR attempt=12 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+3267 C CENTRAL phase=scan attempts=12 links=6 subscriptions=6 reads=7 notifications=7 drops=0 ignored=0 stack=3472
+3272 >C HELLO
+3278 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+3282 C AIR attempt=12 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+3284 C CENTRAL phase=scan attempts=12 links=6 subscriptions=6 reads=7 notifications=7 drops=0 ignored=0 stack=3472
+3289 >C HELLO
+3295 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+3297 C AIR attempt=12 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+3300 C CENTRAL phase=link attempts=12 links=6 subscriptions=6 reads=7 notifications=7 drops=0 ignored=0 stack=3472
+3300 >C STOP
+3305 C STOPPED phase=idle attempts=12 links=6 subscriptions=6 reads=7 notifications=7 drops=0 ignored=0 stack=3472
+3305 TEST STOP_CHECK phase=link hit=1 hits=6
+3305 >C WATCH a17c0001
+3306 C WATCH name=a17c0001
+3307 C SCAN attempt=13
+3640 C CONNECTED attempt=13
+3924 C SUBSCRIBED attempt=13
+3956 C AIR attempt=13 transport=read state=STALE boot=f482682f seq=5 ppm=1048 temp_mc=22081 rh_milli=36454 age_ms=46499 error=0
+3956 >C STOP
+4000 C DISCONNECTED attempt=13 reason=534
+4001 C STOPPED phase=idle attempts=13 links=7 subscriptions=7 reads=8 notifications=7 drops=0 ignored=0 stack=3472
+4001 TEST TRY n=7
+4001 >C WATCH a17c0001
+4002 C WATCH name=a17c0001
+4002 C SCAN attempt=14
+4002 >C HELLO
+4011 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+4013 C AIR attempt=14 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+4016 C CENTRAL phase=scan attempts=14 links=7 subscriptions=7 reads=8 notifications=7 drops=0 ignored=0 stack=3472
+4020 >C HELLO
+4027 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+4030 C AIR attempt=14 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+4033 C CENTRAL phase=scan attempts=14 links=7 subscriptions=7 reads=8 notifications=7 drops=0 ignored=0 stack=3472
+4037 >C HELLO
+4043 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+4045 C AIR attempt=14 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+4048 C CENTRAL phase=link attempts=14 links=7 subscriptions=7 reads=8 notifications=7 drops=0 ignored=0 stack=3472
+4048 >C STOP
+4052 C STOPPED phase=idle attempts=14 links=7 subscriptions=7 reads=8 notifications=7 drops=0 ignored=0 stack=3472
+4052 TEST STOP_CHECK phase=link hit=1 hits=7
+4052 >C WATCH a17c0001
+4053 C WATCH name=a17c0001
+4054 C SCAN attempt=15
+4210 C CONNECTED attempt=15
+4449 C SUBSCRIBED attempt=15
+4511 C AIR attempt=15 transport=read state=STALE boot=f482682f seq=5 ppm=1048 temp_mc=22081 rh_milli=36454 age_ms=47023 error=0
+4511 >C STOP
+4525 C DISCONNECTED attempt=15 reason=534
+4526 C STOPPED phase=idle attempts=15 links=8 subscriptions=8 reads=9 notifications=7 drops=0 ignored=0 stack=3472
+4526 TEST TRY n=8
+4526 >C WATCH a17c0001
+4527 C WATCH name=a17c0001
+4527 C SCAN attempt=16
+4527 >C HELLO
+4536 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+4538 C AIR attempt=16 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+4541 C CENTRAL phase=scan attempts=16 links=8 subscriptions=8 reads=9 notifications=7 drops=0 ignored=0 stack=3472
+4545 >C HELLO
+4552 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+4555 C AIR attempt=16 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+4557 C CENTRAL phase=scan attempts=16 links=8 subscriptions=8 reads=9 notifications=7 drops=0 ignored=0 stack=3472
+4562 >C HELLO
+4568 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+4570 C AIR attempt=16 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+4573 C CENTRAL phase=link attempts=16 links=8 subscriptions=8 reads=9 notifications=7 drops=0 ignored=0 stack=3472
+4573 >C STOP
+4578 C STOPPED phase=idle attempts=16 links=8 subscriptions=8 reads=9 notifications=7 drops=0 ignored=0 stack=3472
+4578 TEST STOP_CHECK phase=link hit=1 hits=8
+4578 >C WATCH a17c0001
+4579 C WATCH name=a17c0001
+4580 C SCAN attempt=17
+4810 C CONNECTED attempt=17
+5049 C SUBSCRIBED attempt=17
+5081 C AIR attempt=17 transport=read state=STALE boot=f482682f seq=5 ppm=1048 temp_mc=22081 rh_milli=36454 age_ms=47623 error=0
+5081 >C STOP
+5125 C DISCONNECTED attempt=17 reason=534
+5126 C STOPPED phase=idle attempts=17 links=9 subscriptions=9 reads=10 notifications=7 drops=0 ignored=0 stack=3472
+5126 TEST TRY n=9
+5126 >C WATCH a17c0001
+5127 C WATCH name=a17c0001
+5127 C SCAN attempt=18
+5127 >C HELLO
+5136 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+5138 C AIR attempt=18 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+5142 C CENTRAL phase=scan attempts=18 links=9 subscriptions=9 reads=10 notifications=7 drops=0 ignored=0 stack=3472
+5146 >C HELLO
+5153 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+5156 C AIR attempt=18 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+5158 C CENTRAL phase=scan attempts=18 links=9 subscriptions=9 reads=10 notifications=7 drops=0 ignored=0 stack=3472
+5163 >C HELLO
+5169 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+5171 C AIR attempt=18 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+5174 C CENTRAL phase=link attempts=18 links=9 subscriptions=9 reads=10 notifications=7 drops=0 ignored=0 stack=3472
+5174 >C STOP
+5179 C STOPPED phase=idle attempts=18 links=9 subscriptions=9 reads=10 notifications=7 drops=0 ignored=0 stack=3472
+5180 TEST STOP_CHECK phase=link hit=1 hits=9
+5180 >C WATCH a17c0001
+5180 C WATCH name=a17c0001
+5181 C SCAN attempt=19
+5365 C CONNECTED attempt=19
+5664 C SUBSCRIBED attempt=19
+5696 C AIR attempt=19 transport=read state=STALE boot=f482682f seq=5 ppm=1048 temp_mc=22081 rh_milli=36454 age_ms=48238 error=0
+5696 >C STOP
+5740 C DISCONNECTED attempt=19 reason=534
+5741 C STOPPED phase=idle attempts=19 links=10 subscriptions=10 reads=11 notifications=7 drops=0 ignored=0 stack=3472
+5741 TEST TRY n=10
+5741 >C WATCH a17c0001
+5742 C WATCH name=a17c0001
+5743 C SCAN attempt=20
+5743 >C HELLO
+5751 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+5754 C AIR attempt=20 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+5756 C CENTRAL phase=scan attempts=20 links=10 subscriptions=10 reads=11 notifications=7 drops=0 ignored=0 stack=3472
+5761 >C HELLO
+5767 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+5770 C AIR attempt=20 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+5773 C CENTRAL phase=scan attempts=20 links=10 subscriptions=10 reads=11 notifications=7 drops=0 ignored=0 stack=3472
+5777 >C HELLO
+5783 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+5786 C AIR attempt=20 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+5789 C CENTRAL phase=link attempts=20 links=10 subscriptions=10 reads=11 notifications=7 drops=0 ignored=0 stack=3472
+5789 >C STOP
+5792 C STOPPED phase=idle attempts=20 links=10 subscriptions=10 reads=11 notifications=7 drops=0 ignored=0 stack=3472
+5792 TEST STOP_CHECK phase=link hit=1 hits=10
+5793 >C WATCH a17c0001
+5793 C WATCH name=a17c0001
+5794 C SCAN attempt=21
+6100 C CONNECTED attempt=21
+6369 C SUBSCRIBED attempt=21
+6401 C AIR attempt=21 transport=read state=STALE boot=f482682f seq=5 ppm=1048 temp_mc=22081 rh_milli=36454 age_ms=48943 error=0
+6401 >C STOP
+6415 C DISCONNECTED attempt=21 reason=534
+6416 C STOPPED phase=idle attempts=21 links=11 subscriptions=11 reads=12 notifications=7 drops=0 ignored=0 stack=3472
+6416 TEST TRY n=11
+6416 >C WATCH a17c0001
+6417 C WATCH name=a17c0001
+6417 C SCAN attempt=22
+6418 >C HELLO
+6426 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+6428 C AIR attempt=22 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+6431 C CENTRAL phase=scan attempts=22 links=11 subscriptions=11 reads=12 notifications=7 drops=0 ignored=0 stack=3472
+6435 >C HELLO
+6441 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+6443 C AIR attempt=22 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+6446 C CENTRAL phase=scan attempts=22 links=11 subscriptions=11 reads=12 notifications=7 drops=0 ignored=0 stack=3472
+6450 >C HELLO
+6457 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+6460 C AIR attempt=22 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+6463 C CENTRAL phase=scan attempts=22 links=11 subscriptions=11 reads=12 notifications=7 drops=0 ignored=0 stack=3472
+6467 >C HELLO
+6473 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+6475 C AIR attempt=22 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+6478 C CENTRAL phase=scan attempts=22 links=11 subscriptions=11 reads=12 notifications=7 drops=0 ignored=0 stack=3472
+6482 >C HELLO
+6490 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+6492 C AIR attempt=22 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+6495 C CENTRAL phase=scan attempts=22 links=11 subscriptions=11 reads=12 notifications=7 drops=0 ignored=0 stack=3472
+6499 >C HELLO
+6505 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3340
+6508 C AIR attempt=22 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+6510 C CENTRAL phase=scan attempts=22 links=11 subscriptions=11 reads=12 notifications=7 drops=0 ignored=0 stack=3472
+6514 >C HELLO
+6521 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3180
+6523 C AIR attempt=22 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+6526 C CENTRAL phase=link attempts=22 links=11 subscriptions=11 reads=12 notifications=7 drops=0 ignored=0 stack=3472
+6526 >C STOP
+6532 C STOPPED phase=idle attempts=22 links=11 subscriptions=11 reads=12 notifications=7 drops=0 ignored=0 stack=3472
+6532 TEST STOP_CHECK phase=link hit=1 hits=11
+6532 >C WATCH a17c0001
+6532 C WATCH name=a17c0001
+6533 C SCAN attempt=23
+6760 C CONNECTED attempt=23
+6999 C SUBSCRIBED attempt=23
+7061 C AIR attempt=23 transport=read state=STALE boot=f482682f seq=5 ppm=1048 temp_mc=22081 rh_milli=36454 age_ms=49573 error=0
+7061 >C STOP
+7090 C DISCONNECTED attempt=23 reason=534
+7091 C STOPPED phase=idle attempts=23 links=12 subscriptions=12 reads=13 notifications=7 drops=0 ignored=0 stack=3472
+7091 TEST TRY n=12
+7091 >C WATCH a17c0001
+7092 C WATCH name=a17c0001
+7093 C SCAN attempt=24
+7093 >C HELLO
+7101 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3180
+7104 C AIR attempt=24 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+7106 C CENTRAL phase=scan attempts=24 links=12 subscriptions=12 reads=13 notifications=7 drops=0 ignored=0 stack=3472
+7110 >C HELLO
+7117 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3180
+7120 C AIR attempt=24 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+7123 C CENTRAL phase=scan attempts=24 links=12 subscriptions=12 reads=13 notifications=7 drops=0 ignored=0 stack=3472
+7127 >C HELLO
+7133 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3180
+7136 C AIR attempt=24 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+7138 C CENTRAL phase=link attempts=24 links=12 subscriptions=12 reads=13 notifications=7 drops=0 ignored=0 stack=3472
+7138 >C STOP
+7142 C STOPPED phase=idle attempts=24 links=12 subscriptions=12 reads=13 notifications=7 drops=0 ignored=0 stack=3472
+7142 TEST STOP_CHECK phase=link hit=1 hits=12
+7142 >C WATCH a17c0001
+7143 C WATCH name=a17c0001
+7143 C SCAN attempt=25
+7375 C CONNECTED attempt=25
+7614 C SUBSCRIBED attempt=25
+7706 C AIR attempt=25 transport=read state=STALE boot=f482682f seq=5 ppm=1048 temp_mc=22081 rh_milli=36454 age_ms=50188 error=0
+7706 >C STOP
+7720 C DISCONNECTED attempt=25 reason=534
+7721 C STOPPED phase=idle attempts=25 links=13 subscriptions=13 reads=14 notifications=7 drops=0 ignored=0 stack=3472
+7721 TEST TRY n=13
+7721 >C WATCH a17c0001
+7722 C WATCH name=a17c0001
+7723 C SCAN attempt=26
+7723 >C HELLO
+7731 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3180
+7735 C AIR attempt=26 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+7738 C CENTRAL phase=scan attempts=26 links=13 subscriptions=13 reads=14 notifications=7 drops=0 ignored=0 stack=3472
+7742 >C HELLO
+7751 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3180
+7753 C AIR attempt=26 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+7756 C CENTRAL phase=link attempts=26 links=13 subscriptions=13 reads=14 notifications=7 drops=0 ignored=0 stack=3472
+7756 >C STOP
+7761 C STOPPED phase=idle attempts=26 links=13 subscriptions=13 reads=14 notifications=7 drops=0 ignored=0 stack=3472
+7761 TEST STOP_CHECK phase=link hit=1 hits=13
+7761 >C WATCH a17c0001
+7762 C WATCH name=a17c0001
+7763 C SCAN attempt=27
+7990 C CONNECTED attempt=27
+8230 C SUBSCRIBED attempt=27
+8291 C AIR attempt=27 transport=read state=STALE boot=f482682f seq=5 ppm=1048 temp_mc=22081 rh_milli=36454 age_ms=50803 error=0
+8291 >C STOP
+8320 C DISCONNECTED attempt=27 reason=534
+8321 C STOPPED phase=idle attempts=27 links=14 subscriptions=14 reads=15 notifications=7 drops=0 ignored=0 stack=3472
+8321 TEST TRY n=14
+8321 >C WATCH a17c0001
+8322 C WATCH name=a17c0001
+8323 C SCAN attempt=28
+8323 >C HELLO
+8331 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3180
+8334 C AIR attempt=28 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+8338 C CENTRAL phase=scan attempts=28 links=14 subscriptions=14 reads=15 notifications=7 drops=0 ignored=0 stack=3472
+8342 >C HELLO
+8349 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3180
+8350 C AIR attempt=28 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+8352 C CENTRAL phase=link attempts=28 links=14 subscriptions=14 reads=15 notifications=7 drops=0 ignored=0 stack=3472
+8352 >C STOP
+8357 C STOPPED phase=idle attempts=28 links=14 subscriptions=14 reads=15 notifications=7 drops=0 ignored=0 stack=3472
+8357 TEST STOP_CHECK phase=link hit=1 hits=14
+8357 >C WATCH a17c0001
+8358 C WATCH name=a17c0001
+8359 C SCAN attempt=29
+8560 C CONNECTED attempt=29
+8844 C SUBSCRIBED attempt=29
+8906 C AIR attempt=29 transport=read state=STALE boot=f482682f seq=5 ppm=1048 temp_mc=22081 rh_milli=36454 age_ms=51419 error=0
+8906 >C STOP
+8935 C DISCONNECTED attempt=29 reason=534
+8936 C STOPPED phase=idle attempts=29 links=15 subscriptions=15 reads=16 notifications=7 drops=0 ignored=0 stack=3472
+8936 TEST TRY n=15
+8936 >C WATCH a17c0001
+8937 C WATCH name=a17c0001
+8938 C SCAN attempt=30
+8938 >C HELLO
+8946 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3180
+8949 C AIR attempt=30 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+8951 C CENTRAL phase=scan attempts=30 links=15 subscriptions=15 reads=16 notifications=7 drops=0 ignored=0 stack=3472
+8956 >C HELLO
+8962 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3180
+8966 C AIR attempt=30 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+8969 C CENTRAL phase=scan attempts=30 links=15 subscriptions=15 reads=16 notifications=7 drops=0 ignored=0 stack=3472
+8973 >C HELLO
+8979 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3180
+8982 C AIR attempt=30 transport=status state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+8984 C CENTRAL phase=link attempts=30 links=15 subscriptions=15 reads=16 notifications=7 drops=0 ignored=0 stack=3472
+8984 >C STOP
+8990 C STOPPED phase=idle attempts=30 links=15 subscriptions=15 reads=16 notifications=7 drops=0 ignored=0 stack=3472
+8990 TEST STOP_CHECK phase=link hit=1 hits=15
+8990 >C WATCH a17c0001
+8991 C WATCH name=a17c0001
+8991 C SCAN attempt=31
+9370 C CONNECTED attempt=31
+9670 C SUBSCRIBED attempt=31
+9731 C AIR attempt=31 transport=read state=STALE boot=f482682f seq=5 ppm=1048 temp_mc=22081 rh_milli=36454 age_ms=52243 error=0
+9731 >C STOP
+9790 C DISCONNECTED attempt=31 reason=534
+9791 C STOPPED phase=idle attempts=31 links=16 subscriptions=16 reads=17 notifications=7 drops=0 ignored=0 stack=3472
+9791 >C HELLO
+9797 C BLE role=central id=sense sdk=v6.1.1 elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f free=279472 min=279440 largest=237568 app_stack_left=4440 host_stack_left=3180
+9800 C CENTRAL phase=idle attempts=31 links=16 subscriptions=16 reads=17 notifications=7 drops=0 ignored=0 stack=3472
+9800 TEST PASS trials=15 hits=15

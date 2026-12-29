@@ -1,0 +1,31 @@
+# C6 FLASH verified elf=1a231f3300fafb53d83084f38f0170e04f3129424a52f071308959a369f52684
+# S3 FLASH verified elf=d027c2fedb1f9e9c59e08622828b4ad805c0f70b6b7ed62f4e43eba2b71d8b98
+1354 RELAY READY
+2381 PI USB C6 SOURCE
+2421 C6 WIFI source=ok
+2421 RELAY OK
+2572 C6 W (12458) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:<id>, TALO:<id>, (ssn:1, win:64, cur_ssn:1), CONF:0xc0000005
+2578 C6 WS connected session=1
+2669 PI WS SESSION 1
+2760 PI WS STATUS idle 0 0 0 0
+2782 PI START {"peer":"1c904cc1","owner":"idle","session":0,"current":0,"percent":0,"on":0,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":242980,"http_stack":4936}
+2782 PI USB S3 LINK 1c904cc1
+3068 C6 LIGHT BLE connected session=1
+3245 S3 CONNECTED scan_link_us=218523 discovery_us=179358
+3245 S3 END PASS
+3245 RELAY OK
+3282 PI WS STATUS idle 0 0 0 0
+3380 PI COMMAND SET 1 1 -1 RANGE
+3489 PI COMMAND SET 1 1 0 APPLIED
+3501 PI ZERO {"peer":"1c904cc1","owner":"web","session":1,"current":1,"percent":0,"on":0,"expiries":0,"last_ms":0,"drops":0,"cutoffs":0,"minimum":240756,"http_stack":4424}
+3501 PI USB S3 WRITE 1 60 131
+3592 S3 WRITE seq=1 percent=60 bytes=5 att=131 roundtrip_us=26413
+3592 S3 END PASS
+3592 RELAY OK
+3613 PI WS STATUS web 1 1 0 0
+4939 PI COMMAND SET 1 2 40 APPLIED
+4939 PI USB S3 READ 40
+5337 S3 READ percent=0 on=0 disconnects=0 cutoffs=0 expiries=1 last_age_ms=504
+5337 S3 FAIL stage=readback code=40
+5337 C6 WIFI source=ok
+5337 RELAY FAILED fatal board diagnostic

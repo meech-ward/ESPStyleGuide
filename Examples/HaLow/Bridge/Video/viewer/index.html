@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>What fits on one HaLow link?</title>
+<style>
+:root {
+  --ink:#183538; --muted:#506669; --line:#d3ddda; --paper:#fafbf8; --tint:#e7efea;
+  --good:#127569; --warning:#ad4b19; --late:#dc9029; --lost:#4c406a; --track:#e2e9e6;
+  --profile:10.5rem; --gap:clamp(1rem,2vw,1.6rem);
+  --readings:1.8rem minmax(6rem,1fr) 6.5rem minmax(7rem,1fr) minmax(15rem,1.75fr);
+  font:100%/1.45 system-ui,sans-serif; color:var(--ink); background:var(--paper);
+  font-variant-numeric:tabular-nums;
+}
+* { box-sizing:border-box }
+body, h1, h2, h3, p, dl, dt, dd, fieldset { margin:0 }
+body { max-width:79rem; margin:auto; padding:1.5rem clamp(1rem,4vw,3.5rem) 2rem }
+.mast, .brand, form, .profile h3, .meter { display:flex; align-items:center }
+.mast, .brand { gap:.65rem; font-size:.79rem; font-weight:680 }
+.mast { justify-content:space-between; color:var(--muted); flex-wrap:wrap }
+.brand { color:var(--good); text-transform:uppercase; letter-spacing:.09em }
+h1 { font-size:clamp(2rem,4.1vw,3.3rem); letter-spacing:-.048em; line-height:1.08; margin:.58em 0 .23em }
+.intro { max-width:61rem; font-size:1.03rem; color:var(--muted) }
+form { align-items:flex-end; gap:.9rem 1.6rem; flex-wrap:wrap; margin:1.45rem 0 1rem }
+fieldset, legend { padding:0; border:0; min-width:0 }
+legend, form label { font-size:.81rem; font-weight:650 }
+.options { display:flex; margin-top:.32rem; gap:.18rem; background:var(--tint); border-radius:.52rem; padding:.2rem }
+.options span { display:block; cursor:pointer; padding:.48rem .83rem; border-radius:.36rem; white-space:nowrap }
+input:checked + span { background:var(--ink); color:white }
+input:focus-visible + span, select:focus-visible, summary:focus-visible { outline:.19rem solid #1268bf; outline-offset:.2rem }
+select { display:block; height:2.54rem; margin-top:.32rem; padding:0 .7rem; border-radius:.46rem; width:100%;
+  border:1px solid #abbcb7; font:inherit; color:inherit; background:white; cursor:pointer }
+select:disabled { opacity:.55; cursor:default }
+#takeaway { background:var(--tint); border-left:.25rem solid var(--good); padding:.8rem 1rem; font-size:.92rem;
+  line-height:1.5; margin-bottom:1.1rem }
+#takeaway b { white-space:nowrap }
+.sr, .options input, dt { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap }
+.profile, .heads { display:grid; grid-template-columns:var(--profile) 1fr; column-gap:var(--gap);
+  border-bottom:1px solid var(--line); padding:.8rem 0; align-items:center }
+.profile h3 { flex-direction:column; align-items:flex-start; gap:.17rem; font-size:1rem; font-weight:700 }
+.profile h3 small { color:var(--muted); font-size:.8rem; font-weight:500 }
+.readings { display:grid; grid-template-columns:var(--readings); column-gap:var(--gap); align-items:center }
+.readings + .readings { margin-top:.34rem }
+.heads { align-items:end; font-weight:680; font-size:.83rem; line-height:1.35; border-color:#9aaca7 }
+.heads .readings { align-items:end }
+.heads small { display:block; font-size:.76rem; color:var(--muted); font-weight:520; margin-top:.1rem }
+dd { font-size:.88rem; font-weight:590 }
+.pass { color:var(--muted); font-size:.8rem; text-align:center; font-weight:650 }
+.age { text-align:right }
+.meter { gap:.52rem }
+.meter svg, .audio svg { width:100%; min-width:0; height:.63rem; border-radius:.15rem; background:var(--track) }
+.meter strong { width:2rem; flex:none; text-align:right; font-weight:inherit }
+.frames { fill:var(--good) }
+.over { fill:var(--warning) }
+.audio { display:grid; align-items:center; text-align:right; grid-template-columns:minmax(0,1fr) 3.3rem 2.35rem 3.55rem; gap:.42rem }
+.audio span { white-space:nowrap }
+.on { color:var(--good); fill:var(--good) }
+.late { color:#925200; fill:var(--late) }
+.missing { color:var(--lost); fill:var(--lost) }
+.no-audio { --readings:1.8rem minmax(6rem,1fr) 7.3rem minmax(7rem,1fr) }
+details { margin:1.3rem 0 0; color:var(--muted); font-size:.88rem; max-width:65rem }
+summary { cursor:pointer; color:var(--ink); font-weight:670; width:fit-content }
+details p { margin-top:.65rem }
+@media (max-width:56rem) {
+  .heads { display:none }
+  .profile { display:block; padding:1.1rem 0 }
+  .profile h3 small { white-space:normal }
+  .profile h3 { flex-direction:row; align-items:baseline; gap:.6rem; flex-wrap:wrap }
+  .readings { grid-template-columns:1.5rem 1fr 1fr 1.25fr; column-gap:.8rem; align-items:end; margin-top:.65rem }
+  .readings + .readings { margin-top:1rem }
+  dt { position:static; width:auto; height:auto; white-space:normal; clip-path:none; font-size:.75rem;
+    font-weight:540; color:var(--muted); margin-bottom:.2rem }
+  .age .sr { position:static; clip-path:none }
+  .audio-row { grid-column:2/-1 }
+  .audio-row dt { display:none }
+  .audio { grid-template-columns:minmax(0,1fr) auto auto auto; gap:.65rem; margin-top:.4rem }
+  .audio .sr { position:static; clip-path:none; font-size:.74rem; font-weight:500 }
+  .pass { background:var(--tint); border-radius:.2rem; padding:.15rem 0 }
+}
+@media (max-width:32rem) {
+  .mast { font-size:.73rem }
+  fieldset { width:100% }
+  .options label { flex:1 0 auto; text-align:center }
+  .options span { padding-inline:.46rem }
+  form { gap:.7rem }
+  form > label { flex:auto }
+  .readings { grid-template-columns:1.5rem 1fr 1fr; gap:.3rem .65rem; align-items:center }
+  .readings > div:first-child { grid-row:1/3; align-self:start }
+  .age { text-align:left }
+  .audio .sr { display:block; width:auto; height:auto }
+  .readings > div:nth-child(4) { grid-column:2/-1 }
+  .audio { grid-template-columns:repeat(3,1fr); gap:.3rem; text-align:left }
+  .audio svg { grid-column:1/-1 }
+}
+@media print {
+  body { max-width:none; padding:0 }
+  .profile { break-inside:avoid }
+  svg { print-color-adjust:exact }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="mast">
+    <span class="brand"><svg width="38" height="24" viewBox="0 0 38 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true">
+      <path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4m5-9v14m5-12v10m5-7v4"/>
+    </svg>HaLow · Ethernet bridge</span>
+    <span>26 runs · 20 Dec 2026</span>
+  </div>
+  <h1>What fits on one HaLow link?</h1>
+  <p class="intro">Two Linux endpoints on one host exchanged synthetic traffic through a pair of LILYGO radios.
+    Each run scheduled 160 commands in 8 seconds. The timings cover the full path, including Linux.</p>
+</header>
+<main>
+  <form id="controls" aria-label="Compare recorded runs">
+    <fieldset>
+      <legend>Traffic</legend>
+      <div class="options">
+        <label><input type="radio" name="traffic" value="v"><span>TCP only</span></label>
+        <label><input type="radio" name="traffic" value="mix" checked><span>TCP + UDP audio</span></label>
+      </div>
+    </fieldset>
+    <label>Command deadline
+      <select id="deadline">
+        <option value="25">25 ms</option><option value="50">50 ms</option><option value="100" selected>100 ms</option>
+        <option value="250">250 ms</option><option value="500">500 ms</option>
+      </select>
+    </label>
+    <label>Audio playout delay
+      <select id="delay">
+        <option value="20">20 ms</option><option value="40">40 ms</option>
+        <option value="80" selected>80 ms</option><option value="160">160 ms</option>
+      </select>
+    </label>
+  </form>
+  <noscript>Enable JavaScript to compare the embedded measurements. No network connection is needed.</noscript>
+  <div id="takeaway" role="status" aria-atomic="true"></div>
+  <h2 class="sr">Measurements by configuration</h2>
+  <div id="chart"></div>
+  <details>
+    <summary>How to read the measurements</summary>
+    <p><b>Frame credits.</b> Each credit allows one unacknowledged frame. The sender skips a new frame when the limit is reached or a full period has passed. Frames were offered at 20 per second. A and B are independent runs, with B in reverse test order.</p>
+    <p><b>Command age.</b> Shared TCP puts commands behind earlier frame bytes. Separate TCP gives commands their own connection on the same radio link. The clock starts at the scheduled command time and stops once the peer reads the complete command. The p95 is the nearest-rank 95th percentile. A command over the deadline is late.</p>
+    <p><b>Audio.</b> Each mixed run covers 400 blocks of 20 ms within the video window. A first read before its playout deadline counts as on time. A read exactly at or after that instant is late. A missing block had no valid read by the end of capture. Playout is modeled on the recorded arrivals.</p>
+    <p><b>Scope.</b> Only recorded combinations are shown. Changing the deadlines scores the same captures again. No ESP32-S3 encoded these frames. The bench used no camera, microphone or actuator and did not measure range.</p>
+  </details>
+</main>
+<script type="application/json" id="runs">
+{
+"v-a-0-8-shared":{"frames":0,"p95":"2.8","missed":{"25":0,"50":0,"100":0,"250":0,"500":0}},
+"v-b-0-8-shared":{"frames":0,"p95":"3.4","missed":{"25":0,"50":0,"100":0,"250":0,"500":0}},
+"v-a-12-8-shared":{"frames":160,"p95":"4.8","missed":{"25":0,"50":0,"100":0,"250":0,"500":0}},
+"v-b-12-8-shared":{"frames":160,"p95":"8.8","missed":{"25":0,"50":0,"100":0,"250":0,"500":0}},
+"v-a-24-8-shared":{"frames":160,"p95":"25.2","missed":{"25":10,"50":0,"100":0,"250":0,"500":0}},
+"v-b-24-8-shared":{"frames":160,"p95":"25.3","missed":{"25":12,"50":0,"100":0,"250":0,"500":0}},
+"v-a-40-8-shared":{"frames":126,"p95":"480.7","missed":{"25":160,"50":159,"100":157,"250":150,"500":5}},
+"v-b-40-8-shared":{"frames":126,"p95":"497.3","missed":{"25":160,"50":160,"100":157,"250":148,"500":8}},
+"v-a-40-8-split":{"frames":127,"p95":"150.9","missed":{"25":158,"50":150,"100":56,"250":5,"500":0}},
+"v-b-40-8-split":{"frames":126,"p95":"127.5","missed":{"25":158,"50":141,"100":39,"250":0,"500":0}},
+"v-a-40-1-shared":{"frames":80,"p95":"47.5","missed":{"25":80,"50":3,"100":0,"250":0,"500":0}},
+"v-b-40-1-shared":{"frames":80,"p95":"44.8","missed":{"25":80,"50":0,"100":0,"250":0,"500":0}},
+"v-a-40-1-split":{"frames":80,"p95":"45.3","missed":{"25":79,"50":1,"100":0,"250":0,"500":0}},
+"v-b-40-1-split":{"frames":80,"p95":"46.1","missed":{"25":79,"50":2,"100":0,"250":0,"500":0}},
+"mix-a-12-8-shared":{"frames":160,"p95":"19.4","missed":{"25":0,"50":0,"100":0,"250":0,"500":0},"missing":0,"played":{"20":321,"40":399,"80":400,"160":400}},
+"mix-b-12-8-shared":{"frames":160,"p95":"9.8","missed":{"25":0,"50":0,"100":0,"250":0,"500":0},"missing":0,"played":{"20":340,"40":400,"80":400,"160":400}},
+"mix-a-24-8-shared":{"frames":160,"p95":"27.5","missed":{"25":33,"50":0,"100":0,"250":0,"500":0},"missing":0,"played":{"20":170,"40":373,"80":400,"160":400}},
+"mix-b-24-8-shared":{"frames":160,"p95":"30.2","missed":{"25":48,"50":0,"100":0,"250":0,"500":0},"missing":0,"played":{"20":144,"40":324,"80":400,"160":400}},
+"mix-a-40-8-shared":{"frames":121,"p95":"539.8","missed":{"25":160,"50":160,"100":158,"250":150,"500":25},"missing":11,"played":{"20":2,"40":10,"80":78,"160":366}},
+"mix-b-40-8-shared":{"frames":119,"p95":"577.3","missed":{"25":160,"50":160,"100":158,"250":152,"500":32},"missing":2,"played":{"20":0,"40":8,"80":90,"160":391}},
+"mix-a-40-8-split":{"frames":121,"p95":"149.2","missed":{"25":157,"50":154,"100":118,"250":3,"500":0},"missing":2,"played":{"20":0,"40":12,"80":57,"160":393}},
+"mix-b-40-8-split":{"frames":117,"p95":"262.2","missed":{"25":159,"50":150,"100":128,"250":10,"500":0},"missing":7,"played":{"20":0,"40":9,"80":48,"160":366}},
+"mix-a-40-1-shared":{"frames":80,"p95":"51.2","missed":{"25":80,"50":28,"100":0,"250":0,"500":0},"missing":0,"played":{"20":235,"40":319,"80":400,"160":400}},
+"mix-b-40-1-shared":{"frames":80,"p95":"51.8","missed":{"25":80,"50":15,"100":0,"250":0,"500":0},"missing":0,"played":{"20":213,"40":317,"80":400,"160":400}},
+"mix-a-40-1-split":{"frames":80,"p95":"50.5","missed":{"25":79,"50":11,"100":0,"250":0,"500":0},"missing":0,"played":{"20":160,"40":277,"80":400,"160":400}},
+"mix-b-40-1-split":{"frames":80,"p95":"47.8","missed":{"25":79,"50":7,"100":0,"250":0,"500":0},"missing":0,"played":{"20":160,"40":241,"80":400,"160":400}}
+}
+</script>
+<script>
+function bars(total, parts) {
+  let x = 0;
+  const shapes = parts.map(([key, width]) => {
+    const rect = `<rect class="${key}" x="${x}" width="${width}" height="10"/>`;
+    x += width;
+    return rect;
+  });
+  return `<svg viewBox="0 0 ${total} 10" preserveAspectRatio="none" aria-hidden="true">${shapes.join("")}</svg>`;
+}
+
+function meter(key, count) {
+  return `<dd class="meter">${bars(160, [[key, count]])}<strong>${count}</strong></dd>`;
+}
+
+function playout(row, delay) {
+  const on = row.played[delay], missing = row.missing, late = 400 - on - missing;
+  return `<div class="audio-row">
+    <dt>Audio blocks at ${delay} ms</dt>
+    <dd class="audio">
+      ${bars(400, [["on", on], ["late", late], ["missing", missing]])}
+      <span class="on">${on}<span class="sr"> on time</span></span>
+      <span class="late">${late}<span class="sr"> late</span></span>
+      <span class="missing">${missing}<span class="sr"> missing</span></span>
+    </dd>
+  </div>`;
+}
+
+function comparison(runs, traffic, deadline, delay) {
+  const mixed = traffic === "mix";
+  const read = (profile, pass) => runs[`${traffic}-${pass}-${profile}`];
+  const profiles = Object.keys(runs).filter(key => key.startsWith(traffic + "-a-")).map(key => key.split("-").slice(2).join("-"));
+  const headings = `<div class="heads" aria-hidden="true">
+    <div>Video frame<small>Limit · command path</small></div>
+    <div class="readings">
+      <div class="pass">Run</div>
+      <div>Delivered<small>of 160 frames</small></div>
+      <div class="age">Command p95<small>age in ms</small></div>
+      <div>Over ${deadline} ms<small>of 160 commands</small></div>
+      ${mixed ? '<div class="audio"><div>Audio<small>of 400</small></div><span class="on">On time</span><span class="late">Late</span><span class="missing">Missing</span></div>' : ""}
+    </div>
+  </div>`;
+  const groups = profiles.map(profile => {
+    const [size, credits, path] = profile.split("-");
+    const frame = size !== "0";
+    const label = frame ? `${size} KiB<small>${credits} ${credits === "1" ? "credit" : "credits"} · ${path === "shared" ? "Shared" : "Separate"} TCP</small>`
+                        : "No video<small>Commands only</small>";
+    const rows = ["a", "b"].map(pass => {
+      const row = read(profile, pass);
+      return `<dl class="readings">
+        <div><dt class="sr">Run</dt><dd class="pass">${pass.toUpperCase()}</dd></div>
+        <div><dt>Frames delivered</dt>${frame ? meter("frames", row.frames) : '<dd>None offered</dd>'}</div>
+        <div class="age"><dt>Command p95</dt><dd>${row.p95}<span class="sr"> ms</span></dd></div>
+        <div><dt>Commands over ${deadline} ms</dt>${meter("over", row.missed[deadline])}</div>
+        ${mixed ? playout(row, delay) : ""}
+      </dl>`;
+    });
+    return `<section class="profile"><h3>${label}</h3><div>${rows.join("")}</div></section>`;
+  });
+
+  // Compare both complete runs so the banner cannot select a favorable pass.
+  function change(value) {
+    const sum = credits => ["a", "b"].reduce((total, pass) => total + value(read(`40-${credits}-shared`, pass)), 0);
+    return `<b>${sum(8)} → ${sum(1)}</b>`;
+  }
+  const audio = mixed ? ` · ${change(row => row.played[delay])} on-time audio blocks at ${delay} ms` : "";
+  const summary = `<strong>40 KiB on shared TCP</strong> · Lowering the limit from 8 credits to 1, runs A and B combined<br>
+    ${change(row => row.frames)} frames delivered · ${change(row => row.missed[deadline])} commands over ${deadline} ms${audio}`;
+  return {summary, chart: headings + groups.join("")};
+}
+
+function mount() {
+  const byId = id => document.getElementById(id);
+  const runs = JSON.parse(byId("runs").textContent);
+  const form = byId("controls");
+  function render() {
+    const traffic = form.elements.traffic.value;
+    const output = comparison(runs, traffic, byId("deadline").value, byId("delay").value);
+    byId("delay").disabled = traffic === "v";
+    byId("chart").classList.toggle("no-audio", traffic === "v");
+    byId("chart").innerHTML = output.chart;
+    byId("takeaway").innerHTML = output.summary;
+  }
+  form.addEventListener("change", render);
+  render();
+}
+mount();
+</script>
+</body>
+</html>

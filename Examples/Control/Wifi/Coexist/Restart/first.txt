@@ -1,0 +1,22 @@
+FLASH verified elf=b6bdd021473238d1d58e4fc70fff0337ae35958b04c9ad27f1bc85f0701dd2c7
+TRIAL count=2 outage=0
+INFO boot=6b3cdd80c19c0362 source=scd4x generation=2 heap=244052 min_heap=238908 largest=221184 http_stack=4156 sample_stack=4928 monitor_stack=2716 fifo_bytes=272 capacity=6
+PROGRESS first=0 requested=0 offered=0 pending=0 dropped=0 running=0 error=0
+EMPTY error=0
+START first=1 count=2 boot=6b3cdd80c19c0362
+ITEM seq=1 ppm=1069 temp_mc=24541 rh_milli=32580 time_ms=21225
+COMMIT seq=1 result=inserted
+INFO boot=6b3cdd80c19c0362 source=scd4x generation=3 heap=239236 min_heap=232180 largest=217088 http_stack=4156 sample_stack=4928 monitor_stack=2716 fifo_bytes=272 capacity=6
+ITEM seq=1 ppm=1069 temp_mc=24541 rh_milli=32580 time_ms=21225
+COMMIT seq=1 result=duplicate
+SAMPLE boot=6b3cdd80c19c0362 seq=1 ppm=1069 temp_mc=24541 rh_milli=32580 age_ms=258 error=0
+ACK seq=1 REMOVED
+ITEM seq=2 ppm=1095 temp_mc=24386 rh_milli=33185 time_ms=26125
+COMMIT seq=2 result=inserted
+SAMPLE boot=6b3cdd80c19c0362 seq=2 ppm=1095 temp_mc=24386 rh_milli=33185 age_ms=254 error=0
+ACK seq=2 REMOVED
+PROGRESS first=1 requested=2 offered=2 pending=0 dropped=0 running=0 error=0
+SAMPLE boot=6b3cdd80c19c0362 seq=2 ppm=1095 temp_mc=24386 rh_milli=33185 age_ms=762 error=0
+INFO boot=6b3cdd80c19c0362 source=scd4x generation=3 heap=243556 min_heap=231480 largest=221184 http_stack=4156 sample_stack=4928 monitor_stack=2716 fifo_bytes=272 capacity=6
+SQLITE boot=6b3cdd80c19c0362 first=1 stored=2 missing=[] sha256=5925ab398df15fe83d14673d8d5c518416c2f7e1b676ed2c2a8d96e80ef8798a
+PASS

@@ -1,0 +1,15 @@
+FLASH verified elf=079d0984eb4dbce072109f4ddc76d536b54612c02b6d26c64ae98f4f4cff3e3f
+WATCH name=0f41e3c0
+SCAN attempt=4
+CONNECTED attempt=4
+SUBSCRIBED attempt=4
+AIR attempt=4 transport=read state=WAITING boot=00000000 seq=0 ppm=0 temp_mc=0 rh_milli=0 age_ms=0 error=0
+AIR attempt=4 transport=notify state=LIVE boot=0f41e3c0 seq=1 ppm=1058 temp_mc=22356 rh_milli=35396 age_ms=19 error=0
+AIR attempt=4 transport=notify state=LIVE boot=0f41e3c0 seq=2 ppm=1063 temp_mc=22362 rh_milli=35967 age_ms=49 error=0
+AIR attempt=4 transport=notify state=LIVE boot=0f41e3c0 seq=3 ppm=1062 temp_mc=22330 rh_milli=36384 age_ms=49 error=0
+AIR attempt=4 transport=notify state=LIVE boot=0f41e3c0 seq=4 ppm=1062 temp_mc=22223 rh_milli=36779 age_ms=49 error=0
+AIR attempt=4 transport=notify state=LIVE boot=0f41e3c0 seq=5 ppm=1062 temp_mc=22143 rh_milli=37099 age_ms=29 error=0
+AIR attempt=4 transport=timer state=STALE boot=0f41e3c0 seq=5 ppm=1062 temp_mc=22143 rh_milli=37099 age_ms=12024 error=0
+AIR attempt=4 transport=read state=STALE boot=0f41e3c0 seq=5 ppm=1062 temp_mc=22143 rh_milli=37099 age_ms=12059 error=0
+DISCONNECTED attempt=4 reason=534
+STOPPED phase=idle attempts=4 links=4 subscriptions=4 reads=8 notifications=20 drops=0 ignored=0 stack=3472

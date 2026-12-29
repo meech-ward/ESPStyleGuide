@@ -1,0 +1,13 @@
+# Preserve the bytes used in capture digests and the context lines in diffs.
+* text=auto eol=lf
+*.patch -text -whitespace
+*.txt -text
+CMakeLists.txt text eol=lf
+Examples/Control/Wifi/Coexist/**/sender-stop*.txt -whitespace
+Examples/Control/Wifi/Upload/results/*/capture.txt -whitespace
+Examples/HaLow/results/plus-*.txt -whitespace
+Examples/HaLow/results/sense-*.txt -whitespace
+*.gz binary
+*.zip binary
+*.png binary
+*.mp4 binary

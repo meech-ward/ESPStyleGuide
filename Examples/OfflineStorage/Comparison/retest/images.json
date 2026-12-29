@@ -1,0 +1,59 @@
+{
+  "ram": {
+    "elf": "efbbbd18adc1362c064bae7119bd922cf4902eb334bdc6d876b74d9d44ce83ad",
+    "app_bytes": 136272,
+    "static_diram": 48872,
+    "images": {
+      "0x0": [
+        21520,
+        "8c9996afedda6225e61a493f7f1f37b4a1db50655f11f26f2cc68a8fb64ddaf3"
+      ],
+      "0x8000": [
+        3072,
+        "ecab488459719b932ab23bc200a83c758d785387d5840535ec7261430041083c"
+      ],
+      "0x10000": [
+        136272,
+        "d23a558a3f2888c2733cf1b8ea5026730436b1f5496f258439bb2e07808d940f"
+      ]
+    }
+  },
+  "littlefs": {
+    "elf": "b923eb8ea526925be983d98cd096562774bb44926b9f31e209e4adc7d371ea62",
+    "app_bytes": 162848,
+    "static_diram": 47252,
+    "images": {
+      "0x0": [
+        21520,
+        "8c9996afedda6225e61a493f7f1f37b4a1db50655f11f26f2cc68a8fb64ddaf3"
+      ],
+      "0x8000": [
+        3072,
+        "ecab488459719b932ab23bc200a83c758d785387d5840535ec7261430041083c"
+      ],
+      "0x10000": [
+        162848,
+        "d2d451c1c2a2d278dbb9420a3bfa07e7628d70137396d694b7982c9da2dc9277"
+      ]
+    }
+  },
+  "flash": {
+    "elf": "99bd26cf33fea5c77b76053bdb013342b8fca1475cf5f0c63238a88d9c71bd15",
+    "app_bytes": 142272,
+    "static_diram": 45786,
+    "images": {
+      "0x0": [
+        21520,
+        "8c9996afedda6225e61a493f7f1f37b4a1db50655f11f26f2cc68a8fb64ddaf3"
+      ],
+      "0x8000": [
+        3072,
+        "ecab488459719b932ab23bc200a83c758d785387d5840535ec7261430041083c"
+      ],
+      "0x10000": [
+        142272,
+        "b9705cdf7d5f175613a346995ed7f3190f7e88ea272c59a97998c93825039b48"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+READY
+COMMAND READY FORMAT
+START {"peer":"27a3f445","owner":"web","session":5,"current":0,"percent":0,"on":0,"expiries":9,"last_ms":252,"drops":2,"cutoffs":0,"minimum":235988,"http_stack":4424}
+COMMAND SET 1 0 APPLIED
+HOLD 27a3f445
+LOCAL {"peer":"27a3f445","owner":"ble","session":3,"current":1,"percent":60,"on":1,"expiries":10,"last_ms":250,"drops":2,"cutoffs":0,"minimum":235988,"http_stack":4424}
+COMMAND SET 2 0 STALE
+DROP WIFI NOW
+COMMAND SET 1 0 STALE
+WIFI_BACK {"peer":"27a3f445","owner":"ble","session":3,"current":1,"percent":60,"on":1,"expiries":10,"last_ms":250,"drops":2,"cutoffs":0,"minimum":235988,"http_stack":4424}
+RELEASE {"peer":"27a3f445","owner":"idle","session":0,"current":0,"percent":0,"on":0,"expiries":10,"last_ms":250,"drops":3,"cutoffs":0,"minimum":235988,"http_stack":4424}
+REFUSED 47
+COMMAND SET 1 80 STALE
+COMMAND SET 1 0 APPLIED
+DROP BLE 27a3f445
+ABRUPT {"peer":"27a3f445","owner":"ble","session":4,"current":1,"percent":75,"on":1,"expiries":11,"last_ms":250,"drops":3,"cutoffs":0,"minimum":235988,"http_stack":4424}
+OBSERVED_OFF elapsed_ms=205
+OFF {"peer":"27a3f445","owner":"ble","session":4,"current":0,"percent":0,"on":0,"expiries":12,"last_ms":253,"drops":3,"cutoffs":0,"minimum":235988,"http_stack":4424}
+GONE {"peer":"27a3f445","owner":"idle","session":0,"current":0,"percent":0,"on":0,"expiries":12,"last_ms":253,"drops":4,"cutoffs":0,"minimum":235880,"http_stack":4424}
+COMMAND SET 2 90 STALE
+COMMAND SET 1 0 APPLIED
+PASS Wi-Fi and BLE failures, fresh control

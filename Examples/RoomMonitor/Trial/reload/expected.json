@@ -1,0 +1,165 @@
+{
+  "capture_sha256": "c34338177644b6e961cf3e2b3dd8bcd509a3e6ee0dcd4661ba11ea33c3c4b1ef",
+  "through_snapshot": {
+    "boot": "cdace9a602536655",
+    "conversions": 26,
+    "stored": 16,
+    "confirmed": 6,
+    "observed": {
+      "longest_interval_ms": 4901,
+      "ending_at": 12,
+      "longest_delivery_us": 9029354,
+      "minimum_sampler_stack": 4076,
+      "minimum_uploader_stack": 4244,
+      "minimum_internal_heap": 196056
+    },
+    "stored_without_ack": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "unconfirmed_absent": [
+      16,
+      18,
+      19,
+      21
+    ],
+    "dropped": {
+      "no_source": 1,
+      "full": 5
+    },
+    "fault_reports_before_last": 0,
+    "retries": 10,
+    "worker": {
+      "busy": [],
+      "repeated": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "outstanding_at_disconnect": [
+        16,
+        18,
+        19,
+        21
+      ],
+      "retired": [
+        16,
+        18,
+        19,
+        21
+      ],
+      "first_ack_after_lease": 22
+    }
+  },
+  "full_usb": {
+    "boot": "cdace9a602536655",
+    "first_seq": 1,
+    "last_seq": 29,
+    "ble_service_us_by_att": {},
+    "web_service_us_by_result": {},
+    "panel": {
+      "all_rows_by_state": {
+        "LIVE": 95,
+        "OFFLINE": 14
+      },
+      "same_poll_redraws": 15,
+      "poll_counter_restarts": 0,
+      "skipped_poll_numbers": 0,
+      "other_boot_rows": 0,
+      "panel_ids_before": [],
+      "panel_ids_after": [],
+      "monitor_count_before": 0,
+      "monitor_count_after": 1,
+      "first_matched": 1,
+      "last_matched": 28,
+      "matched_rows_by_state": {
+        "LIVE": 95,
+        "OFFLINE": 14
+      },
+      "distinct_matched": 27,
+      "distinct_live": 27,
+      "matched_never_live": [],
+      "unseen_inside": [
+        21
+      ],
+      "offline_to_live": 11
+    },
+    "longest_interval_ms": 4901,
+    "wifi_after_sample": [
+      [
+        1,
+        "WIFI lease"
+      ],
+      [
+        1,
+        "WIFI source=ok"
+      ],
+      [
+        21,
+        "WIFI disconnected reason=8 rssi=-66"
+      ],
+      [
+        21,
+        "WIFI drop=ESP_OK"
+      ],
+      [
+        21,
+        "WIFI lease"
+      ]
+    ],
+    "dropped_ids": {
+      "no_source": [
+        1
+      ],
+      "full": [
+        11,
+        13,
+        15,
+        17,
+        20
+      ]
+    },
+    "failed_ids": {
+      "transport": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "retired": [
+        16,
+        18,
+        19,
+        21
+      ]
+    },
+    "next_ack_after_failure": [
+      14,
+      22
+    ],
+    "queued_without_result": [
+      29
+    ]
+  }
+}

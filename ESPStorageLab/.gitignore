@@ -1,0 +1,4 @@
+.build/
+Examples/Settings/build/
+Examples/Settings/sdkconfig
+Examples/Settings/sdkconfig.old

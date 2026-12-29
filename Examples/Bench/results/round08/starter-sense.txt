@@ -1,0 +1,31 @@
+BUILD profile=sense chip=esp32s3 flash=8MB bytes=150768 header_3=0x30 elf=5b35e1443bb5b7c8c2f781c5a9494cd3c4e4921991f3285343695919fbc0ae9c app=01cfc86d72196cb87e2094dfdfba1770a3dc9669f1ebd0cad4be3702aca4cf16 bootloader=cdee770c45e71f52b1e17e51ea8d77b391de04acec362001277315ec19681a96
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Detected flash size: 8MB
+Hard resetting via RTS pin...
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Hash of data verified.
+Hash of data verified.
+Hash of data verified.
+Hard resetting via RTS pin...
+FLASH verified elf=5b35e1443bb5b7c8c2f781c5a9494cd3c4e4921991f3285343695919fbc0ae9c
+HELLO sdk=v6.1.1 chip=esp32s3 flash=8388608 boot=0fbbc80cb58beae1 elf=5b35e1443bb5b7c8c2f781c5a9494cd3c4e4921991f3285343695919fbc0ae9c
+HELLO sdk=v6.1.1 chip=esp32s3 flash=8388608 boot=0fbbc80cb58beae1 elf=5b35e1443bb5b7c8c2f781c5a9494cd3c4e4921991f3285343695919fbc0ae9c
+CHECK configured=8388608 heap_ok=1 free=398552 min=398536 largest=335872 stack_left=3204
+END PASS
+COMMANDS HELLO CHECK
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Detected flash size: 8MB
+Hard resetting via RTS pin...
+HELLO sdk=v6.1.1 chip=esp32s3 flash=8388608 boot=445103935df467f0 elf=5b35e1443bb5b7c8c2f781c5a9494cd3c4e4921991f3285343695919fbc0ae9c
+HELLO sdk=v6.1.1 chip=esp32s3 flash=8388608 boot=445103935df467f0 elf=5b35e1443bb5b7c8c2f781c5a9494cd3c4e4921991f3285343695919fbc0ae9c
+CHECK configured=8388608 heap_ok=1 free=398552 min=398536 largest=335872 stack_left=3204
+END PASS
+COMMANDS HELLO CHECK
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Detected flash size: 8MB
+Hard resetting via RTS pin...
+HELLO sdk=v6.1.1 chip=esp32s3 flash=8388608 boot=b2df80ff083cf5b9 elf=5b35e1443bb5b7c8c2f781c5a9494cd3c4e4921991f3285343695919fbc0ae9c
+HELLO sdk=v6.1.1 chip=esp32s3 flash=8388608 boot=b2df80ff083cf5b9 elf=5b35e1443bb5b7c8c2f781c5a9494cd3c4e4921991f3285343695919fbc0ae9c
+CHECK configured=8388608 heap_ok=1 free=398552 min=398536 largest=335872 stack_left=3204
+END PASS
+COMMANDS HELLO CHECK

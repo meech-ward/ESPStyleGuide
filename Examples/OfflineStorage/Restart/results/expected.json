@@ -1,0 +1,335 @@
+{
+  "capture_sha256": "cf17eeccf399dc140b47d81c0747dda260e8759017cc9d4e85d659a311fd4081",
+  "elf": "3b0d2cdad7128a2f6a15d5b519d9c684b8c930869798da302a2299f8e8a6d612",
+  "turns": 40,
+  "states": {
+    "before": 8,
+    "erased": 24,
+    "finished": 8
+  },
+  "verified": 2528,
+  "extra_commits": 8,
+  "max_open_us": 149034,
+  "timings": [
+    {
+      "serial": 64,
+      "delay_ms": 0,
+      "elapsed_us": 20,
+      "state": "before",
+      "depth": 63,
+      "open_us": 148870
+    },
+    {
+      "serial": 65,
+      "delay_ms": 1,
+      "elapsed_us": 1112,
+      "state": "before",
+      "depth": 63,
+      "open_us": 148850
+    },
+    {
+      "serial": 66,
+      "delay_ms": 2,
+      "elapsed_us": 2090,
+      "state": "before",
+      "depth": 63,
+      "open_us": 148856
+    },
+    {
+      "serial": 67,
+      "delay_ms": 4,
+      "elapsed_us": 4091,
+      "state": "before",
+      "depth": 63,
+      "open_us": 148850
+    },
+    {
+      "serial": 68,
+      "delay_ms": 10,
+      "elapsed_us": 10109,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146597
+    },
+    {
+      "serial": 69,
+      "delay_ms": 20,
+      "elapsed_us": 20097,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146591
+    },
+    {
+      "serial": 70,
+      "delay_ms": 30,
+      "elapsed_us": 30095,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146598
+    },
+    {
+      "serial": 71,
+      "delay_ms": 40,
+      "elapsed_us": 40107,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146597
+    },
+    {
+      "serial": 72,
+      "delay_ms": 45,
+      "elapsed_us": 45100,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146598
+    },
+    {
+      "serial": 73,
+      "delay_ms": 48,
+      "elapsed_us": 48098,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146593
+    },
+    {
+      "serial": 74,
+      "delay_ms": 49,
+      "elapsed_us": 49121,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146593
+    },
+    {
+      "serial": 75,
+      "delay_ms": 50,
+      "elapsed_us": 50120,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146594
+    },
+    {
+      "serial": 76,
+      "delay_ms": 51,
+      "elapsed_us": 51106,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146598
+    },
+    {
+      "serial": 77,
+      "delay_ms": 52,
+      "elapsed_us": 52149,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146592
+    },
+    {
+      "serial": 78,
+      "delay_ms": 53,
+      "elapsed_us": 53136,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146599
+    },
+    {
+      "serial": 79,
+      "delay_ms": 54,
+      "elapsed_us": 54096,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146595
+    },
+    {
+      "serial": 80,
+      "delay_ms": 55,
+      "elapsed_us": 55093,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146598
+    },
+    {
+      "serial": 81,
+      "delay_ms": 60,
+      "elapsed_us": 60159,
+      "state": "finished",
+      "depth": 64,
+      "open_us": 149031
+    },
+    {
+      "serial": 83,
+      "delay_ms": 80,
+      "elapsed_us": 80159,
+      "state": "finished",
+      "depth": 64,
+      "open_us": 149031
+    },
+    {
+      "serial": 85,
+      "delay_ms": 110,
+      "elapsed_us": 110181,
+      "state": "finished",
+      "depth": 64,
+      "open_us": 149032
+    },
+    {
+      "serial": 87,
+      "delay_ms": 110,
+      "elapsed_us": 110161,
+      "state": "finished",
+      "depth": 64,
+      "open_us": 149032
+    },
+    {
+      "serial": 89,
+      "delay_ms": 80,
+      "elapsed_us": 80148,
+      "state": "finished",
+      "depth": 64,
+      "open_us": 149032
+    },
+    {
+      "serial": 91,
+      "delay_ms": 60,
+      "elapsed_us": 60143,
+      "state": "finished",
+      "depth": 64,
+      "open_us": 149034
+    },
+    {
+      "serial": 93,
+      "delay_ms": 55,
+      "elapsed_us": 55158,
+      "state": "finished",
+      "depth": 64,
+      "open_us": 149026
+    },
+    {
+      "serial": 95,
+      "delay_ms": 54,
+      "elapsed_us": 54111,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146599
+    },
+    {
+      "serial": 96,
+      "delay_ms": 53,
+      "elapsed_us": 53172,
+      "state": "finished",
+      "depth": 64,
+      "open_us": 149026
+    },
+    {
+      "serial": 98,
+      "delay_ms": 52,
+      "elapsed_us": 52101,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146601
+    },
+    {
+      "serial": 99,
+      "delay_ms": 51,
+      "elapsed_us": 51120,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146598
+    },
+    {
+      "serial": 100,
+      "delay_ms": 50,
+      "elapsed_us": 50096,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146598
+    },
+    {
+      "serial": 101,
+      "delay_ms": 49,
+      "elapsed_us": 49105,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146596
+    },
+    {
+      "serial": 102,
+      "delay_ms": 48,
+      "elapsed_us": 48102,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146601
+    },
+    {
+      "serial": 103,
+      "delay_ms": 45,
+      "elapsed_us": 45105,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146598
+    },
+    {
+      "serial": 104,
+      "delay_ms": 40,
+      "elapsed_us": 40099,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146598
+    },
+    {
+      "serial": 105,
+      "delay_ms": 30,
+      "elapsed_us": 30092,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146595
+    },
+    {
+      "serial": 106,
+      "delay_ms": 20,
+      "elapsed_us": 20093,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146599
+    },
+    {
+      "serial": 107,
+      "delay_ms": 10,
+      "elapsed_us": 10091,
+      "state": "erased",
+      "depth": 63,
+      "open_us": 146599
+    },
+    {
+      "serial": 108,
+      "delay_ms": 4,
+      "elapsed_us": 4074,
+      "state": "before",
+      "depth": 63,
+      "open_us": 148851
+    },
+    {
+      "serial": 109,
+      "delay_ms": 2,
+      "elapsed_us": 2086,
+      "state": "before",
+      "depth": 63,
+      "open_us": 148857
+    },
+    {
+      "serial": 110,
+      "delay_ms": 1,
+      "elapsed_us": 1091,
+      "state": "before",
+      "depth": 63,
+      "open_us": 148857
+    },
+    {
+      "serial": 111,
+      "delay_ms": 0,
+      "elapsed_us": 12,
+      "state": "before",
+      "depth": 63,
+      "open_us": 148852
+    }
+  ]
+}

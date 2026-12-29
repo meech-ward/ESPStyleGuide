@@ -1,0 +1,4 @@
+RCP ready chip=esp32c6 elf=9722b8c8f3899dcc5ffdd6de19cfea028f91f5fb7850306b10a187e2afc1f431
+RCP begin TX INSPECT e9665111
+RCP state first=9 used=0
+RCP end stack=3096

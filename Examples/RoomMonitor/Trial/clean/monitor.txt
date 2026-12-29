@@ -1,0 +1,154 @@
+ROOM boot=eca5fa7ccc34d5c4 storage=0 station=0 elf=24cea9eab4e546abaa7b674197331ad31ac569d17427803ee565706f4afa616e
+TIME OK
+ROOM seq=1 ms=5215 ppm=599 temp_mc=28028 rh_milli=29601 rev=1 limit=1000 streak=0 archive=no_source stack=4108 minimum=241672
+WIFI lease
+ROOM HTTP status=0 port=80
+WIFI source=ok
+ROOM seq=2 ms=10115 ppm=596 temp_mc=27628 rh_milli=30089 rev=1 limit=1000 streak=0 archive=queued stack=4076 minimum=229292
+ARCHIVE seq=2 result=ack us=886412 minimum=200292 stack=4340
+ROOM seq=3 ms=14745 ppm=599 temp_mc=27363 rh_milli=30590 rev=1 limit=1000 streak=0 archive=queued stack=4076 minimum=200292
+ARCHIVE seq=3 result=ack us=749171 minimum=200052 stack=4340
+ROOM seq=4 ms=19376 ppm=599 temp_mc=27088 rh_milli=30953 rev=1 limit=1000 streak=0 archive=queued stack=4076 minimum=200052
+ARCHIVE seq=4 result=ack us=630174 minimum=198736 stack=4244
+ROOM seq=5 ms=24275 ppm=595 temp_mc=26867 rh_milli=31383 rev=1 limit=1000 streak=0 archive=queued stack=4076 minimum=198736
+ARCHIVE seq=5 result=ack us=647126 minimum=196272 stack=4244
+ROOM seq=6 ms=28905 ppm=589 temp_mc=26640 rh_milli=31780 rev=1 limit=1000 streak=0 archive=queued stack=4076 minimum=196272
+ARCHIVE seq=6 result=ack us=625318 minimum=194032 stack=4244
+ROOM seq=7 ms=33805 ppm=591 temp_mc=26439 rh_milli=32166 rev=1 limit=1000 streak=0 archive=queued stack=4076 minimum=194032
+ARCHIVE seq=7 result=ack us=643202 minimum=194032 stack=4244
+ROOM seq=8 ms=38436 ppm=593 temp_mc=26252 rh_milli=32450 rev=1 limit=1000 streak=0 archive=queued stack=4076 minimum=194032
+ARCHIVE seq=8 result=ack us=618173 minimum=194032 stack=4244
+ROOM seq=9 ms=43335 ppm=593 temp_mc=26063 rh_milli=32749 rev=1 limit=1000 streak=0 archive=queued stack=4076 minimum=194032
+ARCHIVE seq=9 result=ack us=625980 minimum=194032 stack=4244
+ROOM seq=10 ms=47966 ppm=593 temp_mc=25929 rh_milli=33082 rev=1 limit=1000 streak=0 archive=queued stack=4060 minimum=194032
+ARCHIVE seq=10 result=ack us=816010 minimum=194032 stack=4244
+ROOM seq=11 ms=52606 ppm=593 temp_mc=25745 rh_milli=33368 rev=1 limit=1000 streak=0 archive=queued stack=4060 minimum=194032
+ARCHIVE seq=11 result=ack us=686883 minimum=194032 stack=4244
+ROOM seq=12 ms=57505 ppm=594 temp_mc=25620 rh_milli=33631 rev=1 limit=1000 streak=0 archive=queued stack=4060 minimum=194032
+ARCHIVE seq=12 result=ack us=697012 minimum=194032 stack=4244
+ROOM seq=13 ms=62135 ppm=593 temp_mc=25494 rh_milli=33838 rev=1 limit=1000 streak=0 archive=queued stack=4060 minimum=194032
+ARCHIVE seq=13 result=ack us=689131 minimum=192248 stack=4244
+ROOM seq=14 ms=67035 ppm=594 temp_mc=25395 rh_milli=34022 rev=1 limit=1000 streak=0 archive=queued stack=4060 minimum=192248
+ARCHIVE seq=14 result=ack us=690703 minimum=192248 stack=4244
+ROOM seq=15 ms=71665 ppm=594 temp_mc=25278 rh_milli=34299 rev=1 limit=1000 streak=0 archive=queued stack=4060 minimum=192248
+ARCHIVE seq=15 result=ack us=668749 minimum=192248 stack=4244
+ROOM seq=16 ms=76295 ppm=594 temp_mc=25208 rh_milli=34430 rev=1 limit=1000 streak=0 archive=queued stack=4060 minimum=192248
+ARCHIVE seq=16 result=ack us=648898 minimum=192248 stack=4244
+ROOM seq=17 ms=81195 ppm=594 temp_mc=25104 rh_milli=34617 rev=1 limit=1000 streak=0 archive=queued stack=4060 minimum=192248
+ARCHIVE seq=17 result=ack us=662519 minimum=192248 stack=4244
+ROOM seq=18 ms=85825 ppm=594 temp_mc=24997 rh_milli=34775 rev=1 limit=1000 streak=0 archive=queued stack=4060 minimum=192248
+ARCHIVE seq=18 result=ack us=639961 minimum=192248 stack=4244
+ROOM seq=19 ms=90725 ppm=594 temp_mc=24925 rh_milli=34868 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=192248
+ARCHIVE seq=19 result=ack us=656444 minimum=192248 stack=4244
+ROOM seq=20 ms=95355 ppm=594 temp_mc=24845 rh_milli=35003 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=192248
+ARCHIVE seq=20 result=ack us=633825 minimum=192248 stack=4244
+ROOM seq=21 ms=100255 ppm=594 temp_mc=24794 rh_milli=35125 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=192248
+ARCHIVE seq=21 result=ack us=653786 minimum=192248 stack=4244
+ROOM seq=22 ms=104885 ppm=594 temp_mc=24738 rh_milli=35171 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=192248
+ARCHIVE seq=22 result=ack us=631803 minimum=192248 stack=4244
+ROOM seq=23 ms=109515 ppm=594 temp_mc=24658 rh_milli=35225 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=192248
+ARCHIVE seq=23 result=ack us=613070 minimum=192248 stack=4244
+ROOM seq=24 ms=114415 ppm=593 temp_mc=24610 rh_milli=35291 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=192248
+ARCHIVE seq=24 result=ack us=634759 minimum=192248 stack=4244
+ROOM seq=25 ms=119045 ppm=593 temp_mc=24597 rh_milli=35370 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=192248
+ARCHIVE seq=25 result=ack us=700653 minimum=192248 stack=4244
+ROOM seq=26 ms=123955 ppm=593 temp_mc=24525 rh_milli=35491 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=192248
+ARCHIVE seq=26 result=ack us=700941 minimum=192248 stack=4244
+ROOM seq=27 ms=128586 ppm=593 temp_mc=24479 rh_milli=35622 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=192248
+ARCHIVE seq=27 result=ack us=688649 minimum=192248 stack=4244
+ROOM seq=28 ms=133215 ppm=593 temp_mc=24426 rh_milli=35627 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=192248
+ARCHIVE seq=28 result=ack us=661809 minimum=192248 stack=4244
+ROOM seq=29 ms=138116 ppm=593 temp_mc=24391 rh_milli=35756 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=192248
+ARCHIVE seq=29 result=ack us=677908 minimum=192248 stack=4244
+ROOM seq=30 ms=142745 ppm=593 temp_mc=24394 rh_milli=35850 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=192248
+ARCHIVE seq=30 result=ack us=661265 minimum=192248 stack=4244
+ROOM seq=31 ms=147645 ppm=594 temp_mc=24332 rh_milli=35869 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=192248
+ARCHIVE seq=31 result=ack us=672731 minimum=192248 stack=4244
+ROOM seq=32 ms=152275 ppm=594 temp_mc=24322 rh_milli=35981 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=192248
+ARCHIVE seq=32 result=ack us=655377 minimum=192248 stack=4244
+ROOM seq=33 ms=156906 ppm=594 temp_mc=24319 rh_milli=36004 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=192248
+ARCHIVE seq=33 result=ack us=662590 minimum=192248 stack=4244
+ROOM seq=34 ms=161806 ppm=595 temp_mc=24276 rh_milli=36060 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=192248
+ARCHIVE seq=34 result=ack us=653742 minimum=192248 stack=4244
+ROOM seq=35 ms=166436 ppm=595 temp_mc=24242 rh_milli=36045 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=192248
+ARCHIVE seq=35 result=ack us=734671 minimum=192248 stack=4244
+ROOM seq=36 ms=171335 ppm=594 temp_mc=24220 rh_milli=36051 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=192248
+ARCHIVE seq=36 result=ack us=741043 minimum=192248 stack=4244
+ROOM seq=37 ms=175965 ppm=595 temp_mc=24218 rh_milli=36083 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=192248
+ARCHIVE seq=37 result=ack us=618478 minimum=192248 stack=4244
+ROOM seq=38 ms=180865 ppm=595 temp_mc=24188 rh_milli=36114 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=192248
+ARCHIVE seq=38 result=ack us=647023 minimum=189864 stack=4244
+ROOM seq=39 ms=185497 ppm=595 temp_mc=24180 rh_milli=36129 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189864
+ARCHIVE seq=39 result=ack us=711928 minimum=189864 stack=4244
+ROOM seq=40 ms=190135 ppm=594 temp_mc=24151 rh_milli=36132 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189864
+ARCHIVE seq=40 result=ack us=686078 minimum=189864 stack=4244
+ROOM seq=41 ms=195036 ppm=594 temp_mc=24148 rh_milli=36210 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189864
+ARCHIVE seq=41 result=ack us=696028 minimum=189864 stack=4244
+ROOM seq=42 ms=199665 ppm=594 temp_mc=24129 rh_milli=36210 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189864
+ARCHIVE seq=42 result=ack us=781636 minimum=189864 stack=4244
+ROOM seq=43 ms=204566 ppm=594 temp_mc=24108 rh_milli=36233 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189864
+ARCHIVE seq=43 result=ack us=689626 minimum=189864 stack=4244
+ROOM seq=44 ms=209195 ppm=594 temp_mc=24103 rh_milli=36298 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189864
+ARCHIVE seq=44 result=ack us=667163 minimum=189864 stack=4244
+ROOM seq=45 ms=213825 ppm=593 temp_mc=24105 rh_milli=36265 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189864
+ARCHIVE seq=45 result=ack us=647035 minimum=189864 stack=4244
+ROOM seq=46 ms=218725 ppm=593 temp_mc=24097 rh_milli=36245 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189864
+ARCHIVE seq=46 result=ack us=690439 minimum=189864 stack=4244
+ROOM seq=47 ms=223355 ppm=592 temp_mc=24097 rh_milli=36309 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189864
+ARCHIVE seq=47 result=ack us=638172 minimum=189864 stack=4244
+ROOM seq=48 ms=228255 ppm=593 temp_mc=24092 rh_milli=36327 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189864
+ARCHIVE seq=48 result=ack us=661864 minimum=189864 stack=4244
+ROOM seq=49 ms=232885 ppm=592 temp_mc=24068 rh_milli=36347 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189864
+ARCHIVE seq=49 result=ack us=637396 minimum=189864 stack=4244
+ROOM seq=50 ms=237516 ppm=592 temp_mc=24065 rh_milli=36353 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189864
+ARCHIVE seq=50 result=ack us=618534 minimum=189864 stack=4244
+ROOM seq=51 ms=242424 ppm=592 temp_mc=24063 rh_milli=36358 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189864
+ARCHIVE seq=51 result=ack us=618697 minimum=189864 stack=4244
+ROOM seq=52 ms=247055 ppm=592 temp_mc=24049 rh_milli=36347 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189864
+ARCHIVE seq=52 result=ack us=696287 minimum=189864 stack=4244
+ROOM seq=53 ms=251956 ppm=592 temp_mc=24020 rh_milli=36368 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189864
+ARCHIVE seq=53 result=ack us=611845 minimum=189864 stack=4244
+ROOM seq=54 ms=256585 ppm=592 temp_mc=24039 rh_milli=36359 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189864
+ARCHIVE seq=54 result=ack us=696850 minimum=189864 stack=4244
+ROOM seq=55 ms=261216 ppm=592 temp_mc=24063 rh_milli=36358 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189864
+ARCHIVE seq=55 result=ack us=664391 minimum=189864 stack=4244
+ROOM seq=56 ms=266116 ppm=591 temp_mc=24036 rh_milli=36355 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189864
+ARCHIVE seq=56 result=ack us=683767 minimum=189024 stack=4244
+ROOM seq=57 ms=270746 ppm=591 temp_mc=24033 rh_milli=36352 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189024
+ARCHIVE seq=57 result=ack us=663490 minimum=189024 stack=4244
+ROOM seq=58 ms=275645 ppm=592 temp_mc=24031 rh_milli=36320 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189024
+ARCHIVE seq=58 result=ack us=678405 minimum=189024 stack=4244
+ROOM seq=59 ms=280275 ppm=591 temp_mc=24047 rh_milli=36287 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189024
+ARCHIVE seq=59 result=ack us=657256 minimum=189024 stack=4244
+ROOM seq=60 ms=285175 ppm=592 temp_mc=24025 rh_milli=36321 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189024
+ARCHIVE seq=60 result=ack us=671890 minimum=189024 stack=4244
+ROOM seq=61 ms=289805 ppm=593 temp_mc=24044 rh_milli=36321 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189024
+ARCHIVE seq=61 result=ack us=659364 minimum=189024 stack=4244
+ROOM seq=62 ms=294436 ppm=592 temp_mc=24009 rh_milli=36315 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189024
+ARCHIVE seq=62 result=ack us=629041 minimum=189024 stack=4244
+ROOM seq=63 ms=299335 ppm=592 temp_mc=24033 rh_milli=36333 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189024
+ARCHIVE seq=63 result=ack us=643940 minimum=189024 stack=4244
+ROOM seq=64 ms=303966 ppm=592 temp_mc=24057 rh_milli=36304 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189024
+ARCHIVE seq=64 result=ack us=621662 minimum=189024 stack=4244
+ROOM seq=65 ms=308866 ppm=592 temp_mc=23993 rh_milli=36320 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189024
+ARCHIVE seq=65 result=ack us=651835 minimum=189024 stack=4244
+ROOM seq=66 ms=313495 ppm=591 temp_mc=24028 rh_milli=36342 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189024
+ARCHIVE seq=66 result=ack us=718234 minimum=189024 stack=4244
+ROOM seq=67 ms=318125 ppm=591 temp_mc=23996 rh_milli=36323 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189024
+ARCHIVE seq=67 result=ack us=717608 minimum=189024 stack=4244
+ROOM seq=68 ms=323026 ppm=591 temp_mc=24017 rh_milli=36400 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189024
+ARCHIVE seq=68 result=ack us=711197 minimum=189024 stack=4244
+ROOM seq=69 ms=327655 ppm=591 temp_mc=24015 rh_milli=36388 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189024
+ARCHIVE seq=69 result=ack us=691385 minimum=189024 stack=4244
+ROOM seq=70 ms=332555 ppm=591 temp_mc=24009 rh_milli=36361 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189024
+ARCHIVE seq=70 result=ack us=706254 minimum=189024 stack=4244
+ROOM seq=71 ms=337195 ppm=590 temp_mc=24017 rh_milli=36410 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189024
+ARCHIVE seq=71 result=ack us=673343 minimum=189024 stack=4244
+ROOM seq=72 ms=341825 ppm=591 temp_mc=24015 rh_milli=36416 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189024
+ARCHIVE seq=72 result=ack us=665939 minimum=189024 stack=4244
+ROOM seq=73 ms=346725 ppm=591 temp_mc=24023 rh_milli=36390 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189024
+ARCHIVE seq=73 result=ack us=767088 minimum=189024 stack=4244
+ROOM seq=74 ms=351355 ppm=591 temp_mc=24009 rh_milli=36416 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189024
+ARCHIVE seq=74 result=ack us=649018 minimum=189024 stack=4244
+ROOM seq=75 ms=356255 ppm=591 temp_mc=23996 rh_milli=36378 rev=1 limit=1000 streak=0 archive=queued stack=4028 minimum=189024
+ARCHIVE seq=75 result=ack us=660920 minimum=189024 stack=4244
