@@ -9,7 +9,8 @@ import subprocess
 import sys
 from urllib.request import urlopen
 
-STABLE = (6, 1, 1)  # Offline floor. Recheck with ./check.sh latest before upgrading.
+STABLE = (6, 1, 1)  # CI reference and offline floor. See CONTRIBUTING.md before upgrading.
+REFERENCE = "v" + ".".join(map(str, STABLE))
 # Executable prefix and package name in the active SDK's tools.json.
 TOOLCHAINS = {
     "esp32c6": ("riscv32-esp-elf", "riscv32-esp-elf"),
@@ -27,7 +28,7 @@ def check_release(tag):
         sys.exit(f"Unrecognized ESP-IDF version {tag}. Activate a stable release.")
     version = tuple(map(int, release.groups(default="0")[:3]))
     if version < STABLE or (version == STABLE and release[4]):
-        sys.exit("Activate the latest stable ESP-IDF (at least v6.1.1) in a fresh shell.")
+        sys.exit(f"Activate the latest stable ESP-IDF (at least {REFERENCE}) in a fresh shell.")
     if release[4]:
         reason = os.getenv("ESP_IDF_PREVIEW_FEATURE", "").strip()
         if not reason:
@@ -141,7 +142,9 @@ def check_flags(build, profile=None):
 if __name__ == "__main__":
     action, *paths = sys.argv[1:]
     try:
-        if action == "board-flags":
+        if action == "reference":
+            print(REFERENCE)
+        elif action == "board-flags":
             check_flags(Path(paths[0]).resolve(), paths[1])
         elif action == "flags":
             for path in paths:

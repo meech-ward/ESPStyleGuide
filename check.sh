@@ -2,7 +2,7 @@
 set -e
 cd "$(dirname "$0")"
 case "${1:-host}" in
-    latest|linux|esp32c6|esp32s3|modules|board|starter|air|sense|card|wifi|ble|air-ble|display|stream|preview|link|socket|light|https|upload)
+    latest|firmware|linux|esp32c6|esp32s3|modules|board|starter|air|sense|card|wifi|ble|air-ble|display|stream|preview|link|socket|light|https|upload)
         if [[ -z ${IDF_PATH:-} ]] || ! command -v idf.py >/dev/null; then
             echo "Activate the current ESP-IDF release first. See README.md." >&2
             exit 1
@@ -14,6 +14,7 @@ set -u
 check_handbook() {
     python3 -B tools/test_handbook.py
     python3 -B tools/handbook.py
+    python3 -B Scripts/check-starter.py
     sh Scripts/check-skill.sh
     ./Examples/Lessons/check.sh
 }
@@ -138,6 +139,7 @@ case "${1:-host}" in
     https) ./Examples/HttpsSample/build.sh "${2:-}" ;;
     light) ./Examples/ConnectedLight/build.sh "${2:-light}" ;;
     latest) python3 tools/sdk.py latest ;;
+    firmware) python3 -B Scripts/check-firmware.py ;;
     board) ./Research/Board/build.sh "${2:-size}" ;;
     replay) python3 -B Research/Board/analyze.py --runs 3 Research/Board/results-{size,selective,speed}.txt ;;
     linux)
@@ -154,5 +156,5 @@ case "${1:-host}" in
         python3 tools/sdk.py modules
         ./Research/Modules/check.sh
         ;;
-    *) echo "Usage: ./check.sh [guide|host|latest|linux|esp32c6|esp32s3|modules|starter [c6|sense|plus]|air [esp32c6|esp32s3]|sense|card [probe|file]|wifi [generated|sensor|coexist|coexist-watch|coexist-faults|coexist-nack|plus|plus-burst]|ble [esp32c6|esp32s3|sense|bench]|air-ble [pair|sensor|sense]|display [station|fixture|panel|panel-trace|panel-timing|panel-reuse|panel-fixture|demo|touch]|stream [wifi|loopback]|preview|link|socket|https CA_FILE|upload CA_FILE|light [light|sign|timing]|board [size|selective|speed]|replay]" >&2; exit 2 ;;
+    *) echo "Usage: ./check.sh [guide|host|latest|firmware|linux|esp32c6|esp32s3|modules|starter [c6|sense|plus]|air [esp32c6|esp32s3]|sense|card [probe|file]|wifi [generated|sensor|coexist|coexist-watch|coexist-faults|coexist-nack|plus|plus-burst]|ble [esp32c6|esp32s3|sense|bench]|air-ble [pair|sensor|sense]|display [station|fixture|panel|panel-trace|panel-timing|panel-reuse|panel-fixture|demo|touch]|stream [wifi|loopback]|preview|link|socket|https CA_FILE|upload CA_FILE|light [light|sign|timing]|board [size|selective|speed]|replay]" >&2; exit 2 ;;
 esac

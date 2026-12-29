@@ -1,0 +1,44 @@
+name: ESP-IDF firmware
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: firmware-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: USB and BLE on C6 and S3
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install the reference SDK and its paired tools
+        env:
+          IDF_SHA256: 07572e75dd4ea96aea493af1614f3314ea90c5e205259b485d2c809e8d45986d
+        run: |
+          tag=$(python3 tools/sdk.py reference)
+          sudo apt-get -qq update
+          sudo apt-get install -y --no-install-recommends flex bison gperf ninja-build ccache python3-venv libusb-1.0-0
+          cd "$RUNNER_TEMP"
+          curl --fail --location --retry 3 -o sdk.zip "https://github.com/espressif/esp-idf/releases/download/$tag/esp-idf-$tag.zip"
+          echo "$IDF_SHA256  sdk.zip" | sha256sum -c -
+          unzip -q sdk.zip
+          ./esp-idf-"$tag"/install.sh esp32c6,esp32s3
+      - name: Build a standalone copy and a BLE pair
+        shell: bash
+        run: |
+          tag=$(python3 tools/sdk.py reference)
+          source "$RUNNER_TEMP/esp-idf-$tag/export.sh"
+          idf.py --version
+          test "$(idf.py --version)" = "ESP-IDF $tag"
+          ./check.sh firmware | tee "$RUNNER_TEMP/firmware.log"
+          grep '^PASS ' "$RUNNER_TEMP/firmware.log" >> "$GITHUB_STEP_SUMMARY"

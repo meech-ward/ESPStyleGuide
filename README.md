@@ -46,13 +46,24 @@ For Claude Code, use `--agent claude-code`. You can also copy the whole [skill d
 
 The [helper](skills/sam-esp/scripts/guide.sh) checks `main` once per task and keeps a local copy for offline use. The first download needs Git and network access. Pinning the skill leaves the guide free to update. For a fixed version, set `SAM_ESP_GUIDE` to the absolute path of a checkout at the chosen commit, or point project instructions directly at that copy’s [AGENTS.md](AGENTS.md). Your firmware doesn’t depend on the guide.
 
+### Keep a project on 1.0.0
+
+For a team or a reproducible comparison, point the skill at the same guide for each task. Start the agent from the shell where you set the variable. The destination below must be new.
+
+```sh
+git clone --depth 1 --branch v1.0.0 https://github.com/meech-ward/ESPStyleGuide.git ../ESPStyleGuide-1.0.0 &&
+export SAM_ESP_GUIDE="$(cd ../ESPStyleGuide-1.0.0 && pwd -P)"
+```
+
+To pin the skill as well, include `--pin v1.0.0` in the installation command. The [release notes](https://github.com/meech-ward/ESPStyleGuide/releases/tag/v1.0.0) describe this edition.
+
 ## Run the checks
 
 From the repository root, use Bash, Git, Python 3.9+ and a host C++ compiler with `-std=c++26` and `std::expected`. Set `CXX` if needed. The reference host uses Apple Clang 21. The checks below use no physical devices.
 
 | Command | What it checks |
 | --- | --- |
-| `./check.sh guide` | Local links, heading anchors, source excerpts, the agent skill’s cache and three compiled lessons. |
+| `./check.sh guide` | Local links, heading anchors, source excerpts, the agent skill’s cache, the standalone starter copy and three compiled lessons. |
 | `./check.sh replay` | Three optimization profiles from the S3 Plus, using saved measurements. |
 | `./check.sh host` | The guide plus portable tests, simulations, local sockets and device log replays. Allow several minutes. See [host prerequisites](CONTRIBUTING.md#host-checks). |
 
@@ -63,6 +74,8 @@ For firmware, [install and activate ESP-IDF](https://docs.espressif.com/projects
 ./check.sh starter sense  # XIAO ESP32-S3 Sense, 8 MB
 ./check.sh starter plus   # XIAO ESP32-S3 Plus, 16 MB
 ```
+
+With both toolchains installed, `./check.sh firmware` repeats the README copy in a temporary directory and builds all three USB variants there. It also builds the [BLE peripheral and central](Examples/Control/Ble/README.md) in the checkout. The [firmware workflow](.github/workflows/firmware.yml) checks language flags, both flash headers and the linked ELF for each image. The [weekly SDK check](.github/workflows/sdk-review.yml) flags a new stable release for [review](CONTRIBUTING.md#on-an-sdk-upgrade).
 
 These commands build only. Before writing a device, [match the physical board, flash size and port](Examples/Bench/README.md#know-which-board-will-change). Examples assume an isolated bench. Keep credentials and real recordings private. Read the [device security guidance](Idf/Security.md) before using a demonstration protocol with private data or a real actuator.
 

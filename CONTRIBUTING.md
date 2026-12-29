@@ -21,4 +21,16 @@ For a firmware change, build the profiles it affects. State which checks ran on 
 
 ## On an SDK upgrade
 
-Run `./check.sh latest` with the new SDK active. Start in clean build directories. Revisit [the language probes](Research/Language.md), target flags and relevant drivers. Retest workarounds before retaining them. A fresh build establishes compatibility. Repeat the physical test before changing its measured results.
+The [upgrade review](.github/workflows/sdk-review.yml) compares the reference from [tools/sdk.py](tools/sdk.py) with [Espressif’s latest stable release](https://github.com/espressif/esp-idf/releases/latest) every Monday at 15:17 UTC. You can also run it from Actions. A mismatch fails that check and links here. The [firmware job](.github/workflows/firmware.yml) keeps building the reviewed SDK until a change lands.
+
+1. Read the release notes and the [migration guides](https://docs.espressif.com/projects/esp-idf/en/stable/esp32c6/migration-guides/index.html). On a branch, update `STABLE` in `tools/sdk.py` and the corresponding `IDF_SHA256` in the workflow. The job verifies the full Espressif release ZIP with submodules. Use the digest of the asset named `esp-idf-<tag>.zip`. The GitHub source archive has different contents.
+2. Activate that SDK with its paired tools in a fresh shell. Start from a clean checkout. Run `./check.sh latest`, `./check.sh guide`, `./check.sh host` and `./check.sh firmware`. The firmware job compiles the copied USB example for all three boards and both sides of the BLE exercise. It checks chip, capacity and image identity without touching a device.
+3. Build both component consumers with `./check.sh esp32c6` and `./check.sh esp32s3`. Try [the module importer](Research/Language.md#modules), [the Xtensa return-value case](Examples/LoRa/README.md#why-fill-the-result-directly) and any driver affected by the release. Review changes to language modes, dependencies, code size and memory before changing a recommendation.
+4. Update [the build reference](ESP_IDF.md#the-current-build) and [changelog](CHANGELOG.md). Name any workarounds you removed and any tests still waiting on hardware. Keep old measurements with the SDK that produced them. Repeat the physical tests before claiming a new timing, power or recovery result.
+5. After merging, rerun the upgrade review. The guide’s release number changes independently of ESP-IDF.
+
+To inspect the release asset from the command line, compare the published digest with the download you plan to use.
+
+```sh
+gh api repos/espressif/esp-idf/releases/latest --jq '.assets[] | [.name, .digest] | @tsv'
+```

@@ -1,0 +1,30 @@
+name: ESP-IDF upgrade review
+on:
+  schedule:
+    - cron: '17 15 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  compare:
+    name: Compare the guide with Espressif’s latest stable release
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Flag a new SDK for human review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          reference=$(python3 tools/sdk.py reference)
+          latest=$(gh api repos/espressif/esp-idf/releases/latest --jq .tag_name)
+          echo "Guide reference $reference. Espressif stable $latest." >> "$GITHUB_STEP_SUMMARY"
+          if [[ "$latest" != "$reference" ]]; then
+            echo "[Release notes](https://github.com/espressif/esp-idf/releases/latest) · [Upgrade checklist]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/$GITHUB_SHA/CONTRIBUTING.md#on-an-sdk-upgrade)" >> "$GITHUB_STEP_SUMMARY"
+            echo "::error::ESP-IDF $latest differs from $reference. Review the SDK and rerun the firmware checks."
+            exit 1
+          fi

@@ -4,11 +4,13 @@ One C++ file and the native USB Serial/JTAG console. The app leaves user GPIOs, 
 
 ## Start a project
 
-From this directory, copy only the source and project settings to a new folder. The copy can live outside the workspace.
+From this directory, copy the project into a new folder. These commands stop if the destination already exists. The copy builds independently of the handbook.
 
 ```sh
 dest="$HOME/Projects/my-xiao"
-mkdir "$dest" && cp -R .gitignore AGENTS.md CMakeLists.txt README.md build.sh sdkconfig.defaults main "$dest"
+mkdir -p "$HOME/Projects" &&
+mkdir "$dest" &&
+cp -R .gitignore AGENTS.md CMakeLists.txt README.md build.sh sdkconfig.defaults main "$dest"
 ```
 
 In the copy, edit `project(xiao_starter)` in `CMakeLists.txt`. Replace `reply` in `main/main.cpp` with your first feature. Remove the console loop if unused, then drop unused headers and `PRIV_REQUIRES` entries. Keep the build profiles that fit your boards.
