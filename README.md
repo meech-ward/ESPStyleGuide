@@ -1,18 +1,25 @@
 # Sam’s ESP-IDF C++ Style Guide
 
-Wi-Fi is back after a ten-minute outage. Which sensor reading should the board send first?
+Write modern C++ for ESP-IDF that’s easy to read, clear about failure and measured on real boards.
 
-On my workbench the screen needed the newest reading. The recorder needed the oldest one it hadn’t saved yet. Over [twelve hours on an ESP32-C6](Examples/OfflineStorage/Endurance/README.md), the screen showed 8,855 distinct readings and the database stored all 9,112. Both did their jobs.
+This is how I write C++ for ESP32 projects. I start with the code I want to call. Can I tell a missing setting from a failed read? What happens if Wi-Fi drops halfway through? How much flash and RAM does it use?
 
-This is how I write modern C++ for ESP-IDF. I start with the code I want to call, make failure visible and measure what it costs on the board. I want another developer or agent to be able to pick up a project and make decisions I’d recognize as my own.
+I want to hand this guide to another developer or a coding agent and get back C++ I’d be happy to have written myself.
 
-**[Read the ten-minute guide](STYLE_GUIDE.md)** · [Browse by question](Handbook.md) · [Choose a board](Hardware/README.md) · [Find an example](Examples/README.md) · [Use the agent skill](#use-it-with-your-agent)
+Start with the [**ten-minute guide**](STYLE_GUIDE.md) for everyday C++. Add the [**ESP-IDF guide**](ESP_IDF.md) for builds, drivers, tasks and connections. Use the [**hardware handbook**](Hardware/README.md) when you’re choosing or wiring a board.
 
-## Try one decision
+[Browse by question](Handbook.md) · [Run the examples](Examples/README.md) · [Use it with your agent](#use-it-with-your-agent) · [Run the checks](#run-the-checks)
 
-An LED is already on. Restore its saved brightness. What should happen if the saved value is zero, if the key is missing, or if the read fails?
+## Take what you like
 
-[Compare two C++ callers](Examples/Lessons/LocalFailure.cpp), then [run the three lessons](Examples/Lessons/README.md). The last one uses the same history code as the sensor firmware. No ESP-IDF installation or board needed.
+- The [handbook](Handbook.md) is organized around questions that come up while writing firmware. Start with one you’re dealing with today.
+- [Examples](Examples/README.md) are yours to run and change. Most use a Seeed Studio XIAO board with an ESP32-C6 or ESP32-S3. Copy the [USB starter](Examples/Starter/README.md) into a new project, or [follow one sensor](Examples/Composition/GrowingAnApp.md) as it grows into an app with a display, BLE and HTTPS uploads.
+- [Hardware](Hardware/README.md) covers the boards, sensors, displays, cameras and radios on my bench. [What to plug in](Examples/Hardware.md) starts with one board and a USB cable.
+- [Research](Research/README.md) is where I measure my own advice. Reading a setting in C++ took [80 bytes more flash than C](Research/Performance.md#settings-at-startup) on an ESP32-C6. Formatting integers with `format_to_n` instead of `to_chars` added [over 350 KB](Research/Performance.md#the-larger-flash-cost).
+
+## Try it without a board
+
+The first lessons run on your computer. You need a [C++26 compiler and Python](#run-the-checks), but no ESP-IDF or hardware.
 
 ```sh
 git clone https://github.com/meech-ward/ESPStyleGuide.git
@@ -20,67 +27,90 @@ cd ESPStyleGuide
 ./check.sh guide
 ```
 
-| What are you working on? | Where I’d start |
-| --- | --- |
-| Choosing between a value, an optional, an error and an SDK status | [Read the call site](Cpp/Results.md) and [try a failed save](Examples/Lessons/Save.cpp). |
-| Adding ESP-IDF to a small C++ feature | [Choose the boundary](ESP_IDF.md) and [build one USB console](Examples/Starter/README.md). |
-| Getting a board to respond | [Identify the XIAO and its carrier](Hardware/README.md), then [look for pin conflicts](Examples/Hardware.md). |
-| Handling a reconnect | Try [BLE](Examples/Control/Ble/README.md) or [WebSocket](Examples/SocketClient/README.md) separately, then [share an output](Examples/ConnectedLight/README.md). |
-| Adding a camera, microphone or long-range radio | [Check the Sense assembly](Hardware/Sense.md), [bound the preview queue](Examples/Preview/README.md) and compare [HaLow](Hardware/HaLow.md) with [LoRa](Hardware/LoRa.md). |
-| Combining several services | [Grow one sensor into an application](Examples/Composition/GrowingAnApp.md), then [try Room Monitor on a laptop](Examples/RoomMonitor/README.md#run-the-preview). |
-| Deciding whether an abstraction is worth it | [Read the measurements](Research/README.md) and [replay the S3 comparison](Research/Performance.md#timed-on-s3). |
+This checks the guide and runs [three short C++ programs](Examples/Lessons/README.md). The first restores an LED’s brightness and shows why a saved zero, a missing setting and a failed read need different answers.
+
+You can also [run Room Monitor on a laptop](Examples/RoomMonitor/README.md#run-the-preview). It uses a simulated CO₂ sensor and a real web page.
 
 ## Use it with your agent
 
-Try a review before installing anything. Give the agent this repository and a function from your project.
+Try one review before installing anything. Give your agent a copy of this repo and point it at [AGENTS.md](AGENTS.md).
 
-> Read AGENTS.md in Sam’s ESP guide. Review this function and one caller. Show the ordinary call and what happens when it fails. What would you change, what would you leave alone, and what would you need to measure on my board? Don’t edit files.
+```text
+Read AGENTS.md in Sam’s ESP guide. Review one function in my project
+and the code that calls it. Show me the ordinary call and what happens
+when it fails. What would you change? What would you leave alone?
+What would you need to measure on my board? Don’t edit files.
+```
 
-For ongoing work, install [sam-esp](skills/sam-esp/SKILL.md) from **your firmware project** with a GitHub CLI that supports `gh skill`.
+**Want the latest guide?** The optional [sam-esp skill](skills/sam-esp/SKILL.md) checks `main` once per task and keeps a copy for offline use. Pinning the skill doesn’t pin the guide.
+
+**Want everyone on the same version?** Clone a [release](https://github.com/meech-ward/ESPStyleGuide/releases) and set `SAM_ESP_GUIDE` to its absolute path. The skill will read that copy and skip the network check. Without the skill, point your project instructions at that copy’s `AGENTS.md`.
+
+<details>
+<summary>Install sam-esp or pin a version</summary>
+
+Run this from the root of your firmware project with a [GitHub CLI](https://cli.github.com/manual/gh_skill_install) that supports `gh skill`. For Claude Code, change `codex` to `claude-code`.
 
 ```sh
 gh skill install meech-ward/ESPStyleGuide sam-esp --agent codex --scope project
 ```
 
-For Claude Code, use `--agent claude-code`. You can also copy the whole [skill directory](skills/sam-esp) into an unused `.agents/skills/sam-esp/` or `.claude/skills/sam-esp/` in your project. Ask your agent to **use sam-esp** and name the guide revision it read.
+Without `gh`, copy the whole [skill folder](skills/sam-esp) to `.agents/skills/sam-esp/` in your project, or to `.claude/skills/sam-esp/` for Claude Code. Make sure the destination doesn’t already exist.
 
-The [helper](skills/sam-esp/scripts/guide.sh) checks `main` once per task and keeps a local copy for offline use. The first download needs Git and network access. Pinning the skill leaves the guide free to update. For a fixed version, set `SAM_ESP_GUIDE` to the absolute path of a checkout at the chosen commit, or point project instructions directly at that copy’s [AGENTS.md](AGENTS.md). Your firmware doesn’t depend on the guide.
-
-### Keep a project on 1.0.0
-
-For a team or a reproducible comparison, point the skill at the same guide for each task. Start the agent from the shell where you set the variable. The destination below must be new.
+To stay on version 1.0.0, clone that release next to your project. Start your agent from the same shell so it can see the variable.
 
 ```sh
 git clone --depth 1 --branch v1.0.0 https://github.com/meech-ward/ESPStyleGuide.git ../ESPStyleGuide-1.0.0 &&
 export SAM_ESP_GUIDE="$(cd ../ESPStyleGuide-1.0.0 && pwd -P)"
 ```
 
-To pin the skill as well, include `--pin v1.0.0` in the installation command. The [release notes](https://github.com/meech-ward/ESPStyleGuide/releases/tag/v1.0.0) describe this edition.
+To pin the skill as well, add `--pin v1.0.0` to the install command. The [release notes](https://github.com/meech-ward/ESPStyleGuide/releases/tag/v1.0.0) describe that version.
+
+The [helper](skills/sam-esp/scripts/guide.sh) needs Git, and network access for its first download. If an update fails, it warns you and uses the last complete copy. Your firmware doesn’t depend on the guide.
+
+</details>
+
+To use the installed skill on every firmware change, add a line to your existing project instructions, such as `AGENTS.md` or `CLAUDE.md`.
+
+> Use sam-esp for ESP-IDF changes. Start with the ordinary call and what happens when it fails. This project’s explicit decisions take precedence.
+
+## Where I use these ideas
+
+- [Room Monitor](Examples/RoomMonitor/README.md) shows CO₂ readings in a browser and on a small round display, and stores them on a Raspberry Pi. You can change the warning limit from the web page or over BLE.
+- [Offline storage](Examples/OfflineStorage/README.md) keeps readings in flash while Wi-Fi is down and uploads them when it’s back. Over [twelve hours and twelve disconnects](Examples/OfflineStorage/Endurance/README.md), all 9,112 readings ended up in the database with no duplicates.
+- [Connected light](Examples/ConnectedLight/README.md) lets a WebSocket and a BLE controller share one LED. It decides who’s in control and what happens when one of them disconnects.
 
 ## Run the checks
 
-From the repository root, use Bash, Git, Python 3.9+ and a host C++ compiler with `-std=c++26` and `std::expected`. Set `CXX` if needed. The reference host uses Apple Clang 21. The checks below use no physical devices.
-
-| Command | What it checks |
-| --- | --- |
-| `./check.sh guide` | Local links, heading anchors, source excerpts, the agent skill’s cache, the standalone starter copy and three compiled lessons. |
-| `./check.sh replay` | Three optimization profiles from the S3 Plus, using saved measurements. |
-| `./check.sh host` | The guide plus portable tests, simulations, local sockets and device log replays. Allow several minutes. See [host prerequisites](CONTRIBUTING.md#host-checks). |
-
-For firmware, [install and activate ESP-IDF](https://docs.espressif.com/projects/esp-idf/en/stable/esp32c6/get-started/index.html) in a fresh shell with its matching tools. Run `idf.py --version` and `./check.sh latest` to compare with the latest stable release online. The [reference runs](ESP_IDF.md#the-current-build) used ESP-IDF 6.1.1 and Espressif GCC 15.2.0. Keep measurements tied to their original SDK and hardware.
+Run these from the root of the repo. None of them need a board.
 
 ```sh
+./check.sh guide   # links, the agent skill and the three lessons
+./check.sh replay  # ESP32-S3 timings, recalculated from saved measurements
+./check.sh host    # guide, plus host tests, simulations and device log replays
+```
+
+You need Bash, Git, Python 3.9+ and a C++ compiler that supports `-std=c++26` and `std::expected`. I use Apple Clang 21, and CI also runs the first two with GCC 14. Set `CXX` to choose a compiler. The `host` run takes several minutes and [needs a few more tools](CONTRIBUTING.md#host-checks).
+
+To build firmware, [install ESP-IDF](https://docs.espressif.com/projects/esp-idf/en/stable/esp32c6/get-started/index.html) and activate it in a new shell. Compare your version with the latest stable release, then build the USB starter for your board.
+
+```sh
+./check.sh latest
 ./check.sh starter c6     # XIAO ESP32-C6, 4 MB
 ./check.sh starter sense  # XIAO ESP32-S3 Sense, 8 MB
 ./check.sh starter plus   # XIAO ESP32-S3 Plus, 16 MB
 ```
 
-With both toolchains installed, `./check.sh firmware` repeats the README copy in a temporary directory and builds all three USB variants there. It also builds the [BLE peripheral and central](Examples/Control/Ble/README.md) in the checkout. The [firmware workflow](.github/workflows/firmware.yml) checks language flags, both flash headers and the linked ELF for each image. The [weekly SDK check](.github/workflows/sdk-review.yml) flags a new stable release for [review](CONTRIBUTING.md#on-an-sdk-upgrade).
+With the tools for both chips installed, `./check.sh firmware` builds all three and the [BLE pair](Examples/Control/Ble/README.md).
 
-These commands build only. Before writing a device, [match the physical board, flash size and port](Examples/Bench/README.md#know-which-board-will-change). Examples assume an isolated bench. Keep credentials and real recordings private. Read the [device security guidance](Idf/Security.md) before using a demonstration protocol with private data or a real actuator.
+None of these commands flash a board. Before you do, [check the board, flash size and port](Examples/Bench/README.md#know-which-board-will-change). The wireless examples are written for an isolated test network. Read the [security notes](Idf/Security.md) before using one with private data or real equipment.
 
-## Help improve the guide
+## Contributing
 
-[Show me a caller where a rule breaks down](CONTRIBUTING.md). I’d like to see the smallest change that makes it clearer, safer or cheaper, and the check that convinced you.
+Found code where a rule makes things worse? [Show me the call before and after](CONTRIBUTING.md), and the check that convinced you.
 
-[What changed](CHANGELOG.md) · [MIT license](LICENSE) · [Separate licenses for two HaLow patches](Examples/HaLow/NOTICE.md) · [My Swift guide](https://github.com/meech-ward/SwiftStyleGuide)
+## When ESP-IDF changes
+
+I use the latest stable ESP-IDF and the tools that come with it. The [reference builds](ESP_IDF.md#the-current-build) use ESP-IDF 6.1.1 and Espressif GCC 15.2.0. When a new release comes out, I [rebuild the examples and compare](CONTRIBUTING.md#on-an-sdk-upgrade) before changing the advice. Older measurements stay with the version that produced them.
+
+[Changelog](CHANGELOG.md) · [MIT license](LICENSE) · [Separate licenses for two HaLow patches](Examples/HaLow/NOTICE.md) · [My Swift guide](https://github.com/meech-ward/SwiftStyleGuide)
